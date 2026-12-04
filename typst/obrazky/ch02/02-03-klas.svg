@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="290pt" viewBox="0 0 453.5 290">
-<rect width="453.5" height="290" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="300pt" viewBox="0 0 453.5 300">
+<rect width="453.5" height="300" fill="white"/>
 <text x="113.0" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Divý klas: vreteno sa rozpadne</text>
 <text x="340.0" y="16.0" font-family="Lato" font-size="8.6" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">Pestovaný klas: vreteno drží</text>
-<line x1="226.75" y1="8" x2="226.75" y2="282" stroke="#DDD" stroke-width="0.6"/>
+<line x1="226.75" y1="8" x2="226.75" y2="292" stroke="#DDD" stroke-width="0.6"/>
 <line x1="70" y1="210" x2="70" y2="270" stroke="#586B2C" stroke-width="1.6"/>
 <line x1="70.0" y1="210.0" x2="68.0" y2="197.0" stroke="#A8822E" stroke-width="1.6" stroke-linecap="round"/>
 <g transform="translate(68.0,200.0) rotate(25.0)"><ellipse cx="0" cy="-7" rx="3.6" ry="7.5" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/><line x1="0" y1="-14" x2="0" y2="-38" stroke="#A8822E" stroke-width="0.5"/></g>
@@ -26,18 +26,18 @@
 <g transform="translate(166.0,256.0) rotate(140.0)"><ellipse cx="0" cy="-7" rx="3.6" ry="7.5" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/><line x1="0" y1="-14" x2="0" y2="-38" stroke="#A8822E" stroke-width="0.5"/></g>
 <circle cx="70" cy="136" r="11" fill="none" stroke="#8A4B2F" stroke-width="0.7" stroke-dasharray="2,1.5"/>
 <path d="M82,122 q30,-6 34,30" fill="none" stroke="#8A4B2F" stroke-width="0.7" stroke-dasharray="2,1.5"/>
-<text x="150.0" y="280.0" font-family="Lato" font-size="6.8" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">klásky so zrnom</text>
-<text x="150.0" y="288.0" font-family="Lato" font-size="6.8" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">samy padajú na zem</text>
-<line x1="81" y1="134" x2="144" y2="101" stroke="#8A4B2F" stroke-width="0.5"/>
-<circle cx="170" cy="95" r="30" fill="#FBF6EA" stroke="#8A4B2F" stroke-width="0.8"/>
+<text x="150.0" y="280.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">klásky so zrnom</text>
+<text x="150.0" y="288.5" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">samy padajú na zem</text>
+<line x1="81" y1="134" x2="134" y2="107" stroke="#8A4B2F" stroke-width="0.5"/>
+<circle cx="170" cy="95" r="40" fill="#FBF6EA" stroke="#8A4B2F" stroke-width="0.8"/>
 <rect x="165" y="69" width="10" height="20" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/>
 <rect x="165" y="101" width="10" height="20" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/>
 <line x1="165" y1="89" x2="175" y2="89" stroke="#8A4B2F" stroke-width="1"/>
 <line x1="165" y1="101" x2="175" y2="101" stroke="#8A4B2F" stroke-width="1"/>
-<text x="170.0" y="98.0" font-family="Lato" font-size="5.8" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">oddeľovacia vrstva</text>
-<text x="170.0" y="139.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">tenké bunkové steny,</text>
-<text x="170.0" y="147.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">článok sa sám odlomí;</text>
-<text x="170.0" y="155.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">jazva je hladká</text>
+<text stroke="white" stroke-width="2.2" paint-order="stroke" x="170.0" y="97.5" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">oddeľovacia vrstva</text>
+<text x="170.0" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">tenké bunkové steny,</text>
+<text x="170.0" y="156.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">článok sa sám odlomí;</text>
+<text x="170.0" y="165.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">jazva je hladká</text>
 <line x1="290" y1="210" x2="290" y2="270" stroke="#586B2C" stroke-width="1.6"/>
 <line x1="290.0" y1="210.0" x2="288.0" y2="197.0" stroke="#A8822E" stroke-width="1.6" stroke-linecap="round"/>
 <g transform="translate(288.0,200.0) rotate(25.0)"><ellipse cx="0" cy="-7" rx="3.6" ry="7.5" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/><line x1="0" y1="-14" x2="0" y2="-38" stroke="#A8822E" stroke-width="0.5"/></g>
@@ -59,17 +59,18 @@
 <g transform="translate(288.0,96.0) rotate(25.0)"><ellipse cx="0" cy="-7" rx="3.6" ry="7.5" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/><line x1="0" y1="-14" x2="0" y2="-38" stroke="#A8822E" stroke-width="0.5"/></g>
 <line x1="290.0" y1="93.0" x2="292.0" y2="80.0" stroke="#A8822E" stroke-width="1.6" stroke-linecap="round"/>
 <g transform="translate(292.0,83.0) rotate(-25.0)"><ellipse cx="0" cy="-7" rx="3.6" ry="7.5" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/><line x1="0" y1="-14" x2="0" y2="-38" stroke="#A8822E" stroke-width="0.5"/></g>
-<line x1="300" y1="156" x2="369" y2="101" stroke="#586B2C" stroke-width="0.5"/>
+<line x1="300" y1="156" x2="359" y2="109" stroke="#586B2C" stroke-width="0.5"/>
 <circle cx="290" cy="158" r="11" fill="none" stroke="#586B2C" stroke-width="0.7" stroke-dasharray="2,1.5"/>
-<circle cx="395" cy="95" r="30" fill="#F4F6EA" stroke="#586B2C" stroke-width="0.8"/>
+<circle cx="395" cy="95" r="40" fill="#F4F6EA" stroke="#586B2C" stroke-width="0.8"/>
 <rect x="390" y="69" width="10" height="52" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/>
 <rect x="390" y="89" width="10" height="12" fill="#A8822E" fill-opacity="0.55" stroke="#586B2C" stroke-width="0.8"/>
-<text x="403.0" y="98.0" font-family="Lato" font-size="5.8" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="normal">hrubé steny</text>
-<text x="395.0" y="139.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">mutácia génu (u jačmeňa Btr1</text>
-<text x="395.0" y="147.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">alebo Btr2) zhrubne steny;</text>
-<text x="395.0" y="155.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">klas sa zlomí až pri mlátení,</text>
-<text x="395.0" y="163.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">jazva je zubatá</text>
-<text x="360.0" y="250.0" font-family="Lato" font-size="6.8" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">zrno ostane na klase,</text>
-<text x="360.0" y="258.0" font-family="Lato" font-size="6.8" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">kým ho človek nezožne</text>
-<text x="360.0" y="266.0" font-family="Lato" font-size="6.8" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">a nevymláti</text>
+<text x="404.0" y="94.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="normal">hrubé</text>
+<text x="404.0" y="102.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="normal">steny</text>
+<text x="395.0" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pri mutácii génu (u jačmeňa</text>
+<text x="395.0" y="156.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Btr1 alebo Btr2) sú steny hrubšie;</text>
+<text x="395.0" y="165.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">klas sa zlomí až pri mlátení,</text>
+<text x="395.0" y="173.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">jazva je zubatá</text>
+<text x="360.0" y="254.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">zrno ostane na klase,</text>
+<text x="360.0" y="262.5" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">kým ho človek nezožne</text>
+<text x="360.0" y="271.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">a nevymláti</text>
 </svg>

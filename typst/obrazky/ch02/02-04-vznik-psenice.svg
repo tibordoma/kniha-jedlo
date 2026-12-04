@@ -1,84 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="230pt" viewBox="0 0 453.5 230">
-<rect width="453.5" height="230" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="245pt" viewBox="0 0 453.5 245">
+<rect width="453.5" height="245" fill="white"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#777"/></marker></defs>
-<rect x="10" y="10" width="100" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
-<text x="60.0" y="22.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">divá pšenica urartská</text>
-<text x="60.0" y="31.0" font-family="Lato" font-size="6.6" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum urartu</text>
-<rect x="47.0" y="36" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="53.0" y="44.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="61.0" y="36" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="67.0" y="44.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<text x="60.0" y="57.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">14 chromozómov</text>
-<rect x="122" y="10" width="100" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
-<text x="172.0" y="22.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">divá tráva</text>
-<text x="172.0" y="31.0" font-family="Lato" font-size="6.6" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Aegilops (príbuzná A. speltoides)</text>
-<rect x="159.0" y="36" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="165.0" y="44.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<rect x="173.0" y="36" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="179.0" y="44.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<text x="172.0" y="57.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">14 chromozómov</text>
-<rect x="66" y="92" width="100" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
-<text x="116.0" y="104.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">divá dvojzrnka</text>
-<text x="116.0" y="113.0" font-family="Lato" font-size="6.6" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum dicoccoides</text>
-<rect x="89.0" y="118" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="95.0" y="126.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="103.0" y="118" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="109.0" y="126.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="117.0" y="118" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="123.0" y="126.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<rect x="131.0" y="118" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="137.0" y="126.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<text x="116.0" y="139.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">28 chromozómov</text>
-<line x1="60" y1="62" x2="100" y2="92" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
-<line x1="172" y1="62" x2="132" y2="92" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
-<text x="116.0" y="80.0" font-family="Lato" font-size="6.2" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">prirodzené kríženie pred stovkami tisíc rokov</text>
-<rect x="56" y="170" width="120" height="52" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-width="1.1"/>
-<text x="116.0" y="182.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">pestovaná dvojzrnka</text>
-<text x="116.0" y="191.0" font-family="Lato" font-size="6.6" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum turgidum (a príbuzné)</text>
-<rect x="89.0" y="196" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="95.0" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="103.0" y="196" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="109.0" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="117.0" y="196" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="123.0" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<rect x="131.0" y="196" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="137.0" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<text x="116.0" y="217.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">pestovaná asi 10 000 rokov</text>
-<line x1="116" y1="144" x2="116" y2="170" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
-<rect x="214" y="92" width="100" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
-<text x="264.0" y="104.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">mnohoštet</text>
-<text x="264.0" y="113.0" font-family="Lato" font-size="6.6" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Aegilops tauschii</text>
-<rect x="251.0" y="118" width="12" height="11" rx="2" fill="#8A4B2F"/>
-<text x="257.0" y="126.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
-<rect x="265.0" y="118" width="12" height="11" rx="2" fill="#8A4B2F"/>
-<text x="271.0" y="126.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
-<text x="264.0" y="139.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">divá tráva pri Kaspickom mori</text>
-<rect x="330" y="170" width="115" height="52" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-width="1.1"/>
-<text x="387.5" y="182.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">chlebová pšenica</text>
-<text x="387.5" y="191.0" font-family="Lato" font-size="6.6" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum aestivum</text>
-<rect x="346.5" y="196" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="352.5" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="360.5" y="196" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="366.5" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="374.5" y="196" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="380.5" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<rect x="388.5" y="196" width="12" height="11" rx="2" fill="#6E8A96"/>
-<text x="394.5" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
-<rect x="402.5" y="196" width="12" height="11" rx="2" fill="#8A4B2F"/>
-<text x="408.5" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
-<rect x="416.5" y="196" width="12" height="11" rx="2" fill="#8A4B2F"/>
-<text x="422.5" y="204.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
-<text x="387.5" y="217.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">42 chromozómov</text>
-<line x1="176" y1="196" x2="330" y2="196" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
-<line x1="264" y1="144" x2="370" y2="170" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
-<text x="248.0" y="188.0" font-family="Lato" font-size="6.4" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">kríženie na poli asi pred 9 000 rokmi</text>
-<text x="248.0" y="215.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">zrejme pri južnom brehu Kaspického mora</text>
-<rect x="330" y="10" width="115" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
-<text x="387.5" y="22.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">pestovaná jednozrnka</text>
-<text x="387.5" y="31.0" font-family="Lato" font-size="6.6" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum monococcum</text>
-<rect x="374.5" y="36" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="380.5" y="44.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<rect x="388.5" y="36" width="12" height="11" rx="2" fill="#C98A2B"/>
-<text x="394.5" y="44.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
-<text x="387.5" y="57.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">samostatná vetva, Karadža</text>
+<rect x="4" y="8" width="112" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
+<text x="60.0" y="20.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">divá pšenica urartská</text>
+<text x="60.0" y="29.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum urartu</text>
+<rect x="46.0" y="34" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="52.5" y="42.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<rect x="61.0" y="34" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="67.5" y="42.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<text x="60.0" y="55.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">14 chromozómov</text>
+<rect x="124" y="8" width="124" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
+<text x="186.0" y="20.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">divá tráva</text>
+<text x="186.0" y="29.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Aegilops (príbuzná A. speltoides)</text>
+<rect x="172.0" y="34" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="178.5" y="42.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<rect x="187.0" y="34" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="193.5" y="42.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<text x="186.0" y="55.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">14 chromozómov</text>
+<rect x="66" y="100" width="120" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
+<text x="126.0" y="112.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">divá dvojzrnka</text>
+<text x="126.0" y="121.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum dicoccoides</text>
+<rect x="97.0" y="126" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="103.5" y="134.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<rect x="112.0" y="126" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="118.5" y="134.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<rect x="127.0" y="126" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="133.5" y="134.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<rect x="142.0" y="126" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="148.5" y="134.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<text x="126.0" y="147.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">28 chromozómov</text>
+<line x1="60" y1="62" x2="104" y2="98" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
+<line x1="186" y1="62" x2="148" y2="98" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
+<text stroke="white" stroke-width="2.5" paint-order="stroke" x="126.0" y="78.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">prirodzené kríženie</text>
+<text stroke="white" stroke-width="2.5" paint-order="stroke" x="126.0" y="87.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">pred stovkami tisíc rokov</text>
+<rect x="56" y="182" width="140" height="52" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-width="1.1"/>
+<text x="126.0" y="194.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">pestovaná dvojzrnka</text>
+<text x="126.0" y="203.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum turgidum (a príbuzné)</text>
+<rect x="97.0" y="208" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="103.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<rect x="112.0" y="208" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="118.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<rect x="127.0" y="208" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="133.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<rect x="142.0" y="208" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="148.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<text x="126.0" y="229.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">pestovaná asi 10 000 rokov</text>
+<line x1="126" y1="154" x2="126" y2="180" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
+<rect x="262" y="100" width="124" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
+<text x="324.0" y="112.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">mnohoštet</text>
+<text x="324.0" y="121.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Aegilops tauschii</text>
+<rect x="310.0" y="126" width="13" height="11" rx="2" fill="#8A4B2F"/>
+<text x="316.5" y="134.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
+<rect x="325.0" y="126" width="13" height="11" rx="2" fill="#8A4B2F"/>
+<text x="331.5" y="134.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
+<text x="324.0" y="147.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">divá tráva pri Kaspickom mori</text>
+<rect x="318" y="182" width="132" height="52" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-width="1.1"/>
+<text x="384.0" y="194.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">chlebová pšenica</text>
+<text x="384.0" y="203.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum aestivum (pšenica letná)</text>
+<rect x="340.0" y="208" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="346.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<rect x="355.0" y="208" width="13" height="11" rx="2" fill="#C98A2B"/>
+<text x="361.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">A</text>
+<rect x="370.0" y="208" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="376.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<rect x="385.0" y="208" width="13" height="11" rx="2" fill="#6E8A96"/>
+<text x="391.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">B</text>
+<rect x="400.0" y="208" width="13" height="11" rx="2" fill="#8A4B2F"/>
+<text x="406.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
+<rect x="415.0" y="208" width="13" height="11" rx="2" fill="#8A4B2F"/>
+<text x="421.5" y="216.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">D</text>
+<text x="384.0" y="229.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">42 chromozómov</text>
+<line x1="196" y1="208" x2="318" y2="208" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
+<line x1="324" y1="154" x2="374" y2="180" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
+<text x="257.0" y="202.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">kríženie na poli</text>
+<text x="257.0" y="222.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">asi pred 9000 rokmi, zrejme</text>
+<text x="257.0" y="231.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">pri južnom brehu Kaspického mora</text>
+<rect x="330" y="8" width="120" height="52" rx="5" fill="white" stroke="#AAA" stroke-width="0.6"/>
+<text x="390.0" y="20.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">pestovaná jednozrnka</text>
+<text x="390.0" y="29.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum monococcum</text>
+<rect x="376.0" y="34" width="13" height="11" rx="2" fill="#E3B868"/>
+<text x="382.5" y="42.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">Aᵐ</text>
+<rect x="391.0" y="34" width="13" height="11" rx="2" fill="#E3B868"/>
+<text x="397.5" y="42.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">Aᵐ</text>
+<text x="390.0" y="55.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">samostatná vetva, Karadža</text>
 </svg>

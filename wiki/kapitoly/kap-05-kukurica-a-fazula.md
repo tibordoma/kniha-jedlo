@@ -1,7 +1,8 @@
 # Kapitola 5: Kukurica a fazuľa: teosinte a nixtamalizácia
 
 - Časť: I. Prvé sústa
-- Stav: napísaná (2026-12-04), čaká na pripomienky autora
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Opravy po kontrole: nová podkapitola „Ružová choroba: pelagra a Joseph Goldberger“ s rámčekom Osobnosť ([[osoby/joseph-goldberger]]), dôvody, prečo Európa neprevzala nixtamalizáciu (bez moralizovania), Mýtus o tureckej kukurici zlúčený s U nás, scéna s praskajúcim klasom, mapa Ameriky prerezaná (šírka 80 %).
 - Súbor: `typst/kapitoly/ch05.typ`
 - Predchádzajúca: [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] · Nasledujúca: [[kapitoly/kap-06-mlieko]]
 

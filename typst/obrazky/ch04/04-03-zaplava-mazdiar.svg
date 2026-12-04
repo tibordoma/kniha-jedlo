@@ -1,36 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="250pt" viewBox="0 0 453.5 250">
-<rect width="453.5" height="250" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="262pt" viewBox="0 0 453.5 262">
+<rect width="453.5" height="262" fill="white"/>
 <text x="150.0" y="14.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Ryža, ktorá rastie so záplavou</text>
 <rect x="10" y="200" width="64" height="14" fill="#C9B48F"/>
 <line x1="42.0" y1="200" x2="42.0" y2="182" stroke="#586B2C" stroke-width="1.1"/>
 <path d="M42.0,188 q-8,-4 -12,-12 M42.0,190 q8,-4 12,-12" fill="none" stroke="#586B2C" stroke-width="0.9"/>
 <text x="42.0" y="226.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">jún</text>
-<text x="42.0" y="235.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">sejba do suchej pôdy</text>
+<text x="42.0" y="235.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">sejba do suchej pôdy</text>
 <rect x="82" y="200" width="64" height="14" fill="#C9B48F"/>
 <rect x="82" y="145" width="64" height="55" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
 <line x1="114.0" y1="200" x2="114.0" y2="130" stroke="#586B2C" stroke-width="1.1"/>
 <path d="M114.0,136 q-8,-4 -12,-12 M114.0,138 q8,-4 12,-12" fill="none" stroke="#586B2C" stroke-width="0.9"/>
 <text x="114.0" y="226.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">august</text>
-<text x="114.0" y="235.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">voda stúpa</text>
-<text x="114.0" y="243.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">stonka rastie</text>
+<text x="114.0" y="235.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">voda stúpa</text>
+<text x="114.0" y="243.5" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">stonka rastie</text>
 <rect x="154" y="200" width="64" height="14" fill="#C9B48F"/>
 <rect x="154" y="95" width="64" height="105" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
 <line x1="186.0" y1="200" x2="186.0" y2="75" stroke="#586B2C" stroke-width="1.1"/>
 <path d="M186.0,81 q-8,-4 -12,-12 M186.0,83 q8,-4 12,-12" fill="none" stroke="#586B2C" stroke-width="0.9"/>
 <path d="M186.0,75 q4,-6 9,-4" fill="none" stroke="#C9A43F" stroke-width="2"/>
 <text x="186.0" y="226.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">október</text>
-<text x="186.0" y="235.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">vrchol záplavy</text>
+<text x="186.0" y="235.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">vrchol záplavy</text>
 <rect x="226" y="200" width="64" height="14" fill="#C9B48F"/>
 <rect x="226" y="160" width="64" height="40" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
 <path d="M240,200 q-2,-30 0,-40 q4,-14 6,-34" fill="none" stroke="#586B2C" stroke-width="1.1"/>
 <path d="M246,126 q5,-2 8,4" fill="none" stroke="#C9A43F" stroke-width="2"/>
 <path d="M256,155 L288,155 Q284,165 274,165 L266,165 Q258,165 256,155 Z" fill="#C9A77A" stroke="#8F6E45" stroke-width="0.6"/>
 <text x="258.0" y="226.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">december</text>
-<text x="258.0" y="235.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">voda opadá</text>
-<text x="258.0" y="243.0" font-family="Lato" font-size="6.4" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">žatva z kanoe</text>
-<text x="150.0" y="34.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Stonka sa predlžuje spolu so stúpajúcou vodou, listy a metlina ostávajú nad hladinou.</text>
-<text x="150.0" y="43.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Keď voda opadne, poležaná ryža dozrieva a žne sa z člnov alebo z blata.</text>
-<line x1="305" y1="10" x2="305" y2="242" stroke="#DDD" stroke-width="0.6"/>
+<text x="258.0" y="235.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">voda opadá</text>
+<text x="258.0" y="243.5" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">žatva z člna</text>
+<text x="150.0" y="32.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Stonka sa predlžuje spolu so stúpajúcou vodou,</text>
+<text x="150.0" y="40.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">listy a metlina ostávajú nad hladinou. Keď voda opadne,</text>
+<text x="150.0" y="49.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">poležaná ryža dozrieva a žne sa z člnov alebo z blata.</text>
+<line x1="305" y1="10" x2="305" y2="254" stroke="#DDD" stroke-width="0.6"/>
 <text x="380.0" y="14.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Mažiar a tĺk</text>
 <path d="M350,120 L410,120 L402,200 L408,214 L352,214 L358,200 Z" fill="#C9A77A" stroke="#8F6E45" stroke-width="0.8"/>
 <path d="M356,122 Q380,160 404,122" fill="#8F6E45" fill-opacity="0.35" stroke="#8F6E45" stroke-width="0.6"/>
@@ -44,8 +45,9 @@
 <rect x="376" y="38" width="8" height="92" rx="3" fill="#C9A77A" stroke="#8F6E45" stroke-width="0.7"/>
 <path d="M394,70 l0,-20 M394,50 l-4,6 M394,50 l4,6" stroke="#B07A12" stroke-width="1.2" fill="none"/>
 <path d="M394,96 l0,20 M394,116 l-4,-6 M394,116 l4,-6" stroke="#B07A12" stroke-width="1.2" fill="none"/>
-<text x="400.0" y="86.0" font-family="Lato" font-size="6.6" fill="#B07A12" text-anchor="start" font-weight="bold" font-style="normal">údery</text>
-<text x="380.0" y="228.0" font-family="Lato" font-size="6.4" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Mažiar z kmeňa, tĺk dlhý ako človek.</text>
-<text x="380.0" y="236.0" font-family="Lato" font-size="6.4" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Údery uvoľnia plevy, vietor ich pri preosievaní</text>
-<text x="380.0" y="244.0" font-family="Lato" font-size="6.4" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v košíku odveje. Tak sa lúpe ryža, proso aj sorgo.</text>
+<text x="400.0" y="86.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="start" font-weight="bold" font-style="normal">údery</text>
+<text x="380.0" y="226.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Mažiar z kmeňa, tĺk dlhý ako človek.</text>
+<text x="380.0" y="234.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Údery uvoľnia plevy a pri vejaní</text>
+<text x="380.0" y="243.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ich z košíka odnesie vietor. Tak sa</text>
+<text x="380.0" y="251.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">lúpe ryža, proso aj sorgo.</text>
 </svg>

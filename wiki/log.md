@@ -64,3 +64,10 @@
 - Najzávažnejšie: Che-mu-tu „o tritisíc rokov“, Ďenné-ďeno „bez hradieb“, Sahara a ubúdanie divej ryže, Valasi „priniesli chov oviec“, laktóza „zriedkavá mutácia“, Diamond o výške Grékov, mapa Afriky (Mega-Čad, Níl).
 - Redaktor navrhuje 3. etalón: kap. 2 po opravách. Hlavné tiky: rešeršný hlas, rovnaká sada rámčekov, dvojité mosty, motív „kto koho domestikoval“.
 - Otvorené: schválenie nálezov autorom, potom opravy, drift.md, výber etalónu.
+
+## [2026-12-04] opravy | Časť I po nezávislej kontrole
+- Autor schválil B, C, D celé a A1 – A12 (A13 etalón až po prečítaní). Nové pravidlá v rozhodnutia.md: jasné chyby opravovať rovno, rámčeky len kde sa hodia, menej štúdií (ďalšie údaje do tabuľky), odkazy dopredu bez čísiel, formulky obmieňať, Djenné-Djeno, písmo v schémach ≥ 7 pt.
+- Prepísané: kap. 3 Ryža z bažín (Kchua-chu-čchiao), kap. 4 scéna a Ibn Battúta, kap. 5 nová podkapitola o Goldbergerovi, kap. 6 nová podkapitola o stáde + africké mlieko. Veta „Údaje platia…“ vypustená z rámčekov (patrí do predhovoru).
+- 17 schém a máp prekreslených (min. 7 pt overené v PDF cez pdfplumber, mapa Afriky: Mega-Čad v správnej veľkosti, celý Níl).
+- Tiky časti I zapísané do drift.md. Plné správy kontrolórov v scratchpade (review/reports/), zhrnutie v kontroly/cast-1.md.
+- Otvorené: autor prečíta časť I → predhovor a výber 3. etalónu; potom plán kap. 7.

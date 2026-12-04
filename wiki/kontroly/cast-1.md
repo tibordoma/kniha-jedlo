@@ -161,3 +161,8 @@ Asi 35 drobností, napríklad: „hemží“ → „hmýri“, „pri teplote me
 Darwinov citát (1871), Zohar 2022, Berna 2012, Evenepoel, Koebnick, Wu 2012, Craig 2013, Věstonická Venuša, Warneken a Rosatiová, Btr1 a Btr2, Tanno a Willcox, Heun, Diamond (čísla), Schmidt, Liang-ču, Fuller 2009, Lu 2009, Filipović 2020, Marco Polo a *Macaroni Journal*, Cubry 2018, Renner 2021, Mega-Čad 361 000 km² (v texte), Goldberger (Giraltovce, 6 z 11, 100 000 prípadov), Popol Vuh, Wilkin 2021, Herodotos IV, 2, bryndza (676/2008). Všetky citované záznamy v `literatura.bib` sedia (časopis, ročník, strany, DOI). Odkazy dopredu zodpovedajú osnove.
 
 Neoverené ostáva: Aiellovej odpoveď kritikom, záver Braidwoodovho sympózia, norma metlového ciroku z roku 1957, Detva 1787.
+
+---
+
+## Stav (2026-12-04)
+Autor schválil B, C, C+, C++ a D celé; A1 – A12 podľa odpovede (A1 a A4 rámčeky ľubovoľne, A2 aj s tabuľkami, A5 predhovor neskôr, A7 obmieňať, nie zakazovať, A10 doplniť teraz, A11 Djenné-Djeno, A13 po prečítaní). Opravy vykonané, pozri log.md.

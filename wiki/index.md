@@ -9,11 +9,11 @@
 
 ## Štýl
 - [[styl/hlas]] – osem úryvkov z etalónu s komentárom, čo v nich funguje.
-- [[styl/drift]] – príklady driftu a opráv; čítať až nad konceptom (zatiaľ prázdne).
+- [[styl/drift]] – príklady driftu a opráv (kap. 1 – 6); čítať až nad konceptom.
 - [[styl/jazyk]] – jazykové konvencie určené autorom.
 
 ## Kontroly
-- [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí), nálezy čakajú na schválenie autora.
+- [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí); nálezy schválené a opravené 2026-12-04.
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná)
@@ -56,6 +56,7 @@
 - [[obrazky/obalka]] – obálka knihy (AI ilustrácia od autora).
 
 ## Osoby
+- [[osoby/joseph-goldberger]] – rodák z Giraltoviec, pelagra (kap. 5).
 - [[osoby/charles-darwin]] – Darwin a jeho veta o ohni (kap. 1).
 - [[osoby/richard-wrangham]] – primatológ, hypotéza varenia (kap. 1).
 
@@ -66,7 +67,7 @@
 - [[miesta/ohalo-subajka]] – mletie divého obilia a najstarší chlieb (kap. 1, nadväzuje kap. 2).
 - [[miesta/dolne-vestonice-bojnice]] – pálená hlina na Morave, spálené kosti v Bojniciach (kap. 1).
 - [[miesta/karadza-gobekli-tepe]] – divá jednozrnka, Harlan, Göbekli Tepe (kap. 2).
-- [[miesta/afrika-domestikacia]] – zelená Sahara, Ďenné-ďeno, centrá domestikácie v Afrike (kap. 4).
+- [[miesta/afrika-domestikacia]] – zelená Sahara, Djenné-Djeno, centrá domestikácie v Afrike (kap. 4).
 - [[miesta/amerika-domestikacia]] – Balsas, Guilá Naquitz, Andy (kap. 5).
 - [[miesta/mlieko-naleziska]] – Anatólia, Kujávia, Botai, step, salaše (kap. 6).
 - [[miesta/cina-ryza-proso]] – La-ťia, Cch’-šan, Kchua-chu-čchiao, Che-mu-tu, Ťia-chu, Liang-ču, terasy Cha-ni (kap. 3).
@@ -90,12 +91,12 @@
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 
 ## Pramene
-- Kap. 1: [[pramene/darwin1871]], [[pramene/wrangham2009]], [[pramene/zohar2022]], [[pramene/goreninbar2004]], [[pramene/berna2012]], [[pramene/roebroeks2011]], [[pramene/davis2025]], [[pramene/warneken2015]], [[pramene/aiello1995]], [[pramene/evenepoel1998]], [[pramene/koebnick1999]], [[pramene/wu2012]], [[pramene/craig2013]], [[pramene/vandiver1989]], [[pramene/piperno2004]], [[pramene/arranz2018]], [[pramene/ceklovsky-bojnice]].
+- Kap. 1: [[pramene/zink2016]], [[pramene/darwin1871]], [[pramene/wrangham2009]], [[pramene/zohar2022]], [[pramene/goreninbar2004]], [[pramene/berna2012]], [[pramene/roebroeks2011]], [[pramene/davis2025]], [[pramene/warneken2015]], [[pramene/aiello1995]], [[pramene/evenepoel1998]], [[pramene/koebnick1999]], [[pramene/wu2012]], [[pramene/craig2013]], [[pramene/vandiver1989]], [[pramene/piperno2004]], [[pramene/arranz2018]], [[pramene/ceklovsky-bojnice]].
 - Kap. 2: [[pramene/harlan1967]], [[pramene/heun1997]], [[pramene/pourkheirandish2015]], [[pramene/tanno2006]], [[pramene/weiss2011]], [[pramene/levy2022]], [[pramene/dietrich2012]], [[pramene/braidwood1953]], [[pramene/diamond1987]], [[pramene/mummert2011]], [[pramene/lbk-slovensko]].
-- Kap. 3: [[pramene/lu2005]], [[pramene/lu2009]], [[pramene/zong2007]], [[pramene/fuller2009]], [[pramene/mcgovern2004]], [[pramene/liu2017]], [[pramene/talhelm2014]], [[pramene/filipovic2020]], [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].
+- Kap. 3: [[pramene/huang2012]], [[pramene/lu2005]], [[pramene/lu2009]], [[pramene/zong2007]], [[pramene/fuller2009]], [[pramene/mcgovern2004]], [[pramene/liu2017]], [[pramene/talhelm2014]], [[pramene/filipovic2020]], [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].
 - Kap. 4: [[pramene/mcintosh1981]], [[pramene/cubry2018]], [[pramene/choi2019]], [[pramene/winchell2017]], [[pramene/scarcelli2019]], [[pramene/renner2021]], [[pramene/carney-eltis]], [[pramene/ibnbattuta-walata]], [[pramene/zelena-sahara]], [[pramene/cirok-slovensko]].
 - Kap. 5: [[pramene/matsuoka-piperno]], [[pramene/smith1997]], [[pramene/spooner2005]], [[pramene/nixtamalizacia-pelagra]], [[pramene/cuno]], [[pramene/popol-vuh]].
-- Kap. 6: [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
+- Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
 ## Prvky v Typste (`typst/styl.typ`)
 Rámčeky: `vedeli-ste`, `mytus`, `ako-to-funguje`, `ako-to-vieme`, `na-cestach`, `z-pramena`, `slovami-cestovatela`, `recept-z-pramena`, `dolezite-box`, `pojem-box`, `osobnost`, `u-nas`, `na-zamyslenie`, `zhrnutie`. Ďalej `uvodna-scena`, `karta-plodiny`, `botanicka-tabula`, `mapa`, `obrazky-vedla`, `synchro`. Ukážková kapitola so všetkými prvkami bola odstránená po napísaní kap. 1 (je v histórii gitu, commit „Kostra knihy“).

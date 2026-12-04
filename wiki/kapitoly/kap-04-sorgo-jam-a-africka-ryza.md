@@ -1,7 +1,8 @@
 # Kapitola 4: Sorgo, jam a africká ryža
 
 - Časť: I. Prvé sústa
-- Stav: napísaná (2026-12-04), čaká na pripomienky autora
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Opravy po kontrole: Djenné-Djeno (pôvodný pravopis), scéna s cudzím člnom (meď a korálky zo severu), mesto bez citadely, Tilemsi na severovýchode, Ibn Battúta (spísané 1355, pochvala Mali), Fields-Blacková, Mýtus o melóne, Na cestách a fotka mešity pri delte Nigeru.
 - Súbor: `typst/kapitoly/ch04.typ`
 - Predchádzajúca: [[kapitoly/kap-03-ryza-a-proso]] · Nasledujúca: [[kapitoly/kap-05-kukurica-a-fazula]]
 
@@ -12,7 +13,7 @@ Afrika ako samostatné centrum domestikácie, nie len príjemca.
 
 Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc slov. Nadväzuje na most z kap. 3 (africká ryža, sorgo, perlové proso). Hlavná myšlienka: Afrika nebola len príjemcom plodín, ale samostatným centrom domestikácie – a jej plodiny dnes živia stovky miliónov ľudí aj mimo Afriky.
 
-**Úvodná scéna (kurzívou len príbeh).** Vnútorná delta Nigeru pri meste Ďenné-ďeno (Jenné-jeno, dnešné Mali), asi pred 2000 rokmi. Voda po záplave opadá, ženy v kanoe žnú klasy africkej ryže, ktorá rastie z vody. Bežným textom za scénou: archeológovia Roderick a Susan McIntoshovci v rokoch 1977 a 1981 odkryli Ďenné-ďeno, mesto bez palácov, a našli v ňom africkú ryžu – nie ázijskú.
+**Úvodná scéna (kurzívou len príbeh).** Vnútorná delta Nigeru pri meste Djenné-Djeno (Jenné-jeno, dnešné Mali), asi pred 2000 rokmi. Voda po záplave opadá, ženy v kanoe žnú klasy africkej ryže, ktorá rastie z vody. Bežným textom za scénou: archeológovia Roderick a Susan McIntoshovci v rokoch 1977 a 1981 odkryli Djenné-Djeno, mesto bez palácov, a našli v ňom africkú ryžu – nie ázijskú.
 
 **Podkapitoly**
 1. *Zelená Sahara: keď bola púšť lúkou.* Africké vlhké obdobie (asi pred 11 000 – 5000 rokmi), jazerá, hrochy a rybári na mieste dnešnej púšte; najprv dobytok, až potom polia (most na kap. 6).
@@ -35,9 +36,9 @@ Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc
 - AI: úvodná scéna – žatva africkej ryže z kanoe vo vnútornej delte Nigeru (prompt poslaný autorovi).
 - SVG mapa: Afrika – zelená Sahara (jazerá), centrá domestikácie (sorgo, perlové proso, africká ryža, jam, kávovník v Etiópii len ako odkaz na kap. 22, teff a enset).
 - SVG technická schéma podľa rešerše (mažiar a tĺk, alebo plávajúca ryža a záplava).
-- Wikimedia: Veľká mešita v Ďenné (Djenné), sorgo na poli, jamy na trhu, botanická tabuľa.
+- Wikimedia: Veľká mešita v Djenné (Djenné), sorgo na poli, jamy na trhu, botanická tabuľa.
 
-**Na overenie pri rešerši:** McIntosh (Ďenné-ďeno, roky), Cubry 2018, Wang 2019, Winchell 2017, pearl millet v Mali, Scarcelli 2019, Carney 2001 a kritika 2007, zelená Sahara (dátumy), Ibn Battúta/al-Bakrí (text), pôvod melóna vodového (Renner a i. 2021), cirok metlový na Slovensku.
+**Na overenie pri rešerši:** McIntosh (Djenné-Djeno, roky), Cubry 2018, Wang 2019, Winchell 2017, pearl millet v Mali, Scarcelli 2019, Carney 2001 a kritika 2007, zelená Sahara (dátumy), Ibn Battúta/al-Bakrí (text), pôvod melóna vodového (Renner a i. 2021), cirok metlový na Slovensku.
 
 ## Most
 - Dnu: kap. 3 končí africkou ryžou, sorgom a perlovým prosom („…ukáže nasledujúca kapitola“); kap. 4 začína scénou žatvy africkej ryže v delte Nigeru.
@@ -61,5 +62,5 @@ Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc
 
 ## Otvorené otázky
 - Citát Ibn Battútu je prekladom z anglického prekladu (Gibb 1929 podľa Medieval Sourcebook; atribúcia nepotvrdená doslovne); slovo „černoch“ ponechané pre vernosť, text za citátom to komentuje kriticky.
-- Všeobecné tvrdenia bez citácie (overiť pri nezávislej kontrole): sorgo 5. obilnina sveta, sorgo do Indie asi pred 4000 rokmi, fonio 6 – 8 týždňov, NERICA a M. Jones (Svetová cena za potraviny 2004), palmový olej najvyrábanejší, 93 % jamu zo západnej Afriky, každoročné obnovovanie omietky mešity v Ďenné, výška a podiel otrokov v Južnej Karolíne.
+- Všeobecné tvrdenia bez citácie (overiť pri nezávislej kontrole): sorgo 5. obilnina sveta, sorgo do Indie asi pred 4000 rokmi, fonio 6 – 8 týždňov, NERICA a M. Jones (Svetová cena za potraviny 2004), palmový olej najvyrábanejší, 93 % jamu zo západnej Afriky, každoročné obnovovanie omietky mešity v Djenné, výška a podiel otrokov v Južnej Karolíne.
 - Počet podkapitol 5 (podľa drift.md).

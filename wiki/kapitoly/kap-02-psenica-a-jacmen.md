@@ -1,7 +1,8 @@
 # Kapitola 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne
 
 - Časť: I. Prvé sústa
-- Stav: napísaná (2026-12-04), čaká na pripomienky autora
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Opravy po kontrole: bez rámčekov Mýtus a pojem domestikácia (domestikačný syndróm v texte), karty presunuté k textu, Abbo a Gopher, Diamond s výhradou a osteologický paradox, tisíce mlynských kameňov, Jarmo, vika, záverečný odsek Ôsmich zakladateľov. Kandidát na 3. etalón (redaktor).
 - Súbor: `typst/kapitoly/ch02.typ`
 - Predchádzajúca: [[kapitoly/kap-01-ohen]] · Nasledujúca: [[kapitoly/kap-03-ryza-a-proso]]
 

@@ -1,78 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="255pt" viewBox="0 0 453.5 255">
-<rect width="453.5" height="255" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="270pt" viewBox="0 0 453.5 270">
+<rect width="453.5" height="270" fill="white"/>
 <line x1="40" y1="126.2" x2="440" y2="126.2" stroke="#E2E2E2" stroke-width="0.5"/>
-<text x="36.0" y="128.8" font-family="Lato" font-size="6.5" fill="#777" text-anchor="end" font-weight="normal" font-style="normal">500</text>
+<text x="36.0" y="128.8" font-family="Lato" font-size="7" fill="#777" text-anchor="end" font-weight="normal" font-style="normal">500</text>
 <line x1="40" y1="82.5" x2="440" y2="82.5" stroke="#E2E2E2" stroke-width="0.5"/>
-<text x="36.0" y="85.0" font-family="Lato" font-size="6.5" fill="#777" text-anchor="end" font-weight="normal" font-style="normal">1000</text>
+<text x="36.0" y="85.0" font-family="Lato" font-size="7" fill="#777" text-anchor="end" font-weight="normal" font-style="normal">1000</text>
 <line x1="40" y1="38.8" x2="440" y2="38.8" stroke="#E2E2E2" stroke-width="0.5"/>
-<text x="36.0" y="41.2" font-family="Lato" font-size="6.5" fill="#777" text-anchor="end" font-weight="normal" font-style="normal">1500</text>
+<text x="36.0" y="41.2" font-family="Lato" font-size="7" fill="#777" text-anchor="end" font-weight="normal" font-style="normal">1500</text>
 <text x="36.0" y="18.0" font-family="Lato" font-size="7" fill="#777" text-anchor="start" font-weight="normal" font-style="italic">objem mozgu (cm³)</text>
 <rect x="55.6" y="109.6" width="33.0" height="12.2" fill="#586B2C" fill-opacity="0.18" stroke="#586B2C" stroke-width="0.6" rx="2"/>
 <rect x="72.0" y="69.4" width="199.8" height="35.0" fill="#586B2C" fill-opacity="0.18" stroke="#586B2C" stroke-width="0.6" rx="2"/>
 <rect x="181.3" y="30.0" width="161.5" height="35.0" fill="#586B2C" fill-opacity="0.18" stroke="#586B2C" stroke-width="0.6" rx="2"/>
 <rect x="201.5" y="38.8" width="238.5" height="26.2" fill="#586B2C" fill-opacity="0.18" stroke="#586B2C" stroke-width="0.6" rx="2"/>
-<text x="56.6" y="104.6" font-family="Lato" font-size="7.2" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="italic">Homo habilis</text>
+<text x="56.6" y="130.9" font-family="Lato" font-size="7.2" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="italic">Homo habilis</text>
 <text x="75.0" y="66.4" font-family="Lato" font-size="7.2" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="italic">Homo erectus</text>
 <text x="184.3" y="27.0" font-family="Lato" font-size="7.2" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="normal">neandertálec</text>
-<text x="204.5" y="74.0" font-family="Lato" font-size="7.2" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="italic">Homo sapiens</text>
+<text x="437.0" y="54.9" font-family="Lato" font-size="7.2" fill="#586B2C" text-anchor="end" font-weight="bold" font-style="italic">Homo sapiens</text>
 <line x1="40" y1="170" x2="440" y2="170" stroke="#2B2B2B" stroke-width="0.8"/>
 <line x1="40.0" y1="167" x2="40.0" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="40.0" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">3 mil.</text>
+<text x="40.0" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">3 mil.</text>
 <line x1="68.4" y1="167" x2="68.4" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="68.4" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">2 mil.</text>
+<text x="68.4" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">2 mil.</text>
 <line x1="117.0" y1="167" x2="117.0" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="117.0" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">1 mil.</text>
+<text x="117.0" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">1 mil.</text>
 <line x1="165.7" y1="167" x2="165.7" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="165.7" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">500 tis.</text>
+<text x="165.7" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">500 tis.</text>
 <line x1="229.9" y1="167" x2="229.9" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="229.9" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">200 tis.</text>
+<text x="229.9" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">200 tis.</text>
 <line x1="278.5" y1="167" x2="278.5" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="278.5" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">100 tis.</text>
+<text x="278.5" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">100 tis.</text>
 <line x1="327.1" y1="167" x2="327.1" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="327.1" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">50 tis.</text>
+<text x="327.1" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">50 tis.</text>
 <line x1="391.4" y1="167" x2="391.4" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="391.4" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">20 tis.</text>
+<text x="391.4" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">20 tis.</text>
 <line x1="440.0" y1="167" x2="440.0" y2="173" stroke="#2B2B2B" stroke-width="0.6"/>
-<text x="440.0" y="182.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">10 tis.</text>
-<text x="440.0" y="192.0" font-family="Lato" font-size="6.6" fill="#777" text-anchor="end" font-weight="normal" font-style="italic">rokov pred dneškom (logaritmická mierka)</text>
+<text x="440.0" y="182.0" font-family="Lato" font-size="7" fill="#777" text-anchor="middle" font-weight="normal" font-style="normal">10 tis.</text>
+<text x="440.0" y="264.0" font-family="Lato" font-size="7" fill="#777" text-anchor="end" font-weight="normal" font-style="italic">časová os: rokov pred dneškom (logaritmická mierka)</text>
 <line x1="72.0" y1="135" x2="72.0" y2="170" stroke="#586B2C" stroke-width="0.6" stroke-opacity="0.6" stroke-dasharray="2,1.5"/>
-<line x1="72.0" y1="170" x2="72.0" y2="202" stroke="#586B2C" stroke-width="0.5"/>
+<line x1="72.0" y1="186" x2="72.0" y2="202" stroke="#586B2C" stroke-width="0.5"/>
 <circle cx="72.0" cy="170" r="2.8" fill="#586B2C" stroke="white" stroke-width="0.7"/>
-<text x="72.0" y="210.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">Wranghamov odhad:</text>
-<text x="72.0" y="218.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">začiatok varenia?</text>
+<text x="72.0" y="210.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">Wranghamov odhad:</text>
+<text x="72.0" y="218.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">začiatok varenia?</text>
 <line x1="117.0" y1="135" x2="117.0" y2="170" stroke="#586B2C" stroke-width="0.6" stroke-opacity="0.6"/>
-<line x1="117.0" y1="170" x2="117.0" y2="244" stroke="#586B2C" stroke-width="0.5"/>
+<line x1="117.0" y1="186" x2="117.0" y2="244" stroke="#586B2C" stroke-width="0.5"/>
 <circle cx="117.0" cy="170" r="2.8" fill="#586B2C" stroke="white" stroke-width="0.7"/>
-<text x="114.0" y="234.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="end" font-weight="bold" font-style="normal">Wonderwerk:</text>
-<text x="114.0" y="242.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">popol v jaskyni</text>
+<text x="114.0" y="234.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="end" font-weight="bold" font-style="normal">Wonderwerk:</text>
+<text x="114.0" y="242.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">popol v jaskyni</text>
 <line x1="134.5" y1="135" x2="134.5" y2="170" stroke="#586B2C" stroke-width="0.6" stroke-opacity="0.6"/>
-<line x1="134.5" y1="170" x2="134.5" y2="244" stroke="#586B2C" stroke-width="0.5"/>
+<line x1="134.5" y1="186" x2="134.5" y2="244" stroke="#586B2C" stroke-width="0.5"/>
 <circle cx="134.5" cy="170" r="2.8" fill="#586B2C" stroke="white" stroke-width="0.7"/>
-<text x="137.5" y="234.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="normal">Gešer Benot Ja&#8217;akov:</text>
-<text x="137.5" y="242.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">pečené ryby</text>
+<text x="137.5" y="234.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="start" font-weight="bold" font-style="normal">Gešer Benot Ja&#8217;akov:</text>
+<text x="137.5" y="242.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">pečené ryby</text>
 <line x1="181.3" y1="135" x2="181.3" y2="170" stroke="#586B2C" stroke-width="0.6" stroke-opacity="0.6"/>
-<line x1="181.3" y1="170" x2="181.3" y2="202" stroke="#586B2C" stroke-width="0.5"/>
+<line x1="181.3" y1="186" x2="181.3" y2="202" stroke="#586B2C" stroke-width="0.5"/>
 <circle cx="181.3" cy="170" r="2.8" fill="#586B2C" stroke="white" stroke-width="0.7"/>
-<text x="181.3" y="210.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">Barnham:</text>
-<text x="181.3" y="218.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">kresanie ohňa</text>
+<text x="181.3" y="210.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">Barnham:</text>
+<text x="181.3" y="218.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">kresanie ohňa</text>
 <line x1="342.8" y1="135" x2="342.8" y2="170" stroke="#586B2C" stroke-width="0.6" stroke-opacity="0.6"/>
-<line x1="342.8" y1="170" x2="342.8" y2="202" stroke="#586B2C" stroke-width="0.5"/>
+<line x1="342.8" y1="186" x2="342.8" y2="220" stroke="#586B2C" stroke-width="0.5"/>
 <circle cx="342.8" cy="170" r="2.8" fill="#586B2C" stroke="white" stroke-width="0.7"/>
-<text x="342.8" y="210.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">Bojnice:</text>
-<text x="342.8" y="218.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">spálené kosti</text>
+<text x="339.8" y="210.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="end" font-weight="bold" font-style="normal">Bojnice:</text>
+<text x="339.8" y="218.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">spálené kosti</text>
 <line x1="365.3" y1="135" x2="365.3" y2="170" stroke="#8A4B2F" stroke-width="0.6" stroke-opacity="0.6"/>
-<line x1="365.3" y1="170" x2="365.3" y2="226" stroke="#8A4B2F" stroke-width="0.5"/>
+<line x1="365.3" y1="186" x2="365.3" y2="226" stroke="#8A4B2F" stroke-width="0.5"/>
 <rect x="362.7" y="167.4" width="5.2" height="5.2" fill="#8A4B2F" stroke="white" stroke-width="0.7"/>
-<text x="365.3" y="234.0" font-family="Lato" font-size="6.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Dolné Věstonice:</text>
-<text x="365.3" y="242.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pálená hlina</text>
+<text x="365.3" y="234.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Dolné Věstonice:</text>
+<text x="365.3" y="242.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pálená hlina</text>
 <line x1="391.4" y1="135" x2="391.4" y2="170" stroke="#8A4B2F" stroke-width="0.6" stroke-opacity="0.6"/>
-<line x1="391.4" y1="170" x2="391.4" y2="202" stroke="#8A4B2F" stroke-width="0.5"/>
+<line x1="391.4" y1="186" x2="391.4" y2="202" stroke="#8A4B2F" stroke-width="0.5"/>
 <rect x="388.8" y="167.4" width="5.2" height="5.2" fill="#8A4B2F" stroke="white" stroke-width="0.7"/>
-<text x="391.4" y="210.0" font-family="Lato" font-size="6.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Sien-žen-tung:</text>
-<text x="391.4" y="218.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">prvé hrnce</text>
+<text x="391.4" y="210.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Sien-žen-tung:</text>
+<text x="391.4" y="218.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">prvé hrnce</text>
 <line x1="414.4" y1="135" x2="414.4" y2="170" stroke="#8A4B2F" stroke-width="0.6" stroke-opacity="0.6"/>
-<line x1="414.4" y1="170" x2="414.4" y2="226" stroke="#8A4B2F" stroke-width="0.5"/>
+<line x1="414.4" y1="186" x2="414.4" y2="226" stroke="#8A4B2F" stroke-width="0.5"/>
 <rect x="411.8" y="167.4" width="5.2" height="5.2" fill="#8A4B2F" stroke="white" stroke-width="0.7"/>
-<text x="414.4" y="234.0" font-family="Lato" font-size="6.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Šubajka:</text>
-<text x="414.4" y="242.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">chlieb</text>
+<text x="414.4" y="234.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Šubajka:</text>
+<text x="414.4" y="242.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">chlieb</text>
 </svg>
