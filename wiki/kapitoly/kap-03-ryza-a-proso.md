@@ -1,14 +1,14 @@
 # Kapitola 3: Ryža a proso: dve Číny
 
 - Časť: I. Prvé sústa
-- Stav: plán – čaká na schválenie autorom
+- Stav: napísaná (2026-12-04), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch03.typ`
 - Predchádzajúca: [[kapitoly/kap-02-psenica-a-jacmen]] · Nasledujúca: [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]]
 
 ## Z osnovy
 mokrá ryža na juhu, proso na Žltej rieke, najstaršie rezance.
 
-## Plán (návrh 2026-12-04)
+## Plán (schválený 2026-12-04)
 
 Etalón pred písaním: E1 (veda ako príbeh) a E2 (dejiny, pramene, mýty). Rozsah 5 – 6 tisíc slov. Nadväzuje na most z kap. 2 („Jedna z nich rástla v bahne a vode.“) – kapitola však začína scénou zo severu a ryža príde v druhej podkapitole; most treba v prvom odseku za scénou zladiť.
 
@@ -31,25 +31,37 @@ Etalón pred písaním: E1 (veda ako príbeh) a E2 (dejiny, pramene, mýty). Roz
 - `z-pramena`: Kniha piesní (Š’-ťing), báseň „Veľký potkan“ – „nežer naše proso“ (vlastný voľný preklad).
 - `u-nas`: proso a pšeno v strednej Európe (proso od doby bronzovej, kaša z pšena ako ľudové jedlo) – overiť.
 - `vedeli-ste` alebo `osobnost` podľa rešerše (napr. Dorian Fuller alebo Lu Chou-jüan).
-- `na-cestach`: terasy Che-ni v Jün-nane (UNESCO), múzeum v Che-mu-tu, Liang-ču (UNESCO), archeologický park La-ťia; `na-zamyslenie`, `zhrnutie`.
+- `na-cestach`: terasy Cha-ni v Jün-nane (UNESCO), múzeum v Che-mu-tu, Liang-ču (UNESCO), archeologický park La-ťia; `na-zamyslenie`, `zhrnutie`.
 
 **Obrázky (návrh)**
 - AI: úvodná scéna v La-ťia (prompt poslaný autorovi).
 - SVG technická schéma: mokré pole a terasy s prívodom vody, prierez stonkou ryže (aerenchým).
 - SVG mapa: Čína – proso na severe (Žltá rieka, Cch’-šan, La-ťia), ryža na juhu (Šang-šan, Kchua-chu-čchiao, Che-mu-tu, Tchien-luo-šan, Liang-ču), Ťia-chu medzi nimi; hranica ryže a pšenice.
-- Wikimedia: rezance z La-ťia (ak je voľná fotka), terasy Che-ni, rekonštrukcia domov Che-mu-tu, botanická tabuľa ryže.
+- Wikimedia: rezance z La-ťia (ak je voľná fotka), terasy Cha-ni, rekonštrukcia domov Che-mu-tu, botanická tabuľa ryže.
 
 **Na overenie pri rešerši:** Lu 2005 (rezance) a spor o ich zloženie (2014), Lu 2009 (Cch’-šan), Fuller 2009, McGovern 2004, Liu a i. (hrádze Liang-ču), príchod pšenice do Číny, Talhelm 2014, Š’-ťing (text básne), proso v Európe (najstaršie doklady), prepis čínskych mien.
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
-- Von (prvá veta nasledujúcej kapitoly): —
+- Dnu: kap. 2 končí „Jedna z nich rástla v bahne a vode.“ Kap. 3 začína scénou zo severu (La-ťia); prvý odsek za obsahom kapitoly výslovne nadväzuje („Na konci predchádzajúcej kapitoly sme sa presunuli o sedemtisíc kilometrov na východ…“).
+- Von: kap. 3 končí africkou ryžou z delty Nigeru, sorgom a perlovým prosom: „Ako sa zrodilo africké poľnohospodárstvo, ktoré sa v učebniciach často prehliada, ukáže nasledujúca kapitola.“
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- Pojmy zavedené tu: [[pojmy/fytolity]], [[pojmy/aerenchym]]; spraš; ryžová teória; C4 fotosyntéza len opisne (bez termínu) – pri kukurici (kap. 5) môže prísť termín so spätným odkazom.
+- Osoby (menom): Lü Chou-jüan, D. Fuller, P. McGovern, T. Talhelm, D. Filipovićová; Marco Polo, al-Idrísí (mýtus).
+- Plodiny: [[plodiny/ryza]] (karta), [[plodiny/proso]].
+- Miesta: [[miesta/cina-ryza-proso]].
+- Pramene: lu2005, lu2009, zong2007, fuller2009, mcgovern2004, liu2017, talhelm2014, filipovic2020; [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].
+- Odkazy dopredu: kap. 5 a 24 (zemiaky, kukurica), kap. 7 (slad, pivo), kap. 19 (plesne, saké), kap. 20 (Japonsko), kap. 35 (metán).
 
-## Obrázky
-—
+## Obrázky (stav)
+- `03-01-latia-ai.jpg` – AI ilustrácia od autora (2000 × 1117, originál). Drobnosti: nôž vľavo dole pôsobí ako moderný oceľový, rezance sú hrubé, snopy pripomínajú pšenicu.
+- `03-02-ryza-kohler.jpg` – Köhler, voľné dielo (PD-old), 452 px (väčší sken na Commons nie je); wikitext v `raw/licencie/`. Botanická tabuľa na úvod (šírka 48 %).
+- `03-03-mokre-pole.svg` – vlastná technická schéma (terasy, hrádzky, aerenchým).
+- `03-04-terasy-chani.jpg` – Xiquinho Silva, CC BY 2.0 (Flickr, overené), 960 px; wikitext v `raw/licencie/`.
+- `03-05-mapa-cina.svg` – vlastná SVG mapa, Natural Earth (pevnina, Žltá rieka, Jang-c’-ťiang); hranica Čchin-ling – Chuaj približná.
+- Nepoužité: dioráma Che-mu-tu z Field Museum (fotka CC BY-SA, ale dioráma je chránené dielo, v USA nie je sloboda panorámy pre umelecké diela).
 
 ## Otvorené otázky
-—
+- Kanoe z Kchua-chu-čchiao, kosti a nálezy v La-ťia (žena s dieťaťom), sýpky Liang-ču („tony“ ryže) – všeobecne uvádzané, bez citácie; overiť pri nezávislej kontrole.
+- Château Jiahu – rok uvedenia neuvedený (2009?).
+- Preklad básne Veľký potkan je vlastný, z čínskeho originálu.

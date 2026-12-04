@@ -1,0 +1,15 @@
+
+{{Information
+|Description=
+{{de|Reis. A blühendes Exemplar der Pflanze (var. ''melanoceras'' Alef.), unterer Teil. B Blütenrispe. C Fruchtrispe der var. ''italica'' Körnicke. D Fruchtzweig der var. ''Sundanensis'' Körnicke. 1 ein Ährchen von A; 2 dasselbe im Längsschnitt; 3 Staubblätter; 4 Ährchen stärker vergrössert nach Entfernung der unteren (grösseren) Spelze und eines Perigonblattes; 5 Endosperm mit Keimling von C; 6 Scheinfrucht von C im Längsschnitt; 7 Frucht von D; 8 dieselbe im Querschnitt. A, B, C, D etwas verkleinert; 1 bis 7 vergrössert.}}
+{{la|Oryza sativa.}}
+{{ru|Рис посевной. A — цветущий экземпляр растения (var. ''melanoceras'' Alef.), нижняя часть; B — метелка; C — часть растения с плодами (зерновками), относящегося к var. ''italica'' Körnicke. D — часть растения с плодами, относящегос к var. ''Sundanensis'' Körnicke. 1 — колосок растения A; 2 — то же в продольном разрезе; 3 — тычинка; 4 — колосок, увелич., после удаления нижней (большей) цветковой чешуи; 5 — эндосперм и зародыш растения C; 6 — зерновка растения C в продольном разрезе; 7 — зерновка растения D; 8 — то же в поперечном разрезе.}}
+|Date=1897
+|Source=[http://pharm1.pharmazie.uni-greifswald.de/allgemei/koehler/koeh-eng.htm List of Koehler Images]
+|Author=Franz Eugen Köhler, ''Köhler's Medizinal-Pflanzen''
+|Permission={{PD-old}}
+}}
+
+[[Category:Köhlers Medizinal-Pflanzen]]
+[[Category:Cereals illustrations]]
+[[Category:Oryza sativa - botanical illustrations]]

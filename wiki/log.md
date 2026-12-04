@@ -37,3 +37,8 @@
 ## [2026-12-04] plán | Kap. 3 Ryža a proso
 - Autor: kap. 1 a 2 zatiaľ bez pripomienok; etalón z knihy až po nezávislej kontrole celej časti I (rozhodnutia.md).
 - Plán kap. 3 poslaný autorovi.
+
+## [2026-12-04] kapitola | Kap. 3 Ryža a proso – napísaná
+- Plán schválený (autor poslal AI ilustráciu La-ťia). Rešerš: 8 prameňov overených cez Crossref + mýtus o Marcovi Polovi + Š’-ťing.
+- Obrázky: AI scéna, Köhler (ryža), terasy Cha-ni (CC BY 2.0), technická schéma mokrého poľa s aerenchýmom, mapa Číny s riekami (Natural Earth). Wikimedia: hľadanie súborov cez WebSearch (allowed_domains), sťahovanie s pauzami 50 – 90 s.
+- Otvorené: pripomienky ku kap. 3; plán kap. 4 (Sorgo, jam a africká ryža).

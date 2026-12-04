@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = The Honghe Hani Rice Terraces, situated in Yuanyang County of Honghe Prefecture in Yunnan, China, represent a system of rice-growing terraces built by the Hani people. These terraces have a history that extends approximately 1,200 years.
+{{en|The Honghe Hani Rice Terraces, situated in Yuanyang County of Honghe Prefecture in Yunnan, China, represent a system of rice-growing terraces built by the Hani people. These terraces have a history that extends approximately 1,200 years.}}
+| Source      = [https://www.flickr.com/photos/xiquinho/53696480740/ Hani Rice Terraces]
+| Date        = 2023-06-23 08:06
+| Author      = [https://www.flickr.com/people/7138083@N04 xiquinhosilva]
+| Permission  = 
+| other_versions=
+}}
+{{Location dec|23.089511|102.796908|source:Flickr}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=xiquinhosilva|sourceurl=https://flickr.com/photos/7138083@N04/53696480740|archive=|reviewdate=2024-06-20 08:40:22|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+[[Category:Hani Terraces]]
+[[Category:Photographs by Xiquinho Silva]]
