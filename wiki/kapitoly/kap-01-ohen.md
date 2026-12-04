@@ -1,14 +1,14 @@
 # Kapitola 1: Oheň: prečo človek varí
 
 - Časť: I. Prvé sústa
-- Stav: plán – čaká na schválenie autorom
+- Stav: napísaná (2026-12-04), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch01.typ`
 - Predchádzajúca: — · Nasledujúca: [[kapitoly/kap-02-psenica-a-jacmen]]
 
 ## Z osnovy
 varenie ako biologický zlom; spory o to, kedy ľudia ovládli oheň.
 
-## Plán (návrh 2026-12-04)
+## Plán (schválený autorom 2026-12-04)
 
 Etalón na čítanie pred písaním: E1 (cestopis kap. 1) – veda rozprávaná cez ľudí, merania a spory. Rozsah okolo 5 – 6 tisíc slov ako E1.
 
@@ -44,18 +44,19 @@ Etalón na čítanie pred písaním: E1 (cestopis kap. 1) – veda rozprávaná 
 
 ## Most
 - Dnu: — (prvá kapitola)
-- Von (prvá veta nasledujúcej kapitoly): —
+- Von (posledné vety kap. 1): „Aby sa však z divého obilia, ktoré ľudia v Šubajke zbierali po hrstiach, stalo pole, muselo sa v klase niečo zmeniť. Divé zrno totiž, keď dozreje, padá na zem, a tak sa ho ľuďom vždy ušlo len málo.“ → kap. 2 má nadviazať rozpadavým klasom a nevysvetľovať znova Ohalo a Šubajku (len spätný odkaz).
 
 ## Pojmy, osoby, plodiny, miesta
-- Pojmy zavedené tu: Maillardova reakcia, mazovatenie škrobu, denaturácia, hypotéza drahých tkanív.
-- Osoby: Charles Darwin, Richard Wrangham.
-- Miesta: Gešer Benot Ja'akov, Wonderwerk, Sien-žen-tung, Ohalo II, Šubajka 1, Dolné Věstonice.
+- Pojmy zavedené tu (inde len odkaz): [[pojmy/maillardova-reakcia]], [[pojmy/mazovatenie-skrobu]], [[pojmy/denaturacia]], [[pojmy/hypoteza-drahych-tkaniv]]. Kultúra Džómon (vysvetlený názov „šnúrový vzor“) – v kap. 20 len odkaz.
+- Osoby: [[osoby/charles-darwin]], [[osoby/richard-wrangham]] (rámček Osobnosť); ďalej len menom: F. Warneken, A. Rosatiová, F. Berna, N. Goren-Inbarová, W. Roebroeks, P. Villová, L. Aiellová, P. Wheeler, P. Vandiverová, O. Craig, D. Pipernová, A. Arranz-Otaeguiová, T. Čeklovský, L.-C. Maillard.
+- Miesta: [[miesta/gesher-benot-jaakov]], [[miesta/wonderwerk]], [[miesta/sien-zen-tung]], [[miesta/ohalo-subajka]], [[miesta/dolne-vestonice-bojnice]], Barnham.
+- Pramene: darwin1871, wrangham2009, zohar2022, goreninbar2004, berna2012, roebroeks2011, davis2025, warneken2015, aiello1995, evenepoel1998, koebnick1999, wu2012, craig2013, vandiver1989, piperno2004, arranz2018 (stránky v `pramene/`), správa SITA o Bojniciach.
 
 ## Obrázky
 —
 
 ## Otvorené otázky
-- Overiť všetky datovania a citovanú literatúru pri rešerši (zatiaľ z pamäti modelu, NEOVERENÉ).
-- Darwinov citát doslovne z originálu (Descent of Man, 1871, kap. 2).
-- Je na Slovensku doložené paleolitické ohnisko vhodné do rámčeka „U nás“?
-- Prepis čínskych a hebrejských názvov (Sien-žen-tung = Xianrendong; Gešer Benot Ja'akov).
+- Overené: datovania a literatúra (abstrakty, tlačové správy, Crossref); Darwinov citát doslovne (kap. IV, s. 137, nie kap. 2).
+- „U nás“: ohnisko na Slovensku sa nenašlo; použité spálené kosti z Prepoštskej jaskyne (Bojnice) a Dolné Věstonice.
+- Životopis Wranghama (rámček) je všeobecný – pri nezávislej kontrole overiť.
+- Tvrdenie o Inuitoch (bežne varia) a o surovej fazuli (lektín) sú všeobecne známe, bez citácie.

@@ -17,3 +17,9 @@
 ## [2026-12-04] osnova | Schválená osnova, stránky kapitol
 - Autor schválil 35 kapitol. Vytvorené stránky `wiki/kapitoly/kap-01…35`, osnova zakomentovaná v `main.typ`.
 - Plán kapitoly 1 poslaný autorovi na schválenie.
+
+## [2026-12-04] kapitola | Kap. 1 Oheň: prečo človek varí – napísaná
+- Rešerš: 16 prameňov overených (Crossref, abstrakty, tlačové správy), Darwinov citát z vydania 1871 (`raw/pramene/`); stránky prameňov, miest, osôb a pojmov vo wiki.
+- Obrázky: AI úvodná scéna od autora, 3 vlastné SVG (časová os, schéma tepla, mapa nálezísk), 2 fotky z Commons (licencie overené, 960 px). Wikimedia API a upload.wikimedia.org vracali 429; funguje `Special:FilePath?width=960` a `index.php?action=raw` na licencie.
+- Ukážková kapitola odstránená z knihy. Konvencia: prechyľovanie cudzích ženských priezvisk (podľa cestopisu a dejepisu) zapísaná do `jazyk.md`.
+- Otvorené: pripomienky autora ku kap. 1; ak ju schváli, môže sa stať 3. etalónom. Ďalej plán kap. 2.

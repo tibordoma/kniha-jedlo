@@ -13,3 +13,4 @@ Len konvencie, ktoré určil autor. Sú to pravidlá spisovnosti, nie štýlu.
 
 - Čínske mená v slovenskej transkripcii (Jang-c'-ťiang, Lu Jü), pri prvej zmienke dôležitého mena v zátvorke pinyin.
 - Letopočty s *pred n. l.* a *n. l.*; *n. l.* sa vynecháva, kde je to zrejmé.
+- Cudzie ženské priezviská sa prechyľujú (Rosalind Franklinová, Lise Meitnerová, Alexandra Rosatiová) – tak to robia cestopis aj dejepis.

@@ -13,7 +13,7 @@
 - [[styl/jazyk]] – jazykové konvencie určené autorom.
 
 ## Kapitoly
-- [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (osnova)
+- [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná)
 - [[kapitoly/kap-02-psenica-a-jacmen]] – kap. 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne (osnova)
 - [[kapitoly/kap-03-ryza-a-proso]] – kap. 3: Ryža a proso: dve Číny (osnova)
 - [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (osnova)
@@ -52,8 +52,25 @@
 ## Obrázky
 - [[obrazky/obalka]] – obálka knihy (AI ilustrácia od autora).
 
-## Plodiny, osoby, miesta, pojmy, pramene
+## Osoby
+- [[osoby/charles-darwin]] – Darwin a jeho veta o ohni (kap. 1).
+- [[osoby/richard-wrangham]] – primatológ, hypotéza varenia (kap. 1).
+
+## Miesta
+- [[miesta/gesher-benot-jaakov]] – oheň a pečené ryby pred 780 000 rokmi (kap. 1).
+- [[miesta/wonderwerk]] – najstarší istý oheň, asi 1 mil. rokov (kap. 1).
+- [[miesta/sien-zen-tung]] – najstaršie hrnce, asi 20 000 rokov (kap. 1).
+- [[miesta/ohalo-subajka]] – mletie divého obilia a najstarší chlieb (kap. 1, nadväzuje kap. 2).
+- [[miesta/dolne-vestonice-bojnice]] – pálená hlina na Morave, spálené kosti v Bojniciach (kap. 1).
+
+## Pojmy
+- [[pojmy/maillardova-reakcia]], [[pojmy/mazovatenie-skrobu]], [[pojmy/denaturacia]], [[pojmy/hypoteza-drahych-tkaniv]] – zavedené v kap. 1.
+
+## Plodiny
 *(zatiaľ prázdne)*
 
+## Pramene
+- Kap. 1: [[pramene/darwin1871]], [[pramene/wrangham2009]], [[pramene/zohar2022]], [[pramene/goreninbar2004]], [[pramene/berna2012]], [[pramene/roebroeks2011]], [[pramene/davis2025]], [[pramene/warneken2015]], [[pramene/aiello1995]], [[pramene/evenepoel1998]], [[pramene/koebnick1999]], [[pramene/wu2012]], [[pramene/craig2013]], [[pramene/vandiver1989]], [[pramene/piperno2004]], [[pramene/arranz2018]], [[pramene/ceklovsky-bojnice]].
+
 ## Prvky v Typste (`typst/styl.typ`)
-Rámčeky: `vedeli-ste`, `mytus`, `ako-to-funguje`, `ako-to-vieme`, `na-cestach`, `z-pramena`, `slovami-cestovatela`, `recept-z-pramena`, `dolezite-box`, `pojem-box`, `osobnost`, `u-nas`, `na-zamyslenie`, `zhrnutie`. Ďalej `uvodna-scena`, `karta-plodiny`, `botanicka-tabula`, `mapa`, `obrazky-vedla`, `synchro`. Ukážka všetkých je v `typst/kapitoly/ukazka-prvkov.typ`.
+Rámčeky: `vedeli-ste`, `mytus`, `ako-to-funguje`, `ako-to-vieme`, `na-cestach`, `z-pramena`, `slovami-cestovatela`, `recept-z-pramena`, `dolezite-box`, `pojem-box`, `osobnost`, `u-nas`, `na-zamyslenie`, `zhrnutie`. Ďalej `uvodna-scena`, `karta-plodiny`, `botanicka-tabula`, `mapa`, `obrazky-vedla`, `synchro`. Ukážková kapitola so všetkými prvkami bola odstránená po napísaní kap. 1 (je v histórii gitu, commit „Kostra knihy“).

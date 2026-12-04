@@ -122,12 +122,9 @@
 // hotový (prázdna časť by vysádzala titulnú stranu bez kapitol).
 // Schválená osnova je vo wiki/osnova.md; tu sa dopĺňa až po schválení.
 
-// Ukážka všetkých prvkov knihy -- len na kontrolu vzhľadu, pred prvou
-// kapitolou sa vyhodí.
-#include "kapitoly/ukazka-prvkov.typ"
 
-// #part[Prvé sústa]
-// #include "kapitoly/ch01.typ"  // 1. Oheň: prečo človek varí
+#part[Prvé sústa]
+#include "kapitoly/ch01.typ"  // 1. Oheň: prečo človek varí
 // #include "kapitoly/ch02.typ"  // 2. Pšenica a jačmeň: klas, ktorý sa nerozpadne
 // #include "kapitoly/ch03.typ"  // 3. Ryža a proso: dve Číny
 // #include "kapitoly/ch04.typ"  // 4. Sorgo, jam a africká ryža
