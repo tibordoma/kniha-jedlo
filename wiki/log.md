@@ -58,3 +58,9 @@
 - 4 podkapitoly. Rešerš: Evershed 2008 a 2022, Salque 2013, Outram 2009, Wilkin 2021, Herodotos IV 2 (Godley), Slovenská bryndza (ES 676/2008).
 - Obrázky: AI scéna, technická schéma syra a bryndze, mapa mlieka, bryndzové halušky (PD).
 - Časť I hotová – pripomenuté autorovi: nezávislá kontrola viacerými rolami a výber tretieho etalónu.
+
+## [2026-12-04] kontrola | Nezávislá kontrola časti I (7 rolí)
+- Fakty, jazyk, logika, objektivita, čitateľ, schémy a mapy, redaktor. Nálezy zlúčené v `wiki/kontroly/cast-1.md`: A (13 rozhodnutí pre autora), B (55 vecných), C (jazykové chyby), D (18 v schémach a mapách).
+- Najzávažnejšie: Che-mu-tu „o tritisíc rokov“, Ďenné-ďeno „bez hradieb“, Sahara a ubúdanie divej ryže, Valasi „priniesli chov oviec“, laktóza „zriedkavá mutácia“, Diamond o výške Grékov, mapa Afriky (Mega-Čad, Níl).
+- Redaktor navrhuje 3. etalón: kap. 2 po opravách. Hlavné tiky: rešeršný hlas, rovnaká sada rámčekov, dvojité mosty, motív „kto koho domestikoval“.
+- Otvorené: schválenie nálezov autorom, potom opravy, drift.md, výber etalónu.

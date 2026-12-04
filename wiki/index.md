@@ -12,6 +12,9 @@
 - [[styl/drift]] – príklady driftu a opráv; čítať až nad konceptom (zatiaľ prázdne).
 - [[styl/jazyk]] – jazykové konvencie určené autorom.
 
+## Kontroly
+- [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí), nálezy čakajú na schválenie autora.
+
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná)
 - [[kapitoly/kap-02-psenica-a-jacmen]] – kap. 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne (napísaná)
