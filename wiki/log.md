@@ -33,3 +33,7 @@
 - Rešerš: 10 prameňov + LBK; stránky prameňov, plodín (pšenica, jačmeň), miesta, pojmy (domestikácia, Úrodný polmesiac).
 - Obrázky: AI žatva, Thomého tabuľa pšenice (PD), Göbekli Tepe (CC BY-SA 3.0), 4 vlastné SVG vrátane technickej schémy kosáka a žarnova. Wikimedia opäť obmedzovala; pomohli 90 s pauzy medzi požiadavkami.
 - Otvorené: pripomienky autora ku kap. 1 a 2; otázka, či kap. 1 bude 3. etalónom; plán kap. 3 (Ryža a proso).
+
+## [2026-12-04] plán | Kap. 3 Ryža a proso
+- Autor: kap. 1 a 2 zatiaľ bez pripomienok; etalón z knihy až po nezávislej kontrole celej časti I (rozhodnutia.md).
+- Plán kap. 3 poslaný autorovi.

@@ -21,6 +21,8 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Úvodná scéna (kurzívou) obsahuje len samotný príbeh. Odsek, ktorý z neho vystúpi (ako to vieme, kto to zistil, čo z toho vyplýva), sa sádza bežným textom hneď za scénou, pred obsahom kapitoly. – Autor: nie je súčasťou príbehu, preto nie kurzívou.
 - 2026-12-04 – Pri technických vynálezoch a postupoch (mlyn, pec, alembik, lis, chladiace zariadenie, konzervovanie…) vždy technická schéma zariadenia a toho, ako funguje (SVG v palete knihy), spravidla s rámčekom „Ako to funguje?“. – Autora to zaujíma.
 - 2026-12-04 – Plán kap. 2 schválený (autor poslal AI ilustráciu a „pokračuj“).
+- 2026-12-04 – Etalón z tejto knihy sa určí až po dokončení celej časti I a jej nezávislej kontrole viacerými rolami (fakty, jazyk, logika, objektivita, čitateľ). Dovtedy platia etalóny E1 a E2. – Autorova voľba.
+- 2026-12-04 – Kap. 1 a 2 autor na prvý pohľad prijal bez pripomienok; pokračovať kap. 3. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -31,4 +33,5 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Či sa kap. 1 stane tretím etalónom.
+- Tretí etalón: po dokončení časti I a nezávislej kontrole (pripomenúť autorovi po kap. 6).
+- Plán kap. 3.
