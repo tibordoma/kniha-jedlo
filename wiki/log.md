@@ -1,0 +1,55 @@
+# Log
+
+## [2026-12-04] kostra | Založenie projektu
+- Rozbalené zdroje cestopisu (*Od rovníka k pólom*) a dejepisu (*Dejiny sveta*); Typst šablóna prevzatá z cestopisu, bookly 5.1.1 → 5.3.0.
+- Zistené: bookly ani 5.3.0 nepozná slovenčinu a pri `lang: "sk"` delí slová po anglicky; v `main.typ` sa preto nastavuje `#set text(lang: "sk")`. Týka sa to aj cestopisu a dejepisu.
+- Nové prvky v `styl.typ`: `karta-plodiny`, `recept-z-pramena` (vlastný piktogram hrnca), `botanicka-tabula`, `u-nas` (namiesto „A u nás?“). Návrh palety: olivová.
+- Etalóny: cestopis kap. 1, dejepis kap. 19 (v `raw/etalon/`). Tretie miesto je voľné.
+- Nezávislý redaktor posúdil osnovu; návrh s 33 kapitolami je v `osnova.md`.
+- Otvorené: schválenie palety a osnovy; obálka (AI prompt); predhovor až nakoniec. Köhlerove tabule na Commons majú často nízke rozlíšenie (ryža 452 px) – pri tlači hľadať väčšie skeny (napr. Biodiversity Heritage Library).
+
+## [2026-12-04] rozhodnutia | Paleta, obálka, nové témy
+- Autor schválil olivovú paletu. Obálka (AI, od autora) pridaná do `typst/obrazky/obalka.jpg` a na titulnú stranu.
+- Wikimedia: najviac 960 px na šírku (nahrádza 1000 px).
+- Nové témy autora v osnove: kap. 33 Michelin a Instagram, kap. 34 Mäso bez zvieraťa; osnova má 35 kapitol.
+- Otvorené: schválenie osnovy, potom stránky kapitol a plán kapitoly 1.
+
+## [2026-12-04] osnova | Schválená osnova, stránky kapitol
+- Autor schválil 35 kapitol. Vytvorené stránky `wiki/kapitoly/kap-01…35`, osnova zakomentovaná v `main.typ`.
+- Plán kapitoly 1 poslaný autorovi na schválenie.
+
+## [2026-12-04] kapitola | Kap. 1 Oheň: prečo človek varí – napísaná
+- Rešerš: 16 prameňov overených (Crossref, abstrakty, tlačové správy), Darwinov citát z vydania 1871 (`raw/pramene/`); stránky prameňov, miest, osôb a pojmov vo wiki.
+- Obrázky: AI úvodná scéna od autora, 3 vlastné SVG (časová os, schéma tepla, mapa nálezísk), 2 fotky z Commons (licencie overené, 960 px). Wikimedia API a upload.wikimedia.org vracali 429; funguje `Special:FilePath?width=960` a `index.php?action=raw` na licencie.
+- Ukážková kapitola odstránená z knihy. Konvencia: prechyľovanie cudzích ženských priezvisk (podľa cestopisu a dejepisu) zapísaná do `jazyk.md`.
+- Otvorené: pripomienky autora ku kap. 1; ak ju schváli, môže sa stať 3. etalónom. Ďalej plán kap. 2.
+
+## [2026-12-04] úprava | Kap. 1 úvodná scéna, plán kap. 2
+- Druhý odsek úvodnej scény kap. 1 presunutý z kurzívy do bežného textu (rozhodnutie autora, aj v drift.md).
+- Plán kap. 2 poslaný autorovi.
+
+## [2026-12-04] kapitola | Kap. 2 Pšenica a jačmeň – napísaná
+- Plán schválený (autor poslal AI ilustráciu). Nové rozhodnutie: technické schémy pri vynálezoch (rozhodnutia.md).
+- Rešerš: 10 prameňov + LBK; stránky prameňov, plodín (pšenica, jačmeň), miesta, pojmy (domestikácia, Úrodný polmesiac).
+- Obrázky: AI žatva, Thomého tabuľa pšenice (PD), Göbekli Tepe (CC BY-SA 3.0), 4 vlastné SVG vrátane technickej schémy kosáka a žarnova. Wikimedia opäť obmedzovala; pomohli 90 s pauzy medzi požiadavkami.
+- Otvorené: pripomienky autora ku kap. 1 a 2; otázka, či kap. 1 bude 3. etalónom; plán kap. 3 (Ryža a proso).
+
+## [2026-12-04] plán | Kap. 3 Ryža a proso
+- Autor: kap. 1 a 2 zatiaľ bez pripomienok; etalón z knihy až po nezávislej kontrole celej časti I (rozhodnutia.md).
+- Plán kap. 3 poslaný autorovi.
+
+## [2026-12-04] kapitola | Kap. 3 Ryža a proso – napísaná
+- Plán schválený (autor poslal AI ilustráciu La-ťia). Rešerš: 8 prameňov overených cez Crossref + mýtus o Marcovi Polovi + Š’-ťing.
+- Obrázky: AI scéna, Köhler (ryža), terasy Cha-ni (CC BY 2.0), technická schéma mokrého poľa s aerenchýmom, mapa Číny s riekami (Natural Earth). Wikimedia: hľadanie súborov cez WebSearch (allowed_domains), sťahovanie s pauzami 50 – 90 s.
+- Otvorené: pripomienky ku kap. 3; plán kap. 4 (Sorgo, jam a africká ryža).
+
+## [2026-12-04] kapitola | Kap. 4 Sorgo, jam a africká ryža – napísaná
+- Autor upozornil na umelý počet 6 podkapitol → drift.md; kap. 4 má 5 podkapitol.
+- Rešerš: 9 prameňov (Crossref), Ibn Battúta (Walata 1352, Medieval Sourcebook), zelená Sahara, cirok na Slovensku.
+- Obrázky: AI scéna, mapa Afriky, technická schéma (plávajúca ryža, mažiar), jam (CC BY-SA 4.0), mešita Ďenné (CC BY-SA 3.0). Wikimedia: keď Special:FilePath vráti 429, funguje priama adresa náhľadu upload.wikimedia.org/…/thumb/<md5>/…/960px-…
+- Otvorené: pripomienky ku kap. 4; plán kap. 5 (Kukurica a fazuľa).
+
+## [2026-12-04] kapitola | Kap. 5 Kukurica a fazuľa – napísaná
+- 4 podkapitoly. Rešerš: 7 prameňov (Crossref) + pelagra, čuňo, Popol Vuh; Goldberger rodák z Giraltoviec.
+- Obrázky: AI scéna (luk = anachronizmus, autor upozornený), Blancova tabuľa kukurice, 3 vlastné SVG (teosinte, technické schémy nixtamalizácie a čuňa), mapa Ameriky.
+- Ďalej: kap. 6 (Mlieko) – posledná kapitola časti I; po nej pripomenúť autorovi nezávislú kontrolu časti I a výber tretieho etalónu.

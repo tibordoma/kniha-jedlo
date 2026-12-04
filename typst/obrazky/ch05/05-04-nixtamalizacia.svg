@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="190pt" viewBox="0 0 453.5 190">
+<rect width="453.5" height="190" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B07A12"/></marker></defs>
+<path d="M23.35,52 L67.35,52 L63.35,84 L27.35,84 Z" fill="#8C6B4A" stroke="#5E4630" stroke-width="0.7"/>
+<rect x="25.35" y="56" width="40" height="8" fill="#DCE7EA"/>
+<circle cx="31.35" cy="68" r="2.4" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="36.85" cy="71" r="2.4" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="42.35" cy="68" r="2.4" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="47.85" cy="71" r="2.4" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="53.35" cy="68" r="2.4" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="58.85" cy="71" r="2.4" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<path d="M31.35,88 q3,6 0,12 M45.35,88 q3,6 0,12 M59.35,88 q3,6 0,12" stroke="#E07A3A" stroke-width="1.2" fill="none"/>
+<text x="45.4" y="118.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. varenie</text>
+<text x="45.4" y="128.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">zrno + voda + vápno</text>
+<text x="45.4" y="137.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">asi hodinu</text>
+<line x1="75.35" y1="70" x2="106.05000000000001" y2="70" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M114.05000000000001,52 L158.05,52 L154.05,84 L118.05000000000001,84 Z" fill="#8C6B4A" stroke="#5E4630" stroke-width="0.7"/>
+<rect x="116.05000000000001" y="56" width="40" height="26" fill="#E9E1C2"/>
+<circle cx="121.05000000000001" cy="66" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="131.05" cy="66" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="141.05" cy="66" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="151.05" cy="66" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="121.05000000000001" cy="74" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="131.05" cy="74" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="141.05" cy="74" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="151.05" cy="74" r="3" fill="#F0D98A" stroke="#A8822E" stroke-width="0.4"/>
+<text x="136.1" y="46.0" font-family="Lato" font-size="10" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">☾</text>
+<text x="136.1" y="118.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. namáčanie</text>
+<text x="136.1" y="128.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">cez noc v tom</text>
+<text x="136.1" y="137.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">istom roztoku</text>
+<line x1="166.05" y1="70" x2="196.75" y2="70" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M204.75,60 Q226.75,92 248.75,60" fill="#C9A77A" stroke="#8F6E45" stroke-width="0.7"/>
+<circle cx="214.75" cy="72" r="2.6" fill="#F4E7B5" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="219.75" cy="74" r="2.6" fill="#F4E7B5" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="224.75" cy="72" r="2.6" fill="#F4E7B5" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="229.75" cy="74" r="2.6" fill="#F4E7B5" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="234.75" cy="72" r="2.6" fill="#F4E7B5" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="239.75" cy="74" r="2.6" fill="#F4E7B5" stroke="#A8822E" stroke-width="0.4"/>
+<path d="M246.75,72 q10,6 14,18" stroke="#7FA9B8" stroke-width="1.5" fill="none"/>
+<text x="226.8" y="118.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. umývanie</text>
+<text x="226.8" y="128.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">voda odplaví</text>
+<text x="226.8" y="137.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">uvoľnené šupky</text>
+<line x1="256.75" y1="70" x2="287.45" y2="70" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M291.45000000000005,80 L343.45000000000005,72 L343.45000000000005,82 L291.45000000000005,88 Z" fill="#9E978A" stroke="#6F695F" stroke-width="0.6"/>
+<rect x="307.45000000000005" y="64" width="22" height="8" rx="4" fill="#B8B1A3" stroke="#6F695F" stroke-width="0.6" transform="rotate(-8 317.45000000000005 70)"/>
+<ellipse cx="333.45000000000005" cy="73" rx="6" ry="3" fill="#F4E7B5"/>
+<text x="317.5" y="118.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">4. mletie</text>
+<text x="317.5" y="128.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">na kamennom metate</text>
+<text x="317.5" y="137.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vznikne cesto masa</text>
+<line x1="347.45000000000005" y1="70" x2="378.15000000000003" y2="70" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<ellipse cx="408.15000000000003" cy="78" rx="26" ry="7" fill="#8C6B4A" stroke="#5E4630" stroke-width="0.7"/>
+<ellipse cx="408.15000000000003" cy="73" rx="18" ry="5" fill="#F4E7B5" stroke="#A8822E" stroke-width="0.5"/>
+<path d="M394.15000000000003,88 q3,6 0,12 M422.15000000000003,88 q3,6 0,12" stroke="#E07A3A" stroke-width="1.2" fill="none"/>
+<text x="408.2" y="118.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">5. pečenie</text>
+<text x="408.2" y="128.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">tortilla</text>
+<text x="408.2" y="137.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">na hlinenom comale</text>
+<text x="226.8" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Nixtamalizácia: ako sa z kukurice stane tortilla</text>
+<rect x="6" y="150" width="441.5" height="32" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
+<text x="226.8" y="163.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Zásadité vápno uvoľní viazaný vitamín B3 (niacín), pridá vápnik a zmäkčí tvrdú šupku zrna.</text>
+<text x="226.8" y="174.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Cesto drží pokope, dá sa z neho vyformovať placka a má typickú vôňu tortilly.</text>
+</svg>

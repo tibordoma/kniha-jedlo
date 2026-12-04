@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description    ={{en|1=Deep Bowls. Incipient Jomon (11 000 - 7 000 BCE ). From Hinamiyama site at Yokohama-shi, Kanagawa. Lent by Yokohama City Board of Education, Kanagawa. Tokyo National Museum}}
+{{fr|1=Deux bols profonds en terre cuite de la période Jōmon Initial (11 000 - 7 000 AEC ). Site de Hinamiyama à Yokohama-shi, Kanagawa (préfecture). Prêt du Yokohama City Board of Education, Kanagawa. Musée National de Tokyo.}}
+|Source         ={{own}}
+|Author         =[[User:Ismoon|Ismoon]] ([[User talk:Ismoon|<span class="signature-talk">{{int:Talkpagelinktext}}</span>]]) (merci Gaspard !)
+|Date           =2017-05-05
+|Permission     =
+|other_versions =<gallery>File:JomonPottery.JPG</gallery>
+}}
+
+== {{int:license-header}} ==
+{{self|GFDL|cc-by-sa-all}}
+
+[[Category:Jōmon pottery in the Tokyo National Museum]]
+[[Category:10th-millennium BC pottery]]
+[[Category:9th-millennium BC pottery]]
+[[Category:8th-millennium BC pottery]]

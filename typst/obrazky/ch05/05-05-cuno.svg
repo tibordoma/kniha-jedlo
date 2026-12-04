@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="180pt" viewBox="0 0 453.5 180">
+<rect width="453.5" height="180" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B07A12"/></marker></defs>
+<text x="226.8" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Čuňo: zemiaky sušené mrazom a slnkom vo výške asi 4000 metrov</text>
+<rect x="6.0" y="28" width="101.375" height="82" rx="5" fill="#2E3E5C" stroke="#AAA" stroke-width="0.5"/>
+<circle cx="24.0" cy="42" r="6" fill="#F3F0E0"/><circle cx="27.0" cy="40" r="6" fill="#2E3E5C"/>
+<text x="42.0" y="52.0" font-family="Lato" font-size="10" fill="#DDE8F0" text-anchor="middle" font-weight="normal" font-style="normal">*</text>
+<text x="54.0" y="58.0" font-family="Lato" font-size="10" fill="#DDE8F0" text-anchor="middle" font-weight="normal" font-style="normal">*</text>
+<text x="66.0" y="52.0" font-family="Lato" font-size="10" fill="#DDE8F0" text-anchor="middle" font-weight="normal" font-style="normal">*</text>
+<text x="78.0" y="58.0" font-family="Lato" font-size="10" fill="#DDE8F0" text-anchor="middle" font-weight="normal" font-style="normal">*</text>
+<text x="97.4" y="48.0" font-family="Lato" font-size="7" fill="#DDE8F0" text-anchor="middle" font-weight="bold" font-style="normal">asi −10 °C</text>
+<ellipse cx="22.0" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="39.3" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="56.7" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="74.0" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="91.4" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<text x="56.7" y="124.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">noc: mráz</text>
+<text x="56.7" y="134.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">voda v hľuzách zamrzne</text>
+<text x="56.7" y="143.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ľadové kryštály trhajú bunky</text>
+<line x1="105.375" y1="70" x2="123.375" y2="70" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="119.375" y="28" width="101.375" height="82" rx="5" fill="#F3E3B0" stroke="#AAA" stroke-width="0.5"/>
+<circle cx="139.375" cy="44" r="8" fill="#F0B43C"/>
+<text x="208.8" y="48.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">asi +15 °C</text>
+<ellipse cx="135.4" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="152.7" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="170.1" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="187.4" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="204.8" cy="96" rx="7" ry="5" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<text x="170.1" y="124.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">deň: slnko</text>
+<text x="170.1" y="134.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">hľuzy rozmrznú</text>
+<text x="170.1" y="143.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">a voda sa vyparuje</text>
+<line x1="218.75" y1="70" x2="236.75" y2="70" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="232.75" y="28" width="101.375" height="82" rx="5" fill="#E9E6D6" stroke="#AAA" stroke-width="0.5"/>
+<ellipse cx="283.4375" cy="62" rx="9" ry="17" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.6"/>
+<circle cx="276.4375" cy="44" r="2.6" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.5"/>
+<circle cx="281.4375" cy="41" r="2.4" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.5"/>
+<circle cx="286.4375" cy="41" r="2.2" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.5"/>
+<circle cx="290.4375" cy="43" r="2" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.5"/>
+<circle cx="293.4375" cy="47" r="1.8" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.5"/>
+<ellipse cx="248.8" cy="96" rx="7" ry="3" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="266.1" cy="96" rx="7" ry="3" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="283.4" cy="96" rx="7" ry="3" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="300.8" cy="96" rx="7" ry="3" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="318.1" cy="96" rx="7" ry="3" fill="#B8956A" stroke="#7E6341" stroke-width="0.6"/>
+<path d="M246.75,104 q20,4 40,0 q20,-4 40,0" stroke="#7FA9B8" stroke-width="1.2" fill="none"/>
+<text x="283.4" y="124.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">šliapanie</text>
+<text x="283.4" y="134.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">bosými nohami sa vytlačí</text>
+<text x="283.4" y="143.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">zvyšok vody</text>
+<line x1="332.125" y1="70" x2="350.125" y2="70" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="346.125" y="28" width="101.375" height="82" rx="5" fill="#E9E6D6" stroke="#AAA" stroke-width="0.5"/>
+<ellipse cx="362.1" cy="96" rx="5" ry="3.5" fill="#6E5A44" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="379.5" cy="96" rx="5" ry="3.5" fill="#6E5A44" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="396.8" cy="96" rx="5" ry="3.5" fill="#6E5A44" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="414.2" cy="96" rx="5" ry="3.5" fill="#6E5A44" stroke="#7E6341" stroke-width="0.6"/>
+<ellipse cx="431.5" cy="96" rx="5" ry="3.5" fill="#6E5A44" stroke="#7E6341" stroke-width="0.6"/>
+<text x="396.8" y="124.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">po asi 5 dňoch</text>
+<text x="396.8" y="134.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ľahké, tvrdé čuňo</text>
+<text x="396.8" y="143.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vydrží aj desať rokov</text>
+<text x="113.4" y="162.0" font-family="Lato" font-size="6.8" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Noc a deň sa striedajú niekoľko dní, kým hľuzy nevyschnú.</text>
+<text x="340.1" y="162.0" font-family="Lato" font-size="6.8" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Postup zbaví horké odrody jedovatých glykoalkaloidov.</text>
+</svg>

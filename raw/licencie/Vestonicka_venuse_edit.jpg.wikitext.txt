@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|Description={{en|Věstonická Venus at the Mammoth Hunters exhibition in the National Museum in Prague}}
+{{pl|Věstonická venuše na výstavě Lovci mamutů v Národním muzeu v Praze}}
+|Source=[[User:Che|che]]
+|Date=2007-09-02
+|Author=[[User:Che|che]] {{user:che/credit}}<br/>guidance: [[User:Danny B.|Danny B.]]
+|Permission=As they reached the Summit, he said: ''“Thou shall take this Snapshot and use it according to the Code of License, and let your people flourish all around the world.”'' They brought the Snapshot to their homes and there was much rejoicing.
+|other_versions=
+}}
+{{RetouchedPicture|Removed surroundings|editor=che|orig=Vestonicka venuse.jpg}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-2.5}}
+
+[[Category:Files by User:Che from cs.wikipedia]]
+[[Category:Věstonická venuše]]
+[[Category:Taken with Canon EOS 30D]]

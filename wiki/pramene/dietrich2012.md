@@ -1,0 +1,5 @@
+# Dietrich et al. 2012 – Göbekli Tepe, kult a hostiny (`dietrich2012`)
+- *Antiquity* 86(333): 674–695, doi 10.1017/S0003598X00047840. Autori aj K. Schmidt.
+- Dokladá (ISTÉ): výklad, že lovci a zberači držali spoločenstvo pohromade stavbou pilierov, tancom, hostinami a „takmer iste“ pitím piva z divého obilia – pivo je úsudok, nie výsledok chemického rozboru; rozbory nádob (M. Zarnkow) podľa blogu projektu predbežné a nepresvedčivé.
+- Dietrich a i. 2019 (PLOS One): štandardizované mlynské kamene, väčšina použitá na obilie.
+- Novšie (ISTÉ podľa správ a Wikipedie): najstaršie stavby asi 9500 – 9000 pred n. l., používanie asi 1 500 rokov; súčasní výskumníci vykladajú Göbekli Tepe ako osadu (obydlia, pravouhlé stavby, kanály a nádrže vytesané do skaly na najmenej 150 m³ vody); 2026 nedotknuté hroby (J. Gresky, DAI). Schmidtov výklad „najprv chrám“ je spochybnený (Banning 2011: obrovské domy?). Schmidtovu vetu „Najprv prišiel chrám, potom mesto“ uvádzajú populárne zdroje – citovať ako jeho myšlienku, nie doslovne.

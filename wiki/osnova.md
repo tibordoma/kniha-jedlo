@@ -1,0 +1,60 @@
+# Osnova knihy – schválená 2026-12-04
+
+Stav: schválená autorom 2026-12-04 (35 kapitol), so zapracovaným posudkom nezávislého redaktora a témami autora (Michelin, gastroturistika a Instagram, náhrady mäsa, rastlinná strava). Každá kapitola má stránku v `kapitoly/`; táto stránka ostáva ako prehľad.
+
+Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo nápoji, jednom mieste a jednom období. Alkohol tvorí niť: pivo (7) → víno (8) → alembik (15) → chmeľové pivo (16) → saké a ryžové víno (19) → káva ako „triezvy“ nápoj (22) → rum (26) → gin, vodka, slivovica, prohibícia (29).
+
+## I. Prvé sústa
+1. **Oheň: prečo človek varí** – varenie ako biologický zlom; spory o to, kedy ľudia ovládli oheň.
+2. **Pšenica a jačmeň: klas, ktorý sa nerozpadne** – Úrodný polmesiac, Göbekli Tepe (výklad sa po nových vykopávkach mení), domestikácia ako nechcený výsledok.
+3. **Ryža a proso: dve Číny** – mokrá ryža na juhu, proso na Žltej rieke, najstaršie rezance.
+4. **Sorgo, jam a africká ryža** – Afrika ako samostatné centrum domestikácie, nie len príjemca.
+5. **Kukurica a fazuľa: teosinte a nixtamalizácia** – zázrak šľachtenia, vápno v kukuričnom ceste; pointa: pelagra v Európe. Zemiak a Andy.
+6. **Mlieko: laktáza, kumys a bryndza** – genetika trávenia mlieka, stepní nomádi, syr; most na Slovensko.
+
+## II. Chlieb, pivo a víno
+7. **Pivo a chlieb Mezopotámie a Egypta** – pivo ako potravina a mzda, Ninkasi, robotníci pyramíd.
+8. **Víno: od Kaukazu po symposion** – najstaršie víno, kvevri, grécke hostiny.
+9. **Čisté a nečisté: bravčové a prvé tabu** – prečo niektoré jedlo zakazujú; archeológia prasačích kostí a spor o vysvetlenia.
+10. **Olivy, garum a rímske amfory** – rímska kuchyňa, Apicius, obchod v amforách, Monte Testaccio.
+
+## III. Cesty vône
+11. **Soľ: od Hallstattu po Solivar** – soľ ako konzervant a moc; vlastný uhol cez strednú Európu (mýtus o *salarium*).
+12. **Kadidlová cesta** – Arábia, ťavy, Petra, Saba; vôňa ako tovar.
+13. **Korenie Indického oceánu a monzúny** – čierne korenie, Muziris, rímske mince v Indii, vietor ako motor obchodu.
+14. **Indický stôl: ghí, posvätná krava a kryštál cukru** – vegetariánstvo, posvätnosť kravy, India ako miesto, kde vznikol kryštálový cukor.
+15. **Bagdad, cukor a alembik** – arabská kuchyňa, šírenie cukrovej trstiny, zrod destilácie.
+
+## IV. Stredoveké stoly
+16. **Chlieb, chmeľ a pôst: stredná Európa** – raž, kláštorné pivo s chmeľom, pôstny kalendár, námeľ. „U nás“ v celej kapitole.
+17. **Sleď a treska: more ako pôstna špajza** – Hanza, Holandsko, nasolené ryby.
+18. **Čaj v Číne: od lieku po čaj za kone** – Lu Jü, čaj za dynastie Sung, čajovo-konská cesta.
+19. **Sója, saké a umami: kvasená Ázia** – sójové pasty, sójová omáčka, ryžové víno a saké, Kórea a Čína.
+20. **Japonský stôl: ryža, ryby a zákaz mäsa** – budhistické zákazy, suši ako konzerva, objav umami.
+21. **Pilaf a šerbet: Istanbul a Isfahán** – palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
+22. **Káva: z Etiópie a Jemenu do kaviarní** – Mokka, súfiji, osmanské a európske kaviarne.
+
+## V. Výmena svetov
+23. **Muškátový oriešok: Banda a VOC** – ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
+24. **Kolumbovská výmena** – čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
+25. **Čili dobýva svet: Sečuán, kimči, kari, paprika** – ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili – overiť datovanie).
+26. **Cukor a rum** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne – sporná, do rámčeka).
+27. **Kakao a čokoláda** – od mayského nápoja po tabuľku.
+28. **Ópium a ukradnutý čaj** – ópiové vojny, Robert Fortune, čaj v Assame.
+
+## VI. Priemyselný tanier
+29. **Pálenka: gin, vodka, slivovica a prohibícia** – destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
+30. **Chlad: konzerva, chladená loď a banánové republiky** – Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
+31. **Hladomor a hnojivá: Írsko, guáno, Haber – Bosch** – hlad, guánové ostrovy, chlieb zo vzduchu.
+32. **Guláš, kari a pizza: jedlo ako identita** – národné jedlá, ktoré vznikli nedávno.
+33. **Michelin a Instagram: jedlo ako cieľ cesty** – od prvej reštaurácie cez sprievodcu, ktorý mal pneumatikárom predávať cesty autom, po gastroturistiku a jedlo fotené pre sociálne siete. *(téma autora, 2026-12-04)*
+34. **Mäso bez zvieraťa: od budhistického tofu po bunkové mäso** – napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, Beyond a Impossible, mäso z bioreaktora. Vegetariánstvo Indie (14) a budhistické zákazy (20) sa len pripomenú. *(téma autora, 2026-12-04)*
+35. **Semená budúcnosti: od Vavilova po Borlauga** – banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
+
+## Posudok redaktora (2026-12-04) – stručne
+
+- Doplnené: európsky stredovek (16, 17), Afrika (4), tabu (9), banán (30), identita (32), pálenka pred prohibíciou (29).
+- Zrušená samostatná kapitola o Hodvábnej ceste (nemala vlastnú plodinu, prekrývala sa s 12 a 13); materiál ide do 13, 18 a 23.
+- Prekryvy, ktoré treba ustrážiť: čaj (18 = Čína, 28 = krádež a Assam), cukor (14 = India a kryštál, 15 = Arabi a šírenie, 26 = Karibik a plantáže), kimči len v 25.
+- Najsilnejšie príbehy: 2, 11, 12, 22, 23, 26, 28, 29, 31. Riziko suchého prehľadu: 14, 21, 33 – každá potrebuje jedno pevné ukotvenie.
+- Na rozdiel od redaktora ostávajú Japonsko (20) a kvasená Ázia (19) oddelené, lebo autor chcel viac kapitol o Ázii.

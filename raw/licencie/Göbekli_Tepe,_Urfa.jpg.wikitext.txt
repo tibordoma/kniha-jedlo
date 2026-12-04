@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Göbekli Tepe, Şanlıurfa}}
+|date=2011-09-06
+|source={{own}}
+|author=[[User:Teomancimit|Teomancimit]]
+|permission=
+|other_versions=
+|other_fields=
+
+{{OSMLink|type=way|OSM_ID=124331302}}
+}}
+{{Object location|37.2239698|38.9220383|source:OSM}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+https://www.hbhistory.cz/gobekli-tepe/
+
+[[Category:Göbekli Tepe excavations in 2011]]
+[[Category:Taken with Nikon D300]]
