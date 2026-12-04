@@ -27,3 +27,9 @@
 ## [2026-12-04] úprava | Kap. 1 úvodná scéna, plán kap. 2
 - Druhý odsek úvodnej scény kap. 1 presunutý z kurzívy do bežného textu (rozhodnutie autora, aj v drift.md).
 - Plán kap. 2 poslaný autorovi.
+
+## [2026-12-04] kapitola | Kap. 2 Pšenica a jačmeň – napísaná
+- Plán schválený (autor poslal AI ilustráciu). Nové rozhodnutie: technické schémy pri vynálezoch (rozhodnutia.md).
+- Rešerš: 10 prameňov + LBK; stránky prameňov, plodín (pšenica, jačmeň), miesta, pojmy (domestikácia, Úrodný polmesiac).
+- Obrázky: AI žatva, Thomého tabuľa pšenice (PD), Göbekli Tepe (CC BY-SA 3.0), 4 vlastné SVG vrátane technickej schémy kosáka a žarnova. Wikimedia opäť obmedzovala; pomohli 90 s pauzy medzi požiadavkami.
+- Otvorené: pripomienky autora ku kap. 1 a 2; otázka, či kap. 1 bude 3. etalónom; plán kap. 3 (Ryža a proso).

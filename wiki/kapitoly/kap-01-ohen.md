@@ -44,7 +44,7 @@ Etalón na čítanie pred písaním: E1 (cestopis kap. 1) – veda rozprávaná 
 
 ## Most
 - Dnu: — (prvá kapitola)
-- Von (posledné vety kap. 1): „Aby sa však z divého obilia, ktoré ľudia v Šubajke zbierali po hrstiach, stalo pole, muselo sa v klase niečo zmeniť. Divé zrno totiž, keď dozreje, padá na zem, a tak sa ho ľuďom vždy ušlo len málo.“ → kap. 2 má nadviazať rozpadavým klasom a nevysvetľovať znova Ohalo a Šubajku (len spätný odkaz).
+- Von (posledné vety kap. 1): „Aby sa však z divého obilia, ktoré ľudia v Šubajke zbierali po hrstiach, stalo pole, muselo sa v klase niečo zmeniť. Divé zrno totiž, keď dozreje, padá na zem, a tak sa ho ľuďom vždy ušlo len málo.“ → kap. 2 nadväzuje Harlanovou žatvou divej jednozrnky a podkapitolou „Klas, ktorý sa nerozpadne“; Ohalo a Šubajku len spätne pripomína.
 
 ## Pojmy, osoby, plodiny, miesta
 - Pojmy zavedené tu (inde len odkaz): [[pojmy/maillardova-reakcia]], [[pojmy/mazovatenie-skrobu]], [[pojmy/denaturacia]], [[pojmy/hypoteza-drahych-tkaniv]]. Kultúra Džómon (vysvetlený názov „šnúrový vzor“) – v kap. 20 len odkaz.

@@ -19,6 +19,8 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Fotografie z Wikimedie sťahovať najviac 960 px na šírku; ak sa obrázok ani na viac pokusov nedá stiahnuť, poslať autorovi presný súbor a odkaz. AI obrázky od autora nechať v origináli. – Autorova voľba (nahrádza staršie „1000 px“).
 - 2026-12-04 – Osnova schválená: 35 kapitol v 6 častiach podľa `osnova.md` (vrátane kap. 33 Michelin a Instagram a kap. 34 Mäso bez zvieraťa). – Schválené autorom.
 - 2026-12-04 – Úvodná scéna (kurzívou) obsahuje len samotný príbeh. Odsek, ktorý z neho vystúpi (ako to vieme, kto to zistil, čo z toho vyplýva), sa sádza bežným textom hneď za scénou, pred obsahom kapitoly. – Autor: nie je súčasťou príbehu, preto nie kurzívou.
+- 2026-12-04 – Pri technických vynálezoch a postupoch (mlyn, pec, alembik, lis, chladiace zariadenie, konzervovanie…) vždy technická schéma zariadenia a toho, ako funguje (SVG v palete knihy), spravidla s rámčekom „Ako to funguje?“. – Autora to zaujíma.
+- 2026-12-04 – Plán kap. 2 schválený (autor poslal AI ilustráciu a „pokračuj“).
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -30,4 +32,3 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 ## Čaká na rozhodnutie
 
 - Či sa kap. 1 stane tretím etalónom.
-- Plán kapitoly 2 (v `kapitoly/kap-02-psenica-a-jacmen.md`).

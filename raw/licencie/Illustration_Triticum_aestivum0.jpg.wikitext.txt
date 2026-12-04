@@ -1,0 +1,17 @@
+;Name:B.  ''[[Triticum aestivum]]'' L., syn. ''Triticum vulgare'' Vill. <br/>C. ''Triticum aestivum'' L., syn. ''Triticum compositum'' L. <br/>D. ''[[Triticum turgidum]]'' L.
+
+;Family:Poaceae
+
+Original book source:
+Prof. Dr. Otto Wilhelm Thomé ''Flora von Deutschland, &Ouml;sterreich und der Schweiz''
+1885, Gera, Germany
+
+Source: [http://www.biolib.de www.biolib.de]
+
+{{PD-scan|PD-old-auto-1923|deathyear=1925}}
+
+
+[[Category:Triticum aestivum - botanical illustrations]]
+[[Category:Triticum turgidum - botanical illustrations]]
+[[Category:Thomé, Flora von Deutschland (original)|{{Str right|{{PAGENAME}}|13}}]]
+[[Category:Media missing infobox template]]

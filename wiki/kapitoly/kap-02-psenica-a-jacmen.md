@@ -1,14 +1,14 @@
 # Kapitola 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne
 
 - Časť: I. Prvé sústa
-- Stav: plán – čaká na schválenie autorom
+- Stav: napísaná (2026-12-04), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch02.typ`
 - Predchádzajúca: [[kapitoly/kap-01-ohen]] · Nasledujúca: [[kapitoly/kap-03-ryza-a-proso]]
 
 ## Z osnovy
 Úrodný polmesiac, Göbekli Tepe (výklad sa po nových vykopávkach mení), domestikácia ako nechcený výsledok.
 
-## Plán (návrh 2026-12-04)
+## Plán (schválený 2026-12-04)
 
 Etalón pred písaním: E1 (cestopis kap. 1) a kap. 1 tejto knihy, ak ju autor schváli. Rozsah okolo 5 – 6 tisíc slov.
 
@@ -43,14 +43,25 @@ Etalón pred písaním: E1 (cestopis kap. 1) a kap. 1 tejto knihy, ak ju autor s
 **Na overenie pri rešerši:** Harlanove čísla (1967, nie 1966), Btr1/Btr2 (Pourkheirandish a i. 2015), Tanno a Willcox 2006, datovanie Göbekli Tepe a nové výklady, Dietrich 2012, Braidwood 1953, pôvod chlebovej pšenice, Diamond 1987, výška a zdravie neolitických roľníkov, LBK na Slovensku.
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
-- Von (prvá veta nasledujúcej kapitoly): —
+- Dnu: kap. 1 končí rozpadavým divým klasom („Divé zrno totiž, keď dozreje, padá na zem…“); kap. 2 na to nadväzuje Harlanovou žatvou a podkapitolou o klase. Ohalo a Šubajka len spätným odkazom.
+- Von (posledné vety kap. 2): „…sa o sedemtisíc kilometrov ďalej na východ, v údoliach veľkých čínskych riek, odohrával podobný príbeh s celkom inými rastlinami. Jedna z nich rástla v bahne a vode.“ → kap. 3 má začať ryžou (mokré polia).
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- Pojmy zavedené tu: [[pojmy/domestikacia]] (aj domestikačný syndróm), [[pojmy/urodny-polmesiac]]; neolitická revolúcia (Childe) v rámčeku Mýtus; flotácia v Ako to vieme; žarnov v Ako to funguje (otočný mlyn len avizovaný ku kap. 16).
+- Osoby (menom): J. Harlan, J. H. Breasted, V. G. Childe, K. Tanno, G. Willcox, M. Heun, K. Schmidt (Osobnosť), J. Sauer, R. Braidwood, D. Zohary, M. Hopfová, J. Diamond.
+- Plodiny: [[plodiny/psenica]], [[plodiny/jacmen]] (karty plodín); zakladateľské plodiny vymenované.
+- Miesta: [[miesta/karadza-gobekli-tepe]], Çayönü, Abu Hurejra, Jericho, Jarmo, Çatalhöyük (len mapa), Vráble a Nitra-Horné Krškany (U nás).
+- Pramene: harlan1967, pourkheirandish2015, tanno2006, heun1997, dietrich2012, braidwood1953, weiss2011, levy2022, diamond1987, mummert2011; [[pramene/lbk-slovensko]].
 
-## Obrázky
-—
+## Obrázky (stav)
+- `02-01-zatva-ai.jpg` – AI ilustrácia od autora (1672 × 941, originál). Drobnosti: klasy pripomínajú pestovanú pšenicu, zrno je bez pliev.
+- `02-02-psenica-thome.jpg` – Thomé 1885, voľné dielo (PD-old), Commons „Illustration Triticum aestivum0.jpg“, 960 px; wikitext v `raw/licencie/`. Botanická tabuľa na úvod.
+- `02-03-klas.svg`, `02-04-vznik-psenice.svg`, `02-06-kosak-zarnov.svg` (technická schéma) – vlastné SVG.
+- `02-05-mapa-polmesiac.svg` – vlastná SVG mapa, Natural Earth; tvar polmesiaca a trasa šírenia približné.
+- `02-07-gobekli-tepe.jpg` – Teomancimit, CC BY-SA 3.0, Commons „Göbekli Tepe, Urfa.jpg“ (2011), 960 px; wikitext v `raw/licencie/`.
 
 ## Otvorené otázky
-—
+- Harlanov článok (1967) nečítaný v origináli – čísla zo sekundárnych zdrojov (1 kg/h, tri týždne).
+- Breasted 1916 ako autor pojmu – všeobecne známe, neoverené v origináli.
+- Pokusy „20 – 200 rokov“ (Hillman a Davies) a deformácie kostí mlynárok (Mollesonová, Abu Hurejra) – všeobecne známe, bez citácie; pri nezávislej kontrole overiť.
+- Schmidtova kniha *Sie bauten die ersten Tempel* (2006) – názov preložený ako „Postavili prvé chrámy“.
