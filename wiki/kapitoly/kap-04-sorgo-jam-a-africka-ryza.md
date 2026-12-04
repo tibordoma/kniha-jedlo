@@ -8,7 +8,7 @@
 ## Z osnovy
 Afrika ako samostatné centrum domestikácie, nie len príjemca.
 
-## Plán (návrh 2026-12-04)
+## Plán (návrh 2026-12-04, upravený na 5 podkapitol podľa autora)
 
 Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc slov. Nadväzuje na most z kap. 3 (africká ryža, sorgo, perlové proso). Hlavná myšlienka: Afrika nebola len príjemcom plodín, ale samostatným centrom domestikácie – a jej plodiny dnes živia stovky miliónov ľudí aj mimo Afriky.
 
@@ -16,11 +16,10 @@ Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc
 
 **Podkapitoly**
 1. *Zelená Sahara: keď bola púšť lúkou.* Africké vlhké obdobie (asi pred 11 000 – 5000 rokmi), jazerá, hrochy a rybári na mieste dnešnej púšte; najprv dobytok, až potom polia (most na kap. 6).
-2. *Sorgo: obilie, ktoré prežije sucho.* Domestikácia vo východnom Sudáne (stopy zŕn v keramike, aspoň 4. tisícročie pred n. l., Winchell); cesta sorga do Indie a ďalej; pivo zo sorga (alkoholová niť).
-3. *Perlové proso a fonio: zrná Sahelu.* Perlové proso v Mali v 2. polovici 3. tisícročia pred n. l.; fonio – najdrobnejšie obilie.
-4. *Africká ryža z delty Nigeru.* *Oryza glaberrima* domestikovaná vo vnútornej delte Nigeru (Cubry a i. 2018, 246 genómov), rozšírenie asi pred 2000 rokmi, ústup po príchode ázijskej ryže v posledných 500 rokoch; spor o jeden alebo viac pôvodov.
-5. *Jam a palma olejná: plodiny lesa.* Jam domestikovaný z lesného druhu, šírenie z povodia Nigeru (Scarcelli a i.); jamový festival; palma olejná, cesnakovec (okra), fazuľa čiernooká (vigna), melón vodový (pôvod v Sudáne).
-6. *Ryža, ktorú priviezli otroci?* (poučná záverečná podkapitola) Africké plodiny v Amerike: téza „čiernej ryže“ (J. Carney, 2001) o africkom pôvode pestovania ryže v Karolíne a spor o ňu (Eltis, Morgan a Richardson 2007) – SPORNÉ, aj ako príklad, ako historici vážia dôkazy. Most na kap. 5: na druhej strane Atlantiku si medzitým ľudia vyšľachtili kukuricu.
+2. *Sorgo, perlové proso a fonio: zrná Sahelu.* Sorgo domestikované vo východnom Sudáne (stopy zŕn v keramike, aspoň 4. tisícročie pred n. l., Winchell); cesta sorga do Indie a ďalej; pivo zo sorga (alkoholová niť); perlové proso v Mali v 2. polovici 3. tisícročia pred n. l.; fonio – najdrobnejšie obilie.
+3. *Africká ryža z delty Nigeru.* *Oryza glaberrima* domestikovaná vo vnútornej delte Nigeru (Cubry a i. 2018, 246 genómov), rozšírenie asi pred 2000 rokmi, ústup po príchode ázijskej ryže v posledných 500 rokoch; spor o jeden alebo viac pôvodov.
+4. *Jam a palma olejná: plodiny lesa.* Jam domestikovaný z lesného druhu, šírenie z povodia Nigeru (Scarcelli a i.); jamový festival; palma olejná, cesnakovec (okra), fazuľa čiernooká (vigna), melón vodový (pôvod v Sudáne).
+5. *Ryža, ktorú priviezli otroci?* (poučná záverečná podkapitola) Africké plodiny v Amerike: téza „čiernej ryže“ (J. Carney, 2001) o africkom pôvode pestovania ryže v Karolíne a spor o ňu (Eltis, Morgan a Richardson 2007) – SPORNÉ, aj ako príklad, ako historici vážia dôkazy. Most na kap. 5: na druhej strane Atlantiku si medzitým ľudia vyšľachtili kukuricu.
 
 **Rámčeky (výber)**
 - `karta-plodiny`: cirok (sorgo, *Sorghum bicolor*), africká ryža (*Oryza glaberrima*) alebo jam.
