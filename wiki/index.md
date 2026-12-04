@@ -16,7 +16,7 @@
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná)
 - [[kapitoly/kap-02-psenica-a-jacmen]] – kap. 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne (napísaná)
 - [[kapitoly/kap-03-ryza-a-proso]] – kap. 3: Ryža a proso: dve Číny (napísaná)
-- [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (osnova)
+- [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (napísaná)
 - [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (osnova)
 - [[kapitoly/kap-06-mlieko]] – kap. 6: Mlieko: laktáza, kumys a bryndza (osnova)
 - [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (osnova)
@@ -63,6 +63,7 @@
 - [[miesta/ohalo-subajka]] – mletie divého obilia a najstarší chlieb (kap. 1, nadväzuje kap. 2).
 - [[miesta/dolne-vestonice-bojnice]] – pálená hlina na Morave, spálené kosti v Bojniciach (kap. 1).
 - [[miesta/karadza-gobekli-tepe]] – divá jednozrnka, Harlan, Göbekli Tepe (kap. 2).
+- [[miesta/afrika-domestikacia]] – zelená Sahara, Ďenné-ďeno, centrá domestikácie v Afrike (kap. 4).
 - [[miesta/cina-ryza-proso]] – La-ťia, Cch’-šan, Kchua-chu-čchiao, Che-mu-tu, Ťia-chu, Liang-ču, terasy Cha-ni (kap. 3).
 
 ## Pojmy
@@ -74,12 +75,16 @@
 - [[plodiny/psenica]] – jednozrnka, dvojzrnka, chlebová pšenica (kap. 1, 2, ďalej 7, 16, 31, 35).
 - [[plodiny/jacmen]] – gény Btr, pivo (kap. 1, 2, 7).
 - [[plodiny/ryza]] – domestikácia, mokré pole, metán (kap. 3, ďalej 4, 19, 20, 35).
+- [[plodiny/sorgo]] – cirok, pivo zo sorga, metlový cirok (kap. 4).
+- [[plodiny/africka-ryza]] – Oryza glaberrima, delta Nigeru (kap. 4).
+- [[plodiny/jam]] – lesný jam z povodia Nigeru (kap. 4).
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 
 ## Pramene
 - Kap. 1: [[pramene/darwin1871]], [[pramene/wrangham2009]], [[pramene/zohar2022]], [[pramene/goreninbar2004]], [[pramene/berna2012]], [[pramene/roebroeks2011]], [[pramene/davis2025]], [[pramene/warneken2015]], [[pramene/aiello1995]], [[pramene/evenepoel1998]], [[pramene/koebnick1999]], [[pramene/wu2012]], [[pramene/craig2013]], [[pramene/vandiver1989]], [[pramene/piperno2004]], [[pramene/arranz2018]], [[pramene/ceklovsky-bojnice]].
 - Kap. 2: [[pramene/harlan1967]], [[pramene/heun1997]], [[pramene/pourkheirandish2015]], [[pramene/tanno2006]], [[pramene/weiss2011]], [[pramene/levy2022]], [[pramene/dietrich2012]], [[pramene/braidwood1953]], [[pramene/diamond1987]], [[pramene/mummert2011]], [[pramene/lbk-slovensko]].
 - Kap. 3: [[pramene/lu2005]], [[pramene/lu2009]], [[pramene/zong2007]], [[pramene/fuller2009]], [[pramene/mcgovern2004]], [[pramene/liu2017]], [[pramene/talhelm2014]], [[pramene/filipovic2020]], [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].
+- Kap. 4: [[pramene/mcintosh1981]], [[pramene/cubry2018]], [[pramene/choi2019]], [[pramene/winchell2017]], [[pramene/scarcelli2019]], [[pramene/renner2021]], [[pramene/carney-eltis]], [[pramene/ibnbattuta-walata]], [[pramene/zelena-sahara]], [[pramene/cirok-slovensko]].
 
 ## Prvky v Typste (`typst/styl.typ`)
 Rámčeky: `vedeli-ste`, `mytus`, `ako-to-funguje`, `ako-to-vieme`, `na-cestach`, `z-pramena`, `slovami-cestovatela`, `recept-z-pramena`, `dolezite-box`, `pojem-box`, `osobnost`, `u-nas`, `na-zamyslenie`, `zhrnutie`. Ďalej `uvodna-scena`, `karta-plodiny`, `botanicka-tabula`, `mapa`, `obrazky-vedla`, `synchro`. Ukážková kapitola so všetkými prvkami bola odstránená po napísaní kap. 1 (je v histórii gitu, commit „Kostra knihy“).

@@ -1,0 +1,21 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=A picture of Yam tubers placed on a plank for sale in front of a Yam stall in Ilorin, Kwara State.}}
+{{ig|1=Foto nke tubers Yam nke e debere n'osisi a na-ere ere n'ihu ụlọ ahịa Yam na Ilorin, Kwara State.}}
+{{Wiki Loves Africa 2021 country|NG}}
+|date=2021-04-28
+|source={{own}}
+|author=[[User:Bukky658|Bukky658]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+{{Wiki Loves Africa 2021}}
+[[Category:Images from Wiki Loves Africa 2021 to check]]
+
+[[Category:Uploaded via Campaign:wlafrica]]
+[[Category:Yam in Nigeria]]
+[[Category:Vegetables displayed for sale]]

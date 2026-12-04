@@ -1,0 +1,22 @@
+=={{int:filedesc}}==
+{{World Heritage Site|116|Old Towns of Djenné}}
+{{Information
+|description={{fr|1=La '''[[w:fr:Grande mosquée de Djenné|Grande mosquée de Djenné]]''' — à [[w:fr:Djenné|Djenné]] au [[w:fr:Mali|Mali]].}}
+{{en|1='''[[:en:Great Mosque of Djenné|Great Mosque of Djenné]]''', [[:en:Djenné]], Mali}}
+|date=2007-11-26 13:24:38
+|source={{own}}
+|author=[[User:BluesyPete|BluesyPete]]
+|permission=
+|other_versions=
+}}
+{{Object location|13.90517|-4.55541}}
+
+{{Location dec|13.90472|-4.55528|heading:315}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+{{VI|[[:Category:Great Mosque of Djenné|Great Mosque of Djenné]] from the South-East|18:30, 21 March 2016 (UTC)|
+subpage=MaliDjennéMosquée.JPG}}
+
+[[Category:Great Mosque of Djenné]]
+[[Category:Sufism in Mali]]

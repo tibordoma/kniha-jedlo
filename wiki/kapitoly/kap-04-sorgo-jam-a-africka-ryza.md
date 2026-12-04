@@ -1,14 +1,14 @@
 # Kapitola 4: Sorgo, jam a africká ryža
 
 - Časť: I. Prvé sústa
-- Stav: plán – čaká na schválenie autorom
+- Stav: napísaná (2026-12-04), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch04.typ`
 - Predchádzajúca: [[kapitoly/kap-03-ryza-a-proso]] · Nasledujúca: [[kapitoly/kap-05-kukurica-a-fazula]]
 
 ## Z osnovy
 Afrika ako samostatné centrum domestikácie, nie len príjemca.
 
-## Plán (návrh 2026-12-04, upravený na 5 podkapitol podľa autora)
+## Plán (schválený 2026-12-04, 5 podkapitol podľa autora)
 
 Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc slov. Nadväzuje na most z kap. 3 (africká ryža, sorgo, perlové proso). Hlavná myšlienka: Afrika nebola len príjemcom plodín, ale samostatným centrom domestikácie – a jej plodiny dnes živia stovky miliónov ľudí aj mimo Afriky.
 
@@ -40,14 +40,26 @@ Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc
 **Na overenie pri rešerši:** McIntosh (Ďenné-ďeno, roky), Cubry 2018, Wang 2019, Winchell 2017, pearl millet v Mali, Scarcelli 2019, Carney 2001 a kritika 2007, zelená Sahara (dátumy), Ibn Battúta/al-Bakrí (text), pôvod melóna vodového (Renner a i. 2021), cirok metlový na Slovensku.
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
-- Von (prvá veta nasledujúcej kapitoly): —
+- Dnu: kap. 3 končí africkou ryžou, sorgom a perlovým prosom („…ukáže nasledujúca kapitola“); kap. 4 začína scénou žatvy africkej ryže v delte Nigeru.
+- Von: „Na opačnej strane Atlantiku si medzitým ľudia vypestovali plodinu, ktorá sa raz stane najviac dopestovanou obilninou sveta, a urobili to z trávy, ktorá sa ani trochu nepodobala na obilie.“ → kap. 5 (kukurica z teosinte).
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- Pojmy: africké vlhké obdobie (zelená Sahara); C4 fotosyntéza len spätným odkazom na kap. 3; fufu; NERICA.
+- Osoby (menom): S. a R. McIntoshovci, F. Winchell, Ibn Battúta, P. Cubry, M. Jones, J. Carneyová, D. Eltis, P. Morgan, D. Richardson.
+- Plodiny: [[plodiny/sorgo]] (karta), [[plodiny/africka-ryza]], [[plodiny/jam]]; perlové proso, fonio, palma olejná, vigna, okra, melón vodový v texte.
+- Miesta: [[miesta/afrika-domestikacia]].
+- Pramene: mcintosh1981, cubry2018, choi2019, winchell2017, scarcelli2019, renner2021, carney2001, eltis2007, ibnbattuta1929; [[pramene/zelena-sahara]], [[pramene/cirok-slovensko]], [[pramene/ibnbattuta-walata]], [[pramene/carney-eltis]].
+- Odkazy dopredu: kap. 6 (mlieko), kap. 7 (Egypt), kap. 22 (káva), časť V (plodiny cestujú, palmový olej).
 
-## Obrázky
-—
+## Obrázky (stav)
+- `04-01-delta-nigeru-ai.jpg` – AI ilustrácia od autora (originál). Drobnosť: metliny pripomínajú ázijskú ryžu.
+- `04-02-mapa-afrika.svg` – vlastná SVG mapa, Natural Earth (pevnina, Niger, Níl); pás zelenej Sahary a obrys Mega-Čadu len schematicky.
+- `04-03-zaplava-mazdiar.svg` – vlastná technická schéma (plávajúca ryža a záplava, mažiar a tĺk).
+- `04-04-jam-trh.jpg` – Bukky658, CC BY-SA 4.0 (Wiki Loves Africa 2021), 960 px; wikitext v `raw/licencie/`.
+- `04-05-dzenne-mesita.jpg` – BluesyPete, CC BY-SA 3.0, 960 px; wikitext v `raw/licencie/`.
+- Botanická tabuľa: pre sorgo sa na Commons nenašla (Köhler, Thomé ani Blanco ho nemajú) – kapitola je bez tabule.
 
 ## Otvorené otázky
-—
+- Citát Ibn Battútu je prekladom z anglického prekladu (Gibb 1929 podľa Medieval Sourcebook; atribúcia nepotvrdená doslovne); slovo „černoch“ ponechané pre vernosť, text za citátom to komentuje kriticky.
+- Všeobecné tvrdenia bez citácie (overiť pri nezávislej kontrole): sorgo 5. obilnina sveta, sorgo do Indie asi pred 4000 rokmi, fonio 6 – 8 týždňov, NERICA a M. Jones (Svetová cena za potraviny 2004), palmový olej najvyrábanejší, 93 % jamu zo západnej Afriky, každoročné obnovovanie omietky mešity v Ďenné, výška a podiel otrokov v Južnej Karolíne.
+- Počet podkapitol 5 (podľa drift.md).

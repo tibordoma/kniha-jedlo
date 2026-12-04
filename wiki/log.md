@@ -42,3 +42,9 @@
 - Plán schválený (autor poslal AI ilustráciu La-ťia). Rešerš: 8 prameňov overených cez Crossref + mýtus o Marcovi Polovi + Š’-ťing.
 - Obrázky: AI scéna, Köhler (ryža), terasy Cha-ni (CC BY 2.0), technická schéma mokrého poľa s aerenchýmom, mapa Číny s riekami (Natural Earth). Wikimedia: hľadanie súborov cez WebSearch (allowed_domains), sťahovanie s pauzami 50 – 90 s.
 - Otvorené: pripomienky ku kap. 3; plán kap. 4 (Sorgo, jam a africká ryža).
+
+## [2026-12-04] kapitola | Kap. 4 Sorgo, jam a africká ryža – napísaná
+- Autor upozornil na umelý počet 6 podkapitol → drift.md; kap. 4 má 5 podkapitol.
+- Rešerš: 9 prameňov (Crossref), Ibn Battúta (Walata 1352, Medieval Sourcebook), zelená Sahara, cirok na Slovensku.
+- Obrázky: AI scéna, mapa Afriky, technická schéma (plávajúca ryža, mažiar), jam (CC BY-SA 4.0), mešita Ďenné (CC BY-SA 3.0). Wikimedia: keď Special:FilePath vráti 429, funguje priama adresa náhľadu upload.wikimedia.org/…/thumb/<md5>/…/960px-…
+- Otvorené: pripomienky ku kap. 4; plán kap. 5 (Kukurica a fazuľa).
