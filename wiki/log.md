@@ -53,3 +53,8 @@
 - 4 podkapitoly. Rešerš: 7 prameňov (Crossref) + pelagra, čuňo, Popol Vuh; Goldberger rodák z Giraltoviec.
 - Obrázky: AI scéna (luk = anachronizmus, autor upozornený), Blancova tabuľa kukurice, 3 vlastné SVG (teosinte, technické schémy nixtamalizácie a čuňa), mapa Ameriky.
 - Ďalej: kap. 6 (Mlieko) – posledná kapitola časti I; po nej pripomenúť autorovi nezávislú kontrolu časti I a výber tretieho etalónu.
+
+## [2026-12-04] kapitola | Kap. 6 Mlieko – napísaná; časť I hotová
+- 4 podkapitoly. Rešerš: Evershed 2008 a 2022, Salque 2013, Outram 2009, Wilkin 2021, Herodotos IV 2 (Godley), Slovenská bryndza (ES 676/2008).
+- Obrázky: AI scéna, technická schéma syra a bryndze, mapa mlieka, bryndzové halušky (PD).
+- Časť I hotová – pripomenuté autorovi: nezávislá kontrola viacerými rolami a výber tretieho etalónu.

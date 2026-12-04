@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1="Bryndzove halusky" - national dish of the Slovak Republic}}
+{{cs|1=Brynzové halušky se slaninou.}}
+|Source={{own}}
+|Author=[[User:Oldsoft|Oldsoft]]
+|Date=
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-self}}
+
+[[Category:Bryndzové halušky]]
+[[Category:Škvarky]]
+[[Category:Taken with Canon PowerShot S1 IS]]

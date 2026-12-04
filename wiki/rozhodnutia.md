@@ -33,5 +33,5 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Tretí etalón: po dokončení časti I a nezávislej kontrole (pripomenúť autorovi po kap. 6).
+- Časť I (kap. 1 – 6) napísaná 2026-12-04 → čaká na pokyn autora na nezávislú kontrolu viacerými rolami; potom výber tretieho etalónu.
 - Plán kap. 3.
