@@ -23,6 +23,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Plán kap. 2 schválený (autor poslal AI ilustráciu a „pokračuj“).
 - 2026-12-04 – Etalón z tejto knihy sa určí až po dokončení celej časti I a jej nezávislej kontrole viacerými rolami (fakty, jazyk, logika, objektivita, čitateľ). Dovtedy platia etalóny E1 a E2. – Autorova voľba.
 - 2026-12-04 – Kap. 1 a 2 autor na prvý pohľad prijal bez pripomienok; pokračovať kap. 3. – Autor.
+- 2026-12-04 – Nezávislá kontrola po každej časti knihy má sedem rolí: fakty; jazyk; logika a nadväznosť; objektivita; čitateľ; schémy a mapy (správnosť, čitateľnosť, prekrývanie popisov); redaktor populárno-náučnej literatúry (štýl rozprávania, rozprávač, súlad s etalónom, drift). Výsledok: zoznam nálezov s citáciou a návrhom, opravy až po schválení autorom. – Autorova voľba.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
