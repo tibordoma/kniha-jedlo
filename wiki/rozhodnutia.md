@@ -15,6 +15,9 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Autorovi sa posielajú len zmenené súbory z `typst/`. – Autorova voľba.
 - 2026-12-04 – Ku každej kapitole najprv plán na schválenie. – Autorova voľba.
 - 2026-12-04 – Nezávislé kontroly agentmi len po veľkých častiach a na pokyn (po dokončení časti pripomenúť). – Autorova voľba.
+- 2026-12-04 – Paleta olivová: primary `#586B2C`, secondary `#DFE5C9`, boxeq `#F4F6EA`, header `#3A4719`; pojem terakota `#8A4B2F`, zhrnutie `#3A4719`, recept šafranový `#B07A12`. – Schválené autorom.
+- 2026-12-04 – Fotografie z Wikimedie sťahovať najviac 960 px na šírku; ak sa obrázok ani na viac pokusov nedá stiahnuť, poslať autorovi presný súbor a odkaz. AI obrázky od autora nechať v origináli. – Autorova voľba (nahrádza staršie „1000 px“).
+- 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
 
@@ -24,5 +27,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Paleta: návrh olivová (`#586B2C`), pojem terakota, recept šafranový – čaká na schválenie podľa ukážky.
-- Osnova: návrh v `osnova.md` – čaká na schválenie.
+- Osnova: návrh v `osnova.md` (35 kapitol s doplnenými témami autora) – čaká na schválenie.

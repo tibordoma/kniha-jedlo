@@ -37,7 +37,7 @@
       series: "Plodiny · Obchod · Cesty · Ázia · Nápoje",
       institution: "Osobná knižnica",
       edition: aktualizacia,
-      // cover: image("obrazky/obalka.png", width: 75%),  // obálka (AI) zatiaľ chýba
+      cover: image("obrazky/obalka.jpg", width: 75%),
       version-usage: "Tento text je určený na osobné použitie.",
     )
   },

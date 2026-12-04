@@ -1,6 +1,6 @@
 # Osnova knihy – NÁVRH (čaká na schválenie autorom)
 
-Stav: návrh z 2026-12-04, zapracovaný posudok nezávislého redaktora. Po schválení sa z každej kapitoly urobí stránka v `kapitoly/` a táto stránka ostane ako prehľad.
+Stav: návrh z 2026-12-04, zapracovaný posudok nezávislého redaktora a témy autora (Michelin, gastroturistika a Instagram, náhrady mäsa, rastlinná strava). Ak bude 35 kapitol priveľa, dá sa zlúčiť 34 s 35. Po schválení sa z každej kapitoly urobí stránka v `kapitoly/` a táto stránka ostane ako prehľad.
 
 Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo nápoji, jednom mieste a jednom období. Alkohol tvorí niť: pivo (7) → víno (8) → alembik (15) → chmeľové pivo (16) → saké a ryžové víno (19) → káva ako „triezvy“ nápoj (22) → rum (26) → gin, vodka, slivovica, prohibícia (29).
 
@@ -47,7 +47,9 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 30. **Chlad: konzerva, chladená loď a banánové republiky** – Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
 31. **Hladomor a hnojivá: Írsko, guáno, Haber – Bosch** – hlad, guánové ostrovy, chlieb zo vzduchu.
 32. **Guláš, kari a pizza: jedlo ako identita** – národné jedlá, ktoré vznikli nedávno.
-33. **Semená budúcnosti: od Vavilova po Borlauga** – banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
+33. **Michelin a Instagram: jedlo ako cieľ cesty** – od prvej reštaurácie cez sprievodcu, ktorý mal pneumatikárom predávať cesty autom, po gastroturistiku a jedlo fotené pre sociálne siete. *(téma autora, 2026-12-04)*
+34. **Mäso bez zvieraťa: od budhistického tofu po bunkové mäso** – napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, Beyond a Impossible, mäso z bioreaktora. Vegetariánstvo Indie (14) a budhistické zákazy (20) sa len pripomenú. *(téma autora, 2026-12-04)*
+35. **Semená budúcnosti: od Vavilova po Borlauga** – banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 
 ## Posudok redaktora (2026-12-04) – stručne
 

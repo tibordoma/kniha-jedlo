@@ -5,7 +5,7 @@
 ## Riadenie
 - [[log]] – chronologický záznam: čo sa urobilo, čo ostalo otvorené.
 - [[rozhodnutia]] – rozhodnutia autora s dátumom a dôvodom, zoznam etalónov; nemeniť bez autora.
-- [[osnova]] – osnova knihy (33 kapitol v 6 častiach), zatiaľ návrh.
+- [[osnova]] – osnova knihy (35 kapitol v 6 častiach), zatiaľ návrh.
 
 ## Štýl
 - [[styl/hlas]] – osem úryvkov z etalónu s komentárom, čo v nich funguje.
@@ -15,7 +15,10 @@
 ## Kapitoly
 *(stránky vzniknú po schválení osnovy)*
 
-## Plodiny, osoby, miesta, pojmy, pramene, obrázky
+## Obrázky
+- [[obrazky/obalka]] – obálka knihy (AI ilustrácia od autora).
+
+## Plodiny, osoby, miesta, pojmy, pramene
 *(zatiaľ prázdne)*
 
 ## Prvky v Typste (`typst/styl.typ`)

@@ -7,3 +7,9 @@
 - Etalóny: cestopis kap. 1, dejepis kap. 19 (v `raw/etalon/`). Tretie miesto je voľné.
 - Nezávislý redaktor posúdil osnovu; návrh s 33 kapitolami je v `osnova.md`.
 - Otvorené: schválenie palety a osnovy; obálka (AI prompt); predhovor až nakoniec. Köhlerove tabule na Commons majú často nízke rozlíšenie (ryža 452 px) – pri tlači hľadať väčšie skeny (napr. Biodiversity Heritage Library).
+
+## [2026-12-04] rozhodnutia | Paleta, obálka, nové témy
+- Autor schválil olivovú paletu. Obálka (AI, od autora) pridaná do `typst/obrazky/obalka.jpg` a na titulnú stranu.
+- Wikimedia: najviac 960 px na šírku (nahrádza 1000 px).
+- Nové témy autora v osnove: kap. 33 Michelin a Instagram, kap. 34 Mäso bez zvieraťa; osnova má 35 kapitol.
+- Otvorené: schválenie osnovy, potom stránky kapitol a plán kapitoly 1.
