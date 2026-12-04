@@ -48,3 +48,8 @@
 - Rešerš: 9 prameňov (Crossref), Ibn Battúta (Walata 1352, Medieval Sourcebook), zelená Sahara, cirok na Slovensku.
 - Obrázky: AI scéna, mapa Afriky, technická schéma (plávajúca ryža, mažiar), jam (CC BY-SA 4.0), mešita Ďenné (CC BY-SA 3.0). Wikimedia: keď Special:FilePath vráti 429, funguje priama adresa náhľadu upload.wikimedia.org/…/thumb/<md5>/…/960px-…
 - Otvorené: pripomienky ku kap. 4; plán kap. 5 (Kukurica a fazuľa).
+
+## [2026-12-04] kapitola | Kap. 5 Kukurica a fazuľa – napísaná
+- 4 podkapitoly. Rešerš: 7 prameňov (Crossref) + pelagra, čuňo, Popol Vuh; Goldberger rodák z Giraltoviec.
+- Obrázky: AI scéna (luk = anachronizmus, autor upozornený), Blancova tabuľa kukurice, 3 vlastné SVG (teosinte, technické schémy nixtamalizácie a čuňa), mapa Ameriky.
+- Ďalej: kap. 6 (Mlieko) – posledná kapitola časti I; po nej pripomenúť autorovi nezávislú kontrolu časti I a výber tretieho etalónu.

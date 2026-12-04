@@ -17,7 +17,7 @@
 - [[kapitoly/kap-02-psenica-a-jacmen]] – kap. 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne (napísaná)
 - [[kapitoly/kap-03-ryza-a-proso]] – kap. 3: Ryža a proso: dve Číny (napísaná)
 - [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (napísaná)
-- [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (osnova)
+- [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (napísaná)
 - [[kapitoly/kap-06-mlieko]] – kap. 6: Mlieko: laktáza, kumys a bryndza (osnova)
 - [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (osnova)
 - [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (osnova)
@@ -64,12 +64,14 @@
 - [[miesta/dolne-vestonice-bojnice]] – pálená hlina na Morave, spálené kosti v Bojniciach (kap. 1).
 - [[miesta/karadza-gobekli-tepe]] – divá jednozrnka, Harlan, Göbekli Tepe (kap. 2).
 - [[miesta/afrika-domestikacia]] – zelená Sahara, Ďenné-ďeno, centrá domestikácie v Afrike (kap. 4).
+- [[miesta/amerika-domestikacia]] – Balsas, Guilá Naquitz, Andy (kap. 5).
 - [[miesta/cina-ryza-proso]] – La-ťia, Cch’-šan, Kchua-chu-čchiao, Che-mu-tu, Ťia-chu, Liang-ču, terasy Cha-ni (kap. 3).
 
 ## Pojmy
 - [[pojmy/maillardova-reakcia]], [[pojmy/mazovatenie-skrobu]], [[pojmy/denaturacia]], [[pojmy/hypoteza-drahych-tkaniv]] – zavedené v kap. 1.
 - [[pojmy/domestikacia]], [[pojmy/urodny-polmesiac]] – zavedené v kap. 2.
 - [[pojmy/fytolity]], [[pojmy/aerenchym]] – zavedené v kap. 3.
+- [[pojmy/nixtamalizacia]], [[pojmy/pelagra]] – zavedené v kap. 5.
 
 ## Plodiny
 - [[plodiny/psenica]] – jednozrnka, dvojzrnka, chlebová pšenica (kap. 1, 2, ďalej 7, 16, 31, 35).
@@ -78,6 +80,8 @@
 - [[plodiny/sorgo]] – cirok, pivo zo sorga, metlový cirok (kap. 4).
 - [[plodiny/africka-ryza]] – Oryza glaberrima, delta Nigeru (kap. 4).
 - [[plodiny/jam]] – lesný jam z povodia Nigeru (kap. 4).
+- [[plodiny/kukurica]] – teosinte, nixtamalizácia, pelagra (kap. 5, ďalej 24, 35).
+- [[plodiny/zemiak]] – Andy, čuňo (kap. 5, ďalej 24, 31).
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 
 ## Pramene
@@ -85,6 +89,7 @@
 - Kap. 2: [[pramene/harlan1967]], [[pramene/heun1997]], [[pramene/pourkheirandish2015]], [[pramene/tanno2006]], [[pramene/weiss2011]], [[pramene/levy2022]], [[pramene/dietrich2012]], [[pramene/braidwood1953]], [[pramene/diamond1987]], [[pramene/mummert2011]], [[pramene/lbk-slovensko]].
 - Kap. 3: [[pramene/lu2005]], [[pramene/lu2009]], [[pramene/zong2007]], [[pramene/fuller2009]], [[pramene/mcgovern2004]], [[pramene/liu2017]], [[pramene/talhelm2014]], [[pramene/filipovic2020]], [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].
 - Kap. 4: [[pramene/mcintosh1981]], [[pramene/cubry2018]], [[pramene/choi2019]], [[pramene/winchell2017]], [[pramene/scarcelli2019]], [[pramene/renner2021]], [[pramene/carney-eltis]], [[pramene/ibnbattuta-walata]], [[pramene/zelena-sahara]], [[pramene/cirok-slovensko]].
+- Kap. 5: [[pramene/matsuoka-piperno]], [[pramene/smith1997]], [[pramene/spooner2005]], [[pramene/nixtamalizacia-pelagra]], [[pramene/cuno]], [[pramene/popol-vuh]].
 
 ## Prvky v Typste (`typst/styl.typ`)
 Rámčeky: `vedeli-ste`, `mytus`, `ako-to-funguje`, `ako-to-vieme`, `na-cestach`, `z-pramena`, `slovami-cestovatela`, `recept-z-pramena`, `dolezite-box`, `pojem-box`, `osobnost`, `u-nas`, `na-zamyslenie`, `zhrnutie`. Ďalej `uvodna-scena`, `karta-plodiny`, `botanicka-tabula`, `mapa`, `obrazky-vedla`, `synchro`. Ukážková kapitola so všetkými prvkami bola odstránená po napísaní kap. 1 (je v histórii gitu, commit „Kostra knihy“).

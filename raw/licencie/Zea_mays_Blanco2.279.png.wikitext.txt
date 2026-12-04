@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Plate from book
+|Source=''Flora de Filipinas [...] Gran edicion [...] [Atlas II].''[http://bibdigital.rjb.csic.es]
+|Date=1880-1883?
+|Author=Francisco Manuel Blanco (O.S.A.)
+|Permission={{PD-old}}
+|other_versions=
+<gallery>
+File:Zea mays Blanco2.279-original.png|Original
+File:Zea mays Blanco2.279.png|Cleaned, colors adjusted, rotated -- png
+File:Zea mays Blanco2.279.jpg|Cleaned, colors adjusted, rotated -- jpg
+File:Zea mays Blanco2.279-cropped.jpg|Cleaned, colors adjusted, rotated, cropped
+</gallery>
+}}
+{{retouched|Cleaned, colors adjusted, rotated|editor=CarolSpears|orig=Zea mays Blanco2.279-original.png}}
+
+[[Category:Flora de Filipinas]]
+[[Category:Zea mays - botanical illustrations]]
