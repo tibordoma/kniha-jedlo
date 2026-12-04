@@ -13,3 +13,7 @@
 - Wikimedia: najviac 960 px na šírku (nahrádza 1000 px).
 - Nové témy autora v osnove: kap. 33 Michelin a Instagram, kap. 34 Mäso bez zvieraťa; osnova má 35 kapitol.
 - Otvorené: schválenie osnovy, potom stránky kapitol a plán kapitoly 1.
+
+## [2026-12-04] osnova | Schválená osnova, stránky kapitol
+- Autor schválil 35 kapitol. Vytvorené stránky `wiki/kapitoly/kap-01…35`, osnova zakomentovaná v `main.typ`.
+- Plán kapitoly 1 poslaný autorovi na schválenie.

@@ -126,6 +126,53 @@
 // kapitolou sa vyhodí.
 #include "kapitoly/ukazka-prvkov.typ"
 
+// #part[Prvé sústa]
+// #include "kapitoly/ch01.typ"  // 1. Oheň: prečo človek varí
+// #include "kapitoly/ch02.typ"  // 2. Pšenica a jačmeň: klas, ktorý sa nerozpadne
+// #include "kapitoly/ch03.typ"  // 3. Ryža a proso: dve Číny
+// #include "kapitoly/ch04.typ"  // 4. Sorgo, jam a africká ryža
+// #include "kapitoly/ch05.typ"  // 5. Kukurica a fazuľa: teosinte a nixtamalizácia
+// #include "kapitoly/ch06.typ"  // 6. Mlieko: laktáza, kumys a bryndza
+
+// #part[Chlieb, pivo a víno]
+// #include "kapitoly/ch07.typ"  // 7. Pivo a chlieb Mezopotámie a Egypta
+// #include "kapitoly/ch08.typ"  // 8. Víno: od Kaukazu po symposion
+// #include "kapitoly/ch09.typ"  // 9. Čisté a nečisté: bravčové a prvé tabu
+// #include "kapitoly/ch10.typ"  // 10. Olivy, garum a rímske amfory
+
+// #part[Cesty vône]
+// #include "kapitoly/ch11.typ"  // 11. Soľ: od Hallstattu po Solivar
+// #include "kapitoly/ch12.typ"  // 12. Kadidlová cesta
+// #include "kapitoly/ch13.typ"  // 13. Korenie Indického oceánu a monzúny
+// #include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru
+// #include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik
+
+// #part[Stredoveké stoly]
+// #include "kapitoly/ch16.typ"  // 16. Chlieb, chmeľ a pôst: stredná Európa
+// #include "kapitoly/ch17.typ"  // 17. Sleď a treska: more ako pôstna špajza
+// #include "kapitoly/ch18.typ"  // 18. Čaj v Číne: od lieku po čaj za kone
+// #include "kapitoly/ch19.typ"  // 19. Sója, saké a umami: kvasená Ázia
+// #include "kapitoly/ch20.typ"  // 20. Japonský stôl: ryža, ryby a zákaz mäsa
+// #include "kapitoly/ch21.typ"  // 21. Pilaf a šerbet: Istanbul a Isfahán
+// #include "kapitoly/ch22.typ"  // 22. Káva: z Etiópie a Jemenu do kaviarní
+
+// #part[Výmena svetov]
+// #include "kapitoly/ch23.typ"  // 23. Muškátový oriešok: Banda a VOC
+// #include "kapitoly/ch24.typ"  // 24. Kolumbovská výmena
+// #include "kapitoly/ch25.typ"  // 25. Čili dobýva svet: Sečuán, kimči, kari, paprika
+// #include "kapitoly/ch26.typ"  // 26. Cukor a rum
+// #include "kapitoly/ch27.typ"  // 27. Kakao a čokoláda
+// #include "kapitoly/ch28.typ"  // 28. Ópium a ukradnutý čaj
+
+// #part[Priemyselný tanier]
+// #include "kapitoly/ch29.typ"  // 29. Pálenka: gin, vodka, slivovica a prohibícia
+// #include "kapitoly/ch30.typ"  // 30. Chlad: konzerva, chladená loď a banánové republiky
+// #include "kapitoly/ch31.typ"  // 31. Hladomor a hnojivá: Írsko, guáno, Haber – Bosch
+// #include "kapitoly/ch32.typ"  // 32. Guláš, kari a pizza: jedlo ako identita
+// #include "kapitoly/ch33.typ"  // 33. Michelin a Instagram: jedlo ako cieľ cesty
+// #include "kapitoly/ch34.typ"  // 34. Mäso bez zvieraťa: od budhistického tofu po bunkové mäso
+// #include "kapitoly/ch35.typ"  // 35. Semená budúcnosti: od Vavilova po Borlauga
+
 #show: appendix
 
 // Štýl iso-690-numeric vysádza „(prel..)“, „?.“ a anglické výrazy, ktoré

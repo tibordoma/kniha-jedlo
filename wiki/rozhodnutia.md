@@ -17,6 +17,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Nezávislé kontroly agentmi len po veľkých častiach a na pokyn (po dokončení časti pripomenúť). – Autorova voľba.
 - 2026-12-04 – Paleta olivová: primary `#586B2C`, secondary `#DFE5C9`, boxeq `#F4F6EA`, header `#3A4719`; pojem terakota `#8A4B2F`, zhrnutie `#3A4719`, recept šafranový `#B07A12`. – Schválené autorom.
 - 2026-12-04 – Fotografie z Wikimedie sťahovať najviac 960 px na šírku; ak sa obrázok ani na viac pokusov nedá stiahnuť, poslať autorovi presný súbor a odkaz. AI obrázky od autora nechať v origináli. – Autorova voľba (nahrádza staršie „1000 px“).
+- 2026-12-04 – Osnova schválená: 35 kapitol v 6 častiach podľa `osnova.md` (vrátane kap. 33 Michelin a Instagram a kap. 34 Mäso bez zvieraťa). – Schválené autorom.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -27,4 +28,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Osnova: návrh v `osnova.md` (35 kapitol s doplnenými témami autora) – čaká na schválenie.
+- Plán kapitoly 1 (v `kapitoly/kap-01-ohen.md`).

@@ -1,6 +1,6 @@
-# Osnova knihy – NÁVRH (čaká na schválenie autorom)
+# Osnova knihy – schválená 2026-12-04
 
-Stav: návrh z 2026-12-04, zapracovaný posudok nezávislého redaktora a témy autora (Michelin, gastroturistika a Instagram, náhrady mäsa, rastlinná strava). Ak bude 35 kapitol priveľa, dá sa zlúčiť 34 s 35. Po schválení sa z každej kapitoly urobí stránka v `kapitoly/` a táto stránka ostane ako prehľad.
+Stav: schválená autorom 2026-12-04 (35 kapitol), so zapracovaným posudkom nezávislého redaktora a témami autora (Michelin, gastroturistika a Instagram, náhrady mäsa, rastlinná strava). Každá kapitola má stránku v `kapitoly/`; táto stránka ostáva ako prehľad.
 
 Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo nápoji, jednom mieste a jednom období. Alkohol tvorí niť: pivo (7) → víno (8) → alembik (15) → chmeľové pivo (16) → saké a ryžové víno (19) → káva ako „triezvy“ nápoj (22) → rum (26) → gin, vodka, slivovica, prohibícia (29).
 

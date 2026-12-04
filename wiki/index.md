@@ -5,7 +5,7 @@
 ## Riadenie
 - [[log]] – chronologický záznam: čo sa urobilo, čo ostalo otvorené.
 - [[rozhodnutia]] – rozhodnutia autora s dátumom a dôvodom, zoznam etalónov; nemeniť bez autora.
-- [[osnova]] – osnova knihy (35 kapitol v 6 častiach), zatiaľ návrh.
+- [[osnova]] – osnova knihy (35 kapitol v 6 častiach), schválená 2026-12-04.
 
 ## Štýl
 - [[styl/hlas]] – osem úryvkov z etalónu s komentárom, čo v nich funguje.
@@ -13,7 +13,41 @@
 - [[styl/jazyk]] – jazykové konvencie určené autorom.
 
 ## Kapitoly
-*(stránky vzniknú po schválení osnovy)*
+- [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (osnova)
+- [[kapitoly/kap-02-psenica-a-jacmen]] – kap. 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne (osnova)
+- [[kapitoly/kap-03-ryza-a-proso]] – kap. 3: Ryža a proso: dve Číny (osnova)
+- [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (osnova)
+- [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (osnova)
+- [[kapitoly/kap-06-mlieko]] – kap. 6: Mlieko: laktáza, kumys a bryndza (osnova)
+- [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (osnova)
+- [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (osnova)
+- [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (osnova)
+- [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] – kap. 10: Olivy, garum a rímske amfory (osnova)
+- [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (osnova)
+- [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (osnova)
+- [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (osnova)
+- [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (osnova)
+- [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (osnova)
+- [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (osnova)
+- [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (osnova)
+- [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)
+- [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (osnova)
+- [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (osnova)
+- [[kapitoly/kap-21-pilaf-a-serbet]] – kap. 21: Pilaf a šerbet: Istanbul a Isfahán (osnova)
+- [[kapitoly/kap-22-kava]] – kap. 22: Káva: z Etiópie a Jemenu do kaviarní (osnova)
+- [[kapitoly/kap-23-muskatovy-oriesok]] – kap. 23: Muškátový oriešok: Banda a VOC (osnova)
+- [[kapitoly/kap-24-kolumbovska-vymena]] – kap. 24: Kolumbovská výmena (osnova)
+- [[kapitoly/kap-25-cili-dobyva-svet]] – kap. 25: Čili dobýva svet: Sečuán, kimči, kari, paprika (osnova)
+- [[kapitoly/kap-26-cukor-a-rum]] – kap. 26: Cukor a rum (osnova)
+- [[kapitoly/kap-27-kakao-a-cokolada]] – kap. 27: Kakao a čokoláda (osnova)
+- [[kapitoly/kap-28-opium-a-ukradnuty-caj]] – kap. 28: Ópium a ukradnutý čaj (osnova)
+- [[kapitoly/kap-29-palenka]] – kap. 29: Pálenka: gin, vodka, slivovica a prohibícia (osnova)
+- [[kapitoly/kap-30-chlad]] – kap. 30: Chlad: konzerva, chladená loď a banánové republiky (osnova)
+- [[kapitoly/kap-31-hladomor-a-hnojiva]] – kap. 31: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (osnova)
+- [[kapitoly/kap-32-gulas-kari-a-pizza]] – kap. 32: Guláš, kari a pizza: jedlo ako identita (osnova)
+- [[kapitoly/kap-33-michelin-a-instagram]] – kap. 33: Michelin a Instagram: jedlo ako cieľ cesty (osnova)
+- [[kapitoly/kap-34-maso-bez-zvierata]] – kap. 34: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso (osnova)
+- [[kapitoly/kap-35-semena-buducnosti]] – kap. 35: Semená budúcnosti: od Vavilova po Borlauga (osnova)
 
 ## Obrázky
 - [[obrazky/obalka]] – obálka knihy (AI ilustrácia od autora).
