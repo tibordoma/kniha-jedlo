@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="215pt" viewBox="0 0 453.5 215">
+<rect width="453.5" height="215" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B07A12"/></marker></defs>
+<text x="226.8" y="15.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Od mlieka k syru a bryndzi</text>
+<path d="M23.35,44 L67.35,44 L63.35,78 L27.35,78 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
+<rect x="25.35" y="52.5" width="40" height="23.5" fill="#FBF9F2"/>
+<text x="45.4" y="98.0" font-family="Lato" font-size="7.2" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. mlieko</text>
+<text x="45.4" y="108.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">teplé čerstvé mlieko,</text>
+<text x="45.4" y="117.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v ňom mliečny cukor</text>
+<line x1="73.35" y1="62" x2="106.05000000000001" y2="62" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M114.05000000000001,44 L158.05,44 L154.05,78 L118.05000000000001,78 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
+<rect x="116.05000000000001" y="52.5" width="40" height="23.5" fill="#FBF9F2"/>
+<path d="M150.05,28 q4,10 0,16" stroke="#B07A12" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<text x="160.1" y="30.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="start" font-weight="bold" font-style="normal">syridlo</text>
+<path d="M120.05000000000001,56 q8,-6 16,0 t16,0" stroke="#D8CFAF" stroke-width="2" fill="none"/>
+<text x="136.1" y="98.0" font-family="Lato" font-size="7.2" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. syridlo</text>
+<text x="136.1" y="108.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">zo žalúdka teľaťa,</text>
+<text x="136.1" y="117.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">mlieko sa zrazí</text>
+<line x1="164.05" y1="62" x2="196.75" y2="62" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M204.75,44 L248.75,44 L244.75,78 L208.75,78 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
+<rect x="206.75" y="52.5" width="40" height="23.5" fill="#E6EDC8"/>
+<circle cx="213.75" cy="58" r="5" fill="#F2EBD3" stroke="#C9BE97" stroke-width="0.5"/>
+<circle cx="226.75" cy="58" r="5" fill="#F2EBD3" stroke="#C9BE97" stroke-width="0.5"/>
+<circle cx="239.75" cy="58" r="5" fill="#F2EBD3" stroke="#C9BE97" stroke-width="0.5"/>
+<circle cx="213.75" cy="68" r="5" fill="#F2EBD3" stroke="#C9BE97" stroke-width="0.5"/>
+<circle cx="226.75" cy="68" r="5" fill="#F2EBD3" stroke="#C9BE97" stroke-width="0.5"/>
+<circle cx="239.75" cy="68" r="5" fill="#F2EBD3" stroke="#C9BE97" stroke-width="0.5"/>
+<line x1="210.75" y1="72" x2="204.75" y2="81" stroke="#7C8B3E" stroke-width="0.6"/>
+<text x="203.8" y="86.0" font-family="Lato" font-size="7" fill="#7C8B3E" text-anchor="end" font-weight="bold" font-style="normal">srvátka</text>
+<text x="226.8" y="98.0" font-family="Lato" font-size="7.2" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. zrazenina a srvátka</text>
+<text x="226.8" y="108.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">zrazenina sa oddelí,</text>
+<text x="226.8" y="117.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">cukor ostane v srvátke</text>
+<line x1="254.75" y1="62" x2="287.45" y2="62" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M303.45000000000005,38 Q317.45000000000005,28 331.45000000000005,38 L329.45000000000005,60 Q317.45000000000005,68 305.45000000000005,60 Z" fill="#F2EBD3" stroke="#C9BE97" stroke-width="0.7"/>
+<path d="M303.45000000000005,38 L317.45000000000005,24 L331.45000000000005,38" stroke="#9C8B6E" stroke-width="0.8" fill="none"/>
+<line x1="311.45000000000005" y1="68" x2="311.45000000000005" y2="76" stroke="#7C8B3E" stroke-width="1" stroke-dasharray="1.5,2"/>
+<line x1="317.45000000000005" y1="68" x2="317.45000000000005" y2="76" stroke="#7C8B3E" stroke-width="1" stroke-dasharray="1.5,2"/>
+<line x1="323.45000000000005" y1="68" x2="323.45000000000005" y2="76" stroke="#7C8B3E" stroke-width="1" stroke-dasharray="1.5,2"/>
+<text x="317.5" y="98.0" font-family="Lato" font-size="7.2" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">4. hrudka</text>
+<text x="317.5" y="108.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v plátne odkvapká</text>
+<text x="317.5" y="117.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">a niekoľko dní zreje</text>
+<line x1="345.45000000000005" y1="62" x2="378.15000000000003" y2="62" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M386.15000000000003,58 L430.15000000000003,58 L426.15000000000003,78 L390.15000000000003,78 Z" fill="#E7DDC0" stroke="#9C8B6E" stroke-width="0.7"/>
+<path d="M388.15000000000003,58 q20,-14 40,0" fill="#F6F1E1" stroke="#C9BE97" stroke-width="0.6"/>
+<text x="408.2" y="98.0" font-family="Lato" font-size="7.2" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">5. bryndza</text>
+<text x="408.2" y="108.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">hrudka sa pomelie</text>
+<text x="408.2" y="117.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">a osolí</text>
+<rect x="6" y="140" width="441.5" height="66" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
+<text x="226.8" y="155.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Syridlo obsahuje enzým (chymozín), ktorý rozštiepi bielkovinu mlieka, a mlieko sa zrazí na pevnú zrazeninu.</text>
+<text x="226.8" y="168.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Mliečny cukor (laktóza) je rozpustený vo vode, a tak väčšina z neho odtečie so srvátkou.</text>
+<text x="226.8" y="181.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Čo zostane v syre, počas zrenia rozložia mliečne baktérie na kyselinu mliečnu.</text>
+<text x="226.8" y="194.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Zrelý syr má preto málo laktózy a znesú ho aj ľudia, ktorí nedokážu stráviť čerstvé mlieko.</text>
+</svg>

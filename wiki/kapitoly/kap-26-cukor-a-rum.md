@@ -6,7 +6,7 @@
 - Predchádzajúca: [[kapitoly/kap-25-cili-dobyva-svet]] · Nasledujúca: [[kapitoly/kap-27-kakao-a-cokolada]]
 
 ## Z osnovy
-plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne – sporná, do rámčeka).
+plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
 
 ## Plán
 *(zatiaľ nie je)*

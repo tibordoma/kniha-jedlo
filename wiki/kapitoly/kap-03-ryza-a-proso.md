@@ -1,7 +1,8 @@
 # Kapitola 3: Ryža a proso: dve Číny
 
 - Časť: I. Prvé sústa
-- Stav: napísaná (2026-12-04), čaká na pripomienky autora
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Opravy po kontrole: „Ryža z bažín“ prepísaná ako príbeh Kchua-chu-čchiao (Cung Jung-čchiang), Huang 2012 (Perlová rieka), Che-mu-tu o storočia neskôr, Čang Ťü-čung, Liu Pin, odkazy dopredu bez čísiel, mýtus o Marcovi Polovi preformulovaný (nie veta z E2).
 - Súbor: `typst/kapitoly/ch03.typ`
 - Predchádzajúca: [[kapitoly/kap-02-psenica-a-jacmen]] · Nasledujúca: [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]]
 

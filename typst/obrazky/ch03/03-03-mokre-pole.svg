@@ -3,108 +3,88 @@
 <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4F8597"/></marker>
 <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#586B2C"/></marker>
 <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8A4B2F"/></marker></defs>
-<text x="150.0" y="14.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Terasové mokré pole (prierez)</text>
-<path d="M10,76 L105,76 L105,230 L10,230 Z" fill="#C9B48F" stroke="none"/>
-<rect x="10" y="76" width="95" height="10" fill="#8E7A5A"/>
-<rect x="10" y="86" width="95" height="4" fill="#9C8660"/>
-<rect x="10" y="70" width="87" height="6" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
-<path d="M97,76 L97,66 L105,66 L105,76 Z" fill="#9C8660"/>
-<line x1="22.0" y1="84" x2="22.0" y2="50" stroke="#586B2C" stroke-width="1"/>
-<path d="M22.0,60 q-7,-6 -9,-14 M22.0,58 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M22.0,50 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="39.2" y1="84" x2="39.2" y2="50" stroke="#586B2C" stroke-width="1"/>
-<path d="M39.2,60 q-7,-6 -9,-14 M39.2,58 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M39.2,50 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="56.5" y1="84" x2="56.5" y2="50" stroke="#586B2C" stroke-width="1"/>
-<path d="M56.5,60 q-7,-6 -9,-14 M56.5,58 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M56.5,50 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="73.8" y1="84" x2="73.8" y2="50" stroke="#586B2C" stroke-width="1"/>
-<path d="M73.8,60 q-7,-6 -9,-14 M73.8,58 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M73.8,50 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="91.0" y1="84" x2="91.0" y2="50" stroke="#586B2C" stroke-width="1"/>
-<path d="M91.0,60 q-7,-6 -9,-14 M91.0,58 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M91.0,50 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<path d="M103,69 q8,2 10,38" fill="none" stroke="#4F8597" stroke-width="1.1" marker-end="url(#b)"/>
-<path d="M105,116 L200,116 L200,230 L105,230 Z" fill="#C9B48F" stroke="none"/>
-<rect x="105" y="116" width="95" height="10" fill="#8E7A5A"/>
-<rect x="105" y="126" width="95" height="4" fill="#9C8660"/>
-<rect x="105" y="110" width="87" height="6" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
-<path d="M192,116 L192,106 L200,106 L200,116 Z" fill="#9C8660"/>
-<line x1="117.0" y1="124" x2="117.0" y2="90" stroke="#586B2C" stroke-width="1"/>
-<path d="M117.0,100 q-7,-6 -9,-14 M117.0,98 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M117.0,90 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="134.2" y1="124" x2="134.2" y2="90" stroke="#586B2C" stroke-width="1"/>
-<path d="M134.2,100 q-7,-6 -9,-14 M134.2,98 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M134.2,90 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="151.5" y1="124" x2="151.5" y2="90" stroke="#586B2C" stroke-width="1"/>
-<path d="M151.5,100 q-7,-6 -9,-14 M151.5,98 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M151.5,90 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="168.8" y1="124" x2="168.8" y2="90" stroke="#586B2C" stroke-width="1"/>
-<path d="M168.8,100 q-7,-6 -9,-14 M168.8,98 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M168.8,90 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="186.0" y1="124" x2="186.0" y2="90" stroke="#586B2C" stroke-width="1"/>
-<path d="M186.0,100 q-7,-6 -9,-14 M186.0,98 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M186.0,90 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<path d="M198,109 q8,2 10,38" fill="none" stroke="#4F8597" stroke-width="1.1" marker-end="url(#b)"/>
-<path d="M200,156 L300,156 L300,230 L200,230 Z" fill="#C9B48F" stroke="none"/>
-<rect x="200" y="156" width="100" height="10" fill="#8E7A5A"/>
-<rect x="200" y="166" width="100" height="4" fill="#9C8660"/>
-<rect x="200" y="150" width="92" height="6" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
-<path d="M292,156 L292,146 L300,146 L300,156 Z" fill="#9C8660"/>
-<line x1="212.0" y1="164" x2="212.0" y2="130" stroke="#586B2C" stroke-width="1"/>
-<path d="M212.0,140 q-7,-6 -9,-14 M212.0,138 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M212.0,130 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="230.5" y1="164" x2="230.5" y2="130" stroke="#586B2C" stroke-width="1"/>
-<path d="M230.5,140 q-7,-6 -9,-14 M230.5,138 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M230.5,130 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="249.0" y1="164" x2="249.0" y2="130" stroke="#586B2C" stroke-width="1"/>
-<path d="M249.0,140 q-7,-6 -9,-14 M249.0,138 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M249.0,130 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="267.5" y1="164" x2="267.5" y2="130" stroke="#586B2C" stroke-width="1"/>
-<path d="M267.5,140 q-7,-6 -9,-14 M267.5,138 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M267.5,130 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<line x1="286.0" y1="164" x2="286.0" y2="130" stroke="#586B2C" stroke-width="1"/>
-<path d="M286.0,140 q-7,-6 -9,-14 M286.0,138 q6,-6 8,-14" fill="none" stroke="#586B2C" stroke-width="0.8"/>
-<path d="M286.0,130 q3,4 6,2" fill="none" stroke="#C9A43F" stroke-width="1.2"/>
-<path d="M4,40 q10,10 12,28" fill="none" stroke="#4F8597" stroke-width="1.2" marker-end="url(#b)"/>
-<text x="8.0" y="36.0" font-family="Lato" font-size="6.6" fill="#4F8597" text-anchor="start" font-weight="bold" font-style="normal">prívod vody z kanála</text>
-<text x="150.0" y="243.0" font-family="Lato" font-size="6.8" fill="#4F8597" text-anchor="middle" font-weight="normal" font-style="normal">voda preteká cez priechody v hrádzkach z vyššej terasy na nižšiu</text>
-<line x1="150" y1="113" x2="150" y2="150" stroke="#555" stroke-width="0.5"/>
-<text x="150.0" y="158.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">voda 5 – 10 cm</text>
-<line x1="196" y1="106" x2="216" y2="88" stroke="#999" stroke-width="0.5"/>
-<text x="218.0" y="86.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">hrádzka</text>
-<line x1="40" y1="82" x2="40" y2="112" stroke="#555" stroke-width="0.5"/>
-<text x="40.0" y="120.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">bahno</text>
-<line x1="75" y1="88" x2="75" y2="130" stroke="#555" stroke-width="0.5"/>
-<text x="75.0" y="138.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">udupaná nepriepustná</text>
-<text x="75.0" y="146.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vrstva drží vodu</text>
-<text x="55.0" y="220.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">voda dusí burinu</text>
-<text x="150.0" y="220.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">sinice viažu dusík</text>
-<text x="250.0" y="220.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">pole dá úrodu rok čo rok</text>
-<text x="385.0" y="14.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Prečo ryža neudusí: aerenchým</text>
-<circle cx="385" cy="105" r="45" fill="#E6EEDA" stroke="#586B2C" stroke-width="1"/>
-<ellipse cx="412.9" cy="105.0" rx="9" ry="6.5" transform="rotate(0 412.9 105.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="407.6" cy="121.4" rx="9" ry="6.5" transform="rotate(36 407.6 121.4)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="393.6" cy="131.5" rx="9" ry="6.5" transform="rotate(72 393.6 131.5)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="376.4" cy="131.5" rx="9" ry="6.5" transform="rotate(108 376.4 131.5)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="362.4" cy="121.4" rx="9" ry="6.5" transform="rotate(144 362.4 121.4)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="357.1" cy="105.0" rx="9" ry="6.5" transform="rotate(180 357.1 105.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="362.4" cy="88.6" rx="9" ry="6.5" transform="rotate(216 362.4 88.6)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="376.4" cy="78.5" rx="9" ry="6.5" transform="rotate(252 376.4 78.5)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="393.6" cy="78.5" rx="9" ry="6.5" transform="rotate(288 393.6 78.5)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<ellipse cx="407.6" cy="88.6" rx="9" ry="6.5" transform="rotate(324 407.6 88.6)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<circle cx="385" cy="105" r="13.5" fill="white" stroke="#586B2C" stroke-width="0.6"/>
-<text x="385.0" y="108.0" font-family="Lato" font-size="6.2" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">dutina</text>
-<text x="385.0" y="164.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">prierez stonkou: vzduchové kanáliky</text>
-<line x1="355" y1="174" x2="355" y2="212" stroke="#586B2C" stroke-width="1.4" marker-end="url(#o)"/>
-<text x="351.0" y="190.0" font-family="Lato" font-size="6.8" fill="#586B2C" text-anchor="end" font-weight="bold" font-style="normal">kyslík</text>
-<text x="351.0" y="199.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="end" font-weight="normal" font-style="normal">z listov</text>
-<text x="351.0" y="208.0" font-family="Lato" font-size="6.6" fill="#586B2C" text-anchor="end" font-weight="normal" font-style="normal">ku koreňom</text>
-<line x1="415" y1="212" x2="415" y2="174" stroke="#8A4B2F" stroke-width="1.4" marker-end="url(#m)"/>
-<text x="419.0" y="190.0" font-family="Lato" font-size="6.8" fill="#8A4B2F" text-anchor="start" font-weight="bold" font-style="normal">metán</text>
-<text x="419.0" y="199.0" font-family="Lato" font-size="6.6" fill="#8A4B2F" text-anchor="start" font-weight="normal" font-style="normal">z bahna</text>
-<text x="419.0" y="208.0" font-family="Lato" font-size="6.6" fill="#8A4B2F" text-anchor="start" font-weight="normal" font-style="normal">von</text>
-<text x="385.0" y="243.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Bez kyslíka by korene v bahne odumreli.</text>
-<text x="385.0" y="252.0" font-family="Lato" font-size="6.6" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Tou istou cestou uniká metán.</text>
+<text x="165.0" y="14.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Terasové mokré pole (prierez)</text>
+<path d="M66,86 L151,86 L151,230 L66,230 Z" fill="#C9B48F" stroke="none"/>
+<rect x="66" y="86" width="85" height="12" fill="#8E7A5A"/>
+<rect x="66" y="98" width="85" height="6" fill="#9C8660"/>
+<rect x="66" y="80" width="76" height="6" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
+<path d="M142,86 L142,76 L151,76 L151,86 Z" fill="#9C8660"/>
+<line x1="88.0" y1="94" x2="88.0" y2="58" stroke="#586B2C" stroke-width="1"/>
+<path d="M88.0,74 q-7,-6 -9,-16 M88.0,71 q6,-6 8,-16 M88.0,66 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="102.7" y1="94" x2="102.7" y2="58" stroke="#586B2C" stroke-width="1"/>
+<path d="M102.7,74 q-7,-6 -9,-16 M102.7,71 q6,-6 8,-16 M102.7,66 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="117.3" y1="94" x2="117.3" y2="58" stroke="#586B2C" stroke-width="1"/>
+<path d="M117.3,74 q-7,-6 -9,-16 M117.3,71 q6,-6 8,-16 M117.3,66 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="132.0" y1="94" x2="132.0" y2="58" stroke="#586B2C" stroke-width="1"/>
+<path d="M132.0,74 q-7,-6 -9,-16 M132.0,71 q6,-6 8,-16 M132.0,66 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<path d="M148,79 q8,2 10,38" fill="none" stroke="#4F8597" stroke-width="1.1" marker-end="url(#b)"/>
+<path d="M150,126 L234,126 L234,230 L150,230 Z" fill="#C9B48F" stroke="none"/>
+<rect x="150" y="126" width="84" height="12" fill="#8E7A5A"/>
+<rect x="150" y="138" width="84" height="6" fill="#9C8660"/>
+<rect x="150" y="120" width="75" height="6" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
+<path d="M225,126 L225,116 L234,116 L234,126 Z" fill="#9C8660"/>
+<line x1="172.0" y1="134" x2="172.0" y2="98" stroke="#586B2C" stroke-width="1"/>
+<path d="M172.0,114 q-7,-6 -9,-16 M172.0,111 q6,-6 8,-16 M172.0,106 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="186.3" y1="134" x2="186.3" y2="98" stroke="#586B2C" stroke-width="1"/>
+<path d="M186.3,114 q-7,-6 -9,-16 M186.3,111 q6,-6 8,-16 M186.3,106 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="200.7" y1="134" x2="200.7" y2="98" stroke="#586B2C" stroke-width="1"/>
+<path d="M200.7,114 q-7,-6 -9,-16 M200.7,111 q6,-6 8,-16 M200.7,106 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="215.0" y1="134" x2="215.0" y2="98" stroke="#586B2C" stroke-width="1"/>
+<path d="M215.0,114 q-7,-6 -9,-16 M215.0,111 q6,-6 8,-16 M215.0,106 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<path d="M231,119 q8,2 10,38" fill="none" stroke="#4F8597" stroke-width="1.1" marker-end="url(#b)"/>
+<path d="M233,166 L317,166 L317,230 L233,230 Z" fill="#C9B48F" stroke="none"/>
+<rect x="233" y="166" width="84" height="12" fill="#8E7A5A"/>
+<rect x="233" y="178" width="84" height="6" fill="#9C8660"/>
+<rect x="233" y="160" width="75" height="6" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.4"/>
+<path d="M308,166 L308,156 L317,156 L317,166 Z" fill="#9C8660"/>
+<line x1="255.0" y1="174" x2="255.0" y2="138" stroke="#586B2C" stroke-width="1"/>
+<path d="M255.0,154 q-7,-6 -9,-16 M255.0,151 q6,-6 8,-16 M255.0,146 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="269.3" y1="174" x2="269.3" y2="138" stroke="#586B2C" stroke-width="1"/>
+<path d="M269.3,154 q-7,-6 -9,-16 M269.3,151 q6,-6 8,-16 M269.3,146 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="283.7" y1="174" x2="283.7" y2="138" stroke="#586B2C" stroke-width="1"/>
+<path d="M283.7,154 q-7,-6 -9,-16 M283.7,151 q6,-6 8,-16 M283.7,146 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<line x1="298.0" y1="174" x2="298.0" y2="138" stroke="#586B2C" stroke-width="1"/>
+<path d="M298.0,154 q-7,-6 -9,-16 M298.0,151 q6,-6 8,-16 M298.0,146 q-4,-5 -5,-10" fill="none" stroke="#586B2C" stroke-width="0.8"/>
+<path d="M50,50 q12,8 18,28" fill="none" stroke="#4F8597" stroke-width="1.2" marker-end="url(#b)"/>
+<text x="6.0" y="40.0" font-family="Lato" font-size="7" fill="#4F8597" text-anchor="start" font-weight="bold" font-style="normal">prívod vody z kanála</text>
+<text x="190.0" y="245.0" font-family="Lato" font-size="7" fill="#4F8597" text-anchor="middle" font-weight="normal" font-style="normal">voda preteká cez priechody v hrádzkach z vyššej terasy na nižšiu</text>
+<text x="61.0" y="84.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">voda 5 – 10 cm</text>
+<line x1="62" y1="82.2" x2="68" y2="82.2" stroke="#555" stroke-width="0.5"/>
+<text x="61.0" y="94.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">bahno</text>
+<line x1="62" y1="92.2" x2="68" y2="92.2" stroke="#555" stroke-width="0.5"/>
+<text x="61.0" y="103.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">nepriepustná</text>
+<line x1="62" y1="101.2" x2="68" y2="101.2" stroke="#555" stroke-width="0.5"/>
+<text x="61.0" y="112.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">vrstva drží vodu</text>
+<line x1="146" y1="75" x2="160" y2="60" stroke="#999" stroke-width="0.5"/>
+<text x="161.0" y="58.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">hrádzka</text>
+<text x="108.0" y="221.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">voda dusí burinu</text>
+<text x="192.0" y="221.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">sinice viažu dusík</text>
+<text x="276.0" y="221.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="middle" font-weight="normal" font-style="normal">úroda rok čo rok</text>
+<text x="390.0" y="14.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Prečo sa ryža neudusí</text>
+<text x="390.0" y="25.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="italic">aerenchým</text>
+<circle cx="390" cy="100" r="44" fill="#E6EEDA" stroke="#586B2C" stroke-width="1"/>
+<ellipse cx="417.3" cy="100.0" rx="9" ry="6.5" transform="rotate(0 417.3 100.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="412.1" cy="116.0" rx="9" ry="6.5" transform="rotate(36 412.1 116.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="398.4" cy="125.9" rx="9" ry="6.5" transform="rotate(72 398.4 125.9)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="381.6" cy="125.9" rx="9" ry="6.5" transform="rotate(108 381.6 125.9)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="367.9" cy="116.0" rx="9" ry="6.5" transform="rotate(144 367.9 116.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="362.7" cy="100.0" rx="9" ry="6.5" transform="rotate(180 362.7 100.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="367.9" cy="84.0" rx="9" ry="6.5" transform="rotate(216 367.9 84.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="381.6" cy="74.1" rx="9" ry="6.5" transform="rotate(252 381.6 74.1)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="398.4" cy="74.1" rx="9" ry="6.5" transform="rotate(288 398.4 74.1)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<ellipse cx="412.1" cy="84.0" rx="9" ry="6.5" transform="rotate(324 412.1 84.0)" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<circle cx="390" cy="100" r="13.2" fill="white" stroke="#586B2C" stroke-width="0.6"/>
+<text x="390.0" y="103.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">dutina</text>
+<text x="390.0" y="158.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">prierez stonkou: vzduchové kanáliky</text>
+<line x1="376" y1="168" x2="376" y2="206" stroke="#586B2C" stroke-width="1.4" marker-end="url(#o)"/>
+<text x="372.0" y="184.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="end" font-weight="bold" font-style="normal">kyslík</text>
+<text x="372.0" y="193.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="end" font-weight="normal" font-style="normal">z listov</text>
+<text x="372.0" y="202.0" font-family="Lato" font-size="7" fill="#586B2C" text-anchor="end" font-weight="normal" font-style="normal">ku koreňom</text>
+<line x1="404" y1="206" x2="404" y2="168" stroke="#8A4B2F" stroke-width="1.4" marker-end="url(#m)"/>
+<text x="408.0" y="184.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="start" font-weight="bold" font-style="normal">metán</text>
+<text x="408.0" y="193.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="start" font-weight="normal" font-style="normal">z bahna</text>
+<text x="408.0" y="202.0" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="start" font-weight="normal" font-style="normal">von</text>
+<text x="390.0" y="243.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Bez kyslíka by korene v bahne odumreli.</text>
+<text x="390.0" y="252.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Tou istou cestou uniká metán.</text>
 <line x1="322" y1="10" x2="322" y2="257" stroke="#DDD" stroke-width="0.6"/>
 </svg>

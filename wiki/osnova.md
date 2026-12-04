@@ -38,7 +38,7 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 23. **Muškátový oriešok: Banda a VOC** – ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 24. **Kolumbovská výmena** – čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
 25. **Čili dobýva svet: Sečuán, kimči, kari, paprika** – ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili – overiť datovanie).
-26. **Cukor a rum** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne – sporná, do rámčeka).
+26. **Cukor a rum** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
 27. **Kakao a čokoláda** – od mayského nápoja po tabuľku.
 28. **Ópium a ukradnutý čaj** – ópiové vojny, Robert Fortune, čaj v Assame.
 

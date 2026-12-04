@@ -23,6 +23,17 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Plán kap. 2 schválený (autor poslal AI ilustráciu a „pokračuj“).
 - 2026-12-04 – Etalón z tejto knihy sa určí až po dokončení celej časti I a jej nezávislej kontrole viacerými rolami (fakty, jazyk, logika, objektivita, čitateľ). Dovtedy platia etalóny E1 a E2. – Autorova voľba.
 - 2026-12-04 – Kap. 1 a 2 autor na prvý pohľad prijal bez pripomienok; pokračovať kap. 3. – Autor.
+- 2026-12-04 – Nezávislá kontrola po každej časti knihy má sedem rolí: fakty; jazyk; logika a nadväznosť; objektivita; čitateľ; schémy a mapy (správnosť, čitateľnosť, prekrývanie popisov); redaktor populárno-náučnej literatúry (štýl rozprávania, rozprávač, súlad s etalónom, drift). Výsledok: zoznam nálezov s citáciou a návrhom, opravy až po schválení autorom. – Autorova voľba.
+- 2026-12-04 – Pri nezávislých kontrolách sa jasné chyby (jazyk, preklepy, zjavné vecné omyly a rozpory, prekrývanie popisov v schémach) opravujú rovno. Autorovi idú na rozhodnutie len závažné veci a tie, ktoré môžu zmeniť charakter knihy. – Autorova voľba.
+- 2026-12-04 – Rámčeky len tam, kde sa hodia; nemusia byť v každej kapitole všetky. Na cestách a Mýtus môžu stáť na konci kapitoly, ak sa tam hodia, inak v texte. – Autor (kontrola časti I, A1, A4).
+- 2026-12-04 – Menej prerozprávaných štúdií: dve-tri na kapitolu rozpovedať ako príbeh, ostatné vedľajšou vetou; doplňujúce údaje môžu ísť do tabuľky, nie do rešeršného textu. – Autor (A2).
+- 2026-12-04 – Odkazy dopredu bez radových čísloviek kapitol („k saké sa ešte vrátime“), najviac jeden-dva na kapitolu. – Autor (A6).
+- 2026-12-04 – Ustálené formulky (napr. „Táto kapitola rozpráva…“, most na začiatku aj na konci) sa nezakazujú – zákaz by vyrobil nový tik –, ale striedajú sa a obmieňajú tak, ako sa to hodí v kvalitnej populárno-náučnej literatúre. – Autor (A7).
+- 2026-12-04 – Veta „Údaje platia k … a pred cestou ich treba overiť“ ide raz do predhovoru, nie do rámčekov. Predhovor a výber tretieho etalónu sa dohodnú, keď autor prečíta opravenú časť I. – Autor (A5, A13).
+- 2026-12-04 – Domestikácia zvierat sa dopĺňa do časti I (kap. 6). – Autor (A10).
+- 2026-12-04 – Francúzske miestne mená sa píšu v pôvodnom pravopise (Djenné-Djeno, Djenné). – Autor (A11).
+- 2026-12-04 – Karolínska ryža je rozpovedaná v kap. 4; kap. 26 na ňu len spätne odkáže. – Autor (A12).
+- 2026-12-04 – Písmo v schémach a mapách má po vysadení najmenej 7 pt. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -33,5 +44,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Tretí etalón: po dokončení časti I a nezávislej kontrole (pripomenúť autorovi po kap. 6).
-- Plán kap. 3.
+- Časť I: nezávislá kontrola hotová (`kontroly/cast-1.md`), nálezy schválené, opravy prebiehajú. Potom autor prečíta časť I → predhovor a výber tretieho etalónu (redaktor navrhuje kap. 2).

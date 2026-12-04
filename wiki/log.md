@@ -53,3 +53,21 @@
 - 4 podkapitoly. Rešerš: 7 prameňov (Crossref) + pelagra, čuňo, Popol Vuh; Goldberger rodák z Giraltoviec.
 - Obrázky: AI scéna (luk = anachronizmus, autor upozornený), Blancova tabuľa kukurice, 3 vlastné SVG (teosinte, technické schémy nixtamalizácie a čuňa), mapa Ameriky.
 - Ďalej: kap. 6 (Mlieko) – posledná kapitola časti I; po nej pripomenúť autorovi nezávislú kontrolu časti I a výber tretieho etalónu.
+
+## [2026-12-04] kapitola | Kap. 6 Mlieko – napísaná; časť I hotová
+- 4 podkapitoly. Rešerš: Evershed 2008 a 2022, Salque 2013, Outram 2009, Wilkin 2021, Herodotos IV 2 (Godley), Slovenská bryndza (ES 676/2008).
+- Obrázky: AI scéna, technická schéma syra a bryndze, mapa mlieka, bryndzové halušky (PD).
+- Časť I hotová – pripomenuté autorovi: nezávislá kontrola viacerými rolami a výber tretieho etalónu.
+
+## [2026-12-04] kontrola | Nezávislá kontrola časti I (7 rolí)
+- Fakty, jazyk, logika, objektivita, čitateľ, schémy a mapy, redaktor. Nálezy zlúčené v `wiki/kontroly/cast-1.md`: A (13 rozhodnutí pre autora), B (55 vecných), C (jazykové chyby), D (18 v schémach a mapách).
+- Najzávažnejšie: Che-mu-tu „o tritisíc rokov“, Ďenné-ďeno „bez hradieb“, Sahara a ubúdanie divej ryže, Valasi „priniesli chov oviec“, laktóza „zriedkavá mutácia“, Diamond o výške Grékov, mapa Afriky (Mega-Čad, Níl).
+- Redaktor navrhuje 3. etalón: kap. 2 po opravách. Hlavné tiky: rešeršný hlas, rovnaká sada rámčekov, dvojité mosty, motív „kto koho domestikoval“.
+- Otvorené: schválenie nálezov autorom, potom opravy, drift.md, výber etalónu.
+
+## [2026-12-04] opravy | Časť I po nezávislej kontrole
+- Autor schválil B, C, D celé a A1 – A12 (A13 etalón až po prečítaní). Nové pravidlá v rozhodnutia.md: jasné chyby opravovať rovno, rámčeky len kde sa hodia, menej štúdií (ďalšie údaje do tabuľky), odkazy dopredu bez čísiel, formulky obmieňať, Djenné-Djeno, písmo v schémach ≥ 7 pt.
+- Prepísané: kap. 3 Ryža z bažín (Kchua-chu-čchiao), kap. 4 scéna a Ibn Battúta, kap. 5 nová podkapitola o Goldbergerovi, kap. 6 nová podkapitola o stáde + africké mlieko. Veta „Údaje platia…“ vypustená z rámčekov (patrí do predhovoru).
+- 17 schém a máp prekreslených (min. 7 pt overené v PDF cez pdfplumber, mapa Afriky: Mega-Čad v správnej veľkosti, celý Níl).
+- Tiky časti I zapísané do drift.md. Plné správy kontrolórov v scratchpade (review/reports/), zhrnutie v kontroly/cast-1.md.
+- Otvorené: autor prečíta časť I → predhovor a výber 3. etalónu; potom plán kap. 7.
