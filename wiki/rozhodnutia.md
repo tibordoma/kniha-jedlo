@@ -1,0 +1,28 @@
+# Rozhodnutia autora
+
+Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ich nemení bez autora.
+
+- 2026-12-04 – Názov *Chlieb, korenie a čaj*, podtitul *Dejiny jedla, plodín a nápojov*. – Autorova voľba.
+- 2026-12-04 – Populárno-náučná kniha, nie učebnica; myšlienky nechať doznieť, nie sekaný text. – Má sa dobre a pútavo čítať.
+- 2026-12-04 – Stredný rozsah (okolo 30 kapitol), s niekoľkými kapitolami navyše o Ázii. – Autorova voľba.
+- 2026-12-04 – Alkohol nie je samostatná časť, prechádza celou knihou. – Autora zaujíma ako niť dejín.
+- 2026-12-04 – Workflow LLM Wiki (CLAUDE.md + raw/ + wiki/ + typst/). – Kniha sa píše cez veľa relácií.
+- 2026-12-04 – Technický základ: projekt cestopisu *Od rovníka k pólom*, bookly 5.3.0; dejepis ako inšpirácia. – Autorova voľba.
+- 2026-12-04 – Jazyk sa po bookly nastavuje znova (`#set text(lang: "sk")`), lebo bookly slovenčinu nepozná a delila by slová po anglicky. – Zistené pri prechode na 5.3.0.
+- 2026-12-04 – Farby a piktogramy rámčekov ostávajú ako v cestopise; prefarbiť sa smú len pojem a zhrnutie. – Autorova voľba.
+- 2026-12-04 – Nové prvky: Karta plodiny, Recept z prameňa, rámček „U nás“, botanické tabule na úvod kapitol. – Schválené autorom.
+- 2026-12-04 – Etalón: najviac 3 kapitoly; pred písaním sa čítajú 1–2 vhodné. Zatiaľ z cestopisu a dejepisu, neskôr sa nahradia kapitolami tejto knihy. – Autorova voľba.
+- 2026-12-04 – Autorovi sa posielajú len zmenené súbory z `typst/`. – Autorova voľba.
+- 2026-12-04 – Ku každej kapitole najprv plán na schválenie. – Autorova voľba.
+- 2026-12-04 – Nezávislé kontroly agentmi len po veľkých častiach a na pokyn (po dokončení časti pripomenúť). – Autorova voľba.
+
+## Etalónové kapitoly (najviac 3)
+
+1. `raw/etalon/cestopis-ch01-ako-ludia-zmerali-zem.typ` – veda rozprávaná ako príbeh ľudí, omylov a meraní. Hodí sa ku kapitolám s biológiou a chémiou (domestikácia, kvasenie, destilácia, laktáza).
+2. `raw/etalon/dejepis-ch19-zamorske-objavy.typ` – dejiny, obchod a cesty, pramene a mýty; téma korenia sa s knihou priamo stýka. Hodí sa ku kapitolám o obchode, ríšach a výmene. Pozor: fakty z nej (korenie, kolumbovská výmena) sa nepreberajú bez overenia a text sa neopakuje.
+3. *(voľné miesto – prvá schválená kapitola tejto knihy)*
+
+## Čaká na rozhodnutie
+
+- Paleta: návrh olivová (`#586B2C`), pojem terakota, recept šafranový – čaká na schválenie podľa ukážky.
+- Osnova: návrh v `osnova.md` – čaká na schválenie.

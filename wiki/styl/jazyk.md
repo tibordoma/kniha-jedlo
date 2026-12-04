@@ -1,0 +1,15 @@
+# Jazykové konvencie
+
+Len konvencie, ktoré určil autor. Sú to pravidlá spisovnosti, nie štýlu.
+
+- „napadlo mi“, nie „napadlo ma“.
+- „nijaký“ v zápore („nemal nijaký dôvod“), nie „žiadny“ tam, kde ide o zápor.
+- „u“ nie v zmysle „pri“ („bitka pri Diu“, nie „bitka u Diu“).
+- Nie „potom, čo“; namiesto toho „keď“, „po tom, ako“, „len čo“.
+- Kontrolovať bohemizmy.
+- Jednopísmenové predložky a spojky nenechávať na konci riadka (v sadzbe to robí `predlozky-sk` v `styl.typ`; v texte mimo Typstu dávať pozor ručne).
+
+## Prepis a zápis (prevzaté z predhovoru cestopisu a dejepisu, kým autor neurčí inak)
+
+- Čínske mená v slovenskej transkripcii (Jang-c'-ťiang, Lu Jü), pri prvej zmienke dôležitého mena v zátvorke pinyin.
+- Letopočty s *pred n. l.* a *n. l.*; *n. l.* sa vynecháva, kde je to zrejmé.
