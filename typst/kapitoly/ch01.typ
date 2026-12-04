@@ -5,9 +5,9 @@
 
 #uvodna-scena[
   Bolo to pred vyše sedemstotisíc rokmi na severe Jordánskeho údolia, na brehu plytkého jazera, ktoré dnes poznáme pod menom Chula. Z rákosia sa dvíhal dym. Pri malom ohni, obloženom kameňmi z čiernej sopečnej horniny, ktorej je tu všade plno, čupelo niekoľko ľudí. Neboli to ľudia ako my. Mali zrejme mohutné nadočnicové oblúky, nižšie čelo a menší mozog, no stáli vzpriamene, chodili ako my a vyrábali si pästné kliny tak súmerné, že by ich nezahanbil ani zručný kamenár. Do ohňa prikladali konáre olivovníkov a divého viniča. Z jazera vytiahli niekoľko veľkých rýb z príbuzenstva kaprov a položili ich k pahrebe, nie do plameňov. Ryby sa piekli pomaly, kým mäso nezmäklo natoľko, že sa dalo odtrhnúť od kostí.
-
-  Kto presne boli, ako sa dorozumievali a o čom pri ohni premýšľali, sa nikdy nedozvieme. Po rybách z toho večera však zostali drobné hltanové zuby, ktoré sa uložili v bahne na dne jazera. Takmer osemstotisíc rokov neskôr ich izraelskí a nemeckí vedci vložili do röntgenového prístroja a zistili, že sa kryštály ich skloviny zmenili presne tak, ako sa menia pri teplote medzi dvoma a piatimi stovkami stupňov. Ryby neboli spálené ani pohodené do ohňa. Boli upečené @zohar2022.
 ]
+
+Kto presne boli, ako sa dorozumievali a o čom pri ohni premýšľali, sa nikdy nedozvieme. Po rybách z toho večera však zostali drobné hltanové zuby, ktoré sa uložili v bahne na dne jazera. Takmer osemstotisíc rokov neskôr ich izraelskí a nemeckí vedci vložili do röntgenového prístroja a zistili, že sa kryštály ich skloviny zmenili presne tak, ako sa menia pri teplote medzi dvoma a piatimi stovkami stupňov. Ryby neboli spálené ani pohodené do ohňa. Boli upečené @zohar2022.
 
 #figure(
   image("../obrazky/ch01/01-01-chula-ai.jpg", width: 100%),

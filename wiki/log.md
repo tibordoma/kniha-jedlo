@@ -23,3 +23,7 @@
 - Obrázky: AI úvodná scéna od autora, 3 vlastné SVG (časová os, schéma tepla, mapa nálezísk), 2 fotky z Commons (licencie overené, 960 px). Wikimedia API a upload.wikimedia.org vracali 429; funguje `Special:FilePath?width=960` a `index.php?action=raw` na licencie.
 - Ukážková kapitola odstránená z knihy. Konvencia: prechyľovanie cudzích ženských priezvisk (podľa cestopisu a dejepisu) zapísaná do `jazyk.md`.
 - Otvorené: pripomienky autora ku kap. 1; ak ju schváli, môže sa stať 3. etalónom. Ďalej plán kap. 2.
+
+## [2026-12-04] úprava | Kap. 1 úvodná scéna, plán kap. 2
+- Druhý odsek úvodnej scény kap. 1 presunutý z kurzívy do bežného textu (rozhodnutie autora, aj v drift.md).
+- Plán kap. 2 poslaný autorovi.

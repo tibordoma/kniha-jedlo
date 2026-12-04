@@ -8,7 +8,7 @@ E1 = `raw/etalon/cestopis-ch01-ako-ludia-zmerali-zem.typ`, E2 = `raw/etalon/deje
 
 > Dňa 6. septembra 1522 vplávala do ústia rieky Guadalquivir pri prístave Sanlúcar de Barrameda rozbitá loď. Volala sa Victoria a jej trup bol taký deravý, že posádka musela dňom i nocou čerpať vodu. […] V podpalubí viezli dvadsaťšesť ton klinčekov z Moluk, ktorých predaj pokryl náklady celej výpravy a ešte priniesol zisk.
 
-Scéna začína koncom príbehu a konkrétnym obrazom (deravá loď, bosí muži so sviecami), až potom sa vráti na začiatok. Posledná veta prenesie pozornosť z dobrodružstva na tovar – presne to, o čom bude kniha o jedle.
+Pozor: v E2 je kurzívou aj druhý, výkladový odsek. V tejto knihe ostáva v kurzíve len príbeh a výklad ide bežným textom za scénou (rozhodnutia 2026-12-04). Scéna začína koncom príbehu a konkrétnym obrazom (deravá loď, bosí muži so sviecami), až potom sa vráti na začiatok. Posledná veta prenesie pozornosť z dobrodružstva na tovar – presne to, o čom bude kniha o jedle.
 
 ## 2. Odsek, ktorý otvára kapitolu otázkou (E1, r. 20)
 
