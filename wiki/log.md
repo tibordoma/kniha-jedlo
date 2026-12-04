@@ -71,3 +71,8 @@
 - 17 schém a máp prekreslených (min. 7 pt overené v PDF cez pdfplumber, mapa Afriky: Mega-Čad v správnej veľkosti, celý Níl).
 - Tiky časti I zapísané do drift.md. Plné správy kontrolórov v scratchpade (review/reports/), zhrnutie v kontroly/cast-1.md.
 - Otvorené: autor prečíta časť I → predhovor a výber 3. etalónu; potom plán kap. 7.
+
+## [2026-12-04] predhovor, etalón, oprava máp
+- Mapa 3.1 (a ďalšie s obrysom písma): Typst pri prevode SVG do PDF ignoruje `paint-order`, obrys sa kreslil cez písmo. Opravené skriptom `fixhalo.py` (obrys a písmo ako dva prvky); overené cez pdftoppm. Poučenie: náhľady SVG kontrolovať z PDF (pdftoppm), nie z PNG výstupu Typstu.
+- Autor: nadpis kap. 6 „Stádo a mlieko: laktáza, kumys a bryndza“; kap. 2 je tretí etalón (`raw/etalon/kniha-ch02-psenica-a-jacmen.typ`, úryvky v hlas.md).
+- Predhovor napísaný podľa vzoru predhovoru dejepisu (scéna: mier v Brede 1667, Run a Manhattan). Čaká na pripomienky autora.

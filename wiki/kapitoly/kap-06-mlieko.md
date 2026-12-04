@@ -1,4 +1,4 @@
-# Kapitola 6: Mlieko: laktáza, kumys a bryndza
+# Kapitola 6: Stádo a mlieko: laktáza, kumys a bryndza
 
 - Časť: I. Prvé sústa
 - Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta

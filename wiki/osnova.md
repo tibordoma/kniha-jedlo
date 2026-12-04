@@ -10,7 +10,7 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 3. **Ryža a proso: dve Číny** – mokrá ryža na juhu, proso na Žltej rieke, najstaršie rezance.
 4. **Sorgo, jam a africká ryža** – Afrika ako samostatné centrum domestikácie, nie len príjemca.
 5. **Kukurica a fazuľa: teosinte a nixtamalizácia** – zázrak šľachtenia, vápno v kukuričnom ceste; pointa: pelagra v Európe. Zemiak a Andy.
-6. **Mlieko: laktáza, kumys a bryndza** – genetika trávenia mlieka, stepní nomádi, syr; most na Slovensko.
+6. **Stádo a mlieko: laktáza, kumys a bryndza** – domestikácia zvierat, genetika trávenia mlieka, stepní nomádi, syr; most na Slovensko. *(nadpis zmenený autorom 2026-12-04)*
 
 ## II. Chlieb, pivo a víno
 7. **Pivo a chlieb Mezopotámie a Egypta** – pivo ako potravina a mzda, Ninkasi, robotníci pyramíd.

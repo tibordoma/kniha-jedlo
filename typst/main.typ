@@ -129,7 +129,7 @@
 #include "kapitoly/ch03.typ"  // 3. Ryža a proso: dve Číny
 #include "kapitoly/ch04.typ"  // 4. Sorgo, jam a africká ryža
 #include "kapitoly/ch05.typ"  // 5. Kukurica a fazuľa: teosinte a nixtamalizácia
-#include "kapitoly/ch06.typ"  // 6. Mlieko: laktáza, kumys a bryndza
+#include "kapitoly/ch06.typ"  // 6. Stádo a mlieko: laktáza, kumys a bryndza
 
 // #part[Chlieb, pivo a víno]
 // #include "kapitoly/ch07.typ"  // 7. Pivo a chlieb Mezopotámie a Egypta

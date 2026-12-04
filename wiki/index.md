@@ -21,7 +21,7 @@
 - [[kapitoly/kap-03-ryza-a-proso]] – kap. 3: Ryža a proso: dve Číny (napísaná)
 - [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (napísaná)
 - [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (napísaná)
-- [[kapitoly/kap-06-mlieko]] – kap. 6: Mlieko: laktáza, kumys a bryndza (napísaná)
+- [[kapitoly/kap-06-mlieko]] – kap. 6: Stádo a mlieko: laktáza, kumys a bryndza (napísaná, opravená)
 - [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (osnova)
 - [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (osnova)
 - [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (osnova)
