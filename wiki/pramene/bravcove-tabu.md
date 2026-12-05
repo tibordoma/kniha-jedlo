@@ -1,0 +1,15 @@
+# Bravčové a tabu (kap. 9)
+
+- **2 Mak 6, 18 – 31** (KJV Apokryfy, Gutenberg 124; `raw/pramene/2-makabejcov-6-kjv.txt`): Eleazár, jeden z popredných zákonníkov, starý muž s ušľachtilou tvárou, nútený otvoriť ústa a jesť bravčové; vypľul ho a dobrovoľne šiel na mučenie. Tí, čo viedli obetnú hostinu, mu z dávneho priateľstva potajme navrhli priniesť si vlastné dovolené mäso a len predstierať; odmietol: v deväťdesiatke sa nepatrí pretvarovať, mladí by si mysleli, že prestúpil k cudziemu náboženstvu; chce zanechať príklad. Kontext: Antiochos IV., asi 167 pred n. l. (1 Mak 1, 2 Mak 6, 1 – 11; obety prasiat podľa 1 Mak 1, 47).
+- **Lv 11, 7 – 8** (KJV, Gutenberg 10): prasa má rozdelené kopytá, ale neprežúva, je nečisté; jeho mäso nejedzte, jeho mŕtvoly sa nedotýkajte. Aj Dt 14, 8.
+- **Herodotos II 47** (Macaulay, Gutenberg 2707; `raw/pramene/herodotos-II-47-macaulay.txt`): Egypťania považujú prasa za ohavné; kto sa ho dotkne, ide sa okúpať do rieky aj s odevom; pastieri svíň nesmú do chrámov a nikto sa s nimi nežení; prasatá obetujú len Mesiacu a Dionýzovi pri splne a vtedy jedia ich mäso; chudobní pečú prasiatka z cesta.
+- `sapirhen2015` – Sapir-Hen, Meiri, Finkelstein, *Radiocarbon* 57(2): 307–315, doi 10.2458/azu_rc.57.18564. Vyhýbanie sa prasaťu v dobe železnej nebolo len izraelské (aj kanaánske, fénické, aramejské lokality); judské lokality do 2 % kostí z prasiat, severné Izraelské kráľovstvo v mestách nížin do 8 % v 8. stor. pred n. l.; Filištínci viac. Tabu sa podľa nich upevnilo v Judsku neskôr. Jeruzalem 2021: kostra mladého prasaťa (Iron IIB–C) – málo, ale chovali. Kritika: P. Guillaume – tabu až v perzskom období.
+- `meiri2013` – *Scientific Reports* 3: 3035, doi 10.1038/srep03035. Prasatá v Levante v dobe bronzovej mali blízkovýchodné haplotypy, v dobe železnej (asi 900 pred n. l.) prevládli európske; možno ich priniesli Morské národy (Filištínci). Opatrne – malá vzorka.
+- `redding2015` – *J. Archaeol. Res.* 23: 325–368, doi 10.1007/s10814-015-9083-2. Prasa a sliepka v domácnosti na Blízkom východe – sliepka mohla prasa nahradiť (rovnaká úloha: rýchly zdroj mäsa v dedine).
+- Maimonides (12. stor.), *Sprievodca zmätených* III 48 – zdravotné dôvody, prasa žije v špine (všeobecne známe).
+- Mary Douglasová, *Purity and Danger* (1966) – prasa nezapadá do kategórie (rozdelené kopytá, neprežúva); neskôr názor upravila (*Leviticus as Literature*, 1999) – všeobecne známe.
+- Marvin Harris, *Cows, Pigs, Wars and Witches* (1974), *Good to Eat* (1985) – ekologické vysvetlenie: prasa potrebuje tieň a vodu a je konkurent človeka, nehodí sa do suchej krajiny a ku kočovníkom.
+- Trichinela: objavená 1835 (J. Paget, R. Owen) v ľudskom svale; prenos z bravčového dokázali F. Zenker a R. Virchow okolo 1860 – všeobecne známe.
+- Korán 2, 173 (a 5, 3; 6, 145; 16, 115) – zákaz mäsa mŕtveho zvieraťa, krvi a bravčového. Sk 10, 9 – 16 – Petrovo videnie. Mk 7, 19.
+- Čína: znak 家 (domov, rodina) = strecha 宀 a prasa 豕; Čína chová asi polovicu prasiat sveta – všeobecne známe.
+- Zabíjačka – slovenská tradícia (zima, rodina a susedia, jaternice, klobásy, oškvarky, huspenina, kar). 

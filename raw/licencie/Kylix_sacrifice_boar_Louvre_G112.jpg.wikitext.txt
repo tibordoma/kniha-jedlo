@@ -1,0 +1,39 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist           = {{en|Epidromos Painter}}
+{{fr|Peintre d'Épidromos}}
+ |title            =
+ |description      = {{en|Sacrifice of a young boar, with kalos inscription (ΕΠΙΔΡΟΜΟΣ ΚΑΛΟΣ). Attic red-figure cup, ca. 510 BC–500 BC.}}
+{{Fr|Sacrifice d'un jeune sanglier et inscription kalos (ΕΠΙΔΡΟΜΟΣ ΚΑΛΟΣ). Coupe attique à figures rouges, v. 510–500 av. J.-C.}}
+ |date             = 
+ |medium           =
+ |dimensions       = H. 7.7 cm (3 in.), Diam. 19.8 cm (7 ¾ in.), W. 26.9 cm (10 ½ in.)
+ |gallery          = {{:Museum:Louvre}}
+ |location         = Department of Greek, Etruscan and Roman Antiquities, Sully, first floor, room 39, case 10
+ |references       = 
+ |object history   =
+ |credit line      = Campana Collection; purchase, 1861
+ |notes            =
+ |accession number = G 112
+ |source           = Marie-Lan Nguyen ([[User:Jastrow]]), own work, 2008-06-07
+ |permission       = 
+ |other versions   = <gallery>
+Image:Sacrifice boar Louvre G112.jpg
+</gallery>
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-2.5}}
+{{User:Jastrow/Credits}}
+
+
+
+
+
+
+
+
+
+
+[[Category:Louvre G 112]]
+[[Category:Taken with Nikon D200]]

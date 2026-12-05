@@ -98,3 +98,8 @@
 
 ## [2026-12-05] plán | Kap. 9 Čisté a nečisté
 - Autor poslal AI ilustráciu symposia (kap. 8 doplnená) a „pokračuj“. Plán kap. 9 a AI prompt poslané autorovi.
+
+## [2026-12-05] kapitola | Kap. 9 Čisté a nečisté – napísaná
+- Plán schválený (AI ilustrácia Eleazára). 4 podkapitoly; scéna z 2 Mak 6 (Gutenberg, uložené v raw/pramene/).
+- Rešerš: Lv 11, Herodotos II 47, Sapir-Hen 2015, Meiri 2013, Redding 2015 (Crossref), Douglasová, Harris, Maimonides, trichinela.
+- Obrázky: obeta prasaťa na kylixe (CC BY 2.5), mapa južnej Levanty. Znak 家 sa sádza náhradným písmom.

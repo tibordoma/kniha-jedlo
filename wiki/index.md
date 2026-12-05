@@ -24,7 +24,7 @@
 - [[kapitoly/kap-06-mlieko]] – kap. 6: Stádo a mlieko: laktáza, kumys a bryndza (napísaná, opravená)
 - [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (napísaná)
 - [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (napísaná)
-- [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (osnova)
+- [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (napísaná)
 - [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] – kap. 10: Olivy, garum a rímske amfory (osnova)
 - [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (osnova)
 - [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (osnova)
@@ -97,6 +97,7 @@
 - Kap. 3: [[pramene/huang2012]], [[pramene/lu2005]], [[pramene/lu2009]], [[pramene/zong2007]], [[pramene/fuller2009]], [[pramene/mcgovern2004]], [[pramene/liu2017]], [[pramene/talhelm2014]], [[pramene/filipovic2020]], [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].
 - Kap. 4: [[pramene/mcintosh1981]], [[pramene/cubry2018]], [[pramene/choi2019]], [[pramene/winchell2017]], [[pramene/scarcelli2019]], [[pramene/renner2021]], [[pramene/carney-eltis]], [[pramene/ibnbattuta-walata]], [[pramene/zelena-sahara]], [[pramene/cirok-slovensko]].
 - Kap. 5: [[pramene/matsuoka-piperno]], [[pramene/smith1997]], [[pramene/spooner2005]], [[pramene/nixtamalizacia-pelagra]], [[pramene/cuno]], [[pramene/popol-vuh]].
+- Kap. 9: [[pramene/bravcove-tabu]].
 - Kap. 8: [[pramene/vino]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
