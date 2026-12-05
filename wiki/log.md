@@ -109,3 +109,10 @@
 
 ## [2026-12-05] plán | Kap. 10 Olivy, garum a rímske amfory
 - Kap. 9 bez pripomienok („pokračuj“). Plán kap. 10 a AI prompt poslané autorovi.
+
+## [2026-12-05] kapitola | Kap. 10 Olivy, garum a rímske amfory – napísaná; časť II hotová
+- Plán schválený (AI ilustrácia dielne na garum). 4 podkapitoly; scéna u A. Umbricia Scaura (Curtis 1984).
+- Rešerš: Langgut a Garfinkel 2022 (olivovník), Apicius (Gutenberg), Geoponika, Monte Testaccio, Gerulata.
+- Obrázky: Scaurova mozaika (CC BY-SA 3.0), Monte Testaccio (CC BY-SA 4.0), mapa, technická schéma lisu.
+- Bibliografia: položky z Gutenbergu bez poznámky „E-kniha č.“, s rokom vydania prekladu.
+- Časť II (kap. 7 – 10) hotová → pripomenúť autorovi nezávislú kontrolu časti II (7 rolí).

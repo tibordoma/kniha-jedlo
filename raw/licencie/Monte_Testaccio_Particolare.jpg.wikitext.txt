@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Layers of shards of amphoras settled at Testaccio hill in Rome}}{{it|1=Strati di cocci d'anfora che compongono Monte Testaccio a Roma}}
+|date=2015-10-03 12:04:04
+|source={{own}}
+|author=[[User:Flazaza|Flazaza]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Monte Testaccio]]
