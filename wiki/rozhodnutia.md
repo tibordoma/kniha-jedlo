@@ -39,6 +39,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Predhovor podľa vzoru predhovoru dejepisu (kratší z dvoch), v jeho štýle a štruktúre. – Autor.
 - 2026-12-05 – Predhovor schválený: bez osobného úvodu, bez podpisu a dátumu. Prvý Recept z prameňa bude v kap. 7. – Autor.
 - 2026-12-05 – Plán kap. 7 schválený (autor poslal AI ilustráciu a „pokračuj“).
+- 2026-12-05 – Kap. 7 bez pripomienok; plán kap. 8 schválený („pokračuj“). – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)

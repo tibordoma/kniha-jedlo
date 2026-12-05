@@ -1,0 +1,34 @@
+== {{int:filedesc}} ==
+{{Artwork
+ |artist           = {{en|Pamphaios, potter (signed)}}
+{{fr|Pamphaios, potier (signé)}}
+ |title            =
+ |description      = {{en|Cottabos player. Interior from an Attic red-figure kylix, ca. 510 BC. From Greece.}}
+{{fr|Joueur de cottabe. Intérieur d'une coupe attique à figures rouges, vers 510 av. J.-C. Provenance : Grèce.}}
+ |date             = 
+ |medium           =
+ |dimensions       = Diam. 29.9 cm (11 ¾ in.)
+ |gallery          = {{:Museum:Louvre}}
+ |location         = Department of Greek, Etruscan and Roman antiquities in the Louvre, Sully, first floor, room 39
+ |references       = 
+ |object history   =
+ |credit line      = Purchase, 1904
+ |notes            =
+ |accession number = CA 1585
+ |source           = [[User:Bibi Saint-Pol]], own work, 2007-06-15
+ |permission       = 
+ |other versions   = 
+}}
+
+== {{int:license-header}} ==
+{{PD-self}}
+
+[[Category:Kylixes in ancient Greek pottery]]
+[[Category:Skyphoi in ancient Greek pottery]]
+[[Category:Kylix interiors (central tondo)]]
+[[Category:Pamphaios]]
+[[Category:Attic red-figure pottery in France]]
+[[Category:Louvre Museum - Room 656]]
+[[Category:510s BC pottery in France]]
+[[Category:Kottabos in ancient Greek pottery]]
+[[Category:Taken with Nikon D50]]

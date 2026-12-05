@@ -133,7 +133,7 @@
 
 #part[Chlieb, pivo a víno]
 #include "kapitoly/ch07.typ"  // 7. Pivo a chlieb Mezopotámie a Egypta
-// #include "kapitoly/ch08.typ"  // 8. Víno: od Kaukazu po symposion
+#include "kapitoly/ch08.typ"  // 8. Víno: od Kaukazu po symposion
 // #include "kapitoly/ch09.typ"  // 9. Čisté a nečisté: bravčové a prvé tabu
 // #include "kapitoly/ch10.typ"  // 10. Olivy, garum a rímske amfory
 
