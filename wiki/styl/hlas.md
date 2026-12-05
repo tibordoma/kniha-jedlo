@@ -3,6 +3,31 @@
 Úryvky z etalónových kapitol s krátkym komentárom, čo v nich funguje. Nie sú to pravidlá; celé kapitoly sú v `raw/etalon/` a čítajú sa pred písaním. Keď budú schválené prvé kapitoly tejto knihy, úryvky z nich nahradia tieto.
 
 E1 = `raw/etalon/cestopis-ch01-ako-ludia-zmerali-zem.typ`, E2 = `raw/etalon/dejepis-ch19-zamorske-objavy.typ`
+E3 = `raw/etalon/kniha-ch02-psenica-a-jacmen.typ` (kap. 2 tejto knihy, etalón od 2026-12-04). Úryvky z E3 sú prvé; úryvky z E1 a E2 ostávajú, kým ich nenahradia ďalšie schválené kapitoly.
+
+## E3-1. Scéna so skutočným človekom a meraním (E3, r. 7)
+
+> V lete 1966 kráčal po svahoch Karadže, vyhasnutej sopky na juhovýchode Turecka, americký botanik Jack Harlan. […] Harlan sa zohol, chytil hrsť klasov a stiahol ich dlaňou. Potom to skúsil kosákom. […] Za hodinu práce mal na váhe asi kilogram čistého zrna.
+
+Menovaný človek, miesto, rok a čin, ktorý sa dá zmerať. Nič sa nevysvetľuje; posledná veta je číslo, ktoré čitateľa prekvapí a nesie otázku celej kapitoly.
+
+## E3-2. Otázka, ktorá zo scény vyplynie (E3, r. 10)
+
+> Divé obilie teda nebolo núdzovou potravou […]. Bolo to bohatstvo, ktoré stačilo zobrať. Prečo by si potom niekto dával námahu s oraním, siatím a pletím?
+
+Výklad za scénou sa nezačína rešeršou, ale dôsledkom pokusu a otázkou, na ktorú kapitola odpovedá.
+
+## E3-3. Mechanizmus ako malý príbeh (E3, r. 53)
+
+> Lenže keď na pole príde človek s kosákom, karty sa obrátia. […] Opakuj to rok čo rok, a podiel takých rastlín na poli pomaly rastie […]. Nikto to tak neplánoval. Ženci nevyberali najlepšie klasy, len žali a siali. Výber urobil sám spôsob žatvy.
+
+Biológia vysvetlená krok za krokom, bez odborných slov, s krátkymi vetami na konci, ktoré pointu povedia trikrát inak. Gény prichádzajú až v nasledujúcom odseku.
+
+## E3-4. Záver, ktorý nekáže (E3, r. 154)
+
+> Lenže otázka, či bolo poľnohospodárstvo omylom, sa dá klásť len spätne. Nikto si ho nikdy nevybral. Ženci, ktorí na jeseň zasiali kúsok úrody […], nevedeli, že tým vyberajú klasy, ktoré sa nerozpadnú, a že ich vnúčatá už nebudú môcť žiť inak.
+
+Spor (Diamond) sa neuzatvára verdiktom, ale zmenou uhla pohľadu; ľudia z úvodnej scény sa vrátia na konci.
 
 ## 1. Úvodná scéna (E2, r. 6–10)
 

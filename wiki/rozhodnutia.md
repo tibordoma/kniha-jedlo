@@ -34,14 +34,21 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Francúzske miestne mená sa píšu v pôvodnom pravopise (Djenné-Djeno, Djenné). – Autor (A11).
 - 2026-12-04 – Karolínska ryža je rozpovedaná v kap. 4; kap. 26 na ňu len spätne odkáže. – Autor (A12).
 - 2026-12-04 – Písmo v schémach a mapách má po vysadení najmenej 7 pt. – Autor.
+- 2026-12-04 – Nadpis kap. 6: „Stádo a mlieko: laktáza, kumys a bryndza“ (kapitola sa po doplnení začína domestikáciou zvierat). – Autor.
+- 2026-12-04 – Tretí etalón: kap. 2 *Pšenica a jačmeň* (po opravách z kontroly časti I), kópia v `raw/etalon/kniha-ch02-psenica-a-jacmen.typ`. – Autor, na návrh redaktora.
+- 2026-12-04 – Predhovor podľa vzoru predhovoru dejepisu (kratší z dvoch), v jeho štýle a štruktúre. – Autor.
+- 2026-12-05 – Predhovor schválený: bez osobného úvodu, bez podpisu a dátumu. Prvý Recept z prameňa bude v kap. 7. – Autor.
+- 2026-12-05 – Plán kap. 7 schválený (autor poslal AI ilustráciu a „pokračuj“).
+- 2026-12-05 – Kap. 7 bez pripomienok; plán kap. 8 schválený („pokračuj“). – Autor.
+- 2026-12-05 – Kap. 8 bez pripomienok (autor poslal ilustráciu a „pokračuj“).
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
 
 1. `raw/etalon/cestopis-ch01-ako-ludia-zmerali-zem.typ` – veda rozprávaná ako príbeh ľudí, omylov a meraní. Hodí sa ku kapitolám s biológiou a chémiou (domestikácia, kvasenie, destilácia, laktáza).
 2. `raw/etalon/dejepis-ch19-zamorske-objavy.typ` – dejiny, obchod a cesty, pramene a mýty; téma korenia sa s knihou priamo stýka. Hodí sa ku kapitolám o obchode, ríšach a výmene. Pozor: fakty z nej (korenie, kolumbovská výmena) sa nepreberajú bez overenia a text sa neopakuje.
-3. *(voľné miesto – prvá schválená kapitola tejto knihy)*
+3. `raw/etalon/kniha-ch02-psenica-a-jacmen.typ` – kap. 2 tejto knihy (schválená 2026-12-04): scéna so skutočným človekom a meraním, jednota miesta (Karadža sa vracia), mechanizmus v plynulom texte, spory podané férovo, záver, ktorý necháva myšlienku doznieť. Hodí sa ku kapitolám o plodinách a ich pôvode; pri všetkých kapitolách je prvým etalónom hlasu tejto knihy.
 
 ## Čaká na rozhodnutie
 
-- Časť I: nezávislá kontrola hotová (`kontroly/cast-1.md`), nálezy schválené, opravy prebiehajú. Potom autor prečíta časť I → predhovor a výber tretieho etalónu (redaktor navrhuje kap. 2).
+- (nič)

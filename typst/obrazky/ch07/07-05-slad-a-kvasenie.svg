@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="206pt" viewBox="0 0 453.5 206">
+<rect width="453.5" height="206" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B07A12"/></marker></defs>
+<text x="226.8" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Ako sa z jačmeňa stane pivo</text>
+<path d="M19.35,50 L71.35,50 L67.35,82 L23.35,82 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
+<rect x="21.35" y="54" width="48" height="10" fill="#DCE7EA"/>
+<ellipse cx="29.35" cy="62" rx="3.2" ry="2.2" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<path d="M31.35,61 q4,-6 2,-12" stroke="#586B2C" stroke-width="0.9" fill="none"/>
+<ellipse cx="37.35" cy="66" rx="3.2" ry="2.2" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<path d="M39.35,65 q4,-6 2,-12" stroke="#586B2C" stroke-width="0.9" fill="none"/>
+<ellipse cx="45.35" cy="62" rx="3.2" ry="2.2" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<path d="M47.35,61 q4,-6 2,-12" stroke="#586B2C" stroke-width="0.9" fill="none"/>
+<ellipse cx="53.35" cy="66" rx="3.2" ry="2.2" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<path d="M55.35,65 q4,-6 2,-12" stroke="#586B2C" stroke-width="0.9" fill="none"/>
+<ellipse cx="61.35" cy="62" rx="3.2" ry="2.2" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
+<path d="M63.35,61 q4,-6 2,-12" stroke="#586B2C" stroke-width="0.9" fill="none"/>
+<text x="45.4" y="114.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. klíčenie</text>
+<text x="45.4" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">zrno nasiakne vodou a vyklíči;</text>
+<text x="45.4" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vznikajú v ňom enzýmy</text>
+<line x1="75.35" y1="66" x2="106.05000000000001" y2="66" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="110.05000000000001" y="72" width="52" height="6" rx="2" fill="#C9A77A" stroke="#8F6E45" stroke-width="0.6"/>
+<ellipse cx="118.05000000000001" cy="69" rx="3" ry="2" fill="#C9963C" stroke="#A8822E" stroke-width="0.4"/>
+<ellipse cx="124.05000000000001" cy="69" rx="3" ry="2" fill="#C9963C" stroke="#A8822E" stroke-width="0.4"/>
+<ellipse cx="130.05" cy="69" rx="3" ry="2" fill="#C9963C" stroke="#A8822E" stroke-width="0.4"/>
+<ellipse cx="136.05" cy="69" rx="3" ry="2" fill="#C9963C" stroke="#A8822E" stroke-width="0.4"/>
+<ellipse cx="142.05" cy="69" rx="3" ry="2" fill="#C9963C" stroke="#A8822E" stroke-width="0.4"/>
+<ellipse cx="148.05" cy="69" rx="3" ry="2" fill="#C9963C" stroke="#A8822E" stroke-width="0.4"/>
+<ellipse cx="154.05" cy="69" rx="3" ry="2" fill="#C9963C" stroke="#A8822E" stroke-width="0.4"/>
+<circle cx="150.05" cy="46" r="6" fill="#F0B43C"/>
+<path d="M122.05000000000001,60 q2,-4 0,-8" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M130.05,60 q2,-4 0,-8" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M138.05,60 q2,-4 0,-8" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<text x="136.1" y="114.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. slad</text>
+<text x="136.1" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">zrno sa vysuší,</text>
+<text x="136.1" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">klíčenie sa zastaví</text>
+<line x1="166.05" y1="66" x2="196.75" y2="66" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M202.75,52 L250.75,52 L246.75,82 L206.75,82 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
+<rect x="204.75" y="56" width="44" height="22" fill="#E9D9A8"/>
+<circle cx="211.75" cy="64" r="1.8" fill="#C9963C"/>
+<circle cx="217.75" cy="70" r="1.8" fill="#C9963C"/>
+<circle cx="223.75" cy="64" r="1.8" fill="#C9963C"/>
+<circle cx="229.75" cy="70" r="1.8" fill="#C9963C"/>
+<circle cx="235.75" cy="64" r="1.8" fill="#C9963C"/>
+<circle cx="241.75" cy="70" r="1.8" fill="#C9963C"/>
+<path d="M212.75,88 q3,6 0,12 M226.75,88 q3,6 0,12 M240.75,88 q3,6 0,12" stroke="#E07A3A" stroke-width="1.2" fill="none"/>
+<text x="226.8" y="114.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. kaša</text>
+<text x="226.8" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v teplej vode enzýmy</text>
+<text x="226.8" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">rozložia škrob na cukor</text>
+<line x1="256.75" y1="66" x2="287.45" y2="66" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M297.45000000000005,48 Q287.45000000000005,70 301.45000000000005,84 L333.45000000000005,84 Q347.45000000000005,70 337.45000000000005,48 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
+<ellipse cx="317.45000000000005" cy="48" rx="20" ry="4" fill="#E9D9A8" stroke="#6E5238" stroke-width="0.6"/>
+<circle cx="309.45000000000005" cy="40" r="2.2" fill="none" stroke="#9AB7C2" stroke-width="0.7"/>
+<circle cx="319.45000000000005" cy="36" r="1.8" fill="none" stroke="#9AB7C2" stroke-width="0.7"/>
+<circle cx="326.45000000000005" cy="41" r="2.4" fill="none" stroke="#9AB7C2" stroke-width="0.7"/>
+<circle cx="315.45000000000005" cy="30" r="1.5" fill="none" stroke="#9AB7C2" stroke-width="0.7"/>
+<circle cx="323.45000000000005" cy="28" r="1.4" fill="none" stroke="#9AB7C2" stroke-width="0.7"/>
+<text x="317.5" y="114.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">4. kvasenie</text>
+<text x="317.5" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">kvasinky menia cukor</text>
+<text x="317.5" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">na alkohol a CO₂</text>
+<line x1="347.45000000000005" y1="66" x2="378.15000000000003" y2="66" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M390.15000000000003,52 Q380.15000000000003,70 394.15000000000003,84 L422.15000000000003,84 Q436.15000000000003,70 426.15000000000003,52 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
+<line x1="402.15000000000003" y1="60" x2="386.15000000000003" y2="32" stroke="#C9A43F" stroke-width="1.6"/>
+<line x1="413.15000000000003" y1="60" x2="428.15000000000003" y2="32" stroke="#C9A43F" stroke-width="1.6"/>
+<text x="408.2" y="114.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">5. pitie</text>
+<text x="408.2" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">kalné pivo s plevami</text>
+<text x="408.2" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">sa pije slamkou</text>
+<rect x="6" y="148" width="441.5" height="52" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
+<text x="226.8" y="161.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Kvasinky nevedia stráviť škrob, len cukor. Klíčiace zrno si však samo vyrobí enzýmy, ktoré mu škrob rozložia na cukor</text>
+<text x="226.8" y="171.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pre budúcu rastlinku. Sládok tento dej využije: zrno nechá vyklíčiť, vysuší ho a v teplej vode nechá enzýmy pracovať. V Mezopotámii</text>
+<text x="226.8" y="182.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">sa do kaše pridával aj pivný chlieb (bappir) a sladké prísady, v Egypte slad a uvarené zrno. Kvasinky sa do kaše dostali</text>
+<text x="226.8" y="192.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">z nádob a zo vzduchu. Pivo bolo husté, slabé a pilo sa čerstvé, kým ešte kvasilo.</text>
+</svg>

@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Mlieko: laktáza, kumys a bryndza
+= Stádo a mlieko: laktáza, kumys a bryndza
 
 #uvodna-scena[
   Ráno, keď slnko vyšlo nad ploché strechy osady, vyviedla žena kravu z ohrady. Bolo to drobné dlhorohé zviera, skôr chudé, s vystupujúcimi kosťami, a nedalo sa podojiť len tak. Chlapec najprv priviedol teliatko, nechal ho chvíľu cicať, a až keď krava popustila mlieko, žena si k nej čupla a stlačila jej vemeno nad hlineným hrncom. Mlieka nebolo veľa, ani nie celý hrniec. Včerajšie mlieko, ktoré stálo v teplom kúte domu, medzitým zhustlo a skyslo. Iná žena ho prelievala cez hlinené sitko s dierkami, aby oddelila biele hrudky od žltkastej tekutiny. Hrudky sa dali jesť ešte o niekoľko dní.

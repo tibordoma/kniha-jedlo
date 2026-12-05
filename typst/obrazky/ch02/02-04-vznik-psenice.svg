@@ -31,8 +31,8 @@
 <text x="126.0" y="147.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="normal">28 chromozómov</text>
 <line x1="60" y1="62" x2="104" y2="98" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
 <line x1="186" y1="62" x2="148" y2="98" stroke="#777" stroke-width="0.9" marker-end="url(#a)"/>
-<text stroke="white" stroke-width="2.5" paint-order="stroke" x="126.0" y="78.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">prirodzené kríženie</text>
-<text stroke="white" stroke-width="2.5" paint-order="stroke" x="126.0" y="87.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">pred stovkami tisíc rokov</text>
+<text stroke="white" stroke-width="2.5"  x="126.0" y="78.0" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">prirodzené kríženie</text><text  x="126.0" y="78.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">prirodzené kríženie</text>
+<text stroke="white" stroke-width="2.5"  x="126.0" y="87.0" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="bold" font-style="normal">pred stovkami tisíc rokov</text><text  x="126.0" y="87.0" font-family="Lato" font-size="7" fill="#B07A12" text-anchor="middle" font-weight="bold" font-style="normal">pred stovkami tisíc rokov</text>
 <rect x="56" y="182" width="140" height="52" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-width="1.1"/>
 <text x="126.0" y="194.0" font-family="Lato" font-size="7.6" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">pestovaná dvojzrnka</text>
 <text x="126.0" y="203.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Triticum turgidum (a príbuzné)</text>

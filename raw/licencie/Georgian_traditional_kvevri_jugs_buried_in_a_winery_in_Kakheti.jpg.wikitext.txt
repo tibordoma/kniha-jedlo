@@ -1,0 +1,17 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Georgian traditional kvevri jugs buried in a winery in Kakheti.
+| Source      = [https://www.flickr.com/photos/tprzechlewski/21064135915/ epl115_8259696]
+| Date        = 2015-08-25 16:51
+| Author      = [https://www.flickr.com/people/20425995@N00 tomasz przechlewski] from Sopot, Poland
+| Permission  = 
+| other_versions=
+}}
+{{Location dec|41.807783|45.750422|source:Flickr}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{User:FlickreviewR/reviewed-pass|hr.icio|https://flickr.com/photos/20425995@N00/21064135915|2017-10-22 11:48:52|cc-by-2.0|}}
+
+[[Category:Kvevri]]
+[[Category:Velistsikhe (Gurjaani Municipality)]]

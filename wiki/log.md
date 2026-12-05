@@ -71,3 +71,35 @@
 - 17 schém a máp prekreslených (min. 7 pt overené v PDF cez pdfplumber, mapa Afriky: Mega-Čad v správnej veľkosti, celý Níl).
 - Tiky časti I zapísané do drift.md. Plné správy kontrolórov v scratchpade (review/reports/), zhrnutie v kontroly/cast-1.md.
 - Otvorené: autor prečíta časť I → predhovor a výber 3. etalónu; potom plán kap. 7.
+
+## [2026-12-04] predhovor, etalón, oprava máp
+- Mapa 3.1 (a ďalšie s obrysom písma): Typst pri prevode SVG do PDF ignoruje `paint-order`, obrys sa kreslil cez písmo. Opravené skriptom `fixhalo.py` (obrys a písmo ako dva prvky); overené cez pdftoppm. Poučenie: náhľady SVG kontrolovať z PDF (pdftoppm), nie z PNG výstupu Typstu.
+- Autor: nadpis kap. 6 „Stádo a mlieko: laktáza, kumys a bryndza“; kap. 2 je tretí etalón (`raw/etalon/kniha-ch02-psenica-a-jacmen.typ`, úryvky v hlas.md).
+- Predhovor napísaný podľa vzoru predhovoru dejepisu (scéna: mier v Brede 1667, Run a Manhattan). Čaká na pripomienky autora.
+
+## [2026-12-05] plán | Kap. 7 Pivo a chlieb Mezopotámie a Egypta
+- Autor schválil predhovor (bez osobného úvodu a podpisu); prvý Recept z prameňa bude v kap. 7.
+- Plán kap. 7 a AI prompt poslané autorovi.
+
+## [2026-12-05] kapitola | Kap. 7 Pivo a chlieb Mezopotámie a Egypta – napísaná
+- Plán schválený (AI ilustrácia štrajku). 5 podkapitol; scéna zo skutočného dokladu (Turínsky papyrus, pisár Amennacht) podľa rady redaktora.
+- Rešerš: Turínsky papyrus (Museo Egizio, Frandsen), Kušim (CDLI P005340), Ninkasi (ETCSL, Civil 1964), Gilgameš (Kovacsová), Chammurapi § 108 – 110, Samuel 1996, Hierakonpolis, Abydos 2021, Gíza (Lehner, Hawass). Stránky prameňov a pojem slad vo wiki.
+- Obrázky: AI scéna, Meketreho model (Met, CC0), pečatidlo s pijákmi (Met, CC0) – Wikimedia opäť 429, pomohol skript s pauzami 90 s; vlastná mapa a technická schéma (slad a kvasenie), písmo ≥ 7 pt, obrys písma ako dva prvky.
+- Prvý Recept z prameňa (Hymnus na Ninkasi). Časť II zapnutá v main.typ.
+- Otvorené: pripomienky autora; plán kap. 8 (Víno).
+
+## [2026-12-05] plán | Kap. 8 Víno
+- Autor: „pokračuj“ ku kap. 7 (bez pripomienok). Plán kap. 8 a AI prompt poslané autorovi.
+
+## [2026-12-05] kapitola | Kap. 8 Víno – napísaná
+- Plán schválený („pokračuj“); autor omylom poslal obrázok kap. 7 → AI ilustrácia symposia chýba, v texte zakomentovaná.
+- Rešerš: McGovern 2017 a 1996, Dong 2023, Barnard 2011 (Crossref), Platón Symposion a Herodotos VI 84 (Gutenberg, uložené v raw/pramene/), Eubulos (Athénaios, Gulick), Tutanchamon, symposion, Vix, vinohradníctvo na Slovensku.
+- Obrázky: kottabos (PD), kvevri (CC BY 2.0), mapa cesty vína, schéma lisu a kvevri.
+
+## [2026-12-05] plán | Kap. 9 Čisté a nečisté
+- Autor poslal AI ilustráciu symposia (kap. 8 doplnená) a „pokračuj“. Plán kap. 9 a AI prompt poslané autorovi.
+
+## [2026-12-05] kapitola | Kap. 9 Čisté a nečisté – napísaná
+- Plán schválený (AI ilustrácia Eleazára). 4 podkapitoly; scéna z 2 Mak 6 (Gutenberg, uložené v raw/pramene/).
+- Rešerš: Lv 11, Herodotos II 47, Sapir-Hen 2015, Meiri 2013, Redding 2015 (Crossref), Douglasová, Harris, Maimonides, trichinela.
+- Obrázky: obeta prasaťa na kylixe (CC BY 2.5), mapa južnej Levanty. Znak 家 sa sádza náhradným písmom.

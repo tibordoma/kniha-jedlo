@@ -34,7 +34,7 @@
 <rect x="165" y="101" width="10" height="20" fill="#D9B45A" stroke="#A8822E" stroke-width="0.6"/>
 <line x1="165" y1="89" x2="175" y2="89" stroke="#8A4B2F" stroke-width="1"/>
 <line x1="165" y1="101" x2="175" y2="101" stroke="#8A4B2F" stroke-width="1"/>
-<text stroke="white" stroke-width="2.2" paint-order="stroke" x="170.0" y="97.5" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">oddeľovacia vrstva</text>
+<text stroke="white" stroke-width="2.2"  x="170.0" y="97.5" font-family="Lato" font-size="7" fill="white" text-anchor="middle" font-weight="normal" font-style="normal">oddeľovacia vrstva</text><text  x="170.0" y="97.5" font-family="Lato" font-size="7" fill="#8A4B2F" text-anchor="middle" font-weight="normal" font-style="normal">oddeľovacia vrstva</text>
 <text x="170.0" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">tenké bunkové steny,</text>
 <text x="170.0" y="156.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">článok sa sám odlomí;</text>
 <text x="170.0" y="165.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">jazva je hladká</text>
