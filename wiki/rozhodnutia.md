@@ -38,6 +38,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Tretí etalón: kap. 2 *Pšenica a jačmeň* (po opravách z kontroly časti I), kópia v `raw/etalon/kniha-ch02-psenica-a-jacmen.typ`. – Autor, na návrh redaktora.
 - 2026-12-04 – Predhovor podľa vzoru predhovoru dejepisu (kratší z dvoch), v jeho štýle a štruktúre. – Autor.
 - 2026-12-05 – Predhovor schválený: bez osobného úvodu, bez podpisu a dátumu. Prvý Recept z prameňa bude v kap. 7. – Autor.
+- 2026-12-05 – Plán kap. 7 schválený (autor poslal AI ilustráciu a „pokračuj“).
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -48,4 +49,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Plán kap. 7 (poslaný 2026-12-05) čaká na schválenie.
+- (nič)

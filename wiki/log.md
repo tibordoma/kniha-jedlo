@@ -80,3 +80,10 @@
 ## [2026-12-05] plán | Kap. 7 Pivo a chlieb Mezopotámie a Egypta
 - Autor schválil predhovor (bez osobného úvodu a podpisu); prvý Recept z prameňa bude v kap. 7.
 - Plán kap. 7 a AI prompt poslané autorovi.
+
+## [2026-12-05] kapitola | Kap. 7 Pivo a chlieb Mezopotámie a Egypta – napísaná
+- Plán schválený (AI ilustrácia štrajku). 5 podkapitol; scéna zo skutočného dokladu (Turínsky papyrus, pisár Amennacht) podľa rady redaktora.
+- Rešerš: Turínsky papyrus (Museo Egizio, Frandsen), Kušim (CDLI P005340), Ninkasi (ETCSL, Civil 1964), Gilgameš (Kovacsová), Chammurapi § 108 – 110, Samuel 1996, Hierakonpolis, Abydos 2021, Gíza (Lehner, Hawass). Stránky prameňov a pojem slad vo wiki.
+- Obrázky: AI scéna, Meketreho model (Met, CC0), pečatidlo s pijákmi (Met, CC0) – Wikimedia opäť 429, pomohol skript s pauzami 90 s; vlastná mapa a technická schéma (slad a kvasenie), písmo ≥ 7 pt, obrys písma ako dva prvky.
+- Prvý Recept z prameňa (Hymnus na Ninkasi). Časť II zapnutá v main.typ.
+- Otvorené: pripomienky autora; plán kap. 8 (Víno).

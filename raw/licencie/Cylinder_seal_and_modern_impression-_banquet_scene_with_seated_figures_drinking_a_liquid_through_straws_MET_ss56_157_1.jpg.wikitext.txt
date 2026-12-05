@@ -1,0 +1,91 @@
+=={{int:filedesc}}==
+
+{{Artwork
+ |artist             = 
+ |author             = 
+ |title              = Cylinder seal and modern impression: banquet scene with seated figures drinking a liquid through straws
+ |description        = Sumerian; Cylinder seal; Stone-Cylinder Seals
+ |object type        = 
+ |date               = {{other date|circa|2600}}–2350 B.C.
+ |medium             = Gypsum alabaster
+ |dimensions         = 1 3/8 in. (3.6 cm)
+ |institution        = {{Institution:Metropolitan Museum of Art}}
+ |department         = Ancient Near Eastern Art
+ |accession number   = 56.157.1
+ |place of creation  = 
+ |place of discovery = 
+ |object history     = 
+ |exhibition history = 
+ |credit line        = Rogers Fund, 1956
+ |inscriptions       = 
+ |notes              = 
+ |references         = 
+ |source             = https://www.metmuseum.org/art/collection/search/324572{{Template:TheMet}}
+ |permission         = {{Cc-zero}}
+ |other_versions     = 
+ |wikidata           =  
+ |other_fields       = 
+}}
+
+{{Uploaded with GWToolset
+ | gwtoolset-title = Cylinder seal and modern impression- banquet scene with seated figures drinking a liquid through straws MET ss56 157 1
+ | gwtoolset-url-to-the-media-file = http://images.metmuseum.org/CRDImages/an/original/ss56_157_1.jpg
+}}
+
+<!-- <metadata_mapped_json>{"accession number":"56.157.1","artist":"","author":null,"credit line":"Rogers Fund, 1956","date":"ca. 2600\u20132350 B.C.","demo":null,"department":"Ancient Near Eastern Art","description":"Sumerian; Cylinder seal; Stone-Cylinder Seals","dimensions":"1 3\/8 in. (3.6 cm)","exhibition history":null,"inscriptions":null,"institution":"Metropolitan Museum of Art, New York, NY","medium":"Gypsum alabaster","notes":null,"object history":null,"object type":null,"other_fields":null,"other_versions":null,"permission":null,"place of creation":null,"place of discovery":null,"references":null,"source":"http:\/\/www.metmuseum.org\/art\/collection\/search\/324572","strict":null,"title":"Cylinder seal and modern impression: banquet scene with seated figures drinking a liquid through straws","wikidata":"","wikidata_cat":null,"gwtoolset-title":"Cylinder seal and modern impression- banquet scene with seated figures drinking a liquid through straws MET ss56 157 1","gwtoolset-url-to-the-media-file":"http:\/\/images.metmuseum.org\/CRDImages\/an\/original\/ss56_157_1.jpg"}</metadata_mapped_json> -->
+
+<!-- <metadata_raw>
+&lt;row&gt;
+    &lt;City/&gt;
+    &lt;Dimensions&gt;1 3/8 in. (3.6 cm)&lt;/Dimensions&gt;
+    &lt;Title&gt;Cylinder seal and modern impression: banquet scene with seated figures drinking a liquid through straws&lt;/Title&gt;
+    &lt;Artist_Role/&gt;
+    &lt;Object_Number&gt;56.157.1&lt;/Object_Number&gt;
+    &lt;Object_End_Date&gt;-2350&lt;/Object_End_Date&gt;
+    &lt;State/&gt;
+    &lt;Metadata_Date&gt;3/27/2017 8:00:06 AM&lt;/Metadata_Date&gt;
+    &lt;Department&gt;Ancient Near Eastern Art&lt;/Department&gt;
+    &lt;Dynasty/&gt;
+    &lt;Medium&gt;Gypsum alabaster&lt;/Medium&gt;
+    &lt;Locale/&gt;
+    &lt;Is_Public_Domain&gt;True&lt;/Is_Public_Domain&gt;
+    &lt;Repository&gt;Metropolitan Museum of Art, New York, NY&lt;/Repository&gt;
+    &lt;Culture&gt;Sumerian&lt;/Culture&gt;
+    &lt;Object_Begin_Date&gt;-2600&lt;/Object_Begin_Date&gt;
+    &lt;Reign/&gt;
+    &lt;Artist_Prefix/&gt;
+    &lt;Rights_and_Reproduction/&gt;
+    &lt;Object_Name&gt;Cylinder seal&lt;/Object_Name&gt;
+    &lt;Artist_Display_Name/&gt;
+    &lt;Geography_Type/&gt;
+    &lt;Object_Date&gt;ca. 2600–2350 B.C.&lt;/Object_Date&gt;
+    &lt;Country/&gt;
+    &lt;Region&gt;Mesopotamia&lt;/Region&gt;
+    &lt;Artist_End_Date/&gt;
+    &lt;Artist_Display_Bio/&gt;
+    &lt;Is_Highlight&gt;False&lt;/Is_Highlight&gt;
+    &lt;Artist_Nationality/&gt;
+    &lt;Portfolio/&gt;
+    &lt;River/&gt;
+    &lt;Artist_Alpha_Sort/&gt;
+    &lt;Credit_Line&gt;Rogers Fund, 1956&lt;/Credit_Line&gt;
+    &lt;Classification&gt;Stone-Cylinder Seals&lt;/Classification&gt;
+    &lt;Excavation/&gt;
+    &lt;Period&gt;Early Dynastic III&lt;/Period&gt;
+    &lt;Locus/&gt;
+    &lt;County/&gt;
+    &lt;Link_Resource&gt;http://www.metmuseum.org/art/collection/search/324572&lt;/Link_Resource&gt;
+    &lt;Subregion/&gt;
+    &lt;Artist_Begin_Date/&gt;
+    &lt;Object_ID&gt;324572&lt;/Object_ID&gt;
+    &lt;Artist_Suffix/&gt;
+    &lt;Image_Url&gt;http://images.metmuseum.org/CRDImages/an/original/ss56_157_1.jpg&lt;/Image_Url&gt;
+    &lt;wikidata/&gt;
+    &lt;Filename&gt;Cylinder seal and modern impression- banquet scene with seated figures drinking a liquid through straws MET ss56 157 1&lt;/Filename&gt;
+&lt;/row&gt;
+</metadata_raw> -->
+
+[[Category:Department of Ancient Near Eastern Art, Metropolitan Museum of Art]]
+[[Category:Sumerian seal impressions]]
+[[Category:Rogers Fund - Seals]]
+[[Category:Banquets in art]]
