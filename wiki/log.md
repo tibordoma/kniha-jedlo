@@ -106,3 +106,6 @@
 
 ## [2026-12-05] upratovanie | Zmazané archívy cestopisu a dejepisu
 - Na pokyn autora odstránené z vetvy archívy `zdroj typst.*` a `dejepis skrateny.*` (198 MB). Potrebné časti sú v repozitári: etalóny v `raw/etalon/`, šablóna v `typst/`. Archívy ostávajú v histórii gitu (commit pred týmto).
+
+## [2026-12-05] plán | Kap. 10 Olivy, garum a rímske amfory
+- Kap. 9 bez pripomienok („pokračuj“). Plán kap. 10 a AI prompt poslané autorovi.

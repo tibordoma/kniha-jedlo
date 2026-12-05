@@ -41,6 +41,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-05 – Plán kap. 7 schválený (autor poslal AI ilustráciu a „pokračuj“).
 - 2026-12-05 – Kap. 7 bez pripomienok; plán kap. 8 schválený („pokračuj“). – Autor.
 - 2026-12-05 – Kap. 8 bez pripomienok (autor poslal ilustráciu a „pokračuj“).
+- 2026-12-05 – Kap. 9 bez pripomienok; archívy cestopisu a dejepisu môžu z GitHubu zmiznúť. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
