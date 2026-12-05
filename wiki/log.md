@@ -103,3 +103,6 @@
 - Plán schválený (AI ilustrácia Eleazára). 4 podkapitoly; scéna z 2 Mak 6 (Gutenberg, uložené v raw/pramene/).
 - Rešerš: Lv 11, Herodotos II 47, Sapir-Hen 2015, Meiri 2013, Redding 2015 (Crossref), Douglasová, Harris, Maimonides, trichinela.
 - Obrázky: obeta prasaťa na kylixe (CC BY 2.5), mapa južnej Levanty. Znak 家 sa sádza náhradným písmom.
+
+## [2026-12-05] upratovanie | Zmazané archívy cestopisu a dejepisu
+- Na pokyn autora odstránené z vetvy archívy `zdroj typst.*` a `dejepis skrateny.*` (198 MB). Potrebné časti sú v repozitári: etalóny v `raw/etalon/`, šablóna v `typst/`. Archívy ostávajú v histórii gitu (commit pred týmto).
