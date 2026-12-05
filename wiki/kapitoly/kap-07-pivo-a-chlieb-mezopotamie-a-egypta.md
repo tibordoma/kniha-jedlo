@@ -12,7 +12,7 @@ pivo ako potravina a mzda, Ninkasi, robotníci pyramíd.
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (posledná veta kap. 6): „…a začneme tam, kde sa z obilia okrem kaše a chleba varilo aj pivo.“
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

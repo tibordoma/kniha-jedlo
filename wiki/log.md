@@ -76,3 +76,7 @@
 - Mapa 3.1 (a ďalšie s obrysom písma): Typst pri prevode SVG do PDF ignoruje `paint-order`, obrys sa kreslil cez písmo. Opravené skriptom `fixhalo.py` (obrys a písmo ako dva prvky); overené cez pdftoppm. Poučenie: náhľady SVG kontrolovať z PDF (pdftoppm), nie z PNG výstupu Typstu.
 - Autor: nadpis kap. 6 „Stádo a mlieko: laktáza, kumys a bryndza“; kap. 2 je tretí etalón (`raw/etalon/kniha-ch02-psenica-a-jacmen.typ`, úryvky v hlas.md).
 - Predhovor napísaný podľa vzoru predhovoru dejepisu (scéna: mier v Brede 1667, Run a Manhattan). Čaká na pripomienky autora.
+
+## [2026-12-05] plán | Kap. 7 Pivo a chlieb Mezopotámie a Egypta
+- Autor schválil predhovor (bez osobného úvodu a podpisu); prvý Recept z prameňa bude v kap. 7.
+- Plán kap. 7 a AI prompt poslané autorovi.

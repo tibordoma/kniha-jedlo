@@ -19,7 +19,7 @@ Rámčeky: ako to vieme, mýtus (laktózová intolerancia), z prameňa (Herodoto
 
 ## Most
 - Dnu: kap. 5 končí nedojenými lamami; kap. 6 – prvý odsek za obsahom: „Predchádzajúca kapitola sa skončila v Andách…“
-- Von (koniec časti I): „V druhej časti sa presunieme do miest, ktoré z tých polí vyrástli, a začneme tam, kde sa z obilia nevarila len kaša a nepiekol len chlieb, ale aj pivo.“ → kap. 7.
+- Von (koniec časti I): „V druhej časti sa presunieme do miest, ktoré z tých polí vyrástli, a začneme tam, kde sa z obilia okrem kaše a chleba varilo aj pivo.“ → kap. 7.
 
 ## Pojmy, osoby, plodiny, miesta
 - Pojmy zavedené tu: [[pojmy/laktaza]] (pojem-box); syridlo, chymozín, kumys, žinčica.
