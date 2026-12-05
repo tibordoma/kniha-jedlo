@@ -87,3 +87,6 @@
 - Obrázky: AI scéna, Meketreho model (Met, CC0), pečatidlo s pijákmi (Met, CC0) – Wikimedia opäť 429, pomohol skript s pauzami 90 s; vlastná mapa a technická schéma (slad a kvasenie), písmo ≥ 7 pt, obrys písma ako dva prvky.
 - Prvý Recept z prameňa (Hymnus na Ninkasi). Časť II zapnutá v main.typ.
 - Otvorené: pripomienky autora; plán kap. 8 (Víno).
+
+## [2026-12-05] plán | Kap. 8 Víno
+- Autor: „pokračuj“ ku kap. 7 (bez pripomienok). Plán kap. 8 a AI prompt poslané autorovi.
