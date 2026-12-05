@@ -9,12 +9,11 @@
 
 Takto opísal tú noc filozof Platón vo svojom diele _Symposion_ @platon-symposion. Napísal ho asi o tridsať rokov neskôr a nik nevie, či sa hostina, ktorej dejom má byť Agatónovo víťazstvo na divadelnej súťaži v roku 416 pred~n.~l., naozaj odohrala tak, ako ju opisuje. No grécke slovo _symposion_, doslova spoločné pitie, dalo meno nielen jeho knihe, ale aj zvyku, ktorý každý vtedajší Aténčan dobre poznal: večeru ukončilo pitie vína, ktoré malo svoje pravidlá, svoje nádoby, hry aj boha. Ani víno však nevymysleli Gréci. Keď Alkibiades vpadol k Agatónovi, malo za sebou už päťtisíc rokov dejín.
 
-// Ilustrácia od autora (symposion) – doplniť, keď príde:
-// #figure(
-//   image("../obrazky/ch08/08-01-symposion-ai.jpg", width: 100%),
-//   placement: auto,
-//   caption: [Opitý Alkibiades vchádza na symposion v Agatónovom dome v Aténach roku 416~pred~n.~l., ako to mohlo vyzerať podľa Platónovho opisu. Ilustrácia vytvorená umelou inteligenciou],
-// ) <fig:symposion>
+#figure(
+  image("../obrazky/ch08/08-01-symposion-ai.jpg", width: 100%),
+  placement: auto,
+  caption: [Opitý Alkibiades vchádza na symposion v Agatónovom dome v Aténach roku 416~pred~n.~l., ako to mohlo vyzerať podľa Platónovho opisu. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:symposion>
 
 #minitoc
 

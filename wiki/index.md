@@ -23,7 +23,7 @@
 - [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (napísaná)
 - [[kapitoly/kap-06-mlieko]] – kap. 6: Stádo a mlieko: laktáza, kumys a bryndza (napísaná, opravená)
 - [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (napísaná)
-- [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (napísaná, chýba AI obrázok)
+- [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (napísaná)
 - [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (osnova)
 - [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] – kap. 10: Olivy, garum a rímske amfory (osnova)
 - [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (osnova)

@@ -95,3 +95,6 @@
 - Plán schválený („pokračuj“); autor omylom poslal obrázok kap. 7 → AI ilustrácia symposia chýba, v texte zakomentovaná.
 - Rešerš: McGovern 2017 a 1996, Dong 2023, Barnard 2011 (Crossref), Platón Symposion a Herodotos VI 84 (Gutenberg, uložené v raw/pramene/), Eubulos (Athénaios, Gulick), Tutanchamon, symposion, Vix, vinohradníctvo na Slovensku.
 - Obrázky: kottabos (PD), kvevri (CC BY 2.0), mapa cesty vína, schéma lisu a kvevri.
+
+## [2026-12-05] plán | Kap. 9 Čisté a nečisté
+- Autor poslal AI ilustráciu symposia (kap. 8 doplnená) a „pokračuj“. Plán kap. 9 a AI prompt poslané autorovi.
