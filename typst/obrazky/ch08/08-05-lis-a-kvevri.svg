@@ -4,6 +4,8 @@
 <text x="110.0" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Lis: šliapanie hrozna</text>
 <text x="345.0" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Kvevri: kvasenie v zemi</text>
 <line x1="226" y1="8" x2="226" y2="200" stroke="#DDD" stroke-width="0.6"/>
+<rect x="160" y="124" width="62" height="64" fill="#C9B48F"/>
+<line x1="10" y1="124" x2="222" y2="124" stroke="#9C8660" stroke-width="1"/>
 <path d="M20,100 L170,100 L166,124 L24,124 Z" fill="#B9875A" stroke="#7E5634" stroke-width="0.8"/>
 <path d="M24,100 L166,100 L163,106 L27,106 Z" fill="#7A2E4A" fill-opacity="0.55"/>
 <circle cx="60.7" cy="96.1" r="2.6" fill="#6B2F5A" stroke="#4A1F3E" stroke-width="0.3"/>
@@ -34,21 +36,22 @@
 <circle cx="66.5" cy="92.2" r="2.6" fill="#6B2F5A" stroke="#4A1F3E" stroke-width="0.3"/>
 <path d="M78,40 L80,88 Q81,96 90,96 L90,90 L86,88 L86,40 Z" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.6"/>
 <path d="M104,40 L106,88 Q107,96 116,96 L116,90 L112,88 L112,40 Z" fill="#C49A7A" stroke="#8E6A52" stroke-width="0.6"/>
-<path d="M166,116 L188,122 L188,126 L166,121 Z" fill="#7E5634"/>
-<path d="M188,126 q3,10 0,18" stroke="#7A2E4A" stroke-width="2" fill="none"/>
-<path d="M172,146 L206,146 L202,180 L176,180 Z" fill="#B9875A" stroke="#7E5634" stroke-width="0.8"/>
-<rect x="174" y="152" width="30" height="26" fill="#7A2E4A" fill-opacity="0.6"/>
-<text x="60.0" y="140.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">hrozno sa šliape bosými nohami</text>
-<text x="60.0" y="149.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v hlinenej vani</text>
-<text x="189.0" y="194.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">mušt steká</text>
-<text x="189.0" y="203.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">do kade</text>
-<text x="80.0" y="175.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Tak to vyzeralo v jaskyni Areni</text>
-<text x="80.0" y="184.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">asi pred 6000 rokmi</text>
+<path d="M166,114 L186,118 L186,122 L166,119 Z" fill="#7E5634"/>
+<path d="M186,122 q2,6 0,12" stroke="#7A2E4A" stroke-width="2" fill="none"/>
+<path d="M172,125 L206,125 L202,176 L176,176 Z" fill="#B9875A" stroke="#7E5634" stroke-width="0.8"/>
+<path d="M175.5,138 L202.5,138 L199.5,173 L178.5,173 Z" fill="#7A2E4A" fill-opacity="0.7"/>
+<text x="70.0" y="138.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">hrozno sa šliape bosými nohami</text>
+<text x="70.0" y="147.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v hlinenej vani</text>
+<text x="156.0" y="150.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">mušt steká</text>
+<text x="156.0" y="159.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">do zapustenej kade</text>
+<text x="70.0" y="175.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">Tak to vyzeralo v jaskyni Areni</text>
+<text x="70.0" y="184.0" font-family="Lato" font-size="7" fill="#666" text-anchor="middle" font-weight="normal" font-style="italic">asi 4000 pred n. l.</text>
 <rect x="234" y="68" width="212" height="132" fill="#C9B48F"/>
 <line x1="234" y1="68" x2="446" y2="68" stroke="#9C8660" stroke-width="1"/>
 <path d="M300,64 L328,64 L330,74 Q364,98 358,146 Q348,182 314,192 Q280,182 270,146 Q264,98 298,74 Z" fill="#B9875A" stroke="#7E5634" stroke-width="1"/>
 <path d="M302,76 Q272,98 276,146 Q284,176 314,185 Q344,176 352,146 Q356,98 326,76 Z" fill="#E8D9B0" stroke="#D9B85A" stroke-width="1.6"/>
-<path d="M278,110 Q314,104 350,110 Q354,146 344,170 Q314,184 284,170 Q274,146 278,110 Z" fill="#7A2E4A" fill-opacity="0.7"/>
+<clipPath id="in"><path d="M302,76 Q272,98 276,146 Q284,176 314,185 Q344,176 352,146 Q356,98 326,76 Z"/></clipPath>
+<g clip-path="url(#in)"><path d="M264,110 Q314,104 364,110 L364,198 L264,198 Z" fill="#7A2E4A" fill-opacity="0.7"/></g>
 <circle cx="312.5" cy="143.1" r="2" fill="#4A1F3E" fill-opacity="0.8"/>
 <circle cx="339.9" cy="136.6" r="2" fill="#4A1F3E" fill-opacity="0.8"/>
 <circle cx="309.5" cy="136.9" r="2" fill="#4A1F3E" fill-opacity="0.8"/>
@@ -67,26 +70,27 @@
 <circle cx="338.2" cy="162.1" r="2" fill="#4A1F3E" fill-opacity="0.8"/>
 <circle cx="309.3" cy="169.5" r="2" fill="#4A1F3E" fill-opacity="0.8"/>
 <circle cx="320.3" cy="164.0" r="2" fill="#4A1F3E" fill-opacity="0.8"/>
-<circle cx="304" cy="106" r="1.8" fill="none" stroke="#C9D6DA" stroke-width="0.7"/>
-<circle cx="318" cy="98" r="1.8" fill="none" stroke="#C9D6DA" stroke-width="0.7"/>
-<circle cx="326" cy="108" r="1.8" fill="none" stroke="#C9D6DA" stroke-width="0.7"/>
-<circle cx="312" cy="88" r="1.8" fill="none" stroke="#C9D6DA" stroke-width="0.7"/>
-<ellipse cx="314" cy="63" rx="20" ry="4" fill="#9E978A" stroke="#6F695F" stroke-width="0.7"/>
-<line x1="334" y1="63" x2="360" y2="52" stroke="#555" stroke-width="0.5"/>
-<text x="363.0" y="54.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">kamenný poklop</text>
-<text x="363.0" y="61.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">utesnený hlinou</text>
+<circle cx="308" cy="102" r="1.8" fill="none" stroke="#8FA7AF" stroke-width="0.7"/>
+<circle cx="319" cy="94" r="1.8" fill="none" stroke="#8FA7AF" stroke-width="0.7"/>
+<circle cx="323" cy="106" r="1.8" fill="none" stroke="#8FA7AF" stroke-width="0.7"/>
+<circle cx="312" cy="84" r="1.8" fill="none" stroke="#8FA7AF" stroke-width="0.7"/>
+<circle cx="317" cy="70" r="1.8" fill="none" stroke="#8FA7AF" stroke-width="0.7"/>
+<circle cx="310" cy="60" r="1.8" fill="none" stroke="#8FA7AF" stroke-width="0.7"/>
+<circle cx="320" cy="52" r="1.8" fill="none" stroke="#8FA7AF" stroke-width="0.7"/>
+<ellipse cx="378" cy="64" rx="20" ry="4" fill="#9E978A" stroke="#6F695F" stroke-width="0.7"/>
+<text x="378.0" y="42.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">kamenný poklop: priloží sa</text>
+<text x="378.0" y="51.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">a utesní, keď kvasenie utíchne</text>
 <line x1="352" y1="98" x2="376" y2="92" stroke="#555" stroke-width="0.5"/>
 <text x="379.0" y="94.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">vnútri vosk</text>
 <line x1="342" y1="148" x2="376" y2="150" stroke="#555" stroke-width="0.5"/>
 <text x="379.0" y="152.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">mušt so šupkami,</text>
 <text x="379.0" y="159.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">jadierkami a stopkami</text>
-<line x1="270" y1="158" x2="258" y2="162" stroke="#555" stroke-width="0.5"/>
-<text x="255.0" y="164.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">zem drží</text>
-<text x="255.0" y="173.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">stálu teplotu</text>
-<line x1="308" y1="92" x2="258" y2="106" stroke="#555" stroke-width="0.5"/>
-<text x="255.0" y="108.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">CO₂ uniká</text>
+<text x="240.0" y="186.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">zem drží</text>
+<text x="240.0" y="195.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">stálu teplotu</text>
+<line x1="309" y1="54" x2="284" y2="46" stroke="#555" stroke-width="0.5"/>
+<text x="281.0" y="48.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">CO₂ uniká</text>
 <rect x="6" y="206" width="441.5" height="50" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
-<text x="226.8" y="219.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Hrozno nepotrebuje slad: cukor má v sebe a kvasinky sedia priamo na jeho šupke ako jemný sivý povlak. Stačí bobule</text>
+<text x="226.8" y="219.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Hrozno nepotrebuje slad: cukor má v sebe a kvasinky sa naň dostanú samy, najmä na popraskané bobule. Stačí bobule</text>
 <text x="226.8" y="229.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">rozpučiť a mušt začne kvasiť sám. Kvasinky menia cukor na alkohol a oxid uhličitý, kým cukor nedôjde alebo kým</text>
 <text x="226.8" y="239.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">alkohol nedosiahne asi 14 – 15 %. V kvevri ostáva víno mesiace so šupkami, z ktorých naberie farbu, triesloviny</text>
 <text x="226.8" y="249.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">a vôňu. Biele hrozno tak dáva jantárové víno.</text>

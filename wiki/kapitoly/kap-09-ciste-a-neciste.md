@@ -1,7 +1,7 @@
 # Kapitola 9: Čisté a nečisté: bravčové a prvé tabu
 
 - Časť: II. Chlieb, pivo a víno
-- Stav: napísaná (2026-12-05), čaká na pripomienky autora
+- Stav: napísaná (2026-12-05), opravená po kontrole časti II (2026-12-06, [[kontroly/cast-2]])
 - Súbor: `typst/kapitoly/ch09.typ`
 - Predchádzajúca: [[kapitoly/kap-08-vino]] · Nasledujúca: [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]]
 

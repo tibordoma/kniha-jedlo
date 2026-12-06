@@ -120,3 +120,7 @@
 ## [2026-12-06] osnova | Nová kap. 21 o príbore
 - Autor: téma jedenia rukami, paličkami a príborom. Zaradená ako kap. 21 v časti IV; kap. 21 – 35 prečíslované na 22 – 36 (stránky wiki premenované, index, osnova, main.typ, krížové odkazy vo wiki). Napísané kapitoly 1 – 10 odkazy s číslami nemajú, nemenili sa.
 - Ďalej: nezávislá kontrola časti II (kap. 7 – 10, 7 rolí).
+
+## [2026-12-06] kontrola | Nezávislá kontrola časti II (7 rolí)
+- Výsledky v [[kontroly/cast-2]]. Jasné chyby opravené rovno v ch07 – ch10 (fakty, objektivita, logika, jazyk), nadpis v ch03, predhovor (36 kapitol), literatura.bib (sapirhen2013, Frandsen, čísla zošitov), 7 schém a máp prekreslených.
+- Autorovi: A1 dĺžka kap. 8 – 10, A2 scéna kap. 10, A3 doplnenie drift.md.

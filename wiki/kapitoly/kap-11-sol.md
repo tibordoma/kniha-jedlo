@@ -12,7 +12,7 @@ soľ ako konzervant a moc; vlastný uhol cez strednú Európu (mýtus o *salariu
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 10): soľ ako surovina, bez ktorej by nebolo gara, nasolených rýb, syrov ani šunky; vojaci na Dunaji ju potrebovali denne; vo vnútrozemí sa po nej kopalo v horách „už vyše tisíc rokov“ pred Rimanmi. Pointa „Bola to soľ.“ Konzervovanie soľou (soľ zabráni hnilobným baktériám) je už v kap. 10 – tu len spätný odkaz.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

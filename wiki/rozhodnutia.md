@@ -53,4 +53,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Časť II (kap. 7 – 10) napísaná 2026-12-05 → čaká na pokyn autora na nezávislú kontrolu (7 rolí).
+- Kontrola časti II hotová 2026-12-06 ([[kontroly/cast-2]]) → čaká na odpovede autora na A1 – A3.
