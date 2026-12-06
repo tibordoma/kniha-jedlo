@@ -6,7 +6,7 @@
 - Predchádzajúca: [[kapitoly/kap-18-caj-v-cine]] · Nasledujúca: [[kapitoly/kap-20-japonsky-stol]]
 
 ## Z osnovy
-sójové pasty, sójová omáčka, ryžové víno a saké, Kórea a Čína.
+sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno a saké, Kórea a Čína.
 
 ## Plán
 *(zatiaľ nie je)*

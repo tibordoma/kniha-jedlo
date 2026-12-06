@@ -132,3 +132,6 @@
 ## [2026-12-06] kapitola | Kap. 11 Soľ: od Hallstattu po Solivar napísaná
 - Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/sol]], raw/pramene/ibnbattuta-taghaza-defremery1858.txt. Obrázky: 11-01 AI, 11-03 Wieliczka (Antony Stanley, CC BY-SA 2.0), 11-04 mapa, 11-05 schéma. 11-02 čínska ilustrácia vŕtania (PD) sa nepodarilo stiahnuť pre limity Wikimedie – figúra zakomentovaná, poprosiť autora.
 - Otázka autora: hummus, tofu, rastlinné mlieka v osnove – navrhnuté: tofu a sójové mlieko kap. 19, mandľové mlieko kap. 16, dnešné rastlinné mlieka kap. 35, hummus kap. 33; čaká na odpoveď.
+
+## [2026-12-06] osnova | Hummus, tofu, rastlinné mlieka
+- Autor súhlasil: tofu a sójové mlieko kap. 19, mandľové mlieko kap. 16, dnešné rastlinné mlieka kap. 35, hummus kap. 33 (osnova, stránky kapitol, rozhodnutia). Kap. 11: doplnená čínska ilustrácia vŕtania (autor stiahol).

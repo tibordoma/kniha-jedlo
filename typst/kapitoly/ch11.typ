@@ -63,13 +63,13 @@ Kto mal soľ, mal moc, a štáty to pochopili skoro. Jedna z najstarších ríms
 
 Po cisárovej smrti sa o monopole viedol spor, z ktorého sa zachoval zápis. V roku 81 pred~n.~l. zvolal mladý cisár Čao na dvor najvyšších úradníkov a proti nim vyše šesťdesiat konfuciánskych učencov z provincií. Úradníci pod vedením ministra Sang Chung-janga (pinyin _Sāng Hóngyáng_) tvrdili, že monopol platí obranu hraníc a chráni ľud pred chamtivými kupcami. Učenci odpovedali, že štátna soľ je drahá a zlá, že úradníci nemajú čo robiť s obchodom a že vláda má ľudí viesť príkladom, nie zarábať na nich. Zápis, ktorý o niekoľko desaťročí neskôr zostavil úradník Chuan Kchuan, sa volá Rozprava o soli a železe a je to jedna z najstarších kníh o tom, čo má a čo nemá robiť štát v hospodárstve @yantielun. Učenci spor prehrali. Monopol na soľ ostal a v rôznych podobách prežil v Číne vyše dvetisíc rokov.
 
-Čína bola aj krajinou, kde sa soľ dobývala najvynaliezavejšie. V provincii S'-čchuan, ďaleko od mora, leží soľanka hlboko pod zemou. Miestni majstri ju začali vŕtať najneskôr v 11.~storočí úzkymi studňami, ktoré prerážali údermi ťažkého železného dláta na bambusovom lane. Dláto dvíhali a púšťali dolu, deň za dňom, a studňa sa prehlbovala o pár centimetrov denne, niekedy celé roky. Z hĺbky občas vyrazil aj zemný plyn, a tak ho viedli bambusovými rúrami pod panvice a soľanku varili na plynovom ohni. Studňa Šen-chaj v meste C'-kung (pinyin _Zìgòng_), ktorú dokončili v roku 1835, siahala do hĺbky asi tisíc metrov a patrí k prvým vrtom na svete, ktoré túto hranicu prekonali @zigong.
+Čína bola aj krajinou, kde sa soľ dobývala najvynaliezavejšie. V provincii S'-čchuan, ďaleko od mora, leží soľanka hlboko pod zemou. Miestni majstri ju začali vŕtať najneskôr v 11.~storočí úzkymi studňami, ktoré prerážali údermi ťažkého železného dláta na bambusovom lane. Dláto dvíhali a púšťali dolu, deň za dňom, a studňa sa prehlbovala o pár centimetrov denne, niekedy celé roky. Z hĺbky občas vyrazil aj zemný plyn, a tak ho viedli bambusovými rúrami pod panvice a soľanku varili na plynovom ohni (obrázok~@fig:cina-studna). Studňa Šen-chaj v meste C'-kung (pinyin _Zìgòng_), ktorú dokončili v roku 1835, siahala do hĺbky asi tisíc metrov a patrí k prvým vrtom na svete, ktoré túto hranicu prekonali @zigong.
 
-// #figure(
-//   image("../obrazky/ch11/11-02-solna-studna-cina.jpg", width: 70%),
-//   placement: auto,
-//   caption: [Vŕtanie soľnej studne v S'-čchuane. Čínska ilustrácia spred roku 1700. Voľné dielo, Wikimedia Commons],
-// ) <fig:cina-studna>
+#figure(
+  image("../obrazky/ch11/11-02-solna-studna-cina.gif", width: 62%),
+  placement: auto,
+  caption: [Vŕtanie soľnej studne v S'-čchuane. Nad vrtom stojí vysoká veža z dreva a bambusu, vľavo veľký bubon, na ktorý sa navíjalo lano s dlátom. Stará čínska ilustrácia. Voľné dielo, Wikimedia Commons],
+) <fig:cina-studna>
 
 Inde soľ vozili tisíce kilometrov. Na saharskej púšti ležalo mesto Taghaza, kde sa soľ ťažila v hrubých doskách a odkiaľ ju karavány vozili na juh, do krajín pri Nigeri. Tam soľ nebola, no bolo tam zlato, a tak sa za soľ platilo zlatom. Ibn Battúta, ktorého sme stretli vo Walate, tade prechádzal v roku 1352.
 
