@@ -18,7 +18,7 @@ Reliéfy v Dér el-Bahrí na západnom brehu Nílu sú dodnes jedným z najživ�
 #minitoc
 
 #figure(
-  image("../obrazky/ch12/12-02-punt-relief.jpg", width: 100%),
+  image("../obrazky/ch12/12-02-punt-relief.jpg", width: 80%),
   placement: auto,
   caption: [Egypťania nesú na žrdiach stromčeky s koreňmi v košoch. Reliéf výpravy do Puntu v zádušnom chráme kráľovnej Hatšepsut v Dér el-Bahrí, asi 1470~pred~n.~l. Foto: Ismoon (CC BY-SA), Wikimedia Commons],
 ) <fig:punt-relief>
