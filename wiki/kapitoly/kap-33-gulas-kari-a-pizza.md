@@ -1,12 +1,12 @@
-# Kapitola 31: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch
+# Kapitola 33: Guláš, kari a pizza: jedlo ako identita
 
 - Časť: VI. Priemyselný tanier
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch31.typ`
-- Predchádzajúca: [[kapitoly/kap-30-chlad]] · Nasledujúca: [[kapitoly/kap-32-gulas-kari-a-pizza]]
+- Súbor: `typst/kapitoly/ch33.typ`
+- Predchádzajúca: [[kapitoly/kap-32-hladomor-a-hnojiva]] · Nasledujúca: [[kapitoly/kap-34-michelin-a-instagram]]
 
 ## Z osnovy
-hlad, guánové ostrovy, chlieb zo vzduchu.
+národné jedlá, ktoré vznikli nedávno.
 
 ## Plán
 *(zatiaľ nie je)*

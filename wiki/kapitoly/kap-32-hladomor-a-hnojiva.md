@@ -1,12 +1,12 @@
-# Kapitola 29: Pálenka: gin, vodka, slivovica a prohibícia
+# Kapitola 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch
 
 - Časť: VI. Priemyselný tanier
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch29.typ`
-- Predchádzajúca: [[kapitoly/kap-28-opium-a-ukradnuty-caj]] · Nasledujúca: [[kapitoly/kap-30-chlad]]
+- Súbor: `typst/kapitoly/ch32.typ`
+- Predchádzajúca: [[kapitoly/kap-31-chlad]] · Nasledujúca: [[kapitoly/kap-33-gulas-kari-a-pizza]]
 
 ## Z osnovy
-destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
+hlad, guánové ostrovy, chlieb zo vzduchu.
 
 ## Plán
 *(zatiaľ nie je)*

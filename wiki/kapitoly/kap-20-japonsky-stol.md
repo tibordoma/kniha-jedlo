@@ -3,7 +3,7 @@
 - Časť: IV. Stredoveké stoly
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch20.typ`
-- Predchádzajúca: [[kapitoly/kap-19-soja-sake-a-umami]] · Nasledujúca: [[kapitoly/kap-21-pilaf-a-serbet]]
+- Predchádzajúca: [[kapitoly/kap-19-soja-sake-a-umami]] · Nasledujúca: [[kapitoly/kap-21-prsty-palicky-a-vidlicka]]
 
 ## Z osnovy
 budhistické zákazy, suši ako konzerva, objav umami.

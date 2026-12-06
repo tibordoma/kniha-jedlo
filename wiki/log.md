@@ -116,3 +116,7 @@
 - Obrázky: Scaurova mozaika (CC BY-SA 3.0), Monte Testaccio (CC BY-SA 4.0), mapa, technická schéma lisu.
 - Bibliografia: položky z Gutenbergu bez poznámky „E-kniha č.“, s rokom vydania prekladu.
 - Časť II (kap. 7 – 10) hotová → pripomenúť autorovi nezávislú kontrolu časti II (7 rolí).
+
+## [2026-12-06] osnova | Nová kap. 21 o príbore
+- Autor: téma jedenia rukami, paličkami a príborom. Zaradená ako kap. 21 v časti IV; kap. 21 – 35 prečíslované na 22 – 36 (stránky wiki premenované, index, osnova, main.typ, krížové odkazy vo wiki). Napísané kapitoly 1 – 10 odkazy s číslami nemajú, nemenili sa.
+- Ďalej: nezávislá kontrola časti II (kap. 7 – 10, 7 rolí).

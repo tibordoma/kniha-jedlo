@@ -1,12 +1,12 @@
-# Kapitola 28: Ópium a ukradnutý čaj
+# Kapitola 25: Kolumbovská výmena
 
 - Časť: V. Výmena svetov
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch28.typ`
-- Predchádzajúca: [[kapitoly/kap-27-kakao-a-cokolada]] · Nasledujúca: [[kapitoly/kap-29-palenka]]
+- Súbor: `typst/kapitoly/ch25.typ`
+- Predchádzajúca: [[kapitoly/kap-24-muskatovy-oriesok]] · Nasledujúca: [[kapitoly/kap-26-cili-dobyva-svet]]
 
 ## Z osnovy
-ópiové vojny, Robert Fortune, čaj v Assame.
+čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
 
 ## Plán
 *(zatiaľ nie je)*

@@ -3,4 +3,4 @@
 - Dvojzrnka (*T. dicoccum*, divá *T. dicoccoides*), tvrdá pšenica (*T. durum*).
 - Chlebová (letná) pšenica *T. aestivum*, BBAADD, asi 8 500 – 9 000 rokov, juh Kaspického mora [[pramene/levy2022]].
 - Domestikácia trvala tisícročia [[pramene/tanno2006]].
-- Kapitoly: kap. 1 (Ohalo, Šubajka), kap. 2 (hlavná), kap. 7 (chlieb a pivo), kap. 16 (stredná Európa), kap. 31 (Haber – Bosch), kap. 35 (Borlaug).
+- Kapitoly: kap. 1 (Ohalo, Šubajka), kap. 2 (hlavná), kap. 7 (chlieb a pivo), kap. 16 (stredná Európa), kap. 32 (Haber – Bosch), kap. 36 (Borlaug).

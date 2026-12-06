@@ -1,12 +1,12 @@
-# Kapitola 24: Kolumbovská výmena
+# Kapitola 29: Ópium a ukradnutý čaj
 
 - Časť: V. Výmena svetov
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch24.typ`
-- Predchádzajúca: [[kapitoly/kap-23-muskatovy-oriesok]] · Nasledujúca: [[kapitoly/kap-25-cili-dobyva-svet]]
+- Súbor: `typst/kapitoly/ch29.typ`
+- Predchádzajúca: [[kapitoly/kap-28-kakao-a-cokolada]] · Nasledujúca: [[kapitoly/kap-30-palenka]]
 
 ## Z osnovy
-čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
+ópiové vojny, Robert Fortune, čaj v Assame.
 
 ## Plán
 *(zatiaľ nie je)*

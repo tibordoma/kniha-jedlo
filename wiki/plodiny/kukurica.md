@@ -3,4 +3,4 @@
 - Nixtamalizácia a pelagra [[pramene/nixtamalizacia-pelagra]].
 - Najviac dopestovaná obilnina sveta (všeobecne známe).
 - Na Slovensku: turkyňa (východ), maďarsky törökbúza – „turecká pšenica“.
-- Kapitoly: kap. 5 (hlavná), kap. 24 (kolumbovská výmena), kap. 35.
+- Kapitoly: kap. 5 (hlavná), kap. 25 (kolumbovská výmena), kap. 36.

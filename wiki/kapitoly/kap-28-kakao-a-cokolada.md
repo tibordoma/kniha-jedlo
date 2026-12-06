@@ -1,12 +1,12 @@
-# Kapitola 23: Muškátový oriešok: Banda a VOC
+# Kapitola 28: Kakao a čokoláda
 
 - Časť: V. Výmena svetov
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch23.typ`
-- Predchádzajúca: [[kapitoly/kap-22-kava]] · Nasledujúca: [[kapitoly/kap-24-kolumbovska-vymena]]
+- Súbor: `typst/kapitoly/ch28.typ`
+- Predchádzajúca: [[kapitoly/kap-27-cukor-a-rum]] · Nasledujúca: [[kapitoly/kap-29-opium-a-ukradnuty-caj]]
 
 ## Z osnovy
-ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
+od mayského nápoja po tabuľku.
 
 ## Plán
 *(zatiaľ nie je)*

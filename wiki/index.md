@@ -5,7 +5,7 @@
 ## Riadenie
 - [[log]] – chronologický záznam: čo sa urobilo, čo ostalo otvorené.
 - [[rozhodnutia]] – rozhodnutia autora s dátumom a dôvodom, zoznam etalónov; nemeniť bez autora.
-- [[osnova]] – osnova knihy (35 kapitol v 6 častiach), schválená 2026-12-04.
+- [[osnova]] – osnova knihy (36 kapitol v 6 častiach), schválená 2026-12-04, kap. 21 pridaná 2026-12-06.
 
 ## Štýl
 - [[styl/hlas]] – osem úryvkov z etalónu s komentárom, čo v nich funguje.
@@ -36,21 +36,22 @@
 - [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)
 - [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (osnova)
 - [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (osnova)
-- [[kapitoly/kap-21-pilaf-a-serbet]] – kap. 21: Pilaf a šerbet: Istanbul a Isfahán (osnova)
-- [[kapitoly/kap-22-kava]] – kap. 22: Káva: z Etiópie a Jemenu do kaviarní (osnova)
-- [[kapitoly/kap-23-muskatovy-oriesok]] – kap. 23: Muškátový oriešok: Banda a VOC (osnova)
-- [[kapitoly/kap-24-kolumbovska-vymena]] – kap. 24: Kolumbovská výmena (osnova)
-- [[kapitoly/kap-25-cili-dobyva-svet]] – kap. 25: Čili dobýva svet: Sečuán, kimči, kari, paprika (osnova)
-- [[kapitoly/kap-26-cukor-a-rum]] – kap. 26: Cukor a rum (osnova)
-- [[kapitoly/kap-27-kakao-a-cokolada]] – kap. 27: Kakao a čokoláda (osnova)
-- [[kapitoly/kap-28-opium-a-ukradnuty-caj]] – kap. 28: Ópium a ukradnutý čaj (osnova)
-- [[kapitoly/kap-29-palenka]] – kap. 29: Pálenka: gin, vodka, slivovica a prohibícia (osnova)
-- [[kapitoly/kap-30-chlad]] – kap. 30: Chlad: konzerva, chladená loď a banánové republiky (osnova)
-- [[kapitoly/kap-31-hladomor-a-hnojiva]] – kap. 31: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (osnova)
-- [[kapitoly/kap-32-gulas-kari-a-pizza]] – kap. 32: Guláš, kari a pizza: jedlo ako identita (osnova)
-- [[kapitoly/kap-33-michelin-a-instagram]] – kap. 33: Michelin a Instagram: jedlo ako cieľ cesty (osnova)
-- [[kapitoly/kap-34-maso-bez-zvierata]] – kap. 34: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso (osnova)
-- [[kapitoly/kap-35-semena-buducnosti]] – kap. 35: Semená budúcnosti: od Vavilova po Borlauga (osnova)
+- [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (osnova)
+- [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (osnova)
+- [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (osnova)
+- [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (osnova)
+- [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena (osnova)
+- [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (osnova)
+- [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum (osnova)
+- [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda (osnova)
+- [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj (osnova)
+- [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (osnova)
+- [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (osnova)
+- [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (osnova)
+- [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (osnova)
+- [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (osnova)
+- [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso (osnova)
+- [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (osnova)
 
 ## Obrázky
 - [[obrazky/obalka]] – obálka knihy (AI ilustrácia od autora).
@@ -81,14 +82,14 @@
 - [[pojmy/slad]] – zavedený v kap. 7.
 
 ## Plodiny
-- [[plodiny/psenica]] – jednozrnka, dvojzrnka, chlebová pšenica (kap. 1, 2, ďalej 7, 16, 31, 35).
+- [[plodiny/psenica]] – jednozrnka, dvojzrnka, chlebová pšenica (kap. 1, 2, ďalej 7, 16, 32, 36).
 - [[plodiny/jacmen]] – gény Btr, pivo (kap. 1, 2, 7).
-- [[plodiny/ryza]] – domestikácia, mokré pole, metán (kap. 3, ďalej 4, 19, 20, 35).
+- [[plodiny/ryza]] – domestikácia, mokré pole, metán (kap. 3, ďalej 4, 19, 20, 36).
 - [[plodiny/sorgo]] – cirok, pivo zo sorga, metlový cirok (kap. 4).
 - [[plodiny/africka-ryza]] – Oryza glaberrima, delta Nigeru (kap. 4).
 - [[plodiny/jam]] – lesný jam z povodia Nigeru (kap. 4).
-- [[plodiny/kukurica]] – teosinte, nixtamalizácia, pelagra (kap. 5, ďalej 24, 35).
-- [[plodiny/zemiak]] – Andy, čuňo (kap. 5, ďalej 24, 31).
+- [[plodiny/kukurica]] – teosinte, nixtamalizácia, pelagra (kap. 5, ďalej 25, 36).
+- [[plodiny/zemiak]] – Andy, čuňo (kap. 5, ďalej 25, 32).
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 
 ## Pramene

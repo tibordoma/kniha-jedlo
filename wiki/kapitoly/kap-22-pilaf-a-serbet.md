@@ -1,12 +1,12 @@
-# Kapitola 22: Káva: z Etiópie a Jemenu do kaviarní
+# Kapitola 22: Pilaf a šerbet: Istanbul a Isfahán
 
 - Časť: IV. Stredoveké stoly
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch22.typ`
-- Predchádzajúca: [[kapitoly/kap-21-pilaf-a-serbet]] · Nasledujúca: [[kapitoly/kap-23-muskatovy-oriesok]]
+- Predchádzajúca: [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] · Nasledujúca: [[kapitoly/kap-23-kava]]
 
 ## Z osnovy
-Mokka, súfiji, osmanské a európske kaviarne.
+palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
 
 ## Plán
 *(zatiaľ nie je)*

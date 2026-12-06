@@ -1,12 +1,12 @@
-# Kapitola 32: Guláš, kari a pizza: jedlo ako identita
+# Kapitola 30: Pálenka: gin, vodka, slivovica a prohibícia
 
 - Časť: VI. Priemyselný tanier
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch32.typ`
-- Predchádzajúca: [[kapitoly/kap-31-hladomor-a-hnojiva]] · Nasledujúca: [[kapitoly/kap-33-michelin-a-instagram]]
+- Súbor: `typst/kapitoly/ch30.typ`
+- Predchádzajúca: [[kapitoly/kap-29-opium-a-ukradnuty-caj]] · Nasledujúca: [[kapitoly/kap-31-chlad]]
 
 ## Z osnovy
-národné jedlá, ktoré vznikli nedávno.
+destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
 
 ## Plán
 *(zatiaľ nie je)*

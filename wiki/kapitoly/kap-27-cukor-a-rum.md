@@ -1,12 +1,12 @@
-# Kapitola 27: Kakao a čokoláda
+# Kapitola 27: Cukor a rum
 
 - Časť: V. Výmena svetov
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch27.typ`
-- Predchádzajúca: [[kapitoly/kap-26-cukor-a-rum]] · Nasledujúca: [[kapitoly/kap-28-opium-a-ukradnuty-caj]]
+- Predchádzajúca: [[kapitoly/kap-26-cili-dobyva-svet]] · Nasledujúca: [[kapitoly/kap-28-kakao-a-cokolada]]
 
 ## Z osnovy
-od mayského nápoja po tabuľku.
+plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
 
 ## Plán
 *(zatiaľ nie je)*
