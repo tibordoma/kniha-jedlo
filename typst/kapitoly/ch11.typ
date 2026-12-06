@@ -87,11 +87,11 @@ Soľ teda nebola len potravinou. Bola tovarom, peniazmi a pre štáty spoľahliv
 
 Kým Rimania a Číňania stavali na soli štáty, v strednej Európe sa soľ stala základom kráľovských pokladníc o niečo neskôr. Neďaleko Krakova sa v 13.~storočí pri kopaní studní narazilo na kamennú soľ a vo Wieliczke a v neďalekej Bochni vznikli bane, ktoré sa stali majetkom poľských kráľov. Podľa legendy ich Poľsku priniesla uhorská princezná Kinga, dcéra kráľa Belu~IV. Keď sa vydávala za krakovského kniežaťa, vraj si ako veno vypýtala soľ, hodila svoj prsteň do soľnej bane v Uhorsku a robotníci ho potom našli v prvom kuse soli vykopanom vo Wieliczke. Baníci si z nej urobili patrónku a v 19. a 20.~storočí jej vytesali sto metrov pod zemou celý kostol zo soli, s oltárom, sochami aj lustrami zo soľných kryštálov (obrázok~@fig:kinga). Wieliczka a Bochnia patrili v roku 1978 medzi prvé miesta, ktoré UNESCO zapísalo do zoznamu svetového dedičstva @wieliczka-unesco.
 
-// #figure(
-//   image("../obrazky/ch11/11-03-wieliczka-kinga.jpg", width: 80%),
-//   placement: auto,
-//   caption: [Kaplnka svätej Kingy v soľnej bani Wieliczka, vytesaná zo soli v rokoch 1896 – 1963. Wikimedia Commons],
-// ) <fig:kinga>
+#figure(
+  image("../obrazky/ch11/11-03-wieliczka-kinga.jpg", width: 80%),
+  placement: auto,
+  caption: [Kaplnka svätej Kingy v soľnej bani Wieliczka, asi sto metrov pod zemou. Steny, sochy aj lustre sú zo soli, tesali ich baníci v rokoch 1896 – 1963. Foto: Antony Stanley (CC BY-SA 2.0), Wikimedia Commons],
+) <fig:kinga>
 
 Uhorsko, ku ktorému patrilo aj Slovensko, malo svoju soľ hlavne v Sedmohradsku a v Marmarošskej župe a uhorskí králi si ju strážili ako výsadu koruny. Soľ smel predávať len kráľ, cez soľné úrady a sklady rozmiestnené po krajine, a príjmy z nej patrili k najväčším, aké kráľovská pokladnica mala. Jediné soľné ložisko, ktoré sa na území dnešného Slovenska ťažilo, leží pri Prešove a obec, ktorá na ňom vyrástla, nesie meno, ktoré netreba vysvetľovať: Solivar. Slané pramene tu ľudia využívali už v stredoveku, no v roku 1571 začali kopať šachtu, ktorá dostala meno Leopold, a o rok neskôr sa začala ťažba kamennej soli v hĺbke @solivar. Pre bane mala soľ jednu zradnú vlastnosť: rozpúšťa sa vo vode. V roku 1752 prenikla do solivarskej bane podzemná voda a zatopila ju. Baníci ju už neodčerpali, no prišli na to, ako z nešťastia urobiť výhodu. Voda v bani sa nasýtila soľou a stala sa z nej soľanka. Odvtedy sa v Solivare soľ neťažila, ale varila. Soľanku z hlbín čerpali kone, ktoré krúžili v drevenej budove nad šachtou a poháňali veľký navijak, ktorému sa hovorí gápeľ. Z šachty tiekla drevenými rúrami do zásobníkov a odtiaľ do varní, kde sa na veľkých železných panviciach odparovala.
 
