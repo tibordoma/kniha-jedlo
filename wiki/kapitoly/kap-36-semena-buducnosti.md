@@ -1,12 +1,12 @@
-# Kapitola 30: Chlad: konzerva, chladená loď a banánové republiky
+# Kapitola 36: Semená budúcnosti: od Vavilova po Borlauga
 
 - Časť: VI. Priemyselný tanier
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch30.typ`
-- Predchádzajúca: [[kapitoly/kap-29-palenka]] · Nasledujúca: [[kapitoly/kap-31-hladomor-a-hnojiva]]
+- Súbor: `typst/kapitoly/ch36.typ`
+- Predchádzajúca: [[kapitoly/kap-35-maso-bez-zvierata]] · Nasledujúca: —
 
 ## Z osnovy
-Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
+banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 
 ## Plán
 *(zatiaľ nie je)*

@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|Mosaico con anforetta di ''garum'', rinvenuto a Pompei nella Casa di Umbricius Scaurus (I), (regio VII, 16, Insula Occidentalis 15), inv. SAP 15190. Sull'anforetta l'iscrizione recita "''G(ari) f(los) scom(bri) / Scauri / ex offi(ci)na Scau/ri''". Questo si traduce: "Il fiore gari di Scauri dalla fabbrica di Scauri".}}
+{{en|1=Garum, picture from the villa of Aulus Umbricius Scaurus, [[Pompeii]]: G(ari) F(los) SCOM(bri) SCAURI EX OFFI(ci)NA SCAURI. This translates: "The gari flower of Scauri from the factory of Scauri".}}
+{{de|1=Eine von vier Mosaiken, die die Ecken des Atriums der Villa des berühmten Garum-Produzenten  (Fischsoße-Produzenten) Aulus Umbricius Scaurus schmückten. Die hier gezeigte Amphore stand für die beste der vier Sorten, die Makrelentunke: G(ari) F(los) SCOM(bri) SCAURI EX OFFI(ci)NA SCAURI. Das bedeutet übersetzt: „Die Gari-Blume von Scauri aus der Manufaktur von Scauri“.}}
+{{fr|1=L'une des quatre mosaïques qui ornaient les coins de l'atrium dans la villa d'Aulus Umbricius Scaurus, célèbre producteur de garum, à Pompéi. L'amphore représentée contient la meilleure de ses quatre sortes, du garum de maquereau: G(ari) F(los) SCOM(bri) SCAURI EX OFFI(ci)NA SCAURI}}}}
+|Source={{Own}}
+|Author=[[User:Claus Ableiter|Claus Ableiter]]
+|Date=2007
+|Permission=
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-3.0|GFDL}}
+
+[[Category:Garum]]
+[[Category:Ancient Roman mosaics from Pompeii|Anfora]]
+[[Category:Ancient Roman inscriptions in Pompeii]]
+[[Category:Amphoras depicted in mosaics]]
+[[Category:Commerce in Pompeii]]
+[[Category:Casa di Umbricius Scaurus I (VII.16.15)]]
+[[Category:Taken with Fujifilm FinePix S9500]]

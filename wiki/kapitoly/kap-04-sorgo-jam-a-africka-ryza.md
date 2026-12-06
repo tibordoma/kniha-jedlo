@@ -34,7 +34,7 @@ Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc
 
 **Obrázky (návrh)**
 - AI: úvodná scéna – žatva africkej ryže z kanoe vo vnútornej delte Nigeru (prompt poslaný autorovi).
-- SVG mapa: Afrika – zelená Sahara (jazerá), centrá domestikácie (sorgo, perlové proso, africká ryža, jam, kávovník v Etiópii len ako odkaz na kap. 22, teff a enset).
+- SVG mapa: Afrika – zelená Sahara (jazerá), centrá domestikácie (sorgo, perlové proso, africká ryža, jam, kávovník v Etiópii len ako odkaz na kap. 23, teff a enset).
 - SVG technická schéma podľa rešerše (mažiar a tĺk, alebo plávajúca ryža a záplava).
 - Wikimedia: Veľká mešita v Djenné (Djenné), sorgo na poli, jamy na trhu, botanická tabuľa.
 
@@ -50,7 +50,7 @@ Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc
 - Plodiny: [[plodiny/sorgo]] (karta), [[plodiny/africka-ryza]], [[plodiny/jam]]; perlové proso, fonio, palma olejná, vigna, okra, melón vodový v texte.
 - Miesta: [[miesta/afrika-domestikacia]].
 - Pramene: mcintosh1981, cubry2018, choi2019, winchell2017, scarcelli2019, renner2021, carney2001, eltis2007, ibnbattuta1929; [[pramene/zelena-sahara]], [[pramene/cirok-slovensko]], [[pramene/ibnbattuta-walata]], [[pramene/carney-eltis]].
-- Odkazy dopredu: kap. 6 (mlieko), kap. 7 (Egypt), kap. 22 (káva), časť V (plodiny cestujú, palmový olej).
+- Odkazy dopredu: kap. 6 (mlieko), kap. 7 (Egypt), kap. 23 (káva), časť V (plodiny cestujú, palmový olej).
 
 ## Obrázky (stav)
 - `04-01-delta-nigeru-ai.jpg` – AI ilustrácia od autora (originál). Drobnosť: metliny pripomínajú ázijskú ryžu.

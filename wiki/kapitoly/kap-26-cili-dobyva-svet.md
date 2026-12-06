@@ -1,12 +1,12 @@
-# Kapitola 26: Cukor a rum
+# Kapitola 26: Čili dobýva svet: Sečuán, kimči, kari, paprika
 
 - Časť: V. Výmena svetov
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch26.typ`
-- Predchádzajúca: [[kapitoly/kap-25-cili-dobyva-svet]] · Nasledujúca: [[kapitoly/kap-27-kakao-a-cokolada]]
+- Predchádzajúca: [[kapitoly/kap-25-kolumbovska-vymena]] · Nasledujúca: [[kapitoly/kap-27-cukor-a-rum]]
 
 ## Z osnovy
-plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
+ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili – overiť datovanie).
 
 ## Plán
 *(zatiaľ nie je)*

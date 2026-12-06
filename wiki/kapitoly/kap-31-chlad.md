@@ -1,12 +1,12 @@
-# Kapitola 35: Semená budúcnosti: od Vavilova po Borlauga
+# Kapitola 31: Chlad: konzerva, chladená loď a banánové republiky
 
 - Časť: VI. Priemyselný tanier
 - Stav: osnova
-- Súbor: `typst/kapitoly/ch35.typ`
-- Predchádzajúca: [[kapitoly/kap-34-maso-bez-zvierata]] · Nasledujúca: —
+- Súbor: `typst/kapitoly/ch31.typ`
+- Predchádzajúca: [[kapitoly/kap-30-palenka]] · Nasledujúca: [[kapitoly/kap-32-hladomor-a-hnojiva]]
 
 ## Z osnovy
-banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
+Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
 
 ## Plán
 *(zatiaľ nie je)*

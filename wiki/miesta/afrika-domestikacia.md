@@ -3,5 +3,5 @@
 - Východný Sudán (Butana): sorgo [[pramene/winchell2017]]; Kordofán: melón vodový [[pramene/renner2021]].
 - Sahel (Mali): perlové proso; fonio.
 - Povodie Nigeru a lesy: jam [[pramene/scarcelli2019]]; palma olejná, vigna.
-- Etiópia: teff, enset, kávovník (kap. 22).
+- Etiópia: teff, enset, kávovník (kap. 23).
 - Walata (Mauritánia): Ibn Battúta [[pramene/ibnbattuta-walata]].

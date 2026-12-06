@@ -103,3 +103,20 @@
 - Plán schválený (AI ilustrácia Eleazára). 4 podkapitoly; scéna z 2 Mak 6 (Gutenberg, uložené v raw/pramene/).
 - Rešerš: Lv 11, Herodotos II 47, Sapir-Hen 2015, Meiri 2013, Redding 2015 (Crossref), Douglasová, Harris, Maimonides, trichinela.
 - Obrázky: obeta prasaťa na kylixe (CC BY 2.5), mapa južnej Levanty. Znak 家 sa sádza náhradným písmom.
+
+## [2026-12-05] upratovanie | Zmazané archívy cestopisu a dejepisu
+- Na pokyn autora odstránené z vetvy archívy `zdroj typst.*` a `dejepis skrateny.*` (198 MB). Potrebné časti sú v repozitári: etalóny v `raw/etalon/`, šablóna v `typst/`. Archívy ostávajú v histórii gitu (commit pred týmto).
+
+## [2026-12-05] plán | Kap. 10 Olivy, garum a rímske amfory
+- Kap. 9 bez pripomienok („pokračuj“). Plán kap. 10 a AI prompt poslané autorovi.
+
+## [2026-12-05] kapitola | Kap. 10 Olivy, garum a rímske amfory – napísaná; časť II hotová
+- Plán schválený (AI ilustrácia dielne na garum). 4 podkapitoly; scéna u A. Umbricia Scaura (Curtis 1984).
+- Rešerš: Langgut a Garfinkel 2022 (olivovník), Apicius (Gutenberg), Geoponika, Monte Testaccio, Gerulata.
+- Obrázky: Scaurova mozaika (CC BY-SA 3.0), Monte Testaccio (CC BY-SA 4.0), mapa, technická schéma lisu.
+- Bibliografia: položky z Gutenbergu bez poznámky „E-kniha č.“, s rokom vydania prekladu.
+- Časť II (kap. 7 – 10) hotová → pripomenúť autorovi nezávislú kontrolu časti II (7 rolí).
+
+## [2026-12-06] osnova | Nová kap. 21 o príbore
+- Autor: téma jedenia rukami, paličkami a príborom. Zaradená ako kap. 21 v časti IV; kap. 21 – 35 prečíslované na 22 – 36 (stránky wiki premenované, index, osnova, main.typ, krížové odkazy vo wiki). Napísané kapitoly 1 – 10 odkazy s číslami nemajú, nemenili sa.
+- Ďalej: nezávislá kontrola časti II (kap. 7 – 10, 7 rolí).

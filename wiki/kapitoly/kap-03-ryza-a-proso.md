@@ -18,7 +18,7 @@ Etalón pred písaním: E1 (veda ako príbeh) a E2 (dejiny, pramene, mýty). Roz
 **Podkapitoly**
 1. *Najstaršie rezance: proso zo Žltej rieky.* Dva druhy prosa (proso siate a bér taliansky), sprašová krajina severu, zásobné jamy v Cch’-šane (Cishan) s ~109 m³ zrna, proso pred 10 000 rokmi (Lu a i. 2009). Prečo proso: rýchlo rastie, znesie sucho.
 2. *Ryža z bažín Jang-c’-ťiang.* Divá ryža v močiaroch dolného Jang-c’-ťiangu, Šang-šan (~10 000 rokov), Kchua-chu-čchiao (kanoe, ~8000), Che-mu-tu a Tchien-luo-šan (Tianluoshan): podiel nerozpadavých kláskov rástol z 27 na 39 % za 300 rokov (Fuller a i. 2009) – aj ryža sa domestikovala pomaly (spätný odkaz na kap. 2).
-3. *Rastlina, ktorá dýcha pod vodou: ako funguje mokré pole.* Prevzdušňovacie pletivo (aerenchým) v stonke a koreňoch, zaplavené pole potláča burinu, sinice viažu dusík, terasy a hrádzky; metán z polí (krátko, s mostom do kap. 35). Technická schéma mokrého poľa a terás.
+3. *Rastlina, ktorá dýcha pod vodou: ako funguje mokré pole.* Prevzdušňovacie pletivo (aerenchým) v stonke a koreňoch, zaplavené pole potláča burinu, sinice viažu dusík, terasy a hrádzky; metán z polí (krátko, s mostom do kap. 36). Technická schéma mokrého poľa a terás.
 4. *Najstaršie víno sveta: Ťia-chu.* Kvasený nápoj z ryže, medu a hlohu alebo hrozna spred 9000 rokov (McGovern a i. 2004) – alkoholová niť knihy; most na kap. 7 a 19.
 5. *Dve Číny: proso na severe, ryža na juhu.* Liang-ču (Liangzhu) – mesto s hrádzami a sýpkami ryže (~5000 rokov, UNESCO), príchod pšenice zo západu (~4500 rokov), hranica ryže a pšenice dodnes; krátko „ryžová teória“ psychológov (Talhelm 2014 – SPORNÉ).
 6. *Ryža pre polovicu ľudstva* (poučná záverečná podkapitola). Šírenie ryže do juhovýchodnej Ázie, Kórey a Japonska (len náznak, Japonsko kap. 20), indica a japonica. Proso sa medzitým dostalo až do Európy. Most na kap. 4: v tom istom čase domestikovali svoju ryžu aj ľudia v delte Nigeru.
@@ -52,7 +52,7 @@ Etalón pred písaním: E1 (veda ako príbeh) a E2 (dejiny, pramene, mýty). Roz
 - Plodiny: [[plodiny/ryza]] (karta), [[plodiny/proso]].
 - Miesta: [[miesta/cina-ryza-proso]].
 - Pramene: lu2005, lu2009, zong2007, fuller2009, mcgovern2004, liu2017, talhelm2014, filipovic2020; [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].
-- Odkazy dopredu: kap. 5 a 24 (zemiaky, kukurica), kap. 7 (slad, pivo), kap. 19 (plesne, saké), kap. 20 (Japonsko), kap. 35 (metán).
+- Odkazy dopredu: kap. 5 a 25 (zemiaky, kukurica), kap. 7 (slad, pivo), kap. 19 (plesne, saké), kap. 20 (Japonsko), kap. 36 (metán).
 
 ## Obrázky (stav)
 - `03-01-latia-ai.jpg` – AI ilustrácia od autora (2000 × 1117, originál). Drobnosti: nôž vľavo dole pôsobí ako moderný oceľový, rezance sú hrubé, snopy pripomínajú pšenicu.

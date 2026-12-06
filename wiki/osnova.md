@@ -1,8 +1,8 @@
 # Osnova knihy – schválená 2026-12-04
 
-Stav: schválená autorom 2026-12-04 (35 kapitol), so zapracovaným posudkom nezávislého redaktora a témami autora (Michelin, gastroturistika a Instagram, náhrady mäsa, rastlinná strava). Každá kapitola má stránku v `kapitoly/`; táto stránka ostáva ako prehľad.
+Stav: schválená autorom 2026-12-04 (35 kapitol); 2026-12-06 pridaná kap. 21 o príbore (36 kapitol, ďalšie sa posunuli o jednu), so zapracovaným posudkom nezávislého redaktora a témami autora (Michelin, gastroturistika a Instagram, náhrady mäsa, rastlinná strava). Každá kapitola má stránku v `kapitoly/`; táto stránka ostáva ako prehľad.
 
-Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo nápoji, jednom mieste a jednom období. Alkohol tvorí niť: pivo (7) → víno (8) → alembik (15) → chmeľové pivo (16) → saké a ryžové víno (19) → káva ako „triezvy“ nápoj (22) → rum (26) → gin, vodka, slivovica, prohibícia (29).
+Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo nápoji, jednom mieste a jednom období. Alkohol tvorí niť: pivo (7) → víno (8) → alembik (15) → chmeľové pivo (16) → saké a ryžové víno (19) → káva ako „triezvy“ nápoj (23) → rum (27) → gin, vodka, slivovica, prohibícia (30).
 
 ## I. Prvé sústa
 1. **Oheň: prečo človek varí** – varenie ako biologický zlom; spory o to, kedy ľudia ovládli oheň.
@@ -31,27 +31,30 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 18. **Čaj v Číne: od lieku po čaj za kone** – Lu Jü, čaj za dynastie Sung, čajovo-konská cesta.
 19. **Sója, saké a umami: kvasená Ázia** – sójové pasty, sójová omáčka, ryžové víno a saké, Kórea a Čína.
 20. **Japonský stôl: ryža, ryby a zákaz mäsa** – budhistické zákazy, suši ako konzerva, objav umami.
-21. **Pilaf a šerbet: Istanbul a Isfahán** – palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
-22. **Káva: z Etiópie a Jemenu do kaviarní** – Mokka, súfiji, osmanské a európske kaviarne.
+21. **Prsty, paličky a vidlička: ako sa jedlo dostane do úst** – jedenie rukami, paličkami, lyžicou a vidličkou v rôznych kútoch sveta; byzantská princezná s vidličkou v Benátkach, paličky v Číne a Japonsku, pravá ruka v Indii a na Blízkom východe, cesta vidličky Európou a vznik spôsobov pri stole. *(téma autora, 2026-12-06)*
+22. **Pilaf a šerbet: Istanbul a Isfahán** – palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
+23. **Káva: z Etiópie a Jemenu do kaviarní** – Mokka, súfiji, osmanské a európske kaviarne.
 
 ## V. Výmena svetov
-23. **Muškátový oriešok: Banda a VOC** – ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
-24. **Kolumbovská výmena** – čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
-25. **Čili dobýva svet: Sečuán, kimči, kari, paprika** – ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili – overiť datovanie).
-26. **Cukor a rum** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
-27. **Kakao a čokoláda** – od mayského nápoja po tabuľku.
-28. **Ópium a ukradnutý čaj** – ópiové vojny, Robert Fortune, čaj v Assame.
+24. **Muškátový oriešok: Banda a VOC** – ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
+25. **Kolumbovská výmena** – čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
+26. **Čili dobýva svet: Sečuán, kimči, kari, paprika** – ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili – overiť datovanie).
+27. **Cukor a rum** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
+28. **Kakao a čokoláda** – od mayského nápoja po tabuľku.
+29. **Ópium a ukradnutý čaj** – ópiové vojny, Robert Fortune, čaj v Assame.
 
 ## VI. Priemyselný tanier
-29. **Pálenka: gin, vodka, slivovica a prohibícia** – destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
-30. **Chlad: konzerva, chladená loď a banánové republiky** – Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
-31. **Hladomor a hnojivá: Írsko, guáno, Haber – Bosch** – hlad, guánové ostrovy, chlieb zo vzduchu.
-32. **Guláš, kari a pizza: jedlo ako identita** – národné jedlá, ktoré vznikli nedávno.
-33. **Michelin a Instagram: jedlo ako cieľ cesty** – od prvej reštaurácie cez sprievodcu, ktorý mal pneumatikárom predávať cesty autom, po gastroturistiku a jedlo fotené pre sociálne siete. *(téma autora, 2026-12-04)*
-34. **Mäso bez zvieraťa: od budhistického tofu po bunkové mäso** – napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, Beyond a Impossible, mäso z bioreaktora. Vegetariánstvo Indie (14) a budhistické zákazy (20) sa len pripomenú. *(téma autora, 2026-12-04)*
-35. **Semená budúcnosti: od Vavilova po Borlauga** – banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
+30. **Pálenka: gin, vodka, slivovica a prohibícia** – destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
+31. **Chlad: konzerva, chladená loď a banánové republiky** – Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
+32. **Hladomor a hnojivá: Írsko, guáno, Haber – Bosch** – hlad, guánové ostrovy, chlieb zo vzduchu.
+33. **Guláš, kari a pizza: jedlo ako identita** – národné jedlá, ktoré vznikli nedávno.
+34. **Michelin a Instagram: jedlo ako cieľ cesty** – od prvej reštaurácie cez sprievodcu, ktorý mal pneumatikárom predávať cesty autom, po gastroturistiku a jedlo fotené pre sociálne siete. *(téma autora, 2026-12-04)*
+35. **Mäso bez zvieraťa: od budhistického tofu po bunkové mäso** – napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, Beyond a Impossible, mäso z bioreaktora. Vegetariánstvo Indie (14) a budhistické zákazy (20) sa len pripomenú. *(téma autora, 2026-12-04)*
+36. **Semená budúcnosti: od Vavilova po Borlauga** – banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 
 ## Posudok redaktora (2026-12-04) – stručne
+
+*Čísla kapitol v posudku sú podľa pôvodnej osnovy s 35 kapitolami (od 21 vyššie o jednu menej).*
 
 - Doplnené: európsky stredovek (16, 17), Afrika (4), tabu (9), banán (30), identita (32), pálenka pred prohibíciou (29).
 - Zrušená samostatná kapitola o Hodvábnej ceste (nemala vlastnú plodinu, prekrývala sa s 12 a 13); materiál ide do 13, 18 a 23.

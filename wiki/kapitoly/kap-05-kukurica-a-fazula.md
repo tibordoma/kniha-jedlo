@@ -28,7 +28,7 @@ Rámčeky: karta kukurice, botanická tabuľa (Blanco, Zea mays), mýtus, ako to
 - Plodiny: [[plodiny/kukurica]] (karta, tabuľa Blanco), [[plodiny/zemiak]]; tekvica, fazuľa, čili, quinoa v texte.
 - Miesta: [[miesta/amerika-domestikacia]].
 - Pramene: piperno2001, matsuoka2002, piperno2009, smith1997, spooner2005, fao1992, casal1762; [[pramene/matsuoka-piperno]], [[pramene/nixtamalizacia-pelagra]], [[pramene/cuno]], [[pramene/popol-vuh]].
-- Odkazy dopredu: kap. 6 (mlieko), kap. 24 (kolumbovská výmena), kap. 25 (čili).
+- Odkazy dopredu: kap. 6 (mlieko), kap. 25 (kolumbovská výmena), kap. 26 (čili).
 
 ## Obrázky (stav)
 - `05-01-guila-naquitz-ai.jpg` – AI ilustrácia od autora. Pozor: na stene visí luk a šípy – anachronizmus (v Mezoamerike vtedy vrhač oštepov), tekvice ako dnešné; autor informovaný.
