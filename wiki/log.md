@@ -124,3 +124,7 @@
 ## [2026-12-06] kontrola | Nezávislá kontrola časti II (7 rolí)
 - Výsledky v [[kontroly/cast-2]]. Jasné chyby opravené rovno v ch07 – ch10 (fakty, objektivita, logika, jazyk), nadpis v ch03, predhovor (36 kapitol), literatura.bib (sapirhen2013, Frandsen, čísla zošitov), 7 schém a máp prekreslených.
 - Autorovi: A1 dĺžka kap. 8 – 10, A2 scéna kap. 10, A3 doplnenie drift.md.
+
+## [2026-12-06] kapitoly | Rozšírenie kap. 7, 8, 10 (A1)
+- Autor: A1 rozšíriť nie umelo, A2 scéna kap. 10 ostáva, A3 drift čiastočne (zapísané v rozhodnutia.md a drift.md).
+- Kap. 7: objav cintorína stavebníkov pyramíd (1990) z rámčeka do textu. Kap. 8: jaskyňa Areni rozpovedaná, karta plodiny vinič, nový nadpis podkapitoly. Kap. 10: chémia gara krok za krokom, Dressel a nápisy na amforách v texte namiesto rámčeka, karta plodiny olivovník. Kap. 9 bez zmeny. Nový bib záznam hawass-hrobky.

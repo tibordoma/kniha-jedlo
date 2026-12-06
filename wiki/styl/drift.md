@@ -21,3 +21,11 @@ Takto sme to opravili: rámčeky len kde je látka; kapitola končí mostom aleb
 ## Kap. 4, 5 – scéna bez udalosti (2026-12-04)
 Takto to bolo: päť zo šiestich scén bol anonymný praveký výjav, štyri z nich „ľudia pri ohni pripravujú jedlo“; kap. 4 pohľadnica (volavky, dym, „večer sa bude jesť ryža s rybou“), kap. 6 s tézou kapitoly v kurzíve.
 Takto sme to opravili: do scény udalosť alebo skutočný človek (ako Harlan v kap. 2); v časti II scény z písomných dokladov s menovanými ľuďmi.
+
+## Kap. 7 – 10 – rovnaký typ otázky a mapy (kontrola časti II, 2026-12-06)
+Takto to bolo: Na zamyslenie bolo vo všetkých štyroch kapitolách typu „a my dnes?“ (bločky, alkohol dnes, mäso, ktoré by ste nejedli, sto kilometrov od domu). Odkaz na mapu stál vo všetkých štyroch na konci úvodného odseku, trikrát vnútri pointovanej otázky („Kde sa vzal (mapa 9.3)?“).
+Takto sa to má: otázku na zamyslenie striedať (dilema historickej postavy, „čo keby“, otázka, na ktorú pramene nedávajú odpoveď) a niekedy aj dnešnú. Odkaz na mapu tam, kde sa o mieste prvý raz hovorí.
+
+## Kap. 7 – 9 – most, ktorý vyzradí ďalšiu kapitolu (2026-12-06)
+Takto to bolo: most do kap. 8 opísal Tutanchamonove džbány s ročníkom a menom vinára, ktoré kap. 8 potom rozpráva celé; most do kap. 9 vyrozprával Herodotových egyptských pastierov svíň.
+Takto sa to má: most fakt ďalšej kapitoly len naznačí (obraz, otázka). V hotových kapitolách sa to plošne neopravuje.

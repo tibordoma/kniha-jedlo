@@ -43,6 +43,9 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-05 – Kap. 8 bez pripomienok (autor poslal ilustráciu a „pokračuj“).
 - 2026-12-05 – Kap. 9 bez pripomienok; archívy cestopisu a dejepisu môžu z GitHubu zmiznúť. – Autor.
 - 2026-12-06 – Nová kap. 21 „Prsty, paličky a vidlička: ako sa jedlo dostane do úst“ v časti IV (za Japonským stolom). Osnova má 36 kapitol; pôvodné kap. 21 – 35 majú teraz čísla 22 – 36 (čísla v starších záznamoch sa vzťahujú na pôvodnú osnovu). – Autor.
+- 2026-12-06 – Kontrola časti II: kap. 7 – 10 sa rozšíria, ale nie umelo – len tam, kde je naozaj čo pútavo rozpovedať. – Autor (A1).
+- 2026-12-06 – Úvodná scéna kap. 10 ostáva pri Scaurovej dielni (bez vymysleného kupca a Vezuvu). – Autor (A2).
+- 2026-12-06 – Drift z časti II (A3): Na zamyslenie nemá byť vždy typu „a my dnes?“; odkaz na mapu a mapa tam, kde sa hodí, nie automaticky na konci úvodného odseku; most má fakt ďalšej kapitoly len naznačiť, no plošne sa to v hotových kapitolách neopravuje. Rovnaký chvost kapitoly (most → Na cestách → Na zamyslenie → Zhrnutie) nie je tik a kratšia kapitola nie je drift, ak je menej látky. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -53,4 +56,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Kontrola časti II hotová 2026-12-06 ([[kontroly/cast-2]]) → čaká na odpovede autora na A1 – A3.
+- Kontrola časti II hotová 2026-12-06 ([[kontroly/cast-2]]); A1 – A3 rozhodnuté, rozširovanie kap. 7 – 10 prebieha.

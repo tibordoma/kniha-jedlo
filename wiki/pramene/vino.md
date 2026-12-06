@@ -13,3 +13,10 @@
 - Vix – hrob „Pani z Vix“ pod Mont Lassois (Burgundsko), asi 500 pred n. l. (alebo 470); krater 1,63 – 1,64 m, 208,6 kg, najväčšia zachovaná grécka bronzová nádoba, vyrobená asi 530 pred n. l. (grécka dielňa v južnej Itálii, možno Sybaris), objem asi 1100 l (Wikipedia; overiť). Výskum 99 nádob z Vix (PLOS One 2019).
 - Slovensko: začiatky vinohradníctva nedatované presne, nálezy nožov, semien a nádob kladú vznik do 3. stor. n. l. (učebnica UCM Trnava); najstaršia písomná zmienka o vinohradníctve v Malokarpatskej oblasti 1249 (tamže). Slovenská časť Tokaja – 7 obcí (Malá Tŕňa, Veľká Tŕňa, Čerhov, Černochov, Slovenské Nové Mesto, Bara, Viničky) – všeobecne známe.
 - Pindaros, 1. olympijská óda: „Najlepšia je voda“ (Ariston men hydor) – úvod (všeobecne známe).
+
+## Areni-1 (doplnené 2026-12-06)
+- Jaskyňa nad riekou Arpa pri dedine Areni (Arménsko); výskum od 2007 (B. Gasparjan, G. Arešjan), chémia H. Barnard, J. Archaeol. Sci. 2011 (@barnard2011).
+- Plytká hlinená vaňa asi 1 m, odtok do kade zapustenej asi 60 cm (asi 52 – 57 l); malvidín na dne kade a vo vani (Arešjan: mohol by byť aj z granátových jabĺk); jadierka, šupky, stopky, vysušené vetvičky; datovanie asi 4100 – 4000 pred n. l.
+- Okolo asi 20 hrobov, poháre v hroboch a pri nich → víno zrejme na obrady za mŕtvych.
+- V tej istej jaskyni kožený krpec, asi 3500 pred n. l. (najstaršia známa topánka).
+- https://www.nationalgeographic.com/culture/article/110111-oldest-wine-press-making-winery-armenia-science-ucla ; https://www.sciencedaily.com/releases/2011/01/110111133236.htm

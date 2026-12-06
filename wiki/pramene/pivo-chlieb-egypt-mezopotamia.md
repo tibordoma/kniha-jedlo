@@ -10,3 +10,6 @@
 - **Meketreho model pekárne a pivovaru** – Met 20.3.12, 12. dynastia, asi 1981 – 1975 pred n. l., Théby, hrobka TT 280, výkopy 1920; Met Open Access (public domain).
 - **Obetná formula** ḥtp-dj-nsw: „…obetu, ktorú dáva kráľ… tisíc chlebov a tisíc (džbánov) piva, tisíc volov a hydiny…“ – štandardná formula (všeobecne známe).
 - **Slovo pivo** – praslovanské *pivo od *piti, pôvodne „nápoj“ (etymológia, Machek) – overiť pri písaní.
+
+## Cintorín stavebníkov pyramíd (doplnené 2026-12-06)
+- 14. 4. 1990: kôň americkej turistky zakopol južne od Sfingy o múrik z nepálených tehál → hrobka s klenutou komorou a dvoma nepravými dverami; Z. Hawass: asi 600 hrobov robotníkov a 30 väčších hrobiek (predáci), horná časť 43 väčších hrobiek. (@hawass-hrobky, https://play.guardians.net/hawass/buildtomb.htm)
