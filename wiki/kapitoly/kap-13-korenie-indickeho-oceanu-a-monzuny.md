@@ -12,7 +12,7 @@
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 12): Rimania v prístavoch južnej Arábie objavujú tovar z krajiny za oceánom; vietor, ktorý pol roka fúka jedným a pol roka druhým smerom (monzún sa tu prvý raz pomenuje).
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

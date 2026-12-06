@@ -135,3 +135,6 @@
 
 ## [2026-12-06] osnova | Hummus, tofu, rastlinné mlieka
 - Autor súhlasil: tofu a sójové mlieko kap. 19, mandľové mlieko kap. 16, dnešné rastlinné mlieka kap. 35, hummus kap. 33 (osnova, stránky kapitol, rozhodnutia). Kap. 11: doplnená čínska ilustrácia vŕtania (autor stiahol).
+
+## [2026-12-06] kapitola | Kap. 12 Kadidlová cesta napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/kadidlo]], raw/pramene/plinius-xii-kadidlo-rackham.txt. Obrázky: 12-01 AI, 12-02 reliéf Punt, 12-03 kadidlovník, 12-04 mapa. Mýtus – kadidlo nevážilo zlato (prepočet podľa Plínia). Most do kap. 13 cez monzún bez pomenovania.
