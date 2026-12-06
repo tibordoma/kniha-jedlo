@@ -137,8 +137,8 @@
 #include "kapitoly/ch09.typ"  // 9. Čisté a nečisté: bravčové a prvé tabu
 #include "kapitoly/ch10.typ"  // 10. Olivy, garum a rímske amfory
 
-// #part[Cesty vône]
-// #include "kapitoly/ch11.typ"  // 11. Soľ: od Hallstattu po Solivar
+#part[Cesty vône]
+#include "kapitoly/ch11.typ"  // 11. Soľ: od Hallstattu po Solivar
 // #include "kapitoly/ch12.typ"  // 12. Kadidlová cesta
 // #include "kapitoly/ch13.typ"  // 13. Korenie Indického oceánu a monzúny
 // #include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru

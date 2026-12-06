@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="250pt" viewBox="0 0 453.5 250">
+<rect width="453.5" height="250" fill="white"/>
+<text x="75.6" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. Slnko</text>
+<text x="75.6" y="26.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="italic">morské soľné polia</text>
+<text x="226.8" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. Oheň</text>
+<text x="226.8" y="26.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="italic">varenie soľanky</text>
+<line x1="151.16666666666666" y1="8" x2="151.16666666666666" y2="180" stroke="#DDD" stroke-width="0.6"/>
+<text x="377.9" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. Baňa</text>
+<text x="377.9" y="26.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="italic">kamenná soľ v hore</text>
+<line x1="302.3333333333333" y1="8" x2="302.3333333333333" y2="180" stroke="#DDD" stroke-width="0.6"/>
+<circle cx="120" cy="44" r="9" fill="#F0B43C"/>
+<line x1="132.0" y1="44.0" x2="136.0" y2="44.0" stroke="#F0B43C" stroke-width="1.2"/>
+<line x1="128.5" y1="52.5" x2="131.3" y2="55.3" stroke="#F0B43C" stroke-width="1.2"/>
+<line x1="120.0" y1="56.0" x2="120.0" y2="60.0" stroke="#F0B43C" stroke-width="1.2"/>
+<line x1="111.5" y1="52.5" x2="108.7" y2="55.3" stroke="#F0B43C" stroke-width="1.2"/>
+<line x1="108.0" y1="44.0" x2="104.0" y2="44.0" stroke="#F0B43C" stroke-width="1.2"/>
+<line x1="111.5" y1="35.5" x2="108.7" y2="32.7" stroke="#F0B43C" stroke-width="1.2"/>
+<line x1="120.0" y1="32.0" x2="120.0" y2="28.0" stroke="#F0B43C" stroke-width="1.2"/>
+<line x1="128.5" y1="35.5" x2="131.3" y2="32.7" stroke="#F0B43C" stroke-width="1.2"/>
+<path d="M8,110 Q20,104 32,110 L32,150 L8,150 Z" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.6"/>
+<text x="20.0" y="162.0" font-family="Lato" font-size="7" fill="#4F8597" text-anchor="middle" font-weight="normal" font-style="italic">more</text>
+<rect x="36" y="120" width="32" height="10" fill="#BFD9E2" stroke="#7FA9B8" stroke-width="0.5"/>
+<rect x="34" y="130" width="36" height="6" fill="#C9B48F"/>
+<rect x="72" y="123" width="32" height="7" fill="#D3E5EB" stroke="#7FA9B8" stroke-width="0.5"/>
+<rect x="70" y="130" width="36" height="6" fill="#C9B48F"/>
+<rect x="108" y="126" width="32" height="4" fill="#E8EEEC" stroke="#7FA9B8" stroke-width="0.5"/>
+<rect x="106" y="130" width="36" height="6" fill="#C9B48F"/>
+<path d="M110,126 L118,112 L126,126 Z" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.6"/><path d="M124,126 L130,116 L136,126 Z" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.6"/>
+<path d="M48,117 q2,-5 0,-10 M56,117 q2,-5 0,-10" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M84,114 q2,-5 0,-10 M92,114 q2,-5 0,-10" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<text x="76.0" y="150.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">voda sa v plytkých</text>
+<text x="76.0" y="159.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">nádržiach odparí</text>
+<rect x="165.16666666666666" y="70" width="22" height="80" fill="#C9B48F" stroke="#9C8660" stroke-width="0.6"/>
+<rect x="173.16666666666666" y="76" width="6" height="74" fill="#BFD9E2"/>
+<line x1="176.16666666666666" y1="54" x2="176.16666666666666" y2="96" stroke="#7a6a50" stroke-width="0.8"/><rect x="172.16666666666666" y="92" width="8" height="8" fill="#8F6E45"/>
+<path d="M161.16666666666666,54 L191.16666666666666,54" stroke="#8F6E45" stroke-width="2"/>
+<text x="176.2" y="162.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">slaný prameň</text>
+<text x="176.2" y="171.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">alebo studňa</text>
+<path d="M187.16666666666666,90 L217.16666666666666,104" stroke="#7FA9B8" stroke-width="2" fill="none"/>
+<path d="M213.16666666666666,104 L287.16666666666663,104 L281.16666666666663,116 L219.16666666666666,116 Z" fill="#6E6A66"/>
+<rect x="219.16666666666666" y="106" width="62" height="6" fill="#BFD9E2"/>
+<rect x="223.16666666666666" y="103" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="229.66666666666666" y="102" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="236.16666666666666" y="101" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="242.66666666666666" y="103" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="249.16666666666666" y="102" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="255.66666666666666" y="101" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="262.16666666666663" y="103" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="268.66666666666663" y="102" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="275.16666666666663" y="101" width="3" height="3" fill="#F4F1EA" stroke="#BDB5A6" stroke-width="0.4"/>
+<path d="M229.16666666666666,98 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M243.16666666666666,98 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M257.16666666666663,98 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M271.16666666666663,98 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M231.16666666666666,120 q3,7 0,14 M247.16666666666666,120 q3,7 0,14 M263.16666666666663,120 q3,7 0,14" stroke="#E07A3A" stroke-width="1.4" fill="none"/>
+<rect x="221.16666666666666" y="136" width="58" height="5" rx="2" fill="#7E5634"/>
+<text x="250.2" y="154.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">soľanka sa varí</text>
+<text x="250.2" y="163.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v panvici nad ohňom</text>
+<path d="M310.3333333333333,150 L372.3333333333333,40 L444.3333333333333,150 Z" fill="#C9B48F" stroke="#9C8660" stroke-width="0.8"/>
+<path d="M340.3333333333333,104 L412.3333333333333,104 L426.3333333333333,128 L326.3333333333333,128 Z" fill="#D9CFC2" stroke="#BDB5A6" stroke-width="0.6"/>
+<text x="376.3" y="140.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vrstva kamennej soli</text>
+<path d="M324.3333333333333,150 L324.3333333333333,112 L362.3333333333333,112 L362.3333333333333,120 L332.3333333333333,120 L332.3333333333333,150 Z" fill="#5E574D"/>
+<circle cx="354.3333333333333" cy="114" r="2" fill="#F0B43C"/>
+<path d="M364.3333333333333,108 l8,10" stroke="#2B2B2B" stroke-width="1"/><path d="M368.3333333333333,106 l6,4" stroke="#2B2B2B" stroke-width="1.4"/>
+<text x="376.3" y="58.0" font-family="Lato" font-size="7" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">hora</text>
+<text x="332.3" y="100.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">chodba</text>
+<line x1="333.3333333333333" y1="102" x2="342.3333333333333" y2="112" stroke="#555" stroke-width="0.5"/>
+<text x="376.3" y="162.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">soľ sa vyláme alebo rozpustí</text>
+<text x="376.3" y="171.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vodou na soľanku</text>
+<rect x="6" y="188" width="441.5" height="56" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
+<text x="226.8" y="202.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Soľ je všade tá istá látka, chlorid sodný. Rozdiel je len v tom, odkiaľ sa berie. Pri teplom mori stačí nechať vodu</text>
+<text x="226.8" y="212.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v plytkých nádržiach odpariť slnkom. Vo vnútrozemí sa soľanka zo slaných prameňov a studní varí nad ohňom, čo stojí veľa</text>
+<text x="226.8" y="223.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">dreva, a preto soľovarne rúbali celé lesy. Kde sa soľ zachovala v hore ako vrstva kamennej soli, ťaží sa v bani, ktorá je</text>
+<text x="226.8" y="233.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">najnáročnejšia, no dáva najviac soli. Často sa kombinujú: v Hallstatte aj v Solivare sa soľ napokon rozpúšťala vodou a varila.</text>
+</svg>

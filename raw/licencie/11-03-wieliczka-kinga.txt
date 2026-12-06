@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Chapel of St. Kinga, Wieliczka Salt Mine
+| Source      = [https://www.flickr.com/photos/antonystanley/2437283812/ Chapel of St. Kinga, Wieliczka Salt Mine]
+
+| Date        = 2008-04-20 11:25
+| Author      = [https://www.flickr.com/people/16687586@N00 Antony Stanley] from Gloucester, UK
+| Permission  = 
+| other_versions=
+}}
+{{Location dec|49.985448|20.060863|source:Flickr}}
+
+=={{int:license-header}}==
+{{cc-by-sa-2.0}}
+{{flickrreview|File Upload Bot (Magnus Manske)|2013-09-21}}
+
+[[Category:Chandeliers in Wieliczka Salt Mine]]
+[[Category:Saint Kinga Chamber in Wieliczka Salt Mine]]
+[[Category:Files from Antony Stanley Flickr stream]]
+[[Category:Taken with Canon Digital IXUS 75]]
