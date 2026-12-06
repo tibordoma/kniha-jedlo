@@ -29,3 +29,7 @@ Takto sa to má: otázku na zamyslenie striedať (dilema historickej postavy, �
 ## Kap. 7 – 9 – most, ktorý vyzradí ďalšiu kapitolu (2026-12-06)
 Takto to bolo: most do kap. 8 opísal Tutanchamonove džbány s ročníkom a menom vinára, ktoré kap. 8 potom rozpráva celé; most do kap. 9 vyrozprával Herodotových egyptských pastierov svíň.
 Takto sa to má: most fakt ďalšej kapitoly len naznačí (obraz, otázka). V hotových kapitolách sa to plošne neopravuje.
+
+## Príklad dobrého konca: kap. 7 (2026-12-06)
+Nie je to pravidlo ani šablóna, len ukážka, ako môže koniec fungovať, keď na to látka dáva príležitosť. Kontrolná otázka nad konceptom: nekončí kapitola ponaučením alebo aforizmom tam, kde by sa dala uzavrieť ľuďmi alebo vecami z príbehu?
+Takto to je: kapitola sa začína štrajkom robotníkov z Dér el-Medíny a posledná podkapitola povie, ako sa štrajk skončil – prídel prišiel o dva dni, sýpky sa znova vyprázdnili, pisár Amennacht zapisoval ďalšie štrajky, Ramessa III. o dva roky zavraždili. Kruh sa uzavrie konkrétnymi ľuďmi, nie ponaučením. Podobne kap. 2 s Harlanom a Karadžou. Nemá sa to opakovať v každej kapitole – inak sa z dobrého konca stane tik.
