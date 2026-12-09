@@ -154,3 +154,6 @@
 ## [2026-12-09] kontrola | Nezávislá kontrola časti III (kap. 11 – 15)
 - Sedem rolí (redaktor prečítal celé E1 – E3). Zhrnutie: [[kontroly/cast-3]]. Opravené rovno: fakty, objektivita (Punt, krava, kasty, islam a víno), logika (mapy ako `#mapa`, kadidlo nie „ako zlato“, sestercie), jazyk, hlas kap. 11 – 13, mapy a schémy (trasy po mori, rámčeky zo SVG preč), Kinga zosvetlená. Kap. 15 rozpovedaná. Nový prameň: raw/pramene/asoka-5-stlpovy-edikt-dhammika.txt.
 - Autorovi: A1 (recept v kap. 15, ďalšie rozširovanie), A2 – A4 (tiky do drift.md), A5 (Mýtus v každej kapitole), A6 – A7 (obrázky).
+
+## [2026-12-09] kontrola | Časť III, druhé kolo podľa autora
+- Kap. 15: Recept z prameňa (sikbádž kráľa Chosraua, al-Warráq podľa Nasrallah 2007) a príbeh kuchárky Bidby; raw/pramene/warraq-sikbadz-nasrallah2007.txt. Kap. 12: Maribská priehrada, ťavy v Levante a v Biblii. Kap. 14: Megasthenova indická večera (Athénaios IV 153); raw/pramene/megasthenes-indicka-vecera-athenaios.txt. Kap. 11: ženy a deti v bani (NHM). Oddiel C vyriešený, drift.md a rozhodnutia.md doplnené podľa autora.

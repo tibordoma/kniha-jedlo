@@ -144,8 +144,11 @@ Kap. 11 – 15 som pri opravách rozpovedal tam, kde bolo čo rozpovedať:
 - licencie 12.2 (CC BY-SA 4.0) a 14.3 (GFDL, CC BY-SA 3.0).
 - písmo ≥ 7 pt. Výnimkou je otočený popis „Červené more“ (7,6 pt), ktorý pdfplumber kvôli otočeniu meria menší.
 
-## C. Ostáva otvorené
-- Zdroje NHM Viedeň (`nhm-muz-v-soli`, `hallstatt-schody`, `ramsauer`) vracajú 404 a `tamil-rim` už nevedie na PDF. Treba nájsť nové adresy.
-- Ženy a deti v hallstattskej bani (Pany-Kucera a kol.) by sa dali doplniť, ak sa prameň overí.
-- Ťavy v Biblii ako anachronizmus (Sapir-Hen a Ben-Yosef 2014): neoverené, nepoužité.
-- Pew 2021: čísla pre sikhov (59 %) a budhistov (25 %) treba overiť priamo v prieskume.
+## C. Ostáva otvorené – vyriešené 2026-12-09
+- Odkazy na NHM Viedeň vedú na archivované kópie (web.archive.org), tamilská báseň na stránku UNESCO (text básne je v Ramanovom článku).
+- Ženy a deti v hallstattskej bani – doplnené do kap. 11 (NHM, antropológia cintorína).
+- Ťavy v Biblii (Sapir-Hen a Ben-Yosef 2013) – overené, doplnené do kap. 12 spolu s Maribskou priehradou.
+- Pew 2021: sikhovia 59 %, budhisti 25 % – overené.
+
+## Rozhodnutia autora (2026-12-09)
+A1 recept a rozšírenie kap. 12 a 14 – urobené (sikbádž kráľa Chosraua a Bidba; Marib a ťavy; Megasthenés). A2 a A3 – zapísané do drift.md; ako písať drift, aby z neho nevznikali tiky, sa preberie zvlášť. A4 – na diskusiu. A5 – Mýtus len tam, kde sa hodí. A6 – nové prompty. A7 – ponechať.

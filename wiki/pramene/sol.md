@@ -39,3 +39,4 @@
 - Gándhí 1930: pochod k moru do Dándí (24 dní), potom masové zbieranie soli, desaťtisíce zatknutých.
 - Rozprava o soli a železe: minister Sang Chung-jang vs. učenci; učenci kritizovali aj zlú kvalitu štátneho železného náradia.
 - Hallstatt: baňa ťaží (soľanku) dodnes.
+- Antropológia cintorína v Hallstatte (NHM Viedeň, D. Pany-Kucera): 99 dobre zachovaných kostier dospelých zo 175 (48 mužov, 24 žien, 27 neurčených); u žien silnejšie úpony m. brachialis a m. biceps brachii → muži údernú prácu, ženy dvíhanie, ťahanie, nosenie; aj kostry detí so znakmi ťažkej práce, deti možno svietili (podľa Discover aj 3 – 4-ročné – len domnienka). Archív: https://web.archive.org/web/20250613145006/https://nhm-wien.ac.at/hallstatt/en/interdisciplinary/anthropology
