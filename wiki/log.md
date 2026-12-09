@@ -157,3 +157,6 @@
 
 ## [2026-12-09] kontrola | Časť III, druhé kolo podľa autora
 - Kap. 15: Recept z prameňa (sikbádž kráľa Chosraua, al-Warráq podľa Nasrallah 2007) a príbeh kuchárky Bidby; raw/pramene/warraq-sikbadz-nasrallah2007.txt. Kap. 12: Maribská priehrada, ťavy v Levante a v Biblii. Kap. 14: Megasthenova indická večera (Athénaios IV 153); raw/pramene/megasthenes-indicka-vecera-athenaios.txt. Kap. 11: ženy a deti v bani (NHM). Oddiel C vyriešený, drift.md a rozhodnutia.md doplnené podľa autora.
+
+## [2026-12-09] obrázky | Nové AI ilustrácie 11.1, 14.1, 15.1
+- Pregenerované podľa promptov z kontroly časti III a zaradené v origináli. Zostatkové voľnosti: 14.1 – miska so žltými zrnami pripomína kukuricu (mohol by to byť aj lúpaný cícer), úradník číta z listu podobného papieru; 15.1 – červené plody v mise môžu pôsobiť ako paradajky, v nakladanej zelenine je karfiol.
