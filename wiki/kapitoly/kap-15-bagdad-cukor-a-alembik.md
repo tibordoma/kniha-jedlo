@@ -12,7 +12,7 @@ arabská kuchyňa, šírenie cukrovej trstiny, zrod destilácie.
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 14): trstina a cukor putujú na západ k Peržanom a Arabom; arabskí učenci a „vyvariť podstatu kvaseného nápoja“ (alembik).
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

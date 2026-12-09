@@ -1,0 +1,28 @@
+# Indický stôl – pramene ku kap. 14
+
+## Ašoka
+- Dobytie Kalingy asi 261 pred n. l., ľútosť (Skalný edikt XIII); Prvý skalný edikt (asi 257 pred n. l.): v kráľovskej kuchyni sa kedysi denne zabíjali státisíce zvierat na jedlo, teraz len tri – dva pávy a jeleň, a jeleň nie vždy; ani tieto sa časom nebudú zabíjať. Zakazuje aj obetovanie zvierat a niektoré slávnosti (samája). Preklad: S. Dhammika, The Edicts of King Asoka (BPS, Wheel 386/387, 1993). https://bps.lk/olib/wh/wh386_Dhammika_Edicts-of-King-Asoka.pdf ; https://www.livius.org/sources/content/ashoka-s-rock-edicts/
+
+## Vegetariánstvo dnes (Pew 2021)
+- 39 % dospelých Indov vegetariáni; hinduisti 44 %, džinisti 92 %, moslimovia 8 %, kresťania 10 %; hinduisti: sever 71 %, stred 61 %, západ 57 %, juh 30 %, východ 18 %, severovýchod 19 %. 72 % hinduistov: kto je hovädzie, nemôže byť hinduista. Ochrana kráv – politicky citlivá téma. https://www.pewresearch.org/religion/2021/06/29/religion-and-food/
+
+## Krava
+- D. N. Jha, The Myth of the Holy Cow (Verso 2002): védske texty doložia obetovanie a jedenie hovädzieho; kniha vyvolala protesty (v Indii súdny zákaz predaja 2001) – podať ako jeden z pohľadov.
+- M. Harris, The cultural ecology of India's sacred cattle, Current Anthropology 7 (1966): krava ako ťažné zviera, mlieko, trus na palivo a hnojivo.
+
+## Ghí
+- ghṛta, Rigvéda IV 58 – hymnus na ghí; obeta do ohňa (Agni). Prepustenie masla: odparenie vody, mliečne bielkoviny sa vyzrážajú a zhnednú (Maillardova reakcia – spätne kap. 1), čistý tuk vydrží mesiace bez chladenia.
+
+## Šesť chutí (ájurvéda, Čaraka-samhitá)
+- madhura (sladká), amla (kyslá), lavana (slaná), katu (štipľavá), tikta (horká), kašája (trpká); dobré jedlo má mať všetky.
+- Pred 16. storočím v Indii nebolo čili, zemiaky, paradajky ani kukurica; štipľavosť dávalo čierne a dlhé korenie a zázvor.
+
+## Cukor
+- Cukrová trstina _Saccharum officinarum_ domestikovaná na Novej Guinei asi pred 8000 rokmi (CIRAD 2025, PMC8103802); do Indie neskôr; v Indii aj _S. barberi_ (krížence s _S. spontaneum_).
+- Nearchos (Strabón XV 1, 20): v Indii trstina, ktorá dáva med bez včiel.
+- Kryštálový cukor v Indii najneskôr okolo polovice 1. tisícročia n. l. (Gupta); šarkara (sanskr. „štrk, zrnká“) → perz. šakar → arab. sukkar → tal. zucchero → nem. Zucker → slov. cukor; khanda („kúsok“) → perz. qand → arab. qandí → fr. sucre candi → angl. candy.
+- Tchaj-cung (Tang) poslal vyslancov do Magadhy naučiť sa variť cukor (Nová kniha Tchangov); rok 647 (zdroje 643 – 648); potom sa cukor varil v Jang-čou a bol vraj lepší ako zo západu. https://tricycle.org/article/history-of-sugar/ ; https://journals.du.ac.in/humsoc/pdf/ZHANG%20Harsa.pdf
+- Gur (jaggery) – nerafinovaný cukor, šťava sa varí do zhustnutia a stuhne v bloku.
+
+## U nás
+- Prepúšťané maslo – maslo sa varí, kým sa neoddelí číry tuk, uchovávalo sa do zásoby v hrncoch.

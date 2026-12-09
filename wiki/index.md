@@ -29,7 +29,7 @@
 - [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (napísaná)
 - [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (napísaná)
 - [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (napísaná)
-- [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (osnova)
+- [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná)
 - [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (osnova)
 - [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (osnova)
 - [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (osnova)
@@ -93,6 +93,7 @@
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 
 ## Pramene
+- [[pramene/india-stol]] – India: Ašoka, ghí, krava, Pew 2021, šesť chutí, cukor
 - [[pramene/korenie-monzun]] – korenie a monzún: Berenike, Plínius VI a XII, Muziris, papyrus, Alarich
 - [[pramene/kadidlo]] – kadidlo: Punt, kadidlovník, ťava, Plínius XII, Petra
 - [[pramene/sol]] – soľ: Hallstatt, Provadia, Čína, Taghaza, Wieliczka, Solivar, mýtus salarium

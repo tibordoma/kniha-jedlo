@@ -141,3 +141,7 @@
 
 ## [2026-12-09] kapitola | Kap. 13 Korenie Indického oceánu a monzúny napísaná
 - Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/korenie-monzun]], raw/pramene/plinius-vi-100-106-india-rackham.txt, plinius-xii-26-29-korenie-rackham.txt, zosimos-v-41-alarich-korenie.txt. Scéna – bádatelia v teréne (Berenike 1999), pre striedanie typov scén. Mýtus – Hippalos. Vedeli ste – paprika z „papar“. Bez rámčeka U nás.
+
+## [2026-12-09] kapitola | Kap. 14 Indický stôl napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“); na otázku autora doplnená 5. podkapitola „Šesť chutí“. Pred písaním prečítaný celý etalón E3 a časť E1 (autor upozornil, že pri kap. 11 – 13 sa etalóny pred písaním celé nečítali – len hlas.md a začiatok E3 pri kap. 11).
+- Rešerš: [[pramene/india-stol]]. AI obrázok orezaný (americké plodiny). Mýtus – Indovia vždy vegetariáni. U nás – prepúšťané maslo.

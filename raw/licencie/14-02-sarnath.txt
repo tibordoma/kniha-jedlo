@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Sarnath Lion Capital, Mauryan period, circa 250 BCE. [[File:Sarnath Lion Capital 1911.jpg|thumb|The capital in 1905 at the time of discovery (different photographic angle).]]}}
+{{zh|位於[[:zh:鹿野苑|鹿野苑]][[:zh:阿育王柱|阿育王柱]]柱頭的獅子與[[:zh:法輪|法輪]]。年代為公元前250年左右的[[:zh:孔雀王朝|孔雀王朝]]。}}
+|date=2011-07-09
+|source=Detail of this file: [[File:Löwenkapitell im Sarnath Museum 1991.jpg|thumb]]
+|author=Chrisi1964
+
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Ashoka pillar, Sarnath]]
+[[Category:Lion capitals in India]]

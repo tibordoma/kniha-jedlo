@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="236pt" viewBox="0 0 453.5 236">
+<rect width="453.5" height="236" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B07A12"/></marker></defs>
+<text x="226.8" y="15.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Od trstiny ku kryštálu</text>
+<rect x="26.6875" y="42" width="4" height="46" rx="1.5" fill="#7FA34A" stroke="#4E6B2A" stroke-width="0.5" transform="rotate(-28 28.6875 64)"/>
+<rect x="31.6875" y="44" width="4" height="46" rx="1.5" fill="#7FA34A" stroke="#4E6B2A" stroke-width="0.5" transform="rotate(-24 33.6875 64)"/>
+<rect x="36.6875" y="46" width="4" height="46" rx="1.5" fill="#7FA34A" stroke="#4E6B2A" stroke-width="0.5" transform="rotate(-20 38.6875 64)"/>
+<rect x="41.6875" y="48" width="4" height="46" rx="1.5" fill="#7FA34A" stroke="#4E6B2A" stroke-width="0.5" transform="rotate(-16 43.6875 64)"/>
+<circle cx="60.6875" cy="76" r="10" fill="#9C8660" stroke="#6E5B3E" stroke-width="0.8"/><circle cx="72.6875" cy="76" r="10" fill="#9C8660" stroke="#6E5B3E" stroke-width="0.8"/>
+<path d="M66.6875,86 q2,8 0,14" stroke="#D8C27A" stroke-width="2.2" fill="none"/>
+<path d="M54.6875,100 L78.6875,100 L75.6875,114 L57.6875,114 Z" fill="#A6764F" stroke="#6E4A2E" stroke-width="0.7"/><rect x="58.1875" y="103" width="19" height="9" fill="#D8C27A"/>
+<text x="56.7" y="138.0" font-family="Lato" font-size="7.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. lisovanie</text>
+<text x="56.7" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">trstina sa rozdrví</text>
+<text x="56.7" y="157.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">a vytečie sladká šťava</text>
+<line x1="90.6875" y1="80" x2="136.0625" y2="80" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M140.0625,72 L200.0625,72 L194.0625,94 L146.0625,94 Z" fill="#6E6A66"/>
+<rect x="143.0625" y="75" width="54" height="15" fill="#B9822E" fill-opacity="0.75"/>
+<ellipse cx="152.0625" cy="74" rx="4" ry="2" fill="#EDE3C8" stroke="#CDBF98" stroke-width="0.4"/>
+<ellipse cx="161.0625" cy="74" rx="4" ry="2" fill="#EDE3C8" stroke="#CDBF98" stroke-width="0.4"/>
+<ellipse cx="170.0625" cy="74" rx="4" ry="2" fill="#EDE3C8" stroke="#CDBF98" stroke-width="0.4"/>
+<ellipse cx="179.0625" cy="74" rx="4" ry="2" fill="#EDE3C8" stroke="#CDBF98" stroke-width="0.4"/>
+<ellipse cx="188.0625" cy="74" rx="4" ry="2" fill="#EDE3C8" stroke="#CDBF98" stroke-width="0.4"/>
+<path d="M156.0625,66 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M165.0625,66 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M174.0625,66 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M183.0625,66 q3,-7 0,-14" stroke="#C0B49A" stroke-width="0.8" fill="none"/>
+<path d="M156.0625,99 q3,7 0,14 M170.0625,99 q3,7 0,14 M184.0625,99 q3,7 0,14" stroke="#E07A3A" stroke-width="1.4" fill="none"/>
+<rect x="144.0625" y="115" width="52" height="5" rx="2" fill="#7E5634"/>
+<line x1="192.0625" y1="48" x2="176.0625" y2="74" stroke="#8F6E45" stroke-width="1.6"/><ellipse cx="176.0625" cy="74" rx="5" ry="2.2" fill="#8F6E45"/>
+<text x="170.1" y="138.0" font-family="Lato" font-size="7.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. varenie</text>
+<text x="170.1" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">voda sa odparuje,</text>
+<text x="170.1" y="157.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">nečistoty sa zbierajú s penou</text>
+<line x1="204.0625" y1="80" x2="249.4375" y2="80" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M261.4375,58 Q253.4375,88 269.4375,108 L297.4375,108 Q313.4375,88 305.4375,58 Z" fill="#A6764F" stroke="#6E4A2E" stroke-width="0.8"/>
+<path d="M259.4375,70 L307.4375,70 Q309.4375,90 296.4375,105 L270.4375,105 Q257.4375,90 259.4375,70 Z" fill="#B9822E"/>
+<rect x="276.1" y="90.1" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 276.1 90.1)"/>
+<rect x="279.8" y="91.7" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 279.8 91.7)"/>
+<rect x="287.0" y="77.7" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 287.0 77.7)"/>
+<rect x="269.8" y="97.8" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 269.8 97.8)"/>
+<rect x="276.7" y="82.1" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 276.7 82.1)"/>
+<rect x="297.3" y="88.2" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 297.3 88.2)"/>
+<rect x="292.9" y="88.4" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 292.9 88.4)"/>
+<rect x="287.3" y="79.9" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 287.3 79.9)"/>
+<rect x="287.2" y="98.6" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 287.2 98.6)"/>
+<rect x="284.1" y="95.3" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 284.1 95.3)"/>
+<rect x="288.2" y="77.7" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 288.2 77.7)"/>
+<rect x="290.7" y="91.4" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 290.7 91.4)"/>
+<rect x="277.9" y="76.8" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 277.9 76.8)"/>
+<rect x="293.7" y="88.3" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 293.7 88.3)"/>
+<rect x="289.6" y="98.8" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 289.6 98.8)"/>
+<rect x="289.4" y="99.9" width="3.2" height="3.2" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.4" transform="rotate(20 289.4 99.9)"/>
+<text x="283.4" y="138.0" font-family="Lato" font-size="7.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. chladnutie</text>
+<text x="283.4" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v hustom sirupe</text>
+<text x="283.4" y="157.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">rastú kryštály</text>
+<line x1="317.4375" y1="80" x2="362.8125" y2="80" stroke="#B07A12" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M372.8125,54 L420.8125,54 L400.8125,90 L392.8125,90 Z" fill="#A6764F" stroke="#6E4A2E" stroke-width="0.8"/>
+<path d="M376.8125,58 L416.8125,58 L398.8125,86 L394.8125,86 Z" fill="#F6F1E2" stroke="#BDB5A6" stroke-width="0.5"/>
+<rect x="382.8125" y="61" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="388.8125" y="61" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="394.8125" y="61" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="400.8125" y="61" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="406.8125" y="61" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="382.8125" y="68" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="388.8125" y="68" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="394.8125" y="68" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="400.8125" y="68" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<rect x="406.8125" y="68" width="3" height="3" fill="none" stroke="#BDB5A6" stroke-width="0.4"/>
+<path d="M396.8125,90 q2,6 0,12" stroke="#5A3A1E" stroke-width="2" fill="none"/>
+<path d="M384.8125,104 L408.8125,104 L406.8125,116 L386.8125,116 Z" fill="#A6764F" stroke="#6E4A2E" stroke-width="0.7"/><rect x="387.3125" y="107" width="19" height="8" fill="#5A3A1E"/>
+<text x="426.8" y="72.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">cukor</text>
+<text x="412.8" y="112.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">melasa</text>
+<text x="396.8" y="138.0" font-family="Lato" font-size="7.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">4. scedenie</text>
+<text x="396.8" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">melasa odkvapká,</text>
+<text x="396.8" y="157.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ostane kryštálový cukor</text>
+<rect x="6" y="176" width="441.5" height="54" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
+<text x="226.8" y="190.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Šťava z trstiny je zo šestiny až pätiny cukor, zvyšok je voda. Keď sa varí, voda sa odparuje a sirup hustne. Kým je horúci,</text>
+<text x="226.8" y="200.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">udrží rozpustené oveľa viac cukru ako studený. Pri chladnutí sa preto cukor nevmestí do vody a začne sa z nej vylučovať v kryštáloch.</text>
+<text x="226.8" y="211.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Ak sa celý hustý sirup nechá stuhnúť, vznikne hnedý gur, v ktorom ostane aj melasa. Ak sa melasa nechá odkvapkať cez otvor v nádobe,</text>
+<text x="226.8" y="221.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ostanú svetlé kryštály. Indovia ich volali šarkara a khanda a obe mená žijú dodnes, v slove cukor aj v anglickom candy.</text>
+</svg>

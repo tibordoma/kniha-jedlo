@@ -141,7 +141,7 @@
 #include "kapitoly/ch11.typ"  // 11. Soľ: od Hallstattu po Solivar
 #include "kapitoly/ch12.typ"  // 12. Kadidlová cesta
 #include "kapitoly/ch13.typ"  // 13. Korenie Indického oceánu a monzúny
-// #include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru
+#include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru
 // #include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik
 
 // #part[Stredoveké stoly]
