@@ -65,9 +65,9 @@ Muziris ležal pri ústí rieky Periyar na pobreží Malabáru, v krajine, ktore
 Ten istý obchod zachytila aj tamilská poézia, len z druhej strany. V jednej z básní zbierky _Akanánúru_ sa spieva o Muzirise, kam priplávali krásne veľké lode Javanov, ako Tamilovia volali Grékov a Rimanov, a „prišli so zlatom a odchádzali s korením“, kým rieka pod ich kýlmi spenila bielu penu @tamil-rim. Kde presne Muziris ležal, sa dlho nevedelo, lebo rieka zmenila koryto a prístav zanikol. Od roku 2007 však indickí archeológovia kopú pri dedine Pattanam neďaleko Kodungalluru a nachádzajú tam črepy rímskych amfor, sklo a mince. Mnohí sú presvedčení, že ide práve o Muziris. A po celej južnej Indii sa našli desiatky pokladov rímskych mincí, niektoré s tisíckami kusov. Rimania naozaj platili za korenie zlatom a striebrom a Indovia si ich mince ukladali ako drahý kov (obrázok~@fig:mince).
 
 #figure(
-  image("../obrazky/ch13/13-03-mince-pudukottai.jpg", width: 70%),
+  image("../obrazky/ch13/13-03-mince-pudukottai.jpg", width: 85%),
   placement: auto,
-  caption: [Rímske zlaté mince z pokladu v Pudukottai v južnej Indii, jedna z čias Caligulu a dve z čias Nera. Britské múzeum, Londýn. Wikimedia Commons],
+  caption: [Rímske zlaté mince z pokladu v Pudukottai v južnej Indii, jedna z čias Caligulu a dve z čias Nera. Britské múzeum, Londýn. Foto: Uploadalt (CC BY-SA 3.0), Wikimedia Commons],
 ) <fig:mince>
 
 Ako veľký bol ten obchod, prezradil v roku 1985 kus papyrusu z nenápadnej zbierky Rakúskej národnej knižnice vo Viedni @muziris-papyrus. Na jednej strane je zlomok úverovej zmluvy z polovice 2.~storočia. Kupec si v nej požičiava peniaze na výpravu do Muzirisu a zaväzuje sa, že tovar, ktorý z Indie privezie, prevezie púšťou do Koptu a odtiaľ po Níle do Alexandrie, kde ho bude veriteľ držať ako záruku, kým mu nesplatí dlh. Na druhej strane je výpočet cla z nákladu lode menom Hermapollon: slonovina, vzácne látky, vonný nard z povodia Gangy a ďalší tovar. Bádatelia sa dodnes prú, ako presne papyrus čítať, a taliansky historik Federico De Romanis z neho vyvodil, že väčšinu hodnoty nákladu tvorilo práve korenie. Aj pri opatrnom počítaní však vychádza, že náklad jedinej lode mal cenu niekoľkých miliónov sesterciov, viac ako celý majetok, aký potreboval rímsky senátor. Na korení sa dalo zbohatnúť, ak loď neroztrhla búrka a neolúpili ju piráti.

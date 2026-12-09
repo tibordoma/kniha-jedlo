@@ -1,0 +1,20 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Roman_gold_coins_excavated_in_Pudukottai_India_one_coin_of_Caligula_31_41_and_two_coins_of_Nero_54_68.}}
+|Source={{own}}, photographed at British Museum
+|Author=[[User:Uploadalt|Uploadalt]]
+|Date=2009
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-3.0|GFDL}}
+
+[[Category:Aureus of Caligula]]
+[[Category:Aureus of Nero]]
+[[Category:Gold coins of India]]
+[[Category:1st-century art of India]]
+[[Category:Coins related to the Indo-Roman trade]]
+[[Category:Coins with verification cutting]]
+[[Category:Taken with Sony DSC-T10]]
