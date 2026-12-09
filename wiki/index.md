@@ -14,6 +14,8 @@
 
 ## Kontroly
 - [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí); nálezy schválené a opravené 2026-12-04.
+- [[kontroly/cast-2]] – nezávislá kontrola časti II (7 rolí), 2026-12-06.
+- [[kontroly/cast-3]] – nezávislá kontrola časti III (7 rolí), 2026-12-09; oddiel A čaká na autora.
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná)
@@ -26,11 +28,11 @@
 - [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (napísaná)
 - [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (napísaná)
 - [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] – kap. 10: Olivy, garum a rímske amfory (napísaná)
-- [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (osnova)
-- [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (osnova)
-- [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (osnova)
-- [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (osnova)
-- [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (osnova)
+- [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (napísaná)
+- [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (napísaná)
+- [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (napísaná)
+- [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná)
+- [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (napísaná)
 - [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (osnova)
 - [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (osnova)
 - [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)
@@ -93,6 +95,10 @@
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 
 ## Pramene
+- [[pramene/india-stol]] – India: Ašoka, ghí, krava, Pew 2021, šesť chutí, cukor
+- [[pramene/korenie-monzun]] – korenie a monzún: Berenike, Plínius VI a XII, Muziris, papyrus, Alarich
+- [[pramene/kadidlo]] – kadidlo: Punt, kadidlovník, ťava, Plínius XII, Petra
+- [[pramene/sol]] – soľ: Hallstatt, Provadia, Čína, Taghaza, Wieliczka, Solivar, mýtus salarium
 - Kap. 1: [[pramene/zink2016]], [[pramene/darwin1871]], [[pramene/wrangham2009]], [[pramene/zohar2022]], [[pramene/goreninbar2004]], [[pramene/berna2012]], [[pramene/roebroeks2011]], [[pramene/davis2025]], [[pramene/warneken2015]], [[pramene/aiello1995]], [[pramene/evenepoel1998]], [[pramene/koebnick1999]], [[pramene/wu2012]], [[pramene/craig2013]], [[pramene/vandiver1989]], [[pramene/piperno2004]], [[pramene/arranz2018]], [[pramene/ceklovsky-bojnice]].
 - Kap. 2: [[pramene/harlan1967]], [[pramene/heun1997]], [[pramene/pourkheirandish2015]], [[pramene/tanno2006]], [[pramene/weiss2011]], [[pramene/levy2022]], [[pramene/dietrich2012]], [[pramene/braidwood1953]], [[pramene/diamond1987]], [[pramene/mummert2011]], [[pramene/lbk-slovensko]].
 - Kap. 3: [[pramene/huang2012]], [[pramene/lu2005]], [[pramene/lu2009]], [[pramene/zong2007]], [[pramene/fuller2009]], [[pramene/mcgovern2004]], [[pramene/liu2017]], [[pramene/talhelm2014]], [[pramene/filipovic2020]], [[pramene/marco-polo-rezance]], [[pramene/sijing-velky-potkan]].

@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|Traditional Jaggery Making Process.  [[:en:Bangalore|Bangalore]]-[[:en:Mysore|Mysore]] highway, India.}}
+{{bn| গুড় প্রস্তুতের দৃশ্য।}}
+|Source={{transferred from|en.wikipedia|}}
+|Date=2004-09
+|Author={{user at project|The.lawrd|wikipedia|en}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{GFDL-user-en-with-disclaimers|The.lawrd|migration=relicense}}
+
+== {{Original upload log}} ==
+{{original description page|en.wikipedia|Jaggery.jpg}}
+* 2004-10-27 07:21 [[:en:User:The.lawrd|The.lawrd]] 800×695× (571273 bytes) ''<nowiki>Traditional Jaggery Making Process</nowiki>''
+
+[[Category:Jaggery]]
+[[Category:Men at work in India]]
+[[Category:Making of jaggery]]
+[[Category:Taken with Nikon Coolpix 5000]]

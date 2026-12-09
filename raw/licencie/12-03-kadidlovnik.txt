@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=A frankincense tree (Boswellia sacra) at Wadi Dowkah Natural Park (Dhofar, Oman).}}
+|date=2004-03-21
+|source={{own}}
+|author=[[User:Mauro Raffaelli|Mauro Raffaelli]]
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+
+[[Category:Boswellia sacra]]
+[[Category:World Heritage Sites in Oman]]
+[[Category:Frankincense trees (Boswellia sacra) in Dhofar]]
+[[Category:Taken with Olympus C-4100Z / C-4000Z]]

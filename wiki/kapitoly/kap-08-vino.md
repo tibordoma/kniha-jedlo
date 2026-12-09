@@ -1,7 +1,7 @@
 # Kapitola 8: Víno: od Kaukazu po symposion
 
 - Časť: II. Chlieb, pivo a víno
-- Stav: napísaná (2026-12-05); autor poslal AI ilustráciu a „pokračuj“
+- Stav: napísaná (2026-12-05), opravená po kontrole časti II (2026-12-06, [[kontroly/cast-2]])
 - Súbor: `typst/kapitoly/ch08.typ`
 - Predchádzajúca: [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] · Nasledujúca: [[kapitoly/kap-09-ciste-a-neciste]]
 

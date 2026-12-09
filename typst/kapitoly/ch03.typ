@@ -94,7 +94,7 @@ Zaplavené polia majú aj svoju odvrátenú stránku, ktorú si ľudia uvedomili
   caption: [Ryžové terasy národa Cha-ni v okrese Jüan-jang v provincii Jün-nan na juhu Číny. Terasy sa na strmých svahoch budujú a udržiavajú asi tisícdvesto rokov a od roku 2013 sú zapísané v zozname svetového dedičstva UNESCO. Foto: Xiquinho Silva (CC BY 2.0), Wikimedia Commons],
 ) <fig:chani>
 
-== Najstaršie víno sveta: Ťia-chu
+== Najstarší doložený alkohol: Ťia-chu
 
 Medzi krajom prosa a krajom ryže, v provincii Che-nan na pomedzí oboch Čín, leží osada Ťia-chu (Jiahu). Jej obyvatelia pred deviatimi tisícmi rokmi zbierali aj pestovali ryžu, chytali ryby, vyrábali píšťaly z vtáčích kostí, na ktorých sa dá zahrať aj dnes, a pochovávali svojich mŕtvych s korytnačími pancierami, do ktorých vkladali kamienky. A pili. Keď americký biomolekulárny archeológ Patrick McGovern s čínskym archeológom Čang Ťü-čungom (Zhang Juzhong), ktorý v Ťia-chu kopal, chemicky rozobral zvyšky na črepoch nádob z Ťia-chu, ktoré boli staré asi deväťtisíc rokov, našiel v nich stopy po kvasenom nápoji z ryže, medu a ovocia, zrejme hlohu alebo divého hrozna @mcgovern2004. Je to najstarší chemický doklad alkoholického nápoja, aký poznáme, starší o vyše päťsto rokov ako najstaršie víno z hrozna na Blízkom východe.
 

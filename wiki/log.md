@@ -120,3 +120,40 @@
 ## [2026-12-06] osnova | Nová kap. 21 o príbore
 - Autor: téma jedenia rukami, paličkami a príborom. Zaradená ako kap. 21 v časti IV; kap. 21 – 35 prečíslované na 22 – 36 (stránky wiki premenované, index, osnova, main.typ, krížové odkazy vo wiki). Napísané kapitoly 1 – 10 odkazy s číslami nemajú, nemenili sa.
 - Ďalej: nezávislá kontrola časti II (kap. 7 – 10, 7 rolí).
+
+## [2026-12-06] kontrola | Nezávislá kontrola časti II (7 rolí)
+- Výsledky v [[kontroly/cast-2]]. Jasné chyby opravené rovno v ch07 – ch10 (fakty, objektivita, logika, jazyk), nadpis v ch03, predhovor (36 kapitol), literatura.bib (sapirhen2013, Frandsen, čísla zošitov), 7 schém a máp prekreslených.
+- Autorovi: A1 dĺžka kap. 8 – 10, A2 scéna kap. 10, A3 doplnenie drift.md.
+
+## [2026-12-06] kapitoly | Rozšírenie kap. 7, 8, 10 (A1)
+- Autor: A1 rozšíriť nie umelo, A2 scéna kap. 10 ostáva, A3 drift čiastočne (zapísané v rozhodnutia.md a drift.md).
+- Kap. 7: objav cintorína stavebníkov pyramíd (1990) z rámčeka do textu. Kap. 8: jaskyňa Areni rozpovedaná, karta plodiny vinič, nový nadpis podkapitoly. Kap. 10: chémia gara krok za krokom, Dressel a nápisy na amforách v texte namiesto rámčeka, karta plodiny olivovník. Kap. 9 bez zmeny. Nový bib záznam hawass-hrobky.
+
+## [2026-12-06] kapitola | Kap. 11 Soľ: od Hallstattu po Solivar napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/sol]], raw/pramene/ibnbattuta-taghaza-defremery1858.txt. Obrázky: 11-01 AI, 11-03 Wieliczka (Antony Stanley, CC BY-SA 2.0), 11-04 mapa, 11-05 schéma. 11-02 čínska ilustrácia vŕtania (PD) sa nepodarilo stiahnuť pre limity Wikimedie – figúra zakomentovaná, poprosiť autora.
+- Otázka autora: hummus, tofu, rastlinné mlieka v osnove – navrhnuté: tofu a sójové mlieko kap. 19, mandľové mlieko kap. 16, dnešné rastlinné mlieka kap. 35, hummus kap. 33; čaká na odpoveď.
+
+## [2026-12-06] osnova | Hummus, tofu, rastlinné mlieka
+- Autor súhlasil: tofu a sójové mlieko kap. 19, mandľové mlieko kap. 16, dnešné rastlinné mlieka kap. 35, hummus kap. 33 (osnova, stránky kapitol, rozhodnutia). Kap. 11: doplnená čínska ilustrácia vŕtania (autor stiahol).
+
+## [2026-12-06] kapitola | Kap. 12 Kadidlová cesta napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/kadidlo]], raw/pramene/plinius-xii-kadidlo-rackham.txt. Obrázky: 12-01 AI, 12-02 reliéf Punt, 12-03 kadidlovník, 12-04 mapa. Mýtus – kadidlo nevážilo zlato (prepočet podľa Plínia). Most do kap. 13 cez monzún bez pomenovania.
+
+## [2026-12-09] kapitola | Kap. 13 Korenie Indického oceánu a monzúny napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/korenie-monzun]], raw/pramene/plinius-vi-100-106-india-rackham.txt, plinius-xii-26-29-korenie-rackham.txt, zosimos-v-41-alarich-korenie.txt. Scéna – bádatelia v teréne (Berenike 1999), pre striedanie typov scén. Mýtus – Hippalos. Vedeli ste – paprika z „papar“. Bez rámčeka U nás.
+
+## [2026-12-09] kapitola | Kap. 14 Indický stôl napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“); na otázku autora doplnená 5. podkapitola „Šesť chutí“. Pred písaním prečítaný celý etalón E3 a časť E1 (autor upozornil, že pri kap. 11 – 13 sa etalóny pred písaním celé nečítali – len hlas.md a začiatok E3 pri kap. 11).
+- Rešerš: [[pramene/india-stol]]. AI obrázok orezaný (americké plodiny). Mýtus – Indovia vždy vegetariáni. U nás – prepúšťané maslo.
+
+## [2026-12-09] kapitola | Kap. 15 Bagdad, cukor a alembik napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). **Etalón prečítaný pred písaním: E2 (dejepis, zámorské objavy) celý; E3 celý pri kap. 14 bez zhustenia kontextu medzitým.**
+- Rešerš: [[pramene/bagdad-cukor-alembik]], raw/pramene/masudi-mustakfi-hostina-barbier1874.txt. Z prameňa – Kušádžim (vlastný preklad z francúzštiny). Mýtus – Arabi vynašli alkohol. Neoverené detaily vypustené (Násir-e Chosrou, cukrové sochy v Káhire, vývoz ružovej vody do Číny, večer o víne u al-Mustakfího).
+- Obrázky: AI hostina, miska z Freer (CC0), alembik z rukopisu (PD), mapa trstiny a schéma alembiku (SVG). Časť III hotová – na rade nezávislá kontrola.
+
+## [2026-12-09] kontrola | Nezávislá kontrola časti III (kap. 11 – 15)
+- Sedem rolí (redaktor prečítal celé E1 – E3). Zhrnutie: [[kontroly/cast-3]]. Opravené rovno: fakty, objektivita (Punt, krava, kasty, islam a víno), logika (mapy ako `#mapa`, kadidlo nie „ako zlato“, sestercie), jazyk, hlas kap. 11 – 13, mapy a schémy (trasy po mori, rámčeky zo SVG preč), Kinga zosvetlená. Kap. 15 rozpovedaná. Nový prameň: raw/pramene/asoka-5-stlpovy-edikt-dhammika.txt.
+- Autorovi: A1 (recept v kap. 15, ďalšie rozširovanie), A2 – A4 (tiky do drift.md), A5 (Mýtus v každej kapitole), A6 – A7 (obrázky).
+
+## [2026-12-09] kontrola | Časť III, druhé kolo podľa autora
+- Kap. 15: Recept z prameňa (sikbádž kráľa Chosraua, al-Warráq podľa Nasrallah 2007) a príbeh kuchárky Bidby; raw/pramene/warraq-sikbadz-nasrallah2007.txt. Kap. 12: Maribská priehrada, ťavy v Levante a v Biblii. Kap. 14: Megasthenova indická večera (Athénaios IV 153); raw/pramene/megasthenes-indicka-vecera-athenaios.txt. Kap. 11: ženy a deti v bani (NHM). Oddiel C vyriešený, drift.md a rozhodnutia.md doplnené podľa autora.

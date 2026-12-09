@@ -6,7 +6,7 @@
 - Predchádzajúca: [[kapitoly/kap-32-hladomor-a-hnojiva]] · Nasledujúca: [[kapitoly/kap-34-michelin-a-instagram]]
 
 ## Z osnovy
-národné jedlá, ktoré vznikli nedávno.
+národné jedlá, ktoré vznikli nedávno; spor Libanonu a Izraela o hummus (cícer len spätne na kap. 2).
 
 ## Plán
 *(zatiaľ nie je)*

@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Drilling a rig for salt in China}}
+|date={{other date|before|1700}}
+|source=
+
+http://salt.org.il/frame_china1.html
+|author={{unknown|author}}
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Sichuan]]

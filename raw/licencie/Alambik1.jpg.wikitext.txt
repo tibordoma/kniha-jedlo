@@ -1,0 +1,19 @@
+{{Information
+|Description={{de|Alambic in einer mittelalterlichen Handschrift
+* Sonstiges: ...}}
+|Source={{own photo}}
+|Date=2006-05
+|Author={{original uploader|Makemake|wikipedia|de}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-old}}
+
+== {{original upload log}} ==
+{{transferred from|de.wikipedia|Septembermorgen|CommonsHelper}} {{original description page|de.wikipedia|Alambik1.jpg}}
+* 2006-05-29 15:23 [[:de:User:Makemake|Makemake]] 1100×981× (328145 bytes) ''<nowiki>* Bildbeschreibung: Alambic in einer mittelalterlichen Handschrift * Quelle: eigenes Foto * Fotograf/Zeichner: makemake * Datum: Mai 2006 * Sonstiges: ... </nowiki>''
+
+[[Category:Historical images of alambics]]
+[[Category:Files by User:Makemake from de.wikipedia]]

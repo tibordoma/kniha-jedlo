@@ -7,3 +7,8 @@
 - Apicius 161 *Patina de piris* (Vehling 1936, Gutenberg 29728; `raw/pramene/apicius-161-patina-z-hrusiek-vehling.txt`): uvarené hrušky bez jadrovníka rozotrieť s korením, rascou, medom, passom (hrozienkové víno), liquamenom a trochou oleja, pridať vajcia, upiecť, posypať korením. Vehling prekladá liquamen ako „broth“; latinsky liquamine (rybacia omáčka).
 - Monte Testaccio – výška 35 – 46 m, plocha asi 2 ha, hlavne amfory Dressel 20 (asi 70 l) z Baetiky (Guadalquivir), menej z Tripolitánie a Byzaceny; od Augusta po polovicu 3. stor.; vrchol koncom 2. stor. (až 130 000 amfor ročne); počet odhadom 25 – 53 miliónov; tituli picti – štandardné nápisy (váha, obchodník, kontrola), niektoré s doručením praefectus annonae; J. Remesal. Archaeology „Trash Talk“ (2009), Wikipedia.
 - Gerulata (Rusovce): katalóg 210 lámp z výskumov od 1949; terra sigillata; Kelemantia (Iža) – rímsky tábor. Marcus Aurelius, *Hovory k sebe* I – „medzi Kvádmi pri Granue“ (Hron) – všeobecne známe.
+
+## Heinrich Dressel a Monte Testaccio (doplnené 2026-12-06)
+- H. Dressel (1845 – 1920) kopal na Monte Testaccio od 1872; typológia amfor (Dressel 1 – 45), tabuľka v CIL XV 2, 1 (1899); olejová amfora z Baetiky = Dressel 20. Jeho výklady nápisov neskorší bádatelia čiastočne opravili.
+- https://archeologie.culture.gouv.fr/archeo-sous-marine/en/glossary/dressel-heinrich ; https://edizionicafoscari.unive.it/it/edizioni4/riviste/cahiers-du-centre-gustave-glotz/2025/1/de-la-gelatine-au-livre-les-inscriptions-peintes-d/
+- Garum: enzýmy z rybích čriev rozkladajú telo ryby, soľ zastaví baktérie (autolýza), 2 – 3 mesiace v teple.

@@ -3,7 +3,7 @@
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B07A12"/></marker></defs>
 <text x="226.8" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Ako sa z jačmeňa stane pivo</text>
 <path d="M19.35,50 L71.35,50 L67.35,82 L23.35,82 Z" fill="#A47C55" stroke="#6E5238" stroke-width="0.7"/>
-<rect x="21.35" y="54" width="48" height="10" fill="#DCE7EA"/>
+<path d="M20.85,54 L69.85,54 L66.35,80 L24.35,80 Z" fill="#DCE7EA"/>
 <ellipse cx="29.35" cy="62" rx="3.2" ry="2.2" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
 <path d="M31.35,61 q4,-6 2,-12" stroke="#586B2C" stroke-width="0.9" fill="none"/>
 <ellipse cx="37.35" cy="66" rx="3.2" ry="2.2" fill="#E2B93B" stroke="#A8822E" stroke-width="0.4"/>
@@ -43,6 +43,7 @@
 <circle cx="235.75" cy="64" r="1.8" fill="#C9963C"/>
 <circle cx="241.75" cy="70" r="1.8" fill="#C9963C"/>
 <path d="M212.75,88 q3,6 0,12 M226.75,88 q3,6 0,12 M240.75,88 q3,6 0,12" stroke="#E07A3A" stroke-width="1.2" fill="none"/>
+<rect x="206.75" y="100" width="40" height="4" rx="2" fill="#7E5634"/><rect x="210.75" y="97" width="32" height="4" rx="2" fill="#9C6B43"/>
 <text x="226.8" y="114.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. kaša</text>
 <text x="226.8" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v teplej vode enzýmy</text>
 <text x="226.8" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">rozložia škrob na cukor</text>
@@ -62,11 +63,11 @@
 <line x1="402.15000000000003" y1="60" x2="386.15000000000003" y2="32" stroke="#C9A43F" stroke-width="1.6"/>
 <line x1="413.15000000000003" y1="60" x2="428.15000000000003" y2="32" stroke="#C9A43F" stroke-width="1.6"/>
 <text x="408.2" y="114.0" font-family="Lato" font-size="7.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">5. pitie</text>
-<text x="408.2" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">kalné pivo s plevami</text>
-<text x="408.2" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">sa pije slamkou</text>
+<text x="408.2" y="124.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v Mezopotámii sa kalné</text>
+<text x="408.2" y="133.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pivo pilo slamkou</text>
 <rect x="6" y="148" width="441.5" height="52" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
 <text x="226.8" y="161.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Kvasinky nevedia stráviť škrob, len cukor. Klíčiace zrno si však samo vyrobí enzýmy, ktoré mu škrob rozložia na cukor</text>
-<text x="226.8" y="171.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pre budúcu rastlinku. Sládok tento dej využije: zrno nechá vyklíčiť, vysuší ho a v teplej vode nechá enzýmy pracovať. V Mezopotámii</text>
-<text x="226.8" y="182.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">sa do kaše pridával aj pivný chlieb (bappir) a sladké prísady, v Egypte slad a uvarené zrno. Kvasinky sa do kaše dostali</text>
-<text x="226.8" y="192.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">z nádob a zo vzduchu. Pivo bolo husté, slabé a pilo sa čerstvé, kým ešte kvasilo.</text>
+<text x="226.8" y="171.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pre budúcu rastlinku. Sládok tento dej využije: zrno nechá vyklíčiť, vysuší ho a v teplej vode nechá enzýmy pracovať. Zo sladu</text>
+<text x="226.8" y="182.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">sa varilo v Mezopotámii aj v Egypte. Mezopotámčania pridávali do kaše aj pivný chlieb (bappir) a sladké prísady, Egypťania</text>
+<text x="226.8" y="192.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">uvarené zrno. Kvasinky sa do kaše dostali z nádob a zo vzduchu. Pivo bolo väčšinou husté a slabé a pilo sa čerstvé.</text>
 </svg>

@@ -43,6 +43,13 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-05 – Kap. 8 bez pripomienok (autor poslal ilustráciu a „pokračuj“).
 - 2026-12-05 – Kap. 9 bez pripomienok; archívy cestopisu a dejepisu môžu z GitHubu zmiznúť. – Autor.
 - 2026-12-06 – Nová kap. 21 „Prsty, paličky a vidlička: ako sa jedlo dostane do úst“ v časti IV (za Japonským stolom). Osnova má 36 kapitol; pôvodné kap. 21 – 35 majú teraz čísla 22 – 36 (čísla v starších záznamoch sa vzťahujú na pôvodnú osnovu). – Autor.
+- 2026-12-06 – Kontrola časti II: kap. 7 – 10 sa rozšíria, ale nie umelo – len tam, kde je naozaj čo pútavo rozpovedať. – Autor (A1).
+- 2026-12-06 – Úvodná scéna kap. 10 ostáva pri Scaurovej dielni (bez vymysleného kupca a Vezuvu). – Autor (A2).
+- 2026-12-06 – Drift z časti II (A3): Na zamyslenie nemá byť vždy typu „a my dnes?“; odkaz na mapu a mapa tam, kde sa hodí, nie automaticky na konci úvodného odseku; most má fakt ďalšej kapitoly len naznačiť, no plošne sa to v hotových kapitolách neopravuje. Rovnaký chvost kapitoly (most → Na cestách → Na zamyslenie → Zhrnutie) nie je tik a kratšia kapitola nie je drift, ak je menej látky. – Autor.
+- 2026-12-06 – Osnova: tofu a sójové mlieko v kap. 19, mandľové mlieko ako pôstna náhrada v kap. 16, dnešné rastlinné mlieka v kap. 35 (tofu a mandľové mlieko tam len spätne), hummus a spor o neho v kap. 33. – Autor.
+- 2026-12-09 – Etalón pred písaním (pravidlo v CLAUDE.md platí, nové sa nepridáva): v každom hlásení o kapitole a v zázname v log.md sa uvedie, ktorý etalón bol pred písaním prečítaný. – Autor.
+- 2026-12-09 – Kap. 11 – 13 (písané bez celého etalónu) sa neprepisujú nasilu; kde sa hlas zvrhol, opraví sa to prirodzene (najneskôr pri kontrole časti III). – Autor.
+- 2026-12-09 – Kontrola časti III: kap. 15 dostane Recept z prameňa (sikbádž); kap. 12 (Marib, ťavy) a 14 (indický stôl) sa rozpovedajú. Opravy návratov k scéne a otázok za scénou schválené, oba tiky idú do drift.md. Rámček Mýtus len tam, kde sa hodí (skutočne rozšírený omyl), nie v každej kapitole. Ilustrácie 11.1, 14.1 a 15.1 sa pregenerujú. Ako písať drift.md, aby z neho nevznikali tiky, sa preberie zvlášť. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -53,4 +60,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 
 ## Čaká na rozhodnutie
 
-- Časť II (kap. 7 – 10) napísaná 2026-12-05 → čaká na pokyn autora na nezávislú kontrolu (7 rolí).
+- Kontrola časti II hotová 2026-12-06 ([[kontroly/cast-2]]); A1 – A3 rozhodnuté, rozširovanie kap. 7 – 10 prebieha.

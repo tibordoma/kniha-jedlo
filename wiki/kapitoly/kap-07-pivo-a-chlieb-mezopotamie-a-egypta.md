@@ -1,7 +1,7 @@
 # Kapitola 7: Pivo a chlieb Mezopotámie a Egypta
 
 - Časť: II. Chlieb, pivo a víno
-- Stav: napísaná (2026-12-05), čaká na pripomienky autora
+- Stav: napísaná (2026-12-05), opravená po kontrole časti II (2026-12-06, [[kontroly/cast-2]])
 - Súbor: `typst/kapitoly/ch07.typ`
 - Predchádzajúca: [[kapitoly/kap-06-mlieko]] · Nasledujúca: [[kapitoly/kap-08-vino]]
 

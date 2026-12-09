@@ -21,3 +21,23 @@ Takto sme to opravili: rámčeky len kde je látka; kapitola končí mostom aleb
 ## Kap. 4, 5 – scéna bez udalosti (2026-12-04)
 Takto to bolo: päť zo šiestich scén bol anonymný praveký výjav, štyri z nich „ľudia pri ohni pripravujú jedlo“; kap. 4 pohľadnica (volavky, dym, „večer sa bude jesť ryža s rybou“), kap. 6 s tézou kapitoly v kurzíve.
 Takto sme to opravili: do scény udalosť alebo skutočný človek (ako Harlan v kap. 2); v časti II scény z písomných dokladov s menovanými ľuďmi.
+
+## Kap. 7 – 10 – rovnaký typ otázky a mapy (kontrola časti II, 2026-12-06)
+Takto to bolo: Na zamyslenie bolo vo všetkých štyroch kapitolách typu „a my dnes?“ (bločky, alkohol dnes, mäso, ktoré by ste nejedli, sto kilometrov od domu). Odkaz na mapu stál vo všetkých štyroch na konci úvodného odseku, trikrát vnútri pointovanej otázky („Kde sa vzal (mapa 9.3)?“).
+Takto sa to má: otázku na zamyslenie striedať (dilema historickej postavy, „čo keby“, otázka, na ktorú pramene nedávajú odpoveď) a niekedy aj dnešnú. Odkaz na mapu tam, kde sa o mieste prvý raz hovorí.
+
+## Kap. 7 – 9 – most, ktorý vyzradí ďalšiu kapitolu (2026-12-06)
+Takto to bolo: most do kap. 8 opísal Tutanchamonove džbány s ročníkom a menom vinára, ktoré kap. 8 potom rozpráva celé; most do kap. 9 vyrozprával Herodotových egyptských pastierov svíň.
+Takto sa to má: most fakt ďalšej kapitoly len naznačí (obraz, otázka). V hotových kapitolách sa to plošne neopravuje.
+
+## Príklad dobrého konca: kap. 7 (2026-12-06)
+Nie je to pravidlo ani šablóna, len ukážka, ako môže koniec fungovať, keď na to látka dáva príležitosť. Kontrolná otázka nad konceptom: nekončí kapitola ponaučením alebo aforizmom tam, kde by sa dala uzavrieť ľuďmi alebo vecami z príbehu?
+Takto to je: kapitola sa začína štrajkom robotníkov z Dér el-Medíny a posledná podkapitola povie, ako sa štrajk skončil – prídel prišiel o dva dni, sýpky sa znova vyprázdnili, pisár Amennacht zapisoval ďalšie štrajky, Ramessa III. o dva roky zavraždili. Kruh sa uzavrie konkrétnymi ľuďmi, nie ponaučením. Podobne kap. 2 s Harlanom a Karadžou. Nemá sa to opakovať v každej kapitole – inak sa z dobrého konca stane tik.
+
+## Kap. 9 – 15 – návrat k scéne v každom závere (kontrola časti III, 2026-12-09)
+Takto to bolo: osem kapitol za sebou (7, 9 – 15) sa končilo návratom k človeku alebo predmetu zo scény (Antiochos, Scaurus, muž v soli, Hatšepsutine stromy, džbán v Berenike, Ašokove pávy, al-Mustakfí), v kap. 11 a 14 ešte s aforizmom. Dobrý koniec z kap. 7 sa stal tikom, pred ktorým tento súbor varoval.
+Takto sa to má: návrat k scéne len tam, kde nesie novú vec (osud kalifa, otvorená otázka džbánu). Inak kapitolu uzavrieť miestom alebo vecou, ktorá trvá dodnes, otvorenou otázkou, alebo ju nechať doznieť bez kruhu.
+
+## Kap. 11 – 15 – otázky za scénou (kontrola časti III, 2026-12-09)
+Takto to bolo: odsek za scénou sa vo všetkých piatich kapitolách končil dvoma-troma otázkami, posledná na „A…“ („Prečo…? A ako…?“). Ten istý tik sa v časti I našiel pri Na zamyslenie.
+Takto sa to má: za scénou jedna otázka a k nej oznamovacia veta, ktorá naznačí, kam kapitola smeruje, alebo žiadna otázka. Dvojica otázok len výnimočne, keď nesie dve polovice kapitoly (kap. 14).

@@ -1,0 +1,12 @@
+== {{int:filedesc}} ==
+{{Information
+|description   ={{en|1=Punt relief. Mortuary Temple of Hatshepsut in Deir el-Bahari : Incense trees transportation. Early Eighteenth Dynasty. New Kingdom of Egypt.}}
+{{fr|1=Transport des arbres à encens. Bas-relief de l’expédition au pays de Punt. Temple funéraire d'Hatchepsout à Deir el-Bahari. Début de la XVIIIe dynastie. Nouvel Empire d'Egypte.}}
+|date          =2020-03-02
+|source        =own work with Photoshop (File:Totentempel Hatschepsut Pfeilergang Punt 02.jpg)
+|author        =[[User:Ismoon|Ismoon]] ([[User talk:Ismoon|<span class="signature-talk">{{int:Talkpagelinktext}}</span>]]) 22:02, 2 March 2020 (UTC)
+}}
+
+[[Category:Reliefs of expedition to Punt]]
+== {{int:license-header}} ==
+{{self|GFDL|cc-by-sa-all}}

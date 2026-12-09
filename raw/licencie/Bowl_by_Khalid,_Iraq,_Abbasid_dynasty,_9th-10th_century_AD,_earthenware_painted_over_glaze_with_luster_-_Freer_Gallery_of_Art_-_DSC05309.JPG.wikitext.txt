@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Exhibit in the Freer Gallery of Art, Washington, DC, USA. This artwork is old enough so that it is in the public domain. Photography was permitted in the museum without restriction.}}
+|date=2013-02-12 14:54:46
+|source={{own}}
+|author=[[User:Daderot|Daderot]]
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+{{self|cc-zero}}
+
+[[Category:Ceramics of Iraq in the Freer Gallery of Art]]
+[[Category:Files uploaded by Daderot]]
+[[Category:Lustreware of Iraq]]
+[[Category:Taken with Sony DSC-H55]]

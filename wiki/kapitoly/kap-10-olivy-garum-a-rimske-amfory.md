@@ -1,7 +1,7 @@
 # Kapitola 10: Olivy, garum a rímske amfory
 
 - Časť: II. Chlieb, pivo a víno
-- Stav: napísaná (2026-12-05), čaká na pripomienky autora; koniec časti II
+- Stav: napísaná (2026-12-05), opravená po kontrole časti II (2026-12-06, [[kontroly/cast-2]])
 - Súbor: `typst/kapitoly/ch10.typ`
 - Predchádzajúca: [[kapitoly/kap-09-ciste-a-neciste]] · Nasledujúca: [[kapitoly/kap-11-sol]]
 
