@@ -39,3 +39,4 @@
 - Mária Židovka: poznáme ju z citátov Zosima z Panopolisu (asi 300); bain-marie „podľa tradície“.
 - Šerbet z arab. _šarba_ (dúšok, nápoj).
 - Sikbádž: z perz. „ocot“ + „dusené jedlo“ → escabeche.
+- Al-Warráq, kap. 49 (Nasrallah 2007, s. 248 – 253): legenda o Chosrauovi („kráľovná jedál“), recept Chosrauovho sikbádžu (sladký ocot, jahňacie a hovädzie, žerucha, petržlen, koriander, ruta, listy cedrátu, koriander v plátne, cesnak na drievkach, med alebo cukrový sirup = 1/4 octu, šafran); Bidba (otrokyňa byzantského pôvodu u Ibráhíma ibn al-Mahdího) varí sikbádž pre kalifa al-Amína, ktorý chce po ňom piť do opitosti; vykiadzanie ambrou a aloovým drevom; recept s celým jahňaťom „na kolenách“, hydinou, vrabcami, baklažánom. raw/pramene/warraq-sikbadz-nasrallah2007.txt.

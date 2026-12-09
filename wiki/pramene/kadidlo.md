@@ -28,3 +28,5 @@
 - Alexander a Leonides: podľa Plutarcha po dobytí Gazy poslal 500 talentov kadidla a 100 myrhy; Plínius píše o „dobytí Arábie“.
 - Kráľovná zo Sáby: Korán (súra 27), v tradícii Bilkís; Etiópia – Makeda, Menelik, dynastia do 20. stor.
 - Denár = 4 sestercie; rímska libra ≈ 327 g.
+- Maribská priehrada: najneskôr 8. stor. pred n. l. (staršie hrádze a kanály možno okolo 1750 pred n. l.), hrádza z udupanej zeme obložená kameňom, asi 580 m (zdroje 550 – 763 m), priepusty z kvádrov na oboch koncoch; dve oázy asi 10 000 ha (UNESCO); nápisy o opravách (5. – 6. stor. n. l.); prelomenie v 6. stor., okolo 570 (zdroje 564 – 575); Korán 34:15 – 16 („záplava z hrádze“, záhrady s horkým ovocím). UNESCO 2023 „Landmarks of the Ancient Kingdom of Saba, Marib“ (aj v ohrození); poškodenie náletom 2015 (National Geographic).
+- Ťavy v južnej Levante: Sapir-Hen a Ben-Yosef, Tel Aviv 40 (2013) 277 – 285, DOI 10.1179/033443513X13753505864089 – kosti domácich tiav v baniach v údolí Araba náhle okolo 930 – 900 pred n. l.; ťavy v príbehoch patriarchov ako anachronizmus (výklad sporný, pozri tlačové správy TAU, National Geographic 2014).

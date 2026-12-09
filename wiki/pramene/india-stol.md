@@ -36,3 +36,4 @@
 - Pew 2021: vegetariáni (sebaoznačenie) – džinisti 92 %, sikhovia 59 %, hinduisti 44 %, budhisti 25 %, kresťania 10 %, moslimovia 8 % [sikhov a budhistov overiť]. NFHS-5 (jedlo naozaj) vychádza nižšie.
 - Hovädzie sa bežne je v Kérale, Západnom Bengálsku, na severovýchode; India veľký vývozca byvolieho mäsa; násilie „ochrancov kráv“ voči moslimom a dalitom (od polovice 2010-tych rokov).
 - Tchangskí poslovia po cukor: Nová kniha Tchangov; S. Mazumdar, Sugar and Society in China (1998).
+- Megasthenés (posol Seleuka u Čandraguptu, okolo 300 pred n. l.) u Athénaia IV 153d – e: každý dostane stolček ako trojnožka, zlatá misa, najprv ryža varená ako jačmenná kaša, potom mnoho jedál po indicky. raw/pramene/megasthenes-indicka-vecera-athenaios.txt.
