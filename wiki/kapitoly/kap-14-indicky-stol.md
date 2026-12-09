@@ -12,7 +12,7 @@ vegetariánstvo, posvätnosť kravy, India ako miesto, kde vznikol kryštálový
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 13): Rimania poznali Indiu len z prístavov, mnohí Indovia nejedli mäso a zviera, ktoré Rimania jedli, bolo pre nich posvätné.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

@@ -28,7 +28,7 @@
 - [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] – kap. 10: Olivy, garum a rímske amfory (napísaná)
 - [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (napísaná)
 - [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (napísaná)
-- [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (osnova)
+- [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (napísaná)
 - [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (osnova)
 - [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (osnova)
 - [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (osnova)
@@ -93,6 +93,7 @@
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 
 ## Pramene
+- [[pramene/korenie-monzun]] – korenie a monzún: Berenike, Plínius VI a XII, Muziris, papyrus, Alarich
 - [[pramene/kadidlo]] – kadidlo: Punt, kadidlovník, ťava, Plínius XII, Petra
 - [[pramene/sol]] – soľ: Hallstatt, Provadia, Čína, Taghaza, Wieliczka, Solivar, mýtus salarium
 - Kap. 1: [[pramene/zink2016]], [[pramene/darwin1871]], [[pramene/wrangham2009]], [[pramene/zohar2022]], [[pramene/goreninbar2004]], [[pramene/berna2012]], [[pramene/roebroeks2011]], [[pramene/davis2025]], [[pramene/warneken2015]], [[pramene/aiello1995]], [[pramene/evenepoel1998]], [[pramene/koebnick1999]], [[pramene/wu2012]], [[pramene/craig2013]], [[pramene/vandiver1989]], [[pramene/piperno2004]], [[pramene/arranz2018]], [[pramene/ceklovsky-bojnice]].

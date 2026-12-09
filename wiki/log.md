@@ -138,3 +138,6 @@
 
 ## [2026-12-06] kapitola | Kap. 12 Kadidlová cesta napísaná
 - Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/kadidlo]], raw/pramene/plinius-xii-kadidlo-rackham.txt. Obrázky: 12-01 AI, 12-02 reliéf Punt, 12-03 kadidlovník, 12-04 mapa. Mýtus – kadidlo nevážilo zlato (prepočet podľa Plínia). Most do kap. 13 cez monzún bez pomenovania.
+
+## [2026-12-09] kapitola | Kap. 13 Korenie Indického oceánu a monzúny napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). Rešerš: [[pramene/korenie-monzun]], raw/pramene/plinius-vi-100-106-india-rackham.txt, plinius-xii-26-29-korenie-rackham.txt, zosimos-v-41-alarich-korenie.txt. Scéna – bádatelia v teréne (Berenike 1999), pre striedanie typov scén. Mýtus – Hippalos. Vedeli ste – paprika z „papar“. Bez rámčeka U nás.
