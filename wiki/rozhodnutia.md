@@ -47,6 +47,8 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-06 – Úvodná scéna kap. 10 ostáva pri Scaurovej dielni (bez vymysleného kupca a Vezuvu). – Autor (A2).
 - 2026-12-06 – Drift z časti II (A3): Na zamyslenie nemá byť vždy typu „a my dnes?“; odkaz na mapu a mapa tam, kde sa hodí, nie automaticky na konci úvodného odseku; most má fakt ďalšej kapitoly len naznačiť, no plošne sa to v hotových kapitolách neopravuje. Rovnaký chvost kapitoly (most → Na cestách → Na zamyslenie → Zhrnutie) nie je tik a kratšia kapitola nie je drift, ak je menej látky. – Autor.
 - 2026-12-06 – Osnova: tofu a sójové mlieko v kap. 19, mandľové mlieko ako pôstna náhrada v kap. 16, dnešné rastlinné mlieka v kap. 35 (tofu a mandľové mlieko tam len spätne), hummus a spor o neho v kap. 33. – Autor.
+- 2026-12-09 – Etalón pred písaním (pravidlo v CLAUDE.md platí, nové sa nepridáva): v každom hlásení o kapitole a v zázname v log.md sa uvedie, ktorý etalón bol pred písaním prečítaný. – Autor.
+- 2026-12-09 – Kap. 11 – 13 (písané bez celého etalónu) sa neprepisujú nasilu; kde sa hlas zvrhol, opraví sa to prirodzene (najneskôr pri kontrole časti III). – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)

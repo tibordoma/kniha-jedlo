@@ -30,7 +30,7 @@
 - [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (napísaná)
 - [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (napísaná)
 - [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná)
-- [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (osnova)
+- [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (napísaná)
 - [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (osnova)
 - [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (osnova)
 - [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)

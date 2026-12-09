@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="268pt" viewBox="0 0 453.5 268">
+<rect width="453.5" height="268" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4F8597"/></marker></defs>
+<text x="226.8" y="15.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Alembik: ako sa z vína oddelí alkohol</text>
+<g transform="translate(62,0)">
+<path d="M70,200 L170,200 L164,150 L76,150 Z" fill="#9C8660" stroke="#6E5B3E" stroke-width="0.8"/>
+<path d="M98,176 q4,-10 0,-18 q-4,8 0,18" fill="#E07A3A"/>
+<path d="M120,176 q4,-10 0,-18 q-4,8 0,18" fill="#E07A3A"/>
+<path d="M142,176 q4,-10 0,-18 q-4,8 0,18" fill="#E07A3A"/>
+<path d="M92,150 Q80,110 104,96 L104,78 L136,78 L136,96 Q160,110 148,150 Z" fill="#B87333" stroke="#7A4A22" stroke-width="1"/>
+<path d="M90,138 Q88,122 96,112 L144,112 Q152,122 150,138 Q146,150 120,150 Q94,150 90,138 Z" fill="#8E3B4A" fill-opacity="0.85"/>
+<path d="M98,78 Q98,40 120,38 Q142,40 142,78 Z" fill="#DCE7EA" stroke="#7FA9B8" stroke-width="1"/>
+<path d="M100,72 Q110,76 120,74 Q130,72 140,76 L140,70 Q130,67 120,69 Q110,71 100,67 Z" fill="#E8E2C4"/>
+<path d="M140,66 L268,112 L268,118 L139,73 Z" fill="#DCE7EA" stroke="#7FA9B8" stroke-width="1"/>
+<circle cx="185" cy="90" r="1.8" fill="#E8E2C4" stroke="#BDB28A" stroke-width="0.4"/>
+<circle cx="215" cy="101" r="1.8" fill="#E8E2C4" stroke="#BDB28A" stroke-width="0.4"/>
+<circle cx="245" cy="112" r="1.8" fill="#E8E2C4" stroke="#BDB28A" stroke-width="0.4"/>
+<path d="M262,128 Q252,160 266,186 L306,186 Q320,160 310,128 Z" fill="#DCE7EA" stroke="#7FA9B8" stroke-width="1"/>
+<path d="M258,164 Q258,176 266,186 L306,186 Q314,176 314,164 Z" fill="#E8E2C4"/>
+<path d="M268,118 q2,4 0,10" stroke="#BDB28A" stroke-width="1.4" fill="none"/>
+<path d="M110,108 q4,-8 0,-16 q-4,-8 0,-16" stroke="#9AB7C2" stroke-width="0.9" fill="none"/>
+<path d="M120,108 q4,-8 0,-16 q-4,-8 0,-16" stroke="#9AB7C2" stroke-width="0.9" fill="none"/>
+<path d="M130,108 q4,-8 0,-16 q-4,-8 0,-16" stroke="#9AB7C2" stroke-width="0.9" fill="none"/>
+<path d="M108,40 q12,-10 24,0" stroke="#7FA9B8" stroke-width="0.8" fill="none" stroke-dasharray="2,2"/>
+<line x1="98" y1="130" x2="60" y2="120" stroke="#555" stroke-width="0.5"/>
+<text x="57.0" y="122.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">víno sa zohrieva</text>
+<text x="57.0" y="131.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">v kotlíku (kukurbite)</text>
+<line x1="112" y1="52" x2="60" y2="58" stroke="#555" stroke-width="0.5"/>
+<text x="57.0" y="60.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">pary stúpajú do hlavy,</text>
+<text x="57.0" y="69.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">na jej chladnejších stenách</text>
+<text x="57.0" y="78.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">kondenzujú na kvapky</text>
+<line x1="205" y1="98" x2="190" y2="132" stroke="#555" stroke-width="0.5"/>
+<text x="193.0" y="134.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">kvapky stekajú</text>
+<text x="193.0" y="143.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">žliabkom do zobáka</text>
+<text x="286.0" y="198.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v predlohe sa zbiera destilát,</text>
+<text x="286.0" y="207.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">silnejší ako víno</text>
+<line x1="120" y1="186" x2="40" y2="206" stroke="#555" stroke-width="0.5"/>
+<text x="37.0" y="208.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">mierny oheň</text>
+</g>
+<text x="400.0" y="40.0" font-family="Lato" font-size="7.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Prečo to ide?</text>
+<text x="400.0" y="52.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Alkohol vrie pri 78 °C,</text>
+<text x="400.0" y="61.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">voda až pri 100 °C.</text>
+<text x="400.0" y="71.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Keď sa víno zohrieva,</text>
+<text x="400.0" y="80.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">do pary ide viac alkoholu</text>
+<text x="400.0" y="90.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ako vody, a destilát je</text>
+<text x="400.0" y="99.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">preto silnejší.</text>
+<rect x="6" y="222" width="441.5" height="40" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
+<text x="226.8" y="235.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Alembik vymysleli alexandrijskí alchymisti, arabskí učenci ho zdokonalili a destilovali v ňom najmä ružovú vodu a voňavky.</text>
+<text x="226.8" y="245.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Prvá destilácia vína dá slabý destilát, ktorý ešte nehorí. Keď sa destiluje znova a znova, alkoholu v ňom pribúda,</text>
+<text x="226.8" y="256.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">až kým sa nezapáli. Latinskí lekári ho v 12. storočí nazvali aqua ardens, horiaca voda.</text>
+</svg>

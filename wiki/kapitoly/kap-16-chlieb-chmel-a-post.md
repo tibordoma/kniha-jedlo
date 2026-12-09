@@ -12,7 +12,7 @@ raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pô
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 15): knihy o destilácii a cukor putujú do Európy; časť IV sa začína v Európe (chlieb, chmeľ, pôst).
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

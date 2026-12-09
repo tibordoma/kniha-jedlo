@@ -145,3 +145,8 @@
 ## [2026-12-09] kapitola | Kap. 14 Indický stôl napísaná
 - Plán schválený (AI ilustrácia + „pokračuj“); na otázku autora doplnená 5. podkapitola „Šesť chutí“. Pred písaním prečítaný celý etalón E3 a časť E1 (autor upozornil, že pri kap. 11 – 13 sa etalóny pred písaním celé nečítali – len hlas.md a začiatok E3 pri kap. 11).
 - Rešerš: [[pramene/india-stol]]. AI obrázok orezaný (americké plodiny). Mýtus – Indovia vždy vegetariáni. U nás – prepúšťané maslo.
+
+## [2026-12-09] kapitola | Kap. 15 Bagdad, cukor a alembik napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). **Etalón prečítaný pred písaním: E2 (dejepis, zámorské objavy) celý; E3 celý pri kap. 14 bez zhustenia kontextu medzitým.**
+- Rešerš: [[pramene/bagdad-cukor-alembik]], raw/pramene/masudi-mustakfi-hostina-barbier1874.txt. Z prameňa – Kušádžim (vlastný preklad z francúzštiny). Mýtus – Arabi vynašli alkohol. Neoverené detaily vypustené (Násir-e Chosrou, cukrové sochy v Káhire, vývoz ružovej vody do Číny, večer o víne u al-Mustakfího).
+- Obrázky: AI hostina, miska z Freer (CC0), alembik z rukopisu (PD), mapa trstiny a schéma alembiku (SVG). Časť III hotová – na rade nezávislá kontrola.
