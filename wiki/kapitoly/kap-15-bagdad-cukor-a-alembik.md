@@ -18,7 +18,7 @@ arabská kuchyňa, šírenie cukrovej trstiny, zrod destilácie.
 
 ## Most
 - Dnu (z kap. 14): trstina a cukor putujú na západ k Peržanom a Arabom; arabskí učenci a „vyvariť podstatu kvaseného nápoja“ (alembik).
-- Von (posledná veta): „…cukor na Sicíliu a do Španielska, ružová voda do Indie a knihy o destilácii do Európy.“ – naznačuje prechod do Európy (časť IV).
+- Von: záverečný odsek uzatvára časť III (soľ, kadidlo, korenie, cukor) a naznačuje európsky stôl podľa kalendára pôstov (časť IV) – bez faktov kap. 16.
 
 ## Pojmy, osoby, plodiny, miesta
 - [[pramene/bagdad-cukor-alembik]]; al-Masúdí, Kušádžim, Ibn Sajjár al-Warráq, Watson, Mária Židovka, al-Kindí, Abú Nuwás, Albert z Aachenu, Paracelsus.
@@ -31,4 +31,4 @@ arabská kuchyňa, šírenie cukrovej trstiny, zrod destilácie.
 - 15-04 mapa šírenia trstiny (SVG, Natural Earth); 15-05 schéma alembiku (SVG).
 
 ## Otvorené otázky
-- Presné miesto Albertovej zmienky o „zucra“ (Historia V) overiť v Edgingtonovej edícii pri kontrole faktov časti III.
+- Albert z Aachenu V 37 – overené pri kontrole časti III.

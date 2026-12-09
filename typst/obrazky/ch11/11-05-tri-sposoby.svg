@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="250pt" viewBox="0 0 453.5 250">
-<rect width="453.5" height="250" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="182pt" viewBox="0 0 453.5 182">
+<rect width="453.5" height="182" fill="white"/>
 <text x="75.6" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. Slnko</text>
 <text x="75.6" y="26.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="italic">morské soľné polia</text>
 <text x="226.8" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. Oheň</text>
 <text x="226.8" y="26.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="italic">varenie soľanky</text>
-<line x1="151.16666666666666" y1="8" x2="151.16666666666666" y2="180" stroke="#DDD" stroke-width="0.6"/>
+<line x1="151.16666666666666" y1="8" x2="151.16666666666666" y2="112" stroke="#DDD" stroke-width="0.6"/>
 <text x="377.9" y="16.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. Baňa</text>
-<text x="377.9" y="26.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="italic">kamenná soľ v hore</text>
-<line x1="302.3333333333333" y1="8" x2="302.3333333333333" y2="180" stroke="#DDD" stroke-width="0.6"/>
+<text x="377.9" y="26.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="italic">kamenná soľ v hore a pod zemou</text>
+<line x1="302.3333333333333" y1="8" x2="302.3333333333333" y2="112" stroke="#DDD" stroke-width="0.6"/>
 <circle cx="120" cy="44" r="9" fill="#F0B43C"/>
 <line x1="132.0" y1="44.0" x2="136.0" y2="44.0" stroke="#F0B43C" stroke-width="1.2"/>
 <line x1="128.5" y1="52.5" x2="131.3" y2="55.3" stroke="#F0B43C" stroke-width="1.2"/>
@@ -59,7 +59,7 @@
 <path d="M310.3333333333333,150 L372.3333333333333,40 L444.3333333333333,150 Z" fill="#C9B48F" stroke="#9C8660" stroke-width="0.8"/>
 <path d="M340.3333333333333,104 L412.3333333333333,104 L426.3333333333333,128 L326.3333333333333,128 Z" fill="#D9CFC2" stroke="#BDB5A6" stroke-width="0.6"/>
 <text x="376.3" y="140.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vrstva kamennej soli</text>
-<path d="M324.3333333333333,150 L324.3333333333333,112 L362.3333333333333,112 L362.3333333333333,120 L332.3333333333333,120 L332.3333333333333,150 Z" fill="#5E574D"/>
+<path d="M331.7333333333333,112 L362.6333333333333,112 L362.6333333333333,120 L327.2333333333333,120 Z" fill="#5E574D"/>
 <circle cx="354.3333333333333" cy="114" r="2" fill="#F0B43C"/>
 <path d="M364.3333333333333,108 l8,10" stroke="#2B2B2B" stroke-width="1"/><path d="M368.3333333333333,106 l6,4" stroke="#2B2B2B" stroke-width="1.4"/>
 <text x="376.3" y="58.0" font-family="Lato" font-size="7" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">hora</text>
@@ -67,9 +67,4 @@
 <line x1="333.3333333333333" y1="102" x2="342.3333333333333" y2="112" stroke="#555" stroke-width="0.5"/>
 <text x="376.3" y="162.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">soľ sa vyláme alebo rozpustí</text>
 <text x="376.3" y="171.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vodou na soľanku</text>
-<rect x="6" y="188" width="441.5" height="56" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
-<text x="226.8" y="202.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Soľ je všade tá istá látka, chlorid sodný. Rozdiel je len v tom, odkiaľ sa berie. Pri teplom mori stačí nechať vodu</text>
-<text x="226.8" y="212.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v plytkých nádržiach odpariť slnkom. Vo vnútrozemí sa soľanka zo slaných prameňov a studní varí nad ohňom, čo stojí veľa</text>
-<text x="226.8" y="223.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">dreva, a preto soľovarne rúbali celé lesy. Kde sa soľ zachovala v hore ako vrstva kamennej soli, ťaží sa v bani, ktorá je</text>
-<text x="226.8" y="233.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">najnáročnejšia, no dáva najviac soli. Často sa kombinujú: v Hallstatte aj v Solivare sa soľ napokon rozpúšťala vodou a varila.</text>
 </svg>

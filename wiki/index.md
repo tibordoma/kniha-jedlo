@@ -14,6 +14,8 @@
 
 ## Kontroly
 - [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí); nálezy schválené a opravené 2026-12-04.
+- [[kontroly/cast-2]] – nezávislá kontrola časti II (7 rolí), 2026-12-06.
+- [[kontroly/cast-3]] – nezávislá kontrola časti III (7 rolí), 2026-12-09; oddiel A čaká na autora.
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná)

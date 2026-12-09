@@ -26,3 +26,13 @@
 
 ## U nás
 - Prepúšťané maslo – maslo sa varí, kým sa neoddelí číry tuk, uchovávalo sa do zásoby v hrncoch.
+
+## Doplnené pri kontrole časti III (2026-12-09)
+- 5. stĺpový edikt (26. rok vlády): zoznam chránených zvierat vrátane býkov, brezivé a dojčiace kozy, ovce, svine, mláďatá do 6 mesiacov, ryby v sviatočné dni – raw/pramene/asoka-5-stlpovy-edikt-dhammika.txt.
+- 13. skalný edikt (Kalinga) chýba v Dhaulí a Džaugade, teda v samotnej Kalinge.
+- Rigvéda: _aghnjá_ (krava „nezabiteľná“); Šatapatha Bráhmana 3.1.2.21 – rada nejesť kravu a vola, Jádžňavalkja „ak bude mäkké“.
+- RV IV 58,8: prúdy ghí ako usmiate ženy na slávnosti.
+- Výklady posvätnosti kravy popri Harrisovi: súperenie bráhmanov s budhistami a džinistami (Alsdorf, Doniger), rituálna čistota a kasty; Simoons kritizoval Harrisove údaje.
+- Pew 2021: vegetariáni (sebaoznačenie) – džinisti 92 %, sikhovia 59 %, hinduisti 44 %, budhisti 25 %, kresťania 10 %, moslimovia 8 % [sikhov a budhistov overiť]. NFHS-5 (jedlo naozaj) vychádza nižšie.
+- Hovädzie sa bežne je v Kérale, Západnom Bengálsku, na severovýchode; India veľký vývozca byvolieho mäsa; násilie „ochrancov kráv“ voči moslimom a dalitom (od polovice 2010-tych rokov).
+- Tchangskí poslovia po cukor: Nová kniha Tchangov; S. Mazumdar, Sugar and Society in China (1998).

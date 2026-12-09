@@ -20,3 +20,11 @@
 ## Petra
 - Nabatejci, Petra; Rím pripojil Nabatejské kráľovstvo 106 (Traján). Burckhardt (Šejk Ibrahím ibn Abdalláh) 22. 8. 1812, zámienka obetovať kozu pri Áronovom hrobe. https://www.historytoday.com/archive/months-past/discovery-petra
 - UNESCO: Land of Frankincense (2000/2005): Shisr, Khor Rori (Sumhuram), al-Balíd, Wadi Dawkah. Incense Route – Desert Cities in the Negev (Avdat, Haluza, Mamšit, Šivta), 2005.
+
+## Doplnené pri kontrole časti III (2026-12-09)
+- Punt: hypotézy – Sudán, Eritrea, Etiópia (izotopy paviánov, Dominy a kol. 2020), Somálsko, menšinovo južná Arábia.
+- Reliéf v Dér el-Bahrí: vládca Puntu Parahu a manželka Ati; reliéf je aj propaganda Hatšepsut (vládla ako faraón). Egyptské _antiu_ – zrejme myrha, niekedy prekladané ako kadidlo.
+- Kadidlovník v Dhofare: najlepšie na suchej strane hôr (Nadžd), mimo letnej hmly (chareef).
+- Alexander a Leonides: podľa Plutarcha po dobytí Gazy poslal 500 talentov kadidla a 100 myrhy; Plínius píše o „dobytí Arábie“.
+- Kráľovná zo Sáby: Korán (súra 27), v tradícii Bilkís; Etiópia – Makeda, Menelik, dynastia do 20. stor.
+- Denár = 4 sestercie; rímska libra ≈ 327 g.

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="236pt" viewBox="0 0 453.5 236">
-<rect width="453.5" height="236" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="180pt" viewBox="0 0 453.5 180">
+<rect width="453.5" height="180" fill="white"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B07A12"/></marker></defs>
 <text x="226.8" y="15.0" font-family="Lato" font-size="8.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">Od trstiny ku kryštálu</text>
 <rect x="26.6875" y="42" width="4" height="46" rx="1.5" fill="#7FA34A" stroke="#4E6B2A" stroke-width="0.5" transform="rotate(-28 28.6875 64)"/>
@@ -72,9 +72,4 @@
 <text x="396.8" y="138.0" font-family="Lato" font-size="7.6" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">4. scedenie</text>
 <text x="396.8" y="148.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">melasa odkvapká,</text>
 <text x="396.8" y="157.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ostane kryštálový cukor</text>
-<rect x="6" y="176" width="441.5" height="54" rx="5" fill="#F4F6EA" stroke="#586B2C" stroke-opacity="0.5" stroke-width="0.6"/>
-<text x="226.8" y="190.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Šťava z trstiny je zo šestiny až pätiny cukor, zvyšok je voda. Keď sa varí, voda sa odparuje a sirup hustne. Kým je horúci,</text>
-<text x="226.8" y="200.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">udrží rozpustené oveľa viac cukru ako studený. Pri chladnutí sa preto cukor nevmestí do vody a začne sa z nej vylučovať v kryštáloch.</text>
-<text x="226.8" y="211.0" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">Ak sa celý hustý sirup nechá stuhnúť, vznikne hnedý gur, v ktorom ostane aj melasa. Ak sa melasa nechá odkvapkať cez otvor v nádobe,</text>
-<text x="226.8" y="221.5" font-family="Lato" font-size="7" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">ostanú svetlé kryštály. Indovia ich volali šarkara a khanda a obe mená žijú dodnes, v slove cukor aj v anglickom candy.</text>
 </svg>

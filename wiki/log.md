@@ -150,3 +150,7 @@
 - Plán schválený (AI ilustrácia + „pokračuj“). **Etalón prečítaný pred písaním: E2 (dejepis, zámorské objavy) celý; E3 celý pri kap. 14 bez zhustenia kontextu medzitým.**
 - Rešerš: [[pramene/bagdad-cukor-alembik]], raw/pramene/masudi-mustakfi-hostina-barbier1874.txt. Z prameňa – Kušádžim (vlastný preklad z francúzštiny). Mýtus – Arabi vynašli alkohol. Neoverené detaily vypustené (Násir-e Chosrou, cukrové sochy v Káhire, vývoz ružovej vody do Číny, večer o víne u al-Mustakfího).
 - Obrázky: AI hostina, miska z Freer (CC0), alembik z rukopisu (PD), mapa trstiny a schéma alembiku (SVG). Časť III hotová – na rade nezávislá kontrola.
+
+## [2026-12-09] kontrola | Nezávislá kontrola časti III (kap. 11 – 15)
+- Sedem rolí (redaktor prečítal celé E1 – E3). Zhrnutie: [[kontroly/cast-3]]. Opravené rovno: fakty, objektivita (Punt, krava, kasty, islam a víno), logika (mapy ako `#mapa`, kadidlo nie „ako zlato“, sestercie), jazyk, hlas kap. 11 – 13, mapy a schémy (trasy po mori, rámčeky zo SVG preč), Kinga zosvetlená. Kap. 15 rozpovedaná. Nový prameň: raw/pramene/asoka-5-stlpovy-edikt-dhammika.txt.
+- Autorovi: A1 (recept v kap. 15, ďalšie rozširovanie), A2 – A4 (tiky do drift.md), A5 (Mýtus v každej kapitole), A6 – A7 (obrázky).

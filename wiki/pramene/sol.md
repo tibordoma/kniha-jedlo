@@ -8,7 +8,7 @@
 - Drevené schody v bani: dendrochronológia (BOKU, Grabner 2005) – 1344 pred n. l. v ťažobnom období 1458 – 1245 pred n. l.; NHM uvádza výrub časti dreva 1108 pred n. l. → v texte opatrne „vyše tritisíc rokov“. Dĺžka vyše 8 m, stupne 1,20 m.
 - https://www.nhm-wien.ac.at/hallstatt/en/salt_mine/bronze_age/transport_paths ; https://www.hallstatt.net/about-hallstatt/history/eine-stiege-schreibt-geschichte-en-us/
 - Cintorín: J. G. Ramsauer, banský úradník, 1846 – 1863, 980 hrobov; 1874 dostala podľa Hallstattu meno staršia doba železná. https://www.nhm-wien.ac.at/hallstatt/en/burial_site/discovery/important_excavators/johann_georg_ramsauer
-- Maixner a kol. 2021, Current Biology 31: 5149 – 5162: paleofeces z bane (doba bronzová – barok); fazuľa, proso, jačmeň, ovocie, orechy, trochu mäsa; v jednej vzorke z doby železnej veľa DNA _Penicillium roqueforti_ a _Saccharomyces cerevisiae_ → modrý syr a pivo; opatrne – jedna vzorka. https://www.eurekalert.org/news-releases/930931
+- Maixner a kol. 2021, Current Biology 31: 5149 – 5162: paleofeces z bane (doba bronzová – barok); bôb (Vicia faba, nie fazuľa), proso, jačmeň, ovocie, orechy, trochu mäsa; v jednej vzorke z doby železnej veľa DNA _Penicillium roqueforti_ a _Saccharomyces cerevisiae_ → modrý syr a pivo; opatrne – jedna vzorka. https://www.eurekalert.org/news-releases/930931
 
 ## Provadia-Solnitsata (Bulharsko)
 - Varenie soľanky v peciach asi od 5600/5500 pred n. l. (najprv asi 25 kg na jedno varenie); 4700 – 4450 pred n. l. priemyselná výroba, až 5 t suchej soli; kamenné opevnenie asi 4700 pred n. l.; bádatelia (V. Nikolov) – „najstaršie mesto Európy“ (tvrdenie výskumníkov). https://en.wikipedia.org/wiki/Solnitsata ; https://bnr.bg/en/post/100881349/salt-springs-near-provadia-gave-rise-to-european-civilization
@@ -32,3 +32,10 @@
 
 ## Solivar (Prešov)
 - Soľanka zo slaných prameňov v stredoveku; šachta Leopold (pôvodne Cisárska) od 1571, hĺbková ťažba od 1572; 1752 zaplavenie → odvtedy varenie soli zo soľanky; gápeľ (konský žentúr) na čerpanie; NKP, Slovenské technické múzeum. Prvá písomná zmienka: 13. storočie vs. 1570 – nezjednotené. https://stm-ke.sk/en/branches/saltworks-museum-in-presov
+
+## Doplnené pri kontrole časti III (2026-12-09)
+- UNESCO: Wieliczka 1978, Bochnia ako rozšírenie 2013 (37 COM 8B.32).
+- Dürrnberg pri Halleine – keltská soľná baňa, neskôr preberá úlohu Hallstattu; telá v soli 1577 a 1616.
+- Gándhí 1930: pochod k moru do Dándí (24 dní), potom masové zbieranie soli, desaťtisíce zatknutých.
+- Rozprava o soli a železe: minister Sang Chung-jang vs. učenci; učenci kritizovali aj zlú kvalitu štátneho železného náradia.
+- Hallstatt: baňa ťaží (soľanku) dodnes.

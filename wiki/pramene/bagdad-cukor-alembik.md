@@ -29,3 +29,13 @@
 - Albert z Aachenu, Historia Ierosolimitana (ed. S. Edgington, Oxford 2007), kniha V: križiaci 1099 pri Tripolise a medové trstiny „zucra“; Albert v Levante nebol, písal podľa navrátilcov. Presný kapitolový odkaz overiť.
 - Kušádžim bol podľa Masúdího „secrétaire“ (kátib); kuchár podľa neskorších správ.
 - Phillips, R. Alcohol: A History (UNC Press 2014) – destilácia vína v arab. spisoch, Salerno.
+
+## Doplnené pri kontrole časti III (2026-12-09)
+- Albert z Aachenu, Historia Ierosolimitana V 37: pri Tripolise „quos vocant Zucra, suxit populus“, sladkosťou sa nevedeli nasýtiť (overené v latinskom texte). Križiaci neskôr cukor v grófstve Tripolis sami vyrábali.
+- Korán o víne postupne: 2:219 (hriech aj úžitok), 4:43 (nemodliť sa opitý), 5:90 – 91 (dielo Satana); v raji rieky vína, ktoré neopíja (47:15, 37:47). Hanafiti: bezpodmienečne zakázané víno z hrozna (chamr), iné nápoje (_nabíd_) len v opojnom množstve. Krčmy a kláštory viedli často kresťania a Židia.
+- Al-Fárábí nebol Arab (turkický/perzský pôvod) → v texte „učenci islamského sveta“.
+- Sporné staršie destilačné aparáty: Tepe Gawra (Mezopotámia), Gandhára (Taxila, Šajchan Dheri – Allchin); Čína – pálenka (šao-ťiou) asi 12. – 13. stor.
+- Soľ vo víne: rozpustená soľ znižuje odparovanie vody → v pare viac alkoholu.
+- Mária Židovka: poznáme ju z citátov Zosima z Panopolisu (asi 300); bain-marie „podľa tradície“.
+- Šerbet z arab. _šarba_ (dúšok, nápoj).
+- Sikbádž: z perz. „ocot“ + „dusené jedlo“ → escabeche.

@@ -32,3 +32,8 @@
 - Piperín dráždi receptor TRPV1 (aj TRPA1), ten istý ako kapsaicín z čili (McNamara a kol. 2005).
 - Slovo paprika: maď. paprika zo srbochorv. paprika, zdrobnenina od papar „čierne korenie“ (lat. piper).
 - Pattanam (Kerala): vykopávky od 2007 (KCHR, P. J. Cherian), rímske amfory – zrejme Muziris.
+
+## Doplnené pri kontrole časti III (2026-12-09)
+- Plínius VI 101 – 106: Koptos → Berenike 12 dní (cestuje sa v noci); Plínius volá vietor _hippalus_ (miestne meno), pomenovanie po kormidelníkovi je v Periple § 57. Korenie na loďkách z kmeňov do prístavu Becare (Nelkynda), Muziris podľa neho chudobný na tovar.
+- Strabón II 5,12: z Myos Hormu „až 120 lodí“ (nie „každý rok“). Eudoxos z Kyziku asi 118 pred n. l. – indický námorník nájdený na stroskotanej lodi (Strabón II 3,4 podľa Poseidónia).
+- Senátorský cenzus: 1 milión sesterciov.
