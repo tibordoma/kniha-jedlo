@@ -73,13 +73,13 @@ Jedna z chutí na indickom tanieri mala celkom zvláštny pôvod. Sladkosť pozn
   ([Dnes], [najviac sa jej dopestuje v Brazílii a Indii]),
 ))
 
-Šťavu z trstiny sa dalo piť alebo zahustiť na hnedú hmotu, ktorá dnes v Indii nesie meno gur. Indovia však prišli aj na to, ako zo šťavy vyrobiť niečo, čo sa nepokazí, dá sa sypať a prepravovať na veľké vzdialenosti: kryštály cukru. Kedy presne, nevieme, no najneskôr v polovici 1.~tisícročia nášho letopočtu ich vedeli variť a predávať. Ich slová pre ne prežili v jazykoch celého sveta. Sanskritské _šarkara_, pôvodne „zrnká, štrk“, prešlo cez perzštinu a arabčinu do taliančiny a nemčiny a prišlo k nám ako _cukor_. A slovo _khanda_, čiže „kúsok“, sa cez perzštinu, arabčinu a francúzštinu dostalo do angličtiny ako _candy_, cukrík.
+Šťavu z trstiny sa dalo piť alebo zahustiť na hnedú hmotu, ktorá dnes v Indii nesie meno gur (obrázok~@fig:gur). Indovia však prišli aj na to, ako zo šťavy vyrobiť niečo, čo sa nepokazí, dá sa sypať a prepravovať na veľké vzdialenosti: kryštály cukru. Kedy presne, nevieme, no najneskôr v polovici 1.~tisícročia nášho letopočtu ich vedeli variť a predávať. Ich slová pre ne prežili v jazykoch celého sveta. Sanskritské _šarkara_, pôvodne „zrnká, štrk“, prešlo cez perzštinu a arabčinu do taliančiny a nemčiny a prišlo k nám ako _cukor_. A slovo _khanda_, čiže „kúsok“, sa cez perzštinu, arabčinu a francúzštinu dostalo do angličtiny ako _candy_, cukrík.
 
-// #figure(
-//   image("../obrazky/ch14/14-03-gur.jpg", width: 75%),
-//   placement: auto,
-//   caption: [Varenie guru na juhu Indie: šťava z trstiny sa varí v širokom kotli nad pecou, kým nezhustne. Foto: The.lawrd (GFDL), Wikimedia Commons],
-// ) <fig:gur>
+#figure(
+  image("../obrazky/ch14/14-03-gur.jpg", width: 75%),
+  placement: auto,
+  caption: [Varenie guru pri ceste z Bengalúru do Majsúru na juhu Indie: šťava z trstiny sa varí v širokom kotli nad pecou, do ktorej sa prikladá vylisovaná trstina. Foto: The.lawrd (GFDL), Wikimedia Commons],
+) <fig:gur>
 
 #ako-to-funguje[
   *Ako sa zo šťavy stane kryštál.* Šťava z trstiny je asi zo šestiny cukor, zvyšok je voda s trochou bielkovín a minerálov. Trstina sa rozdrví a vylisuje, šťava sa varí v plytkých kotloch a nečistoty, ktoré vyplávajú s penou, sa zberajú. Voda sa odparuje a sirup hustne. Horúca voda udrží rozpustené oveľa viac cukru ako studená, a tak keď sa hustý sirup naleje do hlinených nádob a nechá chladnúť, cukor sa v ňom už nevmestí a začne sa vylučovať v podobe drobných kryštálov. Kryštály rastú, kým sa nádoba celá nenaplní hmotou podobnou mokrému piesku. Ak sa nechá stuhnúť celá, vznikne gur. Ak má nádoba na dne otvor, vytečie ním tmavá, hustá melasa, v ktorej ostala väčšina nečistôt, a v nádobe zostanú svetlejšie kryštály. Čím dlhšie sa nechajú odkvapkať a čím viackrát sa znova rozpustia a vyvaria, tým je cukor bielejší (obrázok~@fig:cukor).
