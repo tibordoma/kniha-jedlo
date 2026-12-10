@@ -68,9 +68,20 @@ Prečo choroba prichádzala a odchádzala, pochopili ľudia až v 19.~storočí,
 
 == Kláštorné pivo a chmeľ
 
-V knižnici kláštora v Sankt Gallene na severe Švajčiarska sa zachoval pergamen, na ktorom niekto okolo roku 820 nakreslil pôdorys ideálneho kláštora. Je na ňom kostol, dormitórium, záhrady, kuchyne, pekárne, a pri nich tri pivovary: jeden pre mníchov, jeden pre vznešených hostí a jeden pre pútnikov a chudobných. Kláštor podľa toho plánu nikto nepostavil a nie je isté, že niekde naraz stáli tri pivovary @zythophile-stgall. Plán však ukazuje, ako samozrejme patrilo pivo ku kláštoru. Pivo tu bolo každodenným nápojom a jedlom zároveň, mnísi ho dostávali v pevne určených dávkach a v pôste im pomáhalo prečkať dni, keď sa nesmeli najesť do sýtosti.
+V knižnici kláštora v Sankt Gallene na severe Švajčiarska sa zachoval pergamen, na ktorom niekto okolo roku 820 nakreslil pôdorys ideálneho kláštora. Je na ňom kostol, dormitórium, záhrady, kuchyne, pekárne, a pri nich tri pivovary (obrázok~@fig:sankt-gallen): jeden pre mníchov, jeden pre vznešených hostí a jeden pre pútnikov a chudobných. Kláštor podľa toho plánu nikto nepostavil a nie je isté, že niekde naraz stáli tri pivovary @zythophile-stgall. Plán však ukazuje, ako samozrejme patrilo pivo ku kláštoru. Pivo tu bolo každodenným nápojom a jedlom zároveň, mnísi ho dostávali v pevne určených dávkach a v pôste im pomáhalo prečkať dni, keď sa nesmeli najesť do sýtosti.
 
-Čím sa pivo ochucovalo, záviselo od kraja. Na severe a západe Európy sa doň dávala zmes byliniek, ktorej sa hovorilo gruit: myrta močiarna, rebríček, rozmarín divý a ďalšie, podľa toho, čo rástlo okolo. Právo predávať gruit patrilo často biskupovi alebo mestu a zarábali na ňom tak, ako sa zarába na dani. Pivo s gruitom však rýchlo kyslo. Chmeľ, ktorý rástol divo v lužných lesoch a na plotoch, ho dokázal udržať čerstvým týždne aj mesiace. Hildegarda to zapísala ako známu vec a v 13. a 14.~storočí začali chmeľové pivo variť vo veľkom mestá na severe Nemecka, ktoré ho vyvážali po mori, lebo vydržalo dlhú cestu. Chmeľ postupne vytlačil gruit a s ním aj tých, ktorí na gruite zarábali.
+#figure(
+  image("../obrazky/ch16/16-03-plan-sankt-gallen.jpg", width: 70%),
+  placement: auto,
+  caption: [Plán kláštora zo Sankt Gallenu, nakreslený okolo roku 820 červeným atramentom na pergamene zošitom z piatich kusov. Uprostred je kostol, okolo neho budovy pre mníchov, hostí a remeselníkov, medzi nimi pekárne a pivovary. Kláštorná knižnica v Sankt Gallene, Cod. Sang. 1092. Voľné dielo, Wikimedia Commons],
+) <fig:sankt-gallen>
+
+Čím sa pivo ochucovalo, záviselo od kraja. Na severe a západe Európy sa doň dávala zmes byliniek, ktorej sa hovorilo gruit: myrta močiarna, rebríček, rozmarín divý a ďalšie, podľa toho, čo rástlo okolo. Právo predávať gruit patrilo často biskupovi alebo mestu a zarábali na ňom tak, ako sa zarába na dani. Pivo s gruitom však rýchlo kyslo. Chmeľ, ktorý rástol divo v lužných lesoch a na plotoch (obrázok~@fig:chmel), ho dokázal udržať čerstvým týždne aj mesiace. Hildegarda to zapísala ako známu vec a v 13. a 14.~storočí začali chmeľové pivo variť vo veľkom mestá na severe Nemecka, ktoré ho vyvážali po mori, lebo vydržalo dlhú cestu. Chmeľ postupne vytlačil gruit a s ním aj tých, ktorí na gruite zarábali.
+
+#botanicka-tabula(
+  image("../obrazky/ch16/16-06-chmel-kohler.jpg"),
+  [Chmeľ obyčajný na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Vpravo samičie šištice, ktoré sa dávajú do piva, vľavo hore a dole samčie kvety a podrobnosti kvetov a plodov. Voľné dielo, Wikimedia Commons],
+) <fig:chmel>
 
 #ako-to-funguje[
   *Prečo chmeľ chráni pivo.* V šišticiach chmeľu, v drobných žltých zrnkách pod šupinami, je lepkavá živica a v nej takzvané alfa-kyseliny. Keď sa chmeľ varí s mladinkou, zmenia sa na izo-alfa-kyseliny, ktoré dávajú pivu horkosť. Tie isté látky sú jedom pre baktérie, ktoré by pivo pokazili. Väčšina takých baktérií patrí k mliečnym, tým istým, ktoré okysľujú kvások a kyslé mlieko. Horké kyseliny sa im zapichnú do bunkovej blany a prenášajú cez ňu malé kladné častice, takže baktéria stratí rozdiel napätia, z ktorého žije, a nedokáže prijímať potravu @sakamoto2003. Kvasinkám to neprekáža, a tak môže pivo kvasiť ďalej. Čím viac chmeľu, tým dlhšie pivo vydrží.

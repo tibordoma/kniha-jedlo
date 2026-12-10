@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Recto of [[w:Plan of Saint GallPlan of Saint Gall|Plan of Saint Gall]]
+
+see [http://www.stibi.ch/media/handschriften/hss/1092.htm catalogue entry (in German)] on Stiftsbibliothek Sankt Gallen.}}
+|Source=[http://www.stgallplan.org/en/manuscript_recto.html stgallplan.org]
+|Author={{unknown|author}}
+|Date={{other date|century|9}}
+|Permission=
+|other_versions={{JPEG version of PNG|Codex Sangallensis 1092 recto.png}}
+<gallery>File:Codex_Sangallensis_1092_verso.jpg|Verso</gallery>
+}}
+
+== {{int:license-header}} ==
+{{PD-Art|PD-old-100-expired}}
+
+[[Category:Plan of Saint Gall]]
+[[Category:Cod. Sang. 1092]]
+[[Category:Kloster Reichenau]]
