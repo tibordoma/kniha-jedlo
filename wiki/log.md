@@ -198,3 +198,9 @@
 - Obrázky: 19-01 AI, 19-02 medžu (mspphoto, CC0), mapa 19-04, schéma kódži 19-05; drevorez varenia saké sa pre obmedzenia Wikimedie nestiahol. Kniha 231 strán.
 - Kap. 19 doplnená na pokyn autora: legenda o Kakušinovi a Juase (ako tradícia), Na cestách Juasa; obrázok 19-03 drevorez z Nihon sankai meisan zue (Internet Archive – Wikimedia obmedzovala). Kniha 233 strán. Autor: rámčeky sa môžu opakovať, keď je na ne látka – návrh úpravy drift.md čaká na súhlas.
 - drift.md: oddiel 0 („rovnaká sada rámčekov … aj tam, kde nebola látka“) a oddiel 3 (rovnaké rámčeky v susedných kapitolách nie sú chyba, ak majú látku) – súhlas autora.
+
+## [2026-12-10] kapitola | Kap. 20 Japonský stôl napísaná
+- Plán schválený (AI ilustrácia Ikeda + „skontroluj, pokračuj“). **Etalón: E3 a E1 (čítané v relácii pred kap. 19); hlas.md, jazyk.md.**
+- Pramene: Nihon šoki (edikt 675, originál – jeleň a diviak nezakázané, mesiace pri rybích hatiach); ja Wikipedia (Ikeda, dejiny jedenia mäsa, kitamaebune a cesta kombu, kombu); en Wikipedia (Umami, MSG, Glutamate flavoring, Japanese cuisine, Tenzo kyōkun, Buddhist cuisine, History of sushi, Funazushi, Katsuobushi, Kombu, Koku, Yayoi, Dōjima). [[pramene/japonsky-stol]], nové [[osoby/ikeda-kikunae]], [[pojmy/umami]], [[plodiny/kombu]].
+- Krok 6: odsek za scénou s otázkou (16 – 19 bez otázky); rámčeky: Mýtus (glutamát) – Recept z prameňa nie je (Rjóri monogatari ani Tófu hjakučin nedostupné), karta nie je; Na zamyslenie výrok + otázka (19 jedna otázka, 18 výzva); koniec faktom (Ikeda medzi vynálezcami). Kapitola doplnená z 2 350 na asi 2 700 slov (Kaga, Dódžima, liečivé poľovačky, výnimky, 1872 mnísi, Sakai, ocot z kalu saké).
+- Obrázky: 20-01 AI, 20-02 funazuši (CC0), mapa 20-04, schéma 20-05. Kniha 243 strán.
