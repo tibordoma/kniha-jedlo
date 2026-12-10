@@ -187,3 +187,6 @@
 - Krok 6: odsek za scénou v kap. 16 a 17 mal rovnaký tvar („X je jedným z prvých/mála svedectiev“) – v kap. 18 protiklad bez otázky; rámček Ako to funguje (kap. 16, 17) nahradený výkladom v texte; Na zamyslenie (kap. 14 – 17 vždy výrok + otázka) – v kap. 18 výzva bez otázky. Sľub „matcha v kap. o japonskom stole“ vypustený (v osnove kap. 20 nie je).
 - Obrázky: 18-03 miska z Ťien-jangu (Met, CC0), mapa 18-04, mapa čaj/tea 18-05 (body jazykov z WALS). Kap. 17: 17-03 stojany v Reine (CC BY-SA 2.0). Čaká sa: 17-02 Olaus Magnus, 18-02 nosiči čaju (Wikimedia obmedzuje).
 - Doplnené obrázky od autora: 17-02 Olaus Magnus (skånsky trh), 18-02 Literárne stretnutie (Chuej-cung). Kniha 219 strán, písmo ≥ 7 pt.
+
+## [2026-12-10] kapitola | Kap. 17 rozšírená (súhlas autora)
+- Nová 17.3 o kontore v Bergene (Wikipedia Bryggen, Bergen, Hanseatic League, Hanseatic Museum; SNL Det tyske kontor), Baskovia v Red Bay, záver kolapsom tresky 1992/2024. Oprava 1764 → 1754. Vypustené porekadlo „Amsterdam na sleďových kostiach“ (v hlásení autorovi som omylom tvrdil, že nebolo použité). Celibát a „hry“ v kontore nepodložené – nepoužité. Kniha 221 strán.

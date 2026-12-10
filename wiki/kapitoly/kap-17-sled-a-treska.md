@@ -21,7 +21,7 @@ Hanza, Holandsko, nasolené ryby.
 ## Most
 - Dnu (z kap. 16): pôstny kalendár, ryba na pôstnom stole, „nasolená a sušená, privezená v sudoch zo severných morí“.
 - Scéna: Querini na Røste, rybári vešajú tresku na stojany – 17.1 na ňu nadväzuje sušením tresky na Lofotoch a Queriniho opisom; na konci 17.4 sa kapitola vracia k Querinimu (Sandrigo – Røst).
-- Von: koniec pri Sandrigu a Røste – „Ryba, ktorú vietor sušil za polárnym kruhom, sa tak po šiestich storočiach vracia na ten istý ostrov ako hosť.“ Bez samostatného mosta do kap. 18 (skok do Číny).
+- Von: po rozšírení (2026-12-10) sa kapitola končí kolapsom tresky pri Newfoundlande 1992 a znovupovolením lovu 2024 (nie návratom k scéne; Querini/Sandrigo je predposledný odsek). Bez mosta do kap. 18.
 
 ## Pojmy, osoby, plodiny, miesta
 [[osoby/pietro-querini]], [[plodiny/treska-a-sled]], [[plodiny/sol]], [[pojmy/vodna-aktivita]], [[pramene/sled-treska]].
@@ -35,6 +35,9 @@ Z prameňa (Soncino 1497), Ako to funguje (prečo sušená a solená ryba nehnij
 - 17-03 stojany s treskou v Reine (Christoph Strässler, CC BY-SA 2.0).
 - 17-04 mapa (SVG, mapa17.py): cesty tresky, sleďa a Queriniho; „cesty sú len približné“; písmo po zmenšení na 78 % ≥ 7 pt.
 - 17-05 schéma troch spôsobov uchovania (SVG, ryby.py).
+
+## Rozšírenie (súhlas autora 2026-12-10)
+- Nová podkapitola 17.3 „Ryba za obilie: nemecký kontor v Bergene“; odsek o úpadku baltského sleďa presunutý na začiatok 17.4; Baskovia v Red Bay; nový záver (kolaps 1992). Oprava: kontor zanikol 1754, nie 1764. Vypustené neoverené porekadlo o Amsterdame. Kapitola z asi 2 260 na asi 2 850 slov (s kódom).
 
 ## Otvorené otázky
 - Porekadlo „Amsterdam stojí na sleďových kostiach“ nepoužité (bez prameňa).
