@@ -180,3 +180,9 @@
 - Rešerš: [[pramene/sled-treska]]; raw/pramene/querini-rost-kerr1811.txt, soncino-1497-cabot.txt. Nové stránky: [[osoby/pietro-querini]], [[plodiny/treska-a-sled]], [[pojmy/vodna-aktivita]].
 - Rámčeky: Z prameňa (Soncino 1497), Ako to funguje, karta, Mýtus (Beukelszoon), U nás, Na cestách, Na zamyslenie (jedna otázka). Desať neoverených tvrdení vypustených pred odoslaním (pomer soli a sudu, pamätník Queriniho, sleď v Uhorsku a i.).
 - Obrázky: AI Røst (hory v pozadí sú voľnosť), mapa 17-04 (písmo zväčšené, aby pri šírke 78 % malo ≥ 7 pt), schéma 17-05. Kniha 207 strán, kap. 17 na s. 175 – 181.
+
+## [2026-12-10] kapitola | Kap. 18 Čaj v Číne napísaná; kap. 17 doplnená fotografia
+- Plán schválený (AI ilustrácia Wang Pao + „skontroluj, pokračuj“). Autor sa pýtal, či štyri podkapitoly nie sú tik: kap. 13, 15 – 17 mali po štyri a kapitoly sa skracujú (kap. 17 je najkratšia); kap. 18 má päť podľa látky. **Etalón prečítaný pred písaním: E3 celý, E2 (r. 1 – 70); hlas.md a jazyk.md.**
+- Rešerš z čínskych originálov (Wikizdroje): Wang Pao, Lu Jü (Čcha-ťing 1 – 3, 5 – 7; Nová kniha Tchangov), Chuej-cung, Dejiny Sungov a Mingov; Lu a kol. 2016, Jiang a kol. 2021 (PMC); WALS 138. [[pramene/caj-cina]], nové stránky [[osoby/wang-pao]], [[osoby/lu-ju]], [[osoby/chuej-cung]], [[plodiny/caj]].
+- Krok 6: odsek za scénou v kap. 16 a 17 mal rovnaký tvar („X je jedným z prvých/mála svedectiev“) – v kap. 18 protiklad bez otázky; rámček Ako to funguje (kap. 16, 17) nahradený výkladom v texte; Na zamyslenie (kap. 14 – 17 vždy výrok + otázka) – v kap. 18 výzva bez otázky. Sľub „matcha v kap. o japonskom stole“ vypustený (v osnove kap. 20 nie je).
+- Obrázky: 18-03 miska z Ťien-jangu (Met, CC0), mapa 18-04, mapa čaj/tea 18-05 (body jazykov z WALS). Kap. 17: 17-03 stojany v Reine (CC BY-SA 2.0). Čaká sa: 17-02 Olaus Magnus, 18-02 nosiči čaju (Wikimedia obmedzuje).

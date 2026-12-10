@@ -12,7 +12,7 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 18): koniec „tri spôsoby pitia čaju prežili“; bez mosta – kap. 19 môže začať nanovo (kvasenie sóje).
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

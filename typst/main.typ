@@ -147,7 +147,7 @@
 #part[Stredoveké stoly]
 #include "kapitoly/ch16.typ"
 #include "kapitoly/ch17.typ"
-// #include "kapitoly/ch18.typ"  // 18. Čaj v Číne: od lieku po čaj za kone
+#include "kapitoly/ch18.typ"
 // #include "kapitoly/ch19.typ"  // 19. Sója, saké a umami: kvasená Ázia
 // #include "kapitoly/ch20.typ"  // 20. Japonský stôl: ryža, ryby a zákaz mäsa
 // #include "kapitoly/ch21.typ"  // 21. Prsty, paličky a vidlička: ako sa jedlo dostane do úst

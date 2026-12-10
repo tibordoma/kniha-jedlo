@@ -36,7 +36,7 @@
 - [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (napísaná, po kontrole časti III)
 - [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (napísaná)
 - [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (napísaná)
-- [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)
+- [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (napísaná)
 - [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (osnova)
 - [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (osnova)
 - [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (osnova)
@@ -76,6 +76,9 @@
 - [[osoby/alexander-velky]] – kadidlo a Leonides, Nearchos (kap. 12, 14).
 - [[osoby/hildegarda-z-bingenu]] – Physica, chmeľ a raž (kap. 16).
 - [[osoby/pietro-querini]] – benátsky kupec stroskotaný na Røste 1432 (kap. 17).
+- [[osoby/wang-pao]] – Zmluva so sluhom, 59 pred n. l. (kap. 18).
+- [[osoby/lu-ju]] – Kniha o čaji (kap. 18).
+- [[osoby/chuej-cung]] – cisár, Rozprava o čaji (kap. 18).
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 
 ## Miesta
@@ -124,6 +127,7 @@
 - [[plodiny/raz]] – raž, ražný chlieb, námeľ (kap. 16).
 - [[plodiny/chmel]] – chmeľ, gruit, Reinheitsgebot (kap. 16).
 - [[plodiny/treska-a-sled]] – sušená a solená treska, nasolený sleď (kap. 17).
+- [[plodiny/caj]] – čajovník, zelený a čierny čaj, čaj za kone, čaj/tea (kap. 18).
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
 
 ## Pramene
@@ -141,6 +145,7 @@
 - Kap. 8: [[pramene/vino]].
 - Kap. 16: [[pramene/chlieb-chmel-post]].
 - Kap. 17: [[pramene/sled-treska]].
+- Kap. 18: [[pramene/caj-cina]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
