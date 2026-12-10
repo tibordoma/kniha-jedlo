@@ -68,6 +68,8 @@ V Kórei sa sója stala základom kuchyne tak dôkladne ako nikde inde. Už čí
 
 Do Japonska prišli sójové pasty v 6.~storočí spolu s budhizmom @miso-wiki. Z nich sa vyvinulo _miso_, ktoré sa v Japonsku jedáva každý deň, a sójová omáčka _šóju_. Holandská Východoindická spoločnosť vyvážala šóju z Japonska už od roku 1647 @soy-sauce-wiki.
 
+Ako sa z misa stala japonská sójová omáčka, rozpráva tradícia z mestečka Juasa na polostrove Kii. Zenový mních Šinči Kakušin (1207 – 1298) sa v roku 1249 vydal do sungskej Číny a takmer šesť rokov žil v kláštore Ťing-šan pri Chang-čou, v jednom z tých kláštorov, z ktorých si japonskí mnísi odnášali domov aj šľahaný čaj a čierne misky @kakusin-wiki. Podľa tradície sa tam naučil robiť aj zvláštne miso so zeleninou, ktoré sa v Japonsku dodnes volá po kláštore _kinzandži miso_. Keď sa v roku 1258 stal opátom kláštora v Jure neďaleko Juasy, jeho žiaci vraj naučili robiť miso aj miestnych ľudí. A v Juase si kuchári všimli, že tekutina, ktorá presakuje a zbiera sa na dne kadí s misom, je sama osebe výborná prochutina. Z nej vraj vznikla japonská sójová omáčka. Doložiť sa to nedá a japonské pramene to opatrne nazývajú tradíciou, no že tekutina z kadí s misom ovplyvnila japonskú výrobu sójovej omáčky, pokladajú odborníci za isté @kinzandzi-wiki. Juasa sa dnes hrdí menom „rodisko sójovej omáčky“ a Japonsko ju zapísalo do svojho kultúrneho dedičstva pod názvom „Prvá kvapka“.
+
 #mapa(
   image("../obrazky/ch19/19-04-mapa.svg", width: 100%),
   [Kvasená Ázia: najstaršie sójové bôby v Ťia-chu, kvasené bôby v hrobke v Mawangdui, maľby džbánov v Anaku, svadba v Kjongdžu, chrámy v Nare, kde mnísi varili saké, a Nada, odkiaľ pochádzalo saké pre Edo. Natural Earth],
@@ -90,7 +92,13 @@ V tretej kapitole sme sa rozlúčili s nápojom z Ťia-chu, ktorý ľudia pred d
 
 V Japonsku sa najstaršie saké robilo ešte inak. Ľudia ryžu dlho žuvali a vypľúvali do nádoby. Slina obsahuje podobný enzým, akým kódži štiepi škrob, a tak sa v rozžutej ryži škrob zmenil na cukor a nádoba mohla kvasiť. Takému saké sa hovorilo _kučikamizake_, „saké žuté v ústach“, a na niektorých ostrovoch Okinawy sa pri šintoistických obradoch pripravovalo ešte v tridsiatych rokoch 20.~storočia @kuchikami-wiki. Kódži prišlo do Japonska z pevniny. Prvý raz ho mimo Číny spomína japonský opis provincie Harima z 8.~storočia. Kým však Číňania pestovali zmes plesní na tehlách, Japonci si zvykli pestovať jedinú pleseň na naparenej ryži, a z toho vzišlo saké, aké poznáme dnes.
 
-Saké dlho varili predovšetkým mnísi. Budhistické kláštory a šintoistické svätyne boli od 10.~storočia vyše päťsto rokov hlavnými výrobcami saké v Japonsku @sake-wiki. Mnísi kláštora Kófukudži v Nare si v rokoch 1478 až 1618 viedli denník, v ktorom zapisovali aj postupy, akými sa saké varilo v neďalekom kláštore Šórjakudži. Medzi nimi je jeden, ktorý v Európe dostane meno až o niekoľko storočí neskôr. Hotové saké sa krátko zohrialo, aby sa v ňom nič ďalej nemnožilo a aby sa nepokazilo. V období Edo, od začiatku 17.~storočia, prevzali výrobu veľké pivovary v prístavoch, odkiaľ sa saké dalo voziť loďou, a z oblasti Nada pri dnešnom meste Kóbe pochádzali štyri pätiny saké, ktoré sa vypilo v Edu, dnešnom Tokiu @sake-wiki.
+Saké dlho varili predovšetkým mnísi. Budhistické kláštory a šintoistické svätyne boli od 10.~storočia vyše päťsto rokov hlavnými výrobcami saké v Japonsku @sake-wiki. Mnísi kláštora Kófukudži v Nare si v rokoch 1478 až 1618 viedli denník, v ktorom zapisovali aj postupy, akými sa saké varilo v neďalekom kláštore Šórjakudži. Medzi nimi je jeden, ktorý v Európe dostane meno až o niekoľko storočí neskôr. Hotové saké sa krátko zohrialo, aby sa v ňom nič ďalej nemnožilo a aby sa nepokazilo. V období Edo, od začiatku 17.~storočia, prevzali výrobu veľké pivovary v prístavoch, odkiaľ sa saké dalo voziť loďou, a z oblasti Nada pri dnešnom meste Kóbe pochádzali štyri pätiny saké, ktoré sa vypilo v Edu, dnešnom Tokiu @sake-wiki. Ako sa v takých pivovaroch pracovalo, ukazuje kniha o slávnych výrobkoch Japonska z roku 1799, ktorá sa začína práve saké z mestečka Itami neďaleko Nady (obrázok~@fig:itami).
+
+#figure(
+  image("../obrazky/ch19/19-03-kodzi-1799.jpg", width: 100%),
+  placement: auto,
+  caption: [Príprava kódži v pivovare saké v Itami, drevorez z knihy _Nihon sankai meisan zue_ (Slávne výrobky hôr a morí Japonska, 1799). Vľavo sa ryža parí v obrovskom kotle, vpravo ju robotníci rozkladajú na rohože a vzadu je zrejme vchod do teplej komory, kde ryžu prerastie pleseň. Smithsonian Libraries, Internet Archive, voľné dielo],
+) <fig:itami>
 
 Keď Louis Pasteur v šesťdesiatych rokoch 19.~storočia zistil, že víno sa nepokazí, ak ho krátko zohreje, a vysvetlil, že tým zničí drobné organizmy, ktoré by ho skazili, dostal ten postup jeho meno. Japonskí mnísi ho používali o storočia skôr, hoci nevedeli, prečo funguje, rovnako ako Ťia S'-sie nevedel, čo je žltý povlak na jeho bôboch.
 
@@ -99,7 +107,7 @@ Keď Louis Pasteur v šesťdesiatych rokoch 19.~storočia zistil, že víno sa n
 ]
 
 #na-cestach[
-  V *Kjongdžu* na juhovýchode Kórey stoja uprostred mesta trávnaté mohyly kráľov Silly a celé historické centrum patrí k svetovému dedičstvu UNESCO. V *Nare* je kláštor Kófukudži aj svätyňa Kasuga, kde tofu obetovali v roku 1183. Pivovary saké v oblasti *Nada* v Kóbe majú múzeá, v ktorých sa dá pozrieť, ako sa saké varilo, a ochutnať ho. V Číne vystavuje Provinčné múzeum v *Čchang-ša* nálezy z hrobiek v Mawangdui.
+  V *Kjongdžu* na juhovýchode Kórey stoja uprostred mesta trávnaté mohyly kráľov Silly a celé historické centrum patrí k svetovému dedičstvu UNESCO. V *Nare* je kláštor Kófukudži aj svätyňa Kasuga, kde tofu obetovali v roku 1183. V *Juase* na polostrove Kii sa v starej štvrti dá navštíviť dielňa Kadočó, ktorá varí sójovú omáčku od roku 1841 @juasa-wiki. Pivovary saké v oblasti *Nada* v Kóbe majú múzeá, v ktorých sa dá pozrieť, ako sa saké varilo, a ochutnať ho. V Číne vystavuje Provinčné múzeum v *Čchang-ša* nálezy z hrobiek v Mawangdui.
 ]
 
 #na-zamyslenie[

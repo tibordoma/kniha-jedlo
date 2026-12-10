@@ -15,7 +15,7 @@
 ## Pasty a omáčky
 - Wikipedia (Soy sauce, Douchi, Miso): sójová pasta na bambusových doštičkách z Mawangdui (Chan); kvasené čierne bôby (š') v hrobke č. 1 v Mawangdui (asi 165 pred n. l.); Čchi-min jao-šu (540) spomína ťiang-čching, čch'-č', čch'-čching; výraz ťiang-jou (sójová omáčka) sa ustálil za Sungov (Šan-ťia čching-kung, Pchu-ťiang Wu-š' čung-kchuej-lu). Do Japonska s budhizmom (6. – 7. stor.) hišio a iné sójové jedlá; miso z mišó (Nara); VOC vyvážala šóju od 1647.
 - Medžu: uvarená sója, roztlčená v mažiari ešte horúca, tvarovaná do kvádrov, sušená a zavesená na ryžovej slame pod strechou (slama prenesie Bacillus subtilis), október – december; potom v džbánoch v slanom náleve; z rozmačkaných kúskov doenjang, z prevareného nálevu ganjang (časť bez citácie vo Wikipedii).
-- Legenda o Kakušinovi a Juase – neoverená, nepoužiť.
+- Legenda o Kakušinovi a Juase – overená ako tradícia (ja Wikipedia; Japan Heritage stránka 403): pozri stránku kapitoly; v texte podaná ako tradícia s vplyvom „pokladaným za istý“.
 - Čchi-min jao-šu, kap. 72 (raw/pramene/cchi-min-jao-su-kvasene-boby.txt): kvasené bôby (š'): tmavá „teplá pivnica“ zakopaná do zeme, slamená strecha; teplota „ako v ľudskom podpazuší“; „radšej podchladiť ako prehriať: chlad sa dá zakryť, horúčavou to zapácha a zhnije“; prehádzať kopu; na bôboch najprv „biely povlak“, potom „žltý povlak“ (黃衣 – pleseň); prehriate „zhnije na blato, nežerú to ani svine a psy“. Kratší domáci recept (作家理食豉法) – Recept z prameňa.
 
 ## Tofu

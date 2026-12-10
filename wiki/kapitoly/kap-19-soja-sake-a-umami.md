@@ -23,6 +23,9 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 ## Pojmy, osoby, plodiny, miesta
 [[plodiny/soja]], [[pojmy/kodzi]], [[pojmy/kvasenie]], [[pojmy/maillardova-reakcia]] (spätne kap. 1), [[pramene/soja-kvasenie]].
 
+## Doplnené na pokyn autora (2026-12-10)
+- Legenda o Kakušinovi a Juase (japonská Wikipédia: 心地覚心, 金山寺味噌, 湯浅町): Kakušin 1207 – 1298, v Číne 1249 – 1254, kláštor Ťing-šan pri Chang-čou, kinzandži miso (tradícia), opát v Jure 1258; Juasa – tekutina z kadí s misom (言い伝え), vplyv na japonskú šóju „確実視“ (醸造の事典 2021); Japan Heritage „Prvá kvapka“; dielňa Kadočó od 1841.
+
 ## Napísané
 - Podkapitoly: Fazuľa, ktorá sa nedá jesť surová; Pleseň, ktorú ľudia skrotili; Pasta v džbánoch a omáčka; Syr z bôbov; Ryžové víno a saké (bez dvojbodiek).
 - Splnený sľub z kap. 3 (plesne namiesto sladu, Ťia-chu). Umami: glutamát vysvetlený, objaviteľ len naznačený („jeden japonský chemik … v ďalšej kapitole“) – kap. 20 musí Ikedu priniesť.
@@ -33,7 +36,7 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 - 19-01 svadobný sprievod v Kjongdžu – AI (autor). Voľnosti: spája dary (2. mesiac) a príchod nevesty (5. mesiac); domy s bielou omietkou skôr neskoršie.
 - 19-02 medžu na slame (mspphoto, Pixabay → Commons, CC0).
 - 19-04 mapa (mapa19.py), 19-05 schéma kódži (kodzi.py).
-- Drevorez Nihon sankai meisan zue (saké) – nestiahnutý, odkaz autorovi.
+- 19-03 Nihon sankai meisan zue (1799), zv. 1, „Varenie kódži“ v Itami – Internet Archive nihonsankaimeisv1shit (Smithsonian Libraries, public domain), raw/licencie/nihonsankaimeisv1shit-archive-metadata.json.
 
 ## Otvorené otázky
 —
