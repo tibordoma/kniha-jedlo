@@ -1,15 +1,19 @@
 # Kapitola 20: Japonský stôl: ryža, ryby a zákaz mäsa
 
 - Časť: IV. Stredoveké stoly
-- Stav: osnova
+- Stav: plán schválený (2026-12-10), rešerš
 - Súbor: `typst/kapitoly/ch20.typ`
 - Predchádzajúca: [[kapitoly/kap-19-soja-sake-a-umami]] · Nasledujúca: [[kapitoly/kap-21-prsty-palicky-a-vidlicka]]
 
 ## Z osnovy
 budhistické zákazy, suši ako konzerva, objav umami.
 
-## Plán
-*(zatiaľ nie je)*
+## Plán (schválený 2026-12-10)
+- Scéna: Ikeda Kikunae, Tokio 1907/08, vývar z kombu → glutamát, meno umami (sľub z kap. 19); historka o judófu overiť.
+- Podkapitoly podľa látky: ryža ako peniaze (koku, spätne kap. 3); zákaz mäsa (edikt Temmu 675, šódžin rjóri, Dógen 1237, obchádzanie, Meidži 1872); dáši (kombu, cesta kombu, kacuobuši a pleseň – spätne kap. 19); suši ako konzerva (narezuši, funazuši, edoské nigiri; „suši ≠ surová ryba“ v texte); Ikeda a piata chuť (patent 1908, Adžinomoto, receptory po 2000).
+- Rámčeky: Mýtus (glutamát sodný a „syndróm čínskej reštaurácie“), Recept z prameňa (edoská kuchárska kniha), karta (kombu), U nás, Na cestách, Na zamyslenie.
+- Obrázky: 20-01 AI (autor), edoský drevorez so suši, kacuobuši, funazuši, mapa cesty kombu, schéma synergie kombu + kacuobuši.
+- Etalón: E3 a E1.
 
 ## Most
 - Dnu (z kap. 19): sľub „jeden japonský chemik, o ktorom bude reč v ďalšej kapitole“ (Ikeda Kikunae, umami 1908) – splniť; glutamát a kódži už vysvetlené v kap. 19, tu len spätne. Šóju, miso, saké, tofu v Japonsku – len spätne.
@@ -19,7 +23,7 @@ budhistické zákazy, suši ako konzerva, objav umami.
 —
 
 ## Obrázky
-—
+- 20-01 Ikeda v laboratóriu – AI (autor). Voľnosti: vzorce na tabuli v dnešnom zápise, kadičky so stupnicou skôr neskoršie.
 
 ## Otvorené otázky
 —
