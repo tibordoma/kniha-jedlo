@@ -1,0 +1,16 @@
+https://commons.wikimedia.org/wiki/File:Meju_(fermented_soybean).jpg (stiahnuté 2026-12-10)
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Meju (fermented soybean)}}{{ko|1=메주}}
+|date=2004-12-22 10:32:33
+|source=https://pixabay.com/photo-441467/  {{Wayback|url=http%3A//pixabay.com%3A80/en/korean-food-maryland-state-miso-441467/|date=20141230024011}}
+|author=[https://pixabay.com/ko/users/mspphoto-435745/ mspphoto]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{Pixabay|441467|status=confirmed|reviewer=Leoboudv|date=2019-02-17}}
+
+[[Category:Meju]]
