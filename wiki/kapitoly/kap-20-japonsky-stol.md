@@ -1,7 +1,7 @@
 # Kapitola 20: Japonský stôl: ryža, ryby a zákaz mäsa
 
 - Časť: IV. Stredoveké stoly
-- Stav: plán schválený (2026-12-10), rešerš
+- Stav: napísaná (2026-12-10), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch20.typ`
 - Predchádzajúca: [[kapitoly/kap-19-soja-sake-a-umami]] · Nasledujúca: [[kapitoly/kap-21-prsty-palicky-a-vidlicka]]
 
@@ -20,7 +20,13 @@ budhistické zákazy, suši ako konzerva, objav umami.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta
-—
+[[osoby/ikeda-kikunae]], [[pojmy/umami]], [[pojmy/kodzi]] (spätne), [[plodiny/kombu]], [[pramene/japonsky-stol]].
+
+## Napísané
+- Podkapitoly: Ryža, ktorou sa platilo; Tisíc rokov bez mäsa; Riasa a ryba v hrnci; Suši, ktoré kvasilo; Piata chuť (bez dvojbodiek).
+- Splnený sľub z kap. 19 (japonský chemik). Spätne: kap. 3 (ryža), kap. 14 (budhizmus), kap. 19 (kódži, saké – ocot z kalu saké).
+- Rámčeky: Mýtus (glutamát sodný, Kwok 1968, štúdia 2000), U nás, Na cestách, Na zamyslenie (Dógen + otázka), Zhrnutie. Recept z prameňa nie je – originál Rjóri monogatari ani Tófu hjakučin sa nepodarilo získať (Wikizdroje 404); karta plodiny nie je.
+- Koniec: uznanie umami (1985, 2000) a Ikeda medzi desiatimi vynálezcami (fakt).
 
 ## Obrázky
 - 20-01 Ikeda v laboratóriu – AI (autor). Voľnosti: vzorce na tabuli v dnešnom zápise, kadičky so stupnicou skôr neskoršie.

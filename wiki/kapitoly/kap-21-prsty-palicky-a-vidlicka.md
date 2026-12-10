@@ -12,7 +12,7 @@ jedenie rukami, paličkami, lyžicou, nožom a vidličkou v rôznych kútoch sve
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu: —
+- Dnu (z kap. 20): koniec Ikedom a uznaním umami; bez mosta. Paličky v Japonsku v kap. 20 nespomenuté – voľné pre kap. 21.
 - Von: —
 
 ## Pojmy, osoby, plodiny, miesta
