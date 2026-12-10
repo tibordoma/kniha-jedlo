@@ -60,7 +60,13 @@ Najslávnejšia je piata kapitola, v ktorej Lu Jü opisuje, ako čaj pripraviť.
 
 Za dynastie Sung (960 – 1279) sa čaj už väčšinou nevaril. Lístky sa stále naparovali a lisovali do koláčikov, no tie sa teraz mleli na jemný prášok, sypali do misky, zalievali horúcou vodou z kanvice s úzkym zobáčikom a šľahali bambusovou metličkou na hustú penu. Najvzácnejšie koláčiky sa vyrábali v cisárskych záhradách v Pej-jüane v kraji Fu-ťien a posielali sa na dvor ako daň, zdobené obrázkami drakov a fénixov.
 
-Najpodrobnejší opis šľahania napísal sám cisár. Chuej-cung, ktorý vládol v rokoch 1100 až 1126, bol vynikajúci maliar a kaligraf a okolo roku 1107 zložil _Rozpravu o čaji_. V úvode s uspokojením píše, že v ríši vládne mier a že sa preto čaju venujú všetci, od úradníkov po prostých ľudí, a že čaj sa ešte nikdy nevyberal, nevyrábal a nepripravoval tak dokonale ako teraz @chuejcung-chalun. Potom krok za krokom opisuje, ako vodu nalievať sedem ráz. Prvý raz len toľko, aby sa prášok rozpustil na hustú pastu ako lepidlo, a metlička sa vtedy krúti zápästím tak, aby sa pena dvíhala „ako kvas, ktorý dvíha cesto“. Pri ďalších nalievaniach pena hustne a belie, až pri siedmom „mliečna hmla vrie a dvíha sa nad okraj misky, krúži, no nehýbe sa“. Pena sa vtedy podľa Chuej-cunga zahryzne do misky.
+Najpodrobnejší opis šľahania napísal sám cisár. Chuej-cung, ktorý vládol v rokoch 1100 až 1126, bol vynikajúci maliar a kaligraf a okolo roku 1107 zložil _Rozpravu o čaji_. V úvode s uspokojením píše, že v ríši vládne mier a že sa preto čaju venujú všetci, od úradníkov po prostých ľudí, a že čaj sa ešte nikdy nevyberal, nevyrábal a nepripravoval tak dokonale ako teraz @chuejcung-chalun. Potom krok za krokom opisuje, ako vodu nalievať sedem ráz. Prvý raz len toľko, aby sa prášok rozpustil na hustú pastu ako lepidlo, a metlička sa vtedy krúti zápästím tak, aby sa pena dvíhala „ako kvas, ktorý dvíha cesto“. Pri ďalších nalievaniach pena hustne a belie, až pri siedmom „mliečna hmla vrie a dvíha sa nad okraj misky, krúži, no nehýbe sa“. Pena sa vtedy podľa Chuej-cunga zahryzne do misky. Ako vyzeralo pitie čaju na dvore, ukazuje obraz, ktorý sa Chuej-cungovi pripisuje (obrázok~@fig:stretnutie).
+
+#figure(
+  image("../obrazky/ch18/18-02-literarne-stretnutie.jpg", width: 58%),
+  placement: auto,
+  caption: [_Literárne stretnutie_, závesný obraz na hodvábe pripisovaný cisárovi Chuej-cungovi, začiatok 12.~storočia. Učenci hodujú v záhrade pod vŕbami, vpredu pri stolíku a pahrebe sluhovia pripravujú nápoje vrátane čaju. Národné palácové múzeum, Tchaj-pej. Voľné dielo, Wikimedia Commons],
+) <fig:stretnutie>
 
 #figure(
   image("../obrazky/ch18/18-03-miska-tien-jang.jpg", width: 62%),

@@ -51,7 +51,13 @@ Sleď sa vetrom vysušiť nedal. Je to malá, tučná ryba a jej tuk by na vzduc
 
 == Sleď a Hanza
 
-Stredoveký sleď prichádzal do strednej Európy najmä z Baltu. Každú jeseň sa obrovské húfy sleďov tlačili v plytkej vode pri južnom cípe Švédska, pri Skanöri a Falsterbe v kraji Skåne, ktorý vtedy patril Dánsku. Na niekoľko týždňov tu vyrástlo mesto z búd a stánkov, kam sa schádzali rybári zo všetkých pobreží Baltu a kupci až z Anglicka a Flámska @skansky-trh. Rybári lovili, na brehu sa sleďe pitvali a solili a kupci ich v sudoch odvážali. Pánmi tohto trhu boli kupci zo severonemeckých miest, ktoré sa spojili do zväzu, ktorý dnes nazývame Hanza.
+Stredoveký sleď prichádzal do strednej Európy najmä z Baltu. Každú jeseň sa obrovské húfy sleďov tlačili v plytkej vode pri južnom cípe Švédska, pri Skanöri a Falsterbe v kraji Skåne, ktorý vtedy patril Dánsku. Na niekoľko týždňov tu vyrástlo mesto z búd a stánkov, kam sa schádzali rybári zo všetkých pobreží Baltu a kupci až z Anglicka a Flámska @skansky-trh. Rybári lovili, na brehu sa sleďe pitvali a solili a kupci ich v sudoch odvážali (obrázok~@fig:olaus). Pánmi tohto trhu boli kupci zo severonemeckých miest, ktoré sa spojili do zväzu, ktorý dnes nazývame Hanza.
+
+#figure(
+  image("../obrazky/ch17/17-02-olaus-magnus-skane.jpg", width: 62%),
+  placement: auto,
+  caption: [Sleďový trh v Skåne na drevoreze z _Dejín severských národov_ švédskeho biskupa Olausa Magnusa (1555). Rybár prináša úlovok, sleďe sa ukladajú do košov a skladajú na hromady. Voľné dielo, Wikimedia Commons],
+) <fig:olaus>
 
 Hanza nebola štát. Bolo to spoločenstvo kupcov a neskôr miest, od Brúgg na západe po Novgorod na východe, ktoré si navzájom chránili lode, cesty a výsady. Jej srdcom bol Lübeck a Lübeck mal k sleďom to najdôležitejšie: soľ. Necelých sto kilometrov na juh leží Lüneburg, pod ktorým je ložisko soli, a z jeho slaných prameňov sa varila soľ, ktorá sa vozila po starej soľnej ceste a neskôr kanálom do Lübecku a odtiaľ na trh v Skåne. Soľ z Lüneburgu a sleď zo Skåne boli dve polovice jedného obchodu a kto ovládal oboje, ovládal pôstny stôl celej strednej Európy.
 

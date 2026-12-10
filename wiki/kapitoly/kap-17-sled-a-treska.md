@@ -31,6 +31,8 @@ Z prameňa (Soncino 1497), Ako to funguje (prečo sušená a solená ryba nehnij
 
 ## Obrázky
 - 17-01 Røst 1432 – AI (autor); voľnosti: hory v pozadí (Røst je plochý); ražný chlieb a pivo sedia s Queriniho správou.
+- 17-02 Olaus Magnus, skånsky sleďový trh (1555), voľné dielo, 501 × 315 px (dodal autor), raw/licencie/Olausmagnus_scaniamarket.jpg.wikitext.txt.
+- 17-03 stojany s treskou v Reine (Christoph Strässler, CC BY-SA 2.0).
 - 17-04 mapa (SVG, mapa17.py): cesty tresky, sleďa a Queriniho; „cesty sú len približné“; písmo po zmenšení na 78 % ≥ 7 pt.
 - 17-05 schéma troch spôsobov uchovania (SVG, ryby.py).
 
