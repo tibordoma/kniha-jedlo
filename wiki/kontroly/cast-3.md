@@ -152,3 +152,6 @@ Kap. 11 – 15 som pri opravách rozpovedal tam, kde bolo čo rozpovedať:
 
 ## Rozhodnutia autora (2026-12-09)
 A1 recept a rozšírenie kap. 12 a 14 – urobené (sikbádž kráľa Chosraua a Bidba; Marib a ťavy; Megasthenés). A2 a A3 – zapísané do drift.md; ako písať drift, aby z neho nevznikali tiky, sa preberie zvlášť. A4 – na diskusiu. A5 – Mýtus len tam, kde sa hodí. A6 – nové prompty. A7 – ponechať.
+
+## Kontrola faktov doplnkov (2026-12-10)
+Nezávislý agent prešiel všetko, čo sa po kontrole doplnilo (kap. 11 – 15). Chyba nebola, šesť miest spresnených: Sang Chung-jang (cisársky radca, predtým financie), Alexander a Leonides (Plínius vs. Plutarchos, Gaza), Hermapollon (papyrus poškodený, náklad čiastočne rekonštruovaný), Megasthenés (krúpy, nie jačmenná kaša), Bidba (byzantského pôvodu, _muwallada_), kap. 49 nie je len o sikbádži; do receptu doplnené vyliatie sladkého octu. Neoverená ostala šírka hallstattských schodov („asi meter“). Správa: scratchpad kontrola3/fakty2.md.
