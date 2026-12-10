@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="230pt" viewBox="0 0 453.5 230">
+<rect width="453.5" height="230" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8A4B2F"/></marker></defs>
+<rect x="106.75" y="6" width="240" height="34" rx="4" fill="#F6F1E4" stroke="#8A4B2F" stroke-width="1"/>
+<text x="226.8" y="19.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">naparená ryža, jačmeň alebo sója s pšenicou</text>
+<text x="226.8" y="31.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">+ spóry plesne Aspergillus oryzae</text>
+<line x1="226.75" y1="40" x2="226.75" y2="58" stroke="#8A4B2F" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="121.75" y="58" width="210" height="44" rx="4" fill="#EEF1E4" stroke="#586B2C" stroke-width="1"/>
+<text x="226.8" y="71.0" font-family="Lato" font-size="8.4" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">kódži</text>
+<text x="226.8" y="83.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">2 – 3 dni v teple (asi 30 °C) a vlhku;</text>
+<text x="226.8" y="92.6" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">pleseň prerastie zrno a vylučuje enzýmy</text>
+<rect x="6" y="56" width="112" height="48" rx="3" fill="white" stroke="#bbb" stroke-width="0.6"/>
+<text x="62.0" y="69.0" font-family="Lato" font-size="7.6" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">amylázy</text>
+<text x="62.0" y="80.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">škrob → cukry</text>
+<text x="62.0" y="90.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">(z cukrov kvasinky</text>
+<text x="62.0" y="99.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">robia alkohol)</text>
+<rect x="335.5" y="56" width="112" height="48" rx="3" fill="white" stroke="#bbb" stroke-width="0.6"/>
+<text x="391.5" y="69.0" font-family="Lato" font-size="7.6" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">proteázy</text>
+<text x="391.5" y="80.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">bielkoviny → aminokyseliny</text>
+<text x="391.5" y="90.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">medzi nimi glutamát:</text>
+<text x="391.5" y="99.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">chuť umami</text>
+<line x1="226.75" y1="102" x2="77.0" y2="138" stroke="#8A4B2F" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="226.75" y1="102" x2="226.75" y2="138" stroke="#8A4B2F" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="226.75" y1="102" x2="376.5" y2="138" stroke="#8A4B2F" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="8" y="138" width="138" height="62" rx="4" fill="#F6F1E4" stroke="#8A4B2F" stroke-width="1"/>
+<text x="77.0" y="151.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">miso</text>
+<text x="77.0" y="163.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">+ varená sója a soľ;</text>
+<text x="77.0" y="172.6" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">mesiace v kadi;</text>
+<text x="77.0" y="182.2" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">hustá slaná pasta</text>
+<rect x="157.75" y="138" width="138" height="62" rx="4" fill="#F6F1E4" stroke="#8A4B2F" stroke-width="1"/>
+<text x="226.8" y="151.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">šóju (sójová omáčka)</text>
+<text x="226.8" y="163.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">+ slaný nálev;</text>
+<text x="226.8" y="172.6" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">zmes kvasí mesiace,</text>
+<text x="226.8" y="182.2" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">potom sa tekutina vylisuje</text>
+<rect x="307.5" y="138" width="138" height="62" rx="4" fill="#F6F1E4" stroke="#8A4B2F" stroke-width="1"/>
+<text x="376.5" y="151.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">saké</text>
+<text x="376.5" y="163.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">+ naparená ryža, voda</text>
+<text x="376.5" y="172.6" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">a kvasinky; kvasí týždne</text>
+<text x="376.5" y="182.2" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">v chlade, potom sa vylisuje</text>
+<text x="226.8" y="222.0" font-family="Lato" font-size="7.2" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">V Číne a Kórei sa namiesto kódži častejšie používali tehly z mletého obilia s plesňami Rhizopus a Mucor (čchü).</text>
+</svg>
