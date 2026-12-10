@@ -7,7 +7,7 @@ Polož vedľa seba odsek za scénou, rámčeky a koniec tejto kapitoly a troch p
 
 Doteraz sa takto opakovali:
 - počet podkapitol (kap. 1 – 4);
-- sada rámčekov (kap. 1 – 6), Mýtus v každej kapitole (kap. 7 – 15);
+- rovnaká sada rámčekov v každej kapitole, aj tam, kde na ne nebola látka (kap. 1 – 6), Mýtus v každej kapitole (kap. 7 – 15);
 - typ scény: anonymný výjav pri ohni (kap. 4 – 6);
 - otázky za scénou, posledná na „A…“ (kap. 11 – 15);
 - Na zamyslenie: tri otázky s poslednou na „A…“ (časť I), „a my dnes?“ (kap. 7 – 10);
@@ -30,6 +30,7 @@ Rozpovedá podkapitola jednu vec, alebo prechádza miestami a storočiami? Koľk
 Je rámček tam, lebo má látku, alebo lebo bol aj v minulej kapitole? Neopakuje text vedľa seba?
 - Zvrhlo sa: Mýtus bez skutočného omylu, Z prameňa rovnaký ako scéna (kap. 14), Mýtus zopakoval odsek nad sebou (kap. 15).
 - Rozhodnutie autora: Mýtus len tam, kde je rozšírený omyl.
+- Rovnaké rámčeky v susedných kapitolách nie sú chyba, ak má každý svoju látku. Chybou je rámček bez látky (autor 2026-12-10).
 
 ## 4. Koniec kapitoly a most
 Ako sa skončili posledné tri kapitoly a končí táto rovnako? Nekončí aforizmom alebo ponaučením? Nevyzradí most fakt ďalšej kapitoly?

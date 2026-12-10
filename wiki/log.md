@@ -197,3 +197,4 @@
 - Krok 6: odsek za scénou iný ako v kap. 16 – 18; koniec faktom (Pasteur), nie návratom ani dneškom; Na zamyslenie jedna otázka bez úvodu; sada rámčekov ako v kap. 18 – zapísané na stránku kapitoly. Vypustené neoverené: Kakušin a Juasa, „prvá prochutina v Európe“, jar pri medžu.
 - Obrázky: 19-01 AI, 19-02 medžu (mspphoto, CC0), mapa 19-04, schéma kódži 19-05; drevorez varenia saké sa pre obmedzenia Wikimedie nestiahol. Kniha 231 strán.
 - Kap. 19 doplnená na pokyn autora: legenda o Kakušinovi a Juase (ako tradícia), Na cestách Juasa; obrázok 19-03 drevorez z Nihon sankai meisan zue (Internet Archive – Wikimedia obmedzovala). Kniha 233 strán. Autor: rámčeky sa môžu opakovať, keď je na ne látka – návrh úpravy drift.md čaká na súhlas.
+- drift.md: oddiel 0 („rovnaká sada rámčekov … aj tam, kde nebola látka“) a oddiel 3 (rovnaké rámčeky v susedných kapitolách nie sú chyba, ak majú látku) – súhlas autora.

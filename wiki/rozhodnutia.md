@@ -52,6 +52,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-09 – Kontrola časti III: kap. 15 dostane Recept z prameňa (sikbádž); kap. 12 (Marib, ťavy) a 14 (indický stôl) sa rozpovedajú. Opravy návratov k scéne a otázok za scénou schválené, oba tiky idú do drift.md. Rámček Mýtus len tam, kde sa hodí (skutočne rozšírený omyl), nie v každej kapitole. Ilustrácie 11.1, 14.1 a 15.1 sa pregenerujú. Ako písať drift.md, aby z neho nevznikali tiky, sa preberie zvlášť. – Autor.
 - 2026-12-10 – drift.md prepísaný na kontrolné otázky podľa miesta v kapitole (bez predpísaných náhradných tvarov, s rôznymi príkladmi); história v wiki/kontroly/drift-historia.md. CLAUDE.md, krok 6: pred kontrolou proti driftu porovnať odsek za scénou, rámčeky a koniec s tromi predchádzajúcimi kapitolami. Návrh doplniť do hlas.md druhé príklady k bodom E3-2, 2, 3 a 8 čaká na autora. – Autor.
 - 2026-12-10 – hlas.md doplnený o druhé, odlišné úryvky z E2 k odseku za scénou (bez otázky), ku koncu podkapitoly (faktom, dneškom) a k záveru (bez kruhu a mosta); úvod hovorí, že viac úryvkov k jednému miestu sú možnosti, nie tvar. „Uvidíme, čo to spraví.“ – Autor.
+- 2026-12-10 – Rámčeky sa môžu opakovať v susedných kapitolách, keď je na ne látka; nemajú byť nasilu. drift.md upravený (oddiel 0 a 3). – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
