@@ -1,7 +1,7 @@
 # Kapitola 19: Sója, saké a umami: kvasená Ázia
 
 - Časť: IV. Stredoveké stoly
-- Stav: plán schválený (2026-12-10), rešerš
+- Stav: napísaná (2026-12-10), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch19.typ`
 - Predchádzajúca: [[kapitoly/kap-18-caj-v-cine]] · Nasledujúca: [[kapitoly/kap-20-japonsky-stol]]
 
@@ -21,7 +21,13 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta
-—
+[[plodiny/soja]], [[pojmy/kodzi]], [[pojmy/kvasenie]], [[pojmy/maillardova-reakcia]] (spätne kap. 1), [[pramene/soja-kvasenie]].
+
+## Napísané
+- Podkapitoly: Fazuľa, ktorá sa nedá jesť surová; Pleseň, ktorú ľudia skrotili; Pasta v džbánoch a omáčka; Syr z bôbov; Ryžové víno a saké (bez dvojbodiek).
+- Splnený sľub z kap. 3 (plesne namiesto sladu, Ťia-chu). Umami: glutamát vysvetlený, objaviteľ len naznačený („jeden japonský chemik … v ďalšej kapitole“) – kap. 20 musí Ikedu priniesť.
+- Rámčeky: Recept z prameňa (Čchi-min jao-šu, domáce kvasené bôby), karta (sója), Mýtus (Liou An – zapísal ho Li Š'-čen 1578; Wikipedia o Liu An sa mýli), U nás (niva, sója na juhu, sójová omáčka), Na cestách, Na zamyslenie (jedna otázka bez úvodu), Zhrnutie. Sada Mýtus + karta + Recept je rovnaká ako v kap. 18 – látka ju odôvodňuje, ale v kap. 20 to treba vedome zmeniť.
+- Koniec: Pasteur a mnísi z Kófukudži (fakt, nie návrat k scéne, nie dnešok).
 
 ## Obrázky
 - 19-01 svadobný sprievod v Kjongdžu – AI (autor). Voľnosti: spája dary (2. mesiac) a príchod nevesty (5. mesiac); domy s bielou omietkou skôr neskoršie.

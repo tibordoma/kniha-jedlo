@@ -37,7 +37,7 @@
 - [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (napísaná)
 - [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (napísaná)
 - [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (napísaná)
-- [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (osnova)
+- [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (napísaná)
 - [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (osnova)
 - [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (osnova)
 - [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (osnova)
@@ -104,6 +104,7 @@
 - [[pojmy/destilacia]] – alembik, kap. 15 (ďalej 27, 30 len spätne).
 - [[pojmy/kvasenie]] – alkoholové kvasenie (kap. 3, 7, 8, 11, 15; ďalej 16, 19, 30).
 - [[pojmy/ahinsa]] – nenásilie (kap. 14, ďalej 20, 35).
+- [[pojmy/kodzi]] – domestikovaná pleseň Aspergillus oryzae (kap. 19).
 - [[pojmy/vodna-aktivita]] – prečo sušené a solené jedlo nehnije (kap. 11, Ako to funguje v kap. 17).
 
 ## Plodiny
@@ -128,6 +129,7 @@
 - [[plodiny/chmel]] – chmeľ, gruit, Reinheitsgebot (kap. 16).
 - [[plodiny/treska-a-sled]] – sušená a solená treska, nasolený sleď (kap. 17).
 - [[plodiny/caj]] – čajovník, zelený a čierny čaj, čaj za kone, čaj/tea (kap. 18).
+- [[plodiny/soja]] – sója, pasty, omáčka, tofu (kap. 19).
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
 
 ## Pramene
@@ -146,6 +148,7 @@
 - Kap. 16: [[pramene/chlieb-chmel-post]].
 - Kap. 17: [[pramene/sled-treska]].
 - Kap. 18: [[pramene/caj-cina]].
+- Kap. 19: [[pramene/soja-kvasenie]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 

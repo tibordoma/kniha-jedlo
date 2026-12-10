@@ -190,3 +190,9 @@
 
 ## [2026-12-10] kapitola | Kap. 17 rozšírená (súhlas autora)
 - Nová 17.3 o kontore v Bergene (Wikipedia Bryggen, Bergen, Hanseatic League, Hanseatic Museum; SNL Det tyske kontor), Baskovia v Red Bay, záver kolapsom tresky 1992/2024. Oprava 1764 → 1754. Vypustené porekadlo „Amsterdam na sleďových kostiach“ (v hlásení autorovi som omylom tvrdil, že nebolo použité). Celibát a „hry“ v kontore nepodložené – nepoužité. Kniha 221 strán.
+
+## [2026-12-10] kapitola | Kap. 19 Sója, saké a umami napísaná
+- Plán schválený (AI ilustrácia Silla + „skontroluj, pokračuj“). Autor sa pýtal na dvojbodky v nadpisoch: v osnove 27 z 36 kapitol, v etalónoch len E3; podkapitoly 43 z 88 – v kap. 19 žiadna dvojbodka. **Etalón prečítaný pred písaním: E3 (už v relácii), E1 (r. 1 – 70); hlas.md a jazyk.md.**
+- Pramene v čínskom origináli: Samguk sagi (683), Rady bojujúcich štátov, Čchi-min jao-šu kap. 72, Čching-i lu (malé baránča), Pen-cchao kang-mu (tofu, Liou An). Lee a kol. 2011, Gibbons a kol. 2012; Wikipedia (Soy sauce, Meju, Miso, Tofu, Sake, A. oryzae, Kuchikamizake), sk Wikipedia (Niva). Oprava: Li Š'-čen legendu o Liou Anovi zapísal (Wikipedia tvrdí opak).
+- Krok 6: odsek za scénou iný ako v kap. 16 – 18; koniec faktom (Pasteur), nie návratom ani dneškom; Na zamyslenie jedna otázka bez úvodu; sada rámčekov ako v kap. 18 – zapísané na stránku kapitoly. Vypustené neoverené: Kakušin a Juasa, „prvá prochutina v Európe“, jar pri medžu.
+- Obrázky: 19-01 AI, mapa 19-04, schéma kódži 19-05; medžu z Wikimedie sa sťahuje. Kniha 231 strán.

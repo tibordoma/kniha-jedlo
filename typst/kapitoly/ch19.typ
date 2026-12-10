@@ -1,0 +1,110 @@
+#import "@preview/bookly:5.3.0": *
+#import "../styl.typ": *
+
+= Sója, saké a umami: kvasená Ázia
+
+#uvodna-scena[
+  V druhom mesiaci roku 683 poslal kráľ Sinmun z Kjongdžu, hlavného mesta kórejského kráľovstva Silla, do domu svojej nevesty svadobné dary. Vládol tretí rok a bral si za manželku mladšiu dcéru vysokého hodnostára Kim Hum-una. Kronika, ktorú o päť storočí neskôr zostavil učenec Kim Pu-sik, vymenúva dary ako pisár v sýpke: pätnásť vozov hodvábu, stotridsaťpäť vozov ryže, vína, oleja, medu, sójovej pasty, kvasených bôbov, sušeného mäsa a nakladaných jedál a stopäťdesiat vozov obilia. V štvrtom mesiaci napadol na rovinách sneh hlboký na stopu. Siedmeho dňa piateho mesiaca prišli do domu nevesty kráľovskí hodnostári a vyhlásili ju za kráľovu manželku. Ešte v to ráno pre ňu prišli manželky hodnostárov a po tridsať stareniek z dvoch mestských štvrtí. Nevesta nasadla na voz a v okázalom sprievode, obklopená služobníctvom, prešla mestom až k severnej bráne paláca. Tam zosadla a vošla dnu.
+]
+
+Sójová pasta a kvasené bôby stoja v kronike @samguk-sagi-683 hneď vedľa medu a hodvábu, v zozname, ktorým kráľ ukazoval svoje bohatstvo. Pritom sója bola zo všetkých plodín východnej Ázie tá najobyčajnejšia, jedlo hornatých krajov a chudobných rokov, a surová sa takmer nedá jesť. Na kráľovský voz sa nedostala pre to, čím bola, ale pre to, čo z nej ľudia urobili. Nechali ju prerásť plesňou a baktériami, nasolili ju a mesiace čakali, kým sa z bôbov stane pasta, omáčka alebo čierne bôby s chuťou, akú čerstvá sója nemá. Rovnaká pleseň, akou ľudia premieňali sóju, im dala aj ryžové víno a saké. Kuchyňa Číny, Kórey a Japonska je z veľkej časti kuchyňou kvasenia.
+
+#figure(
+  image("../obrazky/ch19/19-01-silla-svadba-ai.jpg", width: 100%),
+  placement: auto,
+  caption: [Svadobný sprievod kráľa Sinmuna v Kjongdžu v roku 683, ako to mohlo vyzerať. Na vozoch sú balíky hodvábu, vrecia ryže a hlinené džbány, v pozadí kráľovské mohyly. Ilustrácia spája dary, ktoré prišli v druhom mesiaci, s príchodom nevesty v piatom. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:silla>
+
+#minitoc
+
+== Fazuľa, ktorá sa nedá jesť surová
+
+Sója je strukovina ako fazuľa, hrach či šošovica, a jej divá predchodkyňa dodnes rastie ako popínavá burina po celej severovýchodnej Ázii, od Číny cez Kóreu po Japonsko. Drobné semená divej sóje zbierali ľudia veľmi dávno. V Ťia-chu, kde sa podľa tretej kapitoly našiel najstarší kvasený nápoj sveta, ležali medzi zvyškami jedla aj sójové bôby staré deväťtisíc rokov. Ako sa z divej sóje stala pestovaná, ukazujú bôby samé. Archeologička Lee Kjong-a z Oregonskej univerzity so svojimi kolegami premerala vyše deväťsto zuhoľnatených sójových bôbov z dvadsiatich dvoch nálezísk v Číne, Kórei a Japonsku @lee2011soja. Väčšie semená, aké vznikajú, keď ľudia rastlinu pestujú a vyberajú, sa v Japonsku objavujú asi pred päťtisíc rokmi a v Kórei asi pred tritisíc rokmi, a japonské a kórejské bôby sú väčšie ako akékoľvek čínske z rovnakého obdobia. Sóju teda zrejme nedomestikovali na jednom mieste, ako sa dlho predpokladalo, ale na viacerých miestach východnej Ázie, každý kraj po svojom (mapa~@map:soja).
+
+Pestovať sóju bolo ľahké. Jesť ju bolo ťažšie. Surové bôby obsahujú látky, ktoré brzdia tráviace enzýmy, a tak telo bielkoviny zo sóje takmer nevyužije, a cukry, ktoré črevá nedokážu stráviť a ktoré nafukujú. Dlhé varenie časť týchto látok zničí, no varená sója je stále tvrdá, mdlá a ťažká. Pre staré čínske texty bola jedlom chudoby. Keď v 4.~storočí pred~n.~l. prehováral diplomat Čang I kráľa štátu Chan, aby sa podriadil mocnému Čchinu, vysmial sa jeho krajine. Je hornatá, z obilia v nej rastie „nie pšenica, ale bôby“, a „ľudia jedia väčšinou bôby a polievku z bôbových listov“. Stačí jeden zlý rok a nemajú ani otruby @zhanguo-ce. Kto jedol sóju, nemal na nič lepšie.
+
+#karta-plodiny("Sója fazuľová", "Glycine max", (
+  ([Čeľaď], [bôbovité (_Fabaceae_), príbuzná fazule a hrachu]),
+  ([Predok], [divá sója _Glycine soja_, popínavá rastlina severovýchodnej Ázie]),
+  ([Domestikácia], [zrejme na viacerých miestach Číny, Kórey a Japonska; veľké semená v Japonsku asi pred 5000 rokmi, v Kórei asi pred 3000 rokmi]),
+  ([Obsahuje], [asi tretinu bielkovín a pätinu oleja; surová je ťažko stráviteľná]),
+  ([Dnes], [najdôležitejší zdroj oleja zo semien a bielkovinového krmiva pre kurčatá a ošípané; najviac jej pestujú USA, Brazília a Čína]),
+  ([U nás], [pestuje sa len na teplom juhu]),
+))
+
+Lenže práve tieto bôby, ťažko stráviteľné a bez chuti, mali v sebe niečo, čo obilie nemá: veľa bielkovín. A čínski roľníci prišli na spôsob, ako ich odomknúť. Už v hrobke šľachtičnej v Mawangdui pri dnešnom meste Čchang-ša, ktorú zapečatili okolo roku 165 pred~n.~l., stáli medzi zásobami na druhý svet nádoby s nápisom, že sú v nich kvasené čierne bôby, a na bambusových doštičkách so zoznamom milodarov bola zapísaná aj sójová pasta @soy-sauce-wiki. Mŕtva si brala na cestu to, čo mala rada živá, a sója to už nebola obyčajná. Bola spracovaná tak, ako to dodnes robia kuchári v celej východnej Ázii: plesňou.
+
+== Pleseň, ktorú ľudia skrotili
+
+Ako sa to robí, opísal okolo roku 540 úradník Ťia S'-sie v knihe _Čchi-min jao-šu_, Základné umenie pre prostý ľud, najstaršej úplne zachovanej čínskej príručke o poľnohospodárstve a kuchyni @cchi-min-jao-su. Na kvasenie bôbov treba podľa neho postaviť zvláštnu teplú izbu, zahĺbenú do zeme, so slamenou strechou a utesnenými oknami, aby dnu nevnikol vietor, hmyz ani myši. Uvarené bôby sa v nej nakopia a teplota kopy sa kontroluje rukou: má byť taká, ako keď človek strčí ruku do podpazušia. Keď sa kopa zohreje viac, treba ju prehádzať tak, aby studené bôby prišli do stredu novej kopy a teplé navrch. „Radšej podchladiť ako prehriať,“ píše Ťia S'-sie, „chlad sa dá zakryť slamou, horúčavou to zapácha a zhnije.“ Po niekoľkých dňoch sa na bôboch objaví biely povlak a potom žltý. A ak sa kopa predsa prehreje, zhnije na blato, ktoré „nežerú ani svine a psy“.
+
+Ťia S'-sie nevedel, čo je ten žltý povlak. Opísal ho však presne. Bola to pleseň, ktorej sa v Japonsku hovorí _kódži_ a ktorú biológovia volajú _Aspergillus oryzae_. Má jednu zvláštnosť: je domestikovaná, podobne ako pšenica alebo pes. Jej najbližšia divá príbuzná, _Aspergillus flavus_, rastie na obilí a orechoch a môže tvoriť nebezpečné jedy. Keď americký biológ John Gibbons so svojimi kolegami v roku 2012 porovnal dedičný materiál oboch plesní, zistil, že kódži pochádza z vetvy, ktorá jedy netvorí, a že ju ľudia za stáročia výberu zmenili na továreň na enzýmy @gibbons2012. Nikto ju nevyberal vedome. Sládkovia a kuchári si zrejme len odkladali kúsok z dobrej várky na ďalšiu, a pleseň, ktorá sa im osvedčila, sa tak dedila z jednej kade do druhej ako kvások.
+
+#recept-z-pramena(dnes: [Kvasené čierne bôby (_tou-čch'_) sa predávajú v ázijských obchodoch v sáčkoch alebo plechovkách. Lyžicu bôbov opláchnite, pomliaždite s prelisovaným strúčikom cesnaku a kúskom zázvoru, krátko opražte na oleji a pridajte k dusenej zelenine, tofu alebo rybe. Viac netreba, sú veľmi slané. V tejto podobe ich Číňania jedia už dvetisíc rokov.])[Ťia S'-sie, Čchi-min jao-šu, kap. 72, Kvasené bôby na domáce jedlo, asi 540, vlastný preklad z čínštiny, porovnaj @cchi-min-jao-su][
+  Urob, koľko chceš. Bôby starostlivo vyber, cez noc namáčaj a ráno ich uvar v pare ako ryžu. Keď sú hotové, rozlož ich na čerstvú trávu, ako keď sa robí kvas. Za štrnásť dní na bôboch narastie žltý povlak. Ten odvej a bôby znovu usuš na slnku. Potom ich namoč, aby boli vlhké, a stláčaj v rukách, kým šťava nevyteká pomedzi prsty. Daj ich do hlineného džbánu. Vykop jamu, aby sa doň džbán zmestil, vypáľ ju ohňom, aby bola horúca, a džbán do nej postav. Bôby prikry na tri palce morušovým lístím, hrdlo džbánu zakry a pevne zamaž. Asi o desať dní sú hotové. Vyber ich a suš na slnku, kým nie sú len trochu vlhké. Potom ich znovu uvar v pare a znovu usuš. Keď to urobíš trikrát, sú hotové.
+]
+
+Čo pleseň s bôbmi robí, sa dá povedať jednoducho: trávi ich za nás. Rozrastá sa po povrchu zŕn a vylučuje do nich enzýmy, látky, ktoré rozkladajú potravu na menšie kúsky, rovnako ako tie, ktoré máme v slinách a v črevách (obrázok~@fig:kodzi). Jedny, amylázy, štiepia škrob na cukry. Druhé, proteázy, štiepia bielkoviny na aminokyseliny, z ktorých sú bielkoviny poskladané. Látky, ktoré bránili tráveniu surovej sóje, sa pritom rozložia tiež. A medzi aminokyselinami, ktoré sa z bôbov uvoľnia, je jedna, ktorá na jazyku chutí zvláštne plno a mäsito, ako dobrý vývar: glutamát. Že je to samostatná chuť, rovnako ako sladká, slaná, kyslá a horká, dokázal až začiatkom 20.~storočia jeden japonský chemik, o ktorom bude reč v ďalšej kapitole. Kuchári východnej Ázie ju však hľadali a pestovali dvetisíc rokov predtým, ako dostala meno. Keď potom cukry a aminokyseliny v pivnici alebo pri varení spolu reagujú, vznikajú hnedé látky a vône, presne tak, ako sme to v prvej kapitole videli pri pečení mäsa a chleba. Preto sú sójová omáčka a miso hnedé a voňajú ako niečo pečené.
+
+#figure(
+  image("../obrazky/ch19/19-05-kodzi.svg", width: 100%),
+  placement: auto,
+  caption: [Čo dokáže pleseň kódži. Na naparenom zrne alebo sóji vylučuje enzýmy, ktoré štiepia škrob na cukry a bielkoviny na aminokyseliny. S varenou sójou a soľou z nej vznikne miso, so slaným nálevom sójová omáčka a s ryžou, vodou a kvasinkami saké],
+) <fig:kodzi>
+
+V Číne a Kórei sa pleseň pestovala inak ako v Japonsku. Číňania miesili mleté obilie s vodou do tehál a nechali ich zarásť zmesou plesní, najmä z rodov _Rhizopus_ a _Mucor_, a tieto tehly, ktorým hovorili _čchü_, potom drvili a pridávali do kvasu @aoryzae-wiki. Japonci naopak pestovali jedinú pleseň na naparenej ryži, ktorú nechali dva až tri dni ležať v teplej a vlhkej miestnosti, kým zrno neprerástli biele vlákna. Takto vypestované kódži je dnes v Japonsku také vážené, že ho v roku 2006 japonská spoločnosť pre kvasenie vyhlásila za „národnú pleseň“.
+
+== Pasta v džbánoch a omáčka
+
+Najstaršia zo všetkých sójových prochutín je pasta, ktorú Číňania volajú _ťiang_. Bola to hustá slaná kaša z kvasených bôbov, niekedy s pšenicou, a z nej sa časom vylúčila tekutina. Už Ťia S'-sie poznal niekoľko slov pre tmavú šťavu, ktorá sa zbierala na paste a na kvasených bôboch, a za dynastie Sung sa pre ňu ustálilo slovo _ťiang-jou_, doslova „olej z pasty“ @soy-sauce-wiki. To je sójová omáčka. Nevymyslel ju nikto. Vytiekla z džbánov s pastou sama a ľudia ju len začali zbierať.
+
+V Kórei sa sója stala základom kuchyne tak dôkladne ako nikde inde. Už čínska kronika z 3.~storočia chválila ľudí z kórejského kráľovstva Kogurjo, že vedia dobre pripraviť kvasené bôby, a na nástenných maľbách v kogurjskej hrobke v Anaku zo 4.~storočia sú džbány, v akých sa pasta uchovávala @meju-wiki. Kórejci dodnes robia pastu z tehál, ktorým hovoria _medžu_. Varená sója sa ešte horúca roztlčie v mažiari, uplieska do kvádrov a nechá sa vysušiť. Potom sa tehly zviažu ryžovou slamou a zavesia pod strechu, kde visia celé týždne. Slama na ne prenesie baktérie, ktoré na nej žijú, a zo vzduchu ich zarastie pleseň. Robí sa to na jeseň, od októbra do decembra. Vysušené medžu sa potom vložia do veľkých hlinených džbánov so slaným nálevom a nechajú sa v nich kvasiť. Z rozmačkaných tehál sa potom robí hustá pasta _doendžang_ a z prevareného nálevu sójová omáčka _kandžang_. Pred kórejskými domami dodnes stoja na vyvýšených terasách rady takých džbánov a kvasí v nich to isté, čo sa viezlo na kráľovských vozoch v roku 683. Sójová pasta však nebola len pre kráľov. Kroniky kórejskej dynastie Korjo zaznamenávajú, že v roku 1018 po vpáde Kitanov a v roku 1052 počas hladomoru rozdával štát ľuďom ako pomoc sójovú omáčku a pastu @meju-wiki. Bola to strava, s ktorou sa dalo prežiť.
+
+Do Japonska prišli sójové pasty v 6.~storočí spolu s budhizmom @miso-wiki. Z nich sa vyvinulo _miso_, ktoré sa v Japonsku jedáva každý deň, a sójová omáčka _šóju_. Holandská Východoindická spoločnosť vyvážala šóju z Japonska už od roku 1647 @soy-sauce-wiki.
+
+#mapa(
+  image("../obrazky/ch19/19-04-mapa.svg", width: 100%),
+  [Kvasená Ázia: najstaršie sójové bôby v Ťia-chu, kvasené bôby v hrobke v Mawangdui, maľby džbánov v Anaku, svadba v Kjongdžu, chrámy v Nare, kde mnísi varili saké, a Nada, odkiaľ pochádzalo saké pre Edo. Natural Earth],
+  placement: auto,
+) <map:soja>
+
+== Syr z bôbov
+
+Tofu sa robí podobne ako syr, len namiesto mlieka sa zráža šťava zo sóje. Najpresnejší starý opis výroby zapísal čínsky lekár Li Š'-čen v roku 1578 vo veľkej knihe o liečivách. Bôby sa namočia, zomelú s vodou, zvyšky sa precedia a tekutina, ktorej dnes hovoríme sójové mlieko, sa povarí. Potom sa do nej pridá slaný lúh, ktorý ostáva po odparení morskej soli, alebo kyslý nálev či ocot, alebo sa v kadi zrazí práškom zo sadry. Na hladine sa pritom vytvorí blana, ktorá sa dá stiahnuť a usušiť, a podľa Li Š'-čena je „v jedlách veľmi dobrá“ @li-s-cen-tofu. Zrážanie má jednoduchú chémiu. Bielkoviny v sójovom mlieku plávajú ako drobné klbká, ktoré sa navzájom odpudzujú. Vápnik zo sadry alebo horčík zo slaného lúhu medzi nimi urobí mostíky, klbká sa pospájajú do siete a v nej sa zachytí voda a tuk. Zrazenina sa potom vylisuje v plátne do kociek, presne ako tvaroh. Japonci dodnes zrážajú tofu lúhom _nigari_, ktorý je z väčšej časti chlorid horečnatý, Číňania najčastejšie sadrou @tofu-wiki.
+
+#mytus[
+  *Tofu vymyslel princ Liou An v 2.~storočí pred~n.~l.* Takto sa začína takmer každý príbeh o tofu. Liou An, knieža z Chuaj-nanu a vnuk prvého chanského cisára, bol skutočný človek, učenec a mecenáš učencov, ktorý zomrel v roku 122 pred~n.~l. O tofu však v jeho dobe nepíše nikto. Vynález mu pripísal až o sedemnásť storočí neskôr Li Š'-čen, keď napísal, že „spôsob výroby tofu sa začal u Liou Ana, kniežaťa z Chuaj-nanu“ @li-s-cen-tofu. Kameň z hrobky z obdobia Chanov, ktorý našli v roku 1960 a ktorý niektorí vykladajú ako obraz výroby tofu, presvedčil len časť odborníkov @tofu-wiki. Prvá istá písomná zmienka o tofu je z 10.~storočia. Tofu je teda staré, no o tisíc rokov mladšie, ako hovorí legenda, a jeho vynálezcu nepoznáme.
+]
+
+Tou prvou zmienkou je drobná historka, ktorú okolo roku 965 zapísal úradník Tchao Ku do zbierky kuriozít _Čching-i lu_. V mestečku Čching-jang slúžil zástupca úradníka menom Š' Ťi, ktorý bol taký poctivý a usilovný, že si nemohol dovoliť mäso. Kupoval si preto každý deň niekoľko kúskov tofu, a ľudia v meste začali tofu volať „malé baránča“ @tchao-ku. Tofu bolo mäsom tých, ktorí na mäso nemali. Bolo ním však aj pre tých, ktorí ho jesť nechceli. Budhistickí mnísi, ktorí sa mäsa vzdali, ako sme videli pri indickom stole, mali v tofu bielkoviny, ktoré by inak hľadali v mäse a vo vajciach. Do Japonska tofu zrejme priniesli práve mnísi, hoci jasné záznamy o tom chýbajú. Najstarší japonský doklad je z roku 1183, keď tofu obetovali v šintoistickej svätyni Kasuga v Nare @tofu-wiki. A tekutina, z ktorej sa tofu zráža, sa začala piť ako nápoj až neskôr. Ako horúci sójový vývar sa spomína v 14.~storočí a Li Š'-čen v roku 1578 opisuje jeho účinky ako lieku @soymilk-wiki.
+
+== Ryžové víno a saké
+
+V tretej kapitole sme sa rozlúčili s nápojom z Ťia-chu, ktorý ľudia pred deviatimi tisícmi rokmi kvasili z ryže, medu a ovocia, s otázkou, ako sa vo východnej Ázii naučili meniť na cukor škrob z ryže. Odpoveďou je pleseň. Kvasinky, ktoré robia alkohol, sa živia len cukrom. Na Blízkom východe ľudia škrob v obilí premenili na cukor tak, že ho nechali naklíčiť, a vznikol slad a pivo. V Číne a neskôr v Kórei a Japonsku to za nich urobili plesne. Tehly _čchü_ sa rozdrvili a primiešali k uvarenej ryži alebo prosu, pleseň v kade rozložila škrob na cukry a kvasinky, ktoré žili v tehlách s ňou, ich hneď menili na alkohol. Tak vznikalo čínske ryžové víno, ktoré sa pilo pri obradoch aj na hostinách a ktoré sa aj dnes predáva pod menom _chuang-ťiou_, „žlté víno“.
+
+V Japonsku sa najstaršie saké robilo ešte inak. Ľudia ryžu dlho žuvali a vypľúvali do nádoby. Slina obsahuje podobný enzým, akým kódži štiepi škrob, a tak sa v rozžutej ryži škrob zmenil na cukor a nádoba mohla kvasiť. Takému saké sa hovorilo _kučikamizake_, „saké žuté v ústach“, a na niektorých ostrovoch Okinawy sa pri šintoistických obradoch pripravovalo ešte v tridsiatych rokoch 20.~storočia @kuchikami-wiki. Kódži prišlo do Japonska z pevniny. Prvý raz ho mimo Číny spomína japonský opis provincie Harima z 8.~storočia. Kým však Číňania pestovali zmes plesní na tehlách, Japonci si zvykli pestovať jedinú pleseň na naparenej ryži, a z toho vzišlo saké, aké poznáme dnes.
+
+Saké dlho varili predovšetkým mnísi. Budhistické kláštory a šintoistické svätyne boli od 10.~storočia vyše päťsto rokov hlavnými výrobcami saké v Japonsku @sake-wiki. Mnísi kláštora Kófukudži v Nare si v rokoch 1478 až 1618 viedli denník, v ktorom zapisovali aj postupy, akými sa saké varilo v neďalekom kláštore Šórjakudži. Medzi nimi je jeden, ktorý v Európe dostane meno až o niekoľko storočí neskôr. Hotové saké sa krátko zohrialo, aby sa v ňom nič ďalej nemnožilo a aby sa nepokazilo. V období Edo, od začiatku 17.~storočia, prevzali výrobu veľké pivovary v prístavoch, odkiaľ sa saké dalo voziť loďou, a z oblasti Nada pri dnešnom meste Kóbe pochádzali štyri pätiny saké, ktoré sa vypilo v Edu, dnešnom Tokiu @sake-wiki.
+
+Keď Louis Pasteur v šesťdesiatych rokoch 19.~storočia zistil, že víno sa nepokazí, ak ho krátko zohreje, a vysvetlil, že tým zničí drobné organizmy, ktoré by ho skazili, dostal ten postup jeho meno. Japonskí mnísi ho používali o storočia skôr, hoci nevedeli, prečo funguje, rovnako ako Ťia S'-sie nevedel, čo je žltý povlak na jeho bôboch.
+
+#u-nas[
+  Aj na Slovensku jeme pleseň zámerne, hoci si to málokto uvedomuje. Syr niva, ktorý vyrábajú napríklad Levické mliekárne a Tatranská mliekáreň, prerastá modrozelená pleseň _Penicillium roqueforti_, tá istá, ktorá dáva chuť francúzskemu roquefortu @niva-wiki. Sója sa u nás pestuje len na teplom juhu a jeme ju skôr ako olej, krmivo pre zvieratá a sójové kúsky v polievkach než ako tofu. Sójová omáčka je však dnes v každom obchode. Ak je na fľaši napísané, že je prirodzene kvasená, vznikla tak, ako ju opísal Ťia S'-sie: mesiacmi kvasenia s plesňou.
+]
+
+#na-cestach[
+  V *Kjongdžu* na juhovýchode Kórey stoja uprostred mesta trávnaté mohyly kráľov Silly a celé historické centrum patrí k svetovému dedičstvu UNESCO. V *Nare* je kláštor Kófukudži aj svätyňa Kasuga, kde tofu obetovali v roku 1183. Pivovary saké v oblasti *Nada* v Kóbe majú múzeá, v ktorých sa dá pozrieť, ako sa saké varilo, a ochutnať ho. V Číne vystavuje Provinčné múzeum v *Čchang-ša* nálezy z hrobiek v Mawangdui.
+]
+
+#na-zamyslenie[
+  Je kvasenie spôsob, ako jedlo uchovať, alebo spôsob, ako z neho urobiť niečo celkom nové?
+]
+
+#zhrnutie[
+  - *Sóju* domestikovali zrejme na viacerých miestach východnej Ázie. Surová je ťažko stráviteľná a v Číne bola jedlom chudobných.
+  - Pleseň *kódži* (_Aspergillus oryzae_) je domestikovaná príbuzná jedovatej plesne. Jej enzýmy štiepia škrob na cukry a bielkoviny na aminokyseliny vrátane *glutamátu*, ktorý chutí ako umami.
+  - Najstarší podrobný návod na kvasené bôby je v čínskej knihe *Čchi-min jao-šu* (asi 540). Zo sójovej *pasty* vytiekla sójová *omáčka*, ktorá dostala meno za Sungov.
+  - V Kórei sa pasta robí z tehál *medžu*. Sójová pasta a kvasené bôby boli medzi svadobnými darmi kráľa *Sinmuna* v roku 683.
+  - *Tofu* je sójové mlieko zrazené sadrou alebo lúhom *nigari*. Legenda o Liou Anovi je mýtus, prvá istá zmienka je z 10.~storočia.
+  - *Ryžové víno* a *saké* vznikajú, keď plesne rozložia škrob na cukor. Japonskí mnísi zohrievali saké, aby sa nepokazilo, storočia pred Pasteurom.
+]

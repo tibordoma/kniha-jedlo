@@ -12,7 +12,7 @@ budhistické zákazy, suši ako konzerva, objav umami.
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 19): sľub „jeden japonský chemik, o ktorom bude reč v ďalšej kapitole“ (Ikeda Kikunae, umami 1908) – splniť; glutamát a kódži už vysvetlené v kap. 19, tu len spätne. Šóju, miso, saké, tofu v Japonsku – len spätne.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

@@ -148,7 +148,7 @@
 #include "kapitoly/ch16.typ"
 #include "kapitoly/ch17.typ"
 #include "kapitoly/ch18.typ"
-// #include "kapitoly/ch19.typ"  // 19. Sója, saké a umami: kvasená Ázia
+#include "kapitoly/ch19.typ"
 // #include "kapitoly/ch20.typ"  // 20. Japonský stôl: ryža, ryby a zákaz mäsa
 // #include "kapitoly/ch21.typ"  // 21. Prsty, paličky a vidlička: ako sa jedlo dostane do úst
 // #include "kapitoly/ch22.typ"  // 22. Pilaf a šerbet: Istanbul a Isfahán
