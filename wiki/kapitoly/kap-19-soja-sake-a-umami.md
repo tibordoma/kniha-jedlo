@@ -26,7 +26,7 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 ## Napísané
 - Podkapitoly: Fazuľa, ktorá sa nedá jesť surová; Pleseň, ktorú ľudia skrotili; Pasta v džbánoch a omáčka; Syr z bôbov; Ryžové víno a saké (bez dvojbodiek).
 - Splnený sľub z kap. 3 (plesne namiesto sladu, Ťia-chu). Umami: glutamát vysvetlený, objaviteľ len naznačený („jeden japonský chemik … v ďalšej kapitole“) – kap. 20 musí Ikedu priniesť.
-- Rámčeky: Recept z prameňa (Čchi-min jao-šu, domáce kvasené bôby), karta (sója), Mýtus (Liou An – zapísal ho Li Š'-čen 1578; Wikipedia o Liu An sa mýli), U nás (niva, sója na juhu, sójová omáčka), Na cestách, Na zamyslenie (jedna otázka bez úvodu), Zhrnutie. Sada Mýtus + karta + Recept je rovnaká ako v kap. 18 – látka ju odôvodňuje, ale v kap. 20 to treba vedome zmeniť.
+- Rámčeky: Recept z prameňa (Čchi-min jao-šu, domáce kvasené bôby), karta (sója), Mýtus (Liou An – zapísal ho Li Š'-čen 1578; Wikipedia o Liu An sa mýli), U nás (niva, sója na juhu, sójová omáčka), Na cestách, Na zamyslenie (jedna otázka bez úvodu), Zhrnutie. Sada Mýtus + karta + Recept je rovnaká ako v kap. 18; každý má látku, a to stačí (autor 2026-12-10: rámčeky áno, keď je látka, len nie nasilu).
 - Koniec: Pasteur a mnísi z Kófukudži (fakt, nie návrat k scéne, nie dnešok).
 
 ## Obrázky
