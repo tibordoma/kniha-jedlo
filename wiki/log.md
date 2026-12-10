@@ -163,3 +163,6 @@
 
 ## [2026-12-10] štýl | drift.md prepísaný na kontrolné otázky
 - So súhlasom autora: drift.md usporiadaný podľa miesta v kapitole (susedia, scéna, stred, rámčeky, koniec a most, mapy), bez predpisov náhradného tvaru; pôvodné znenie v [[kontroly/drift-historia]]. CLAUDE.md krok 6 doplnený o porovnanie s tromi predchádzajúcimi kapitolami. Kontrola faktov doplnkov kap. 11 – 15 beží (prerušená limitom, pokračuje).
+
+## [2026-12-10] štýl | hlas.md: druhé príklady k miestam, kde bol jediný vzor
+- Podľa autora: k E3-2/bodu 2 (odsek za scénou), bodu 3 (koniec podkapitoly) a bodu 8 / E3-4 (záver) pridané odlišné úryvky z E2 (r. 14, 40, 130, 235). Sledovať pri kap. 16 – 18, či to tiky rozbije, alebo vznikne nový.
