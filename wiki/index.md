@@ -34,7 +34,7 @@
 - [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (napísaná, po kontrole časti III)
 - [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná, po kontrole časti III)
 - [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (napísaná, po kontrole časti III)
-- [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (osnova)
+- [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (napísaná)
 - [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (osnova)
 - [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)
 - [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (osnova)
@@ -74,6 +74,7 @@
 - [[osoby/lidar-sapir-hen]] – prasacie kosti, ťavy (kap. 9, 12).
 - [[osoby/patrick-mcgovern]] – Ťia-chu, najstaršie víno (kap. 3, 8).
 - [[osoby/alexander-velky]] – kadidlo a Leonides, Nearchos (kap. 12, 14).
+- [[osoby/hildegarda-z-bingenu]] – Physica, chmeľ a raž (kap. 16).
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 
 ## Miesta
@@ -118,6 +119,8 @@
 - [[plodiny/sol]] – soľ (kap. 11; aj 10, 15, ďalej 17).
 - [[plodiny/pivo]] – pivo (kap. 3, 7, 11, ďalej 16).
 - [[plodiny/garum]] – rímska rybacia omáčka (kap. 10, 13, ďalej 19).
+- [[plodiny/raz]] – raž, ražný chlieb, námeľ (kap. 16).
+- [[plodiny/chmel]] – chmeľ, gruit, Reinheitsgebot (kap. 16).
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
 
 ## Pramene

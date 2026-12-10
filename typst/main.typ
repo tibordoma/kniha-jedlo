@@ -144,8 +144,8 @@
 #include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru
 #include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik
 
-// #part[Stredoveké stoly]
-// #include "kapitoly/ch16.typ"  // 16. Chlieb, chmeľ a pôst: stredná Európa
+#part[Stredoveké stoly]
+#include "kapitoly/ch16.typ"
 // #include "kapitoly/ch17.typ"  // 17. Sleď a treska: more ako pôstna špajza
 // #include "kapitoly/ch18.typ"  // 18. Čaj v Číne: od lieku po čaj za kone
 // #include "kapitoly/ch19.typ"  // 19. Sója, saké a umami: kvasená Ázia

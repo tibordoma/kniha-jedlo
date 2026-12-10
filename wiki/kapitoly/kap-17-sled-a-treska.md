@@ -12,7 +12,7 @@ Hanza, Holandsko, nasolené ryby.
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 16): pôstny kalendár, ryba na pôstnom stole, „nasolená a sušená, privezená v sudoch zo severných morí“.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

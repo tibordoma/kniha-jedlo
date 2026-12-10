@@ -1,25 +1,36 @@
 # Kapitola 16: Chlieb, chmeľ a pôst: stredná Európa
 
 - Časť: IV. Stredoveké stoly
-- Stav: osnova
+- Stav: napísaná (2026-12-10)
 - Súbor: `typst/kapitoly/ch16.typ`
 - Predchádzajúca: [[kapitoly/kap-15-bagdad-cukor-a-alembik]] · Nasledujúca: [[kapitoly/kap-17-sled-a-treska]]
 
 ## Z osnovy
 raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pôstna náhrada kravského), námeľ. „U nás“ v celej kapitole.
 
-## Plán
-*(zatiaľ nie je)*
+## Plán (schválený 2026-12-10)
+- Scéna: Hildegarda z Bingenu okolo 1150 v Rupertsbergu píše *Physica* – chmeľ svojou horkosťou chráni nápoje pred skazou (citát overiť).
+- 16.1 Raž, burina, z ktorej sa stalo obilie: druhotná plodina (Vavilov), studené a chudobné pôdy, čierny chlieb, kvások; ražný chlieb u nás.
+- 16.2 Oheň svätého Antona: námeľ, ergotizmus, anály okolo 857, antoniti; krátko ergotamín.
+- 16.3 Kláštorné pivo a chmeľ: plán zo Sankt Gallenu (3 pivovary), gruit, Adalhard z Corbie 822, Hildegarda; Ako to funguje – chmeľ ako konzervant; u nás várečné právo a chmeľ v Uhorsku.
+- 16.4 Pôstny kalendár: počet pôstnych dní, mandľové mlieko, olej, bobor ako ryba, Maslová veža v Rouene, fašiangy; u nás fašiangy, Popolcová streda, štedrovečerná pôstna večera.
+- 16.5 Záver bez samostatného hádankového mosta; sleď a treska len v rámci pôstu naznačené.
+- Rámčeky: Recept z prameňa (mandľové mlieko), Mýtus (Reinheitsgebot 1516 ako zákon o kvalite), Ako to funguje (chmeľ), karta raže, botanická tabuľa chmeľu, schéma cyklu námeľa, mapa, Na cestách. Bez samostatného Z prameňa.
+- Etalón: E3 (plodina, domestikácia) a E2 (pôst, obchod).
 
 ## Most
 - Dnu (z kap. 15): knihy o destilácii a cukor putujú do Európy; časť IV sa začína v Európe (chlieb, chmeľ, pôst).
-- Von (prvá veta nasledujúcej kapitoly): —
+- Von: koniec kapitoly pri Štedrom dni – ryba na pôstnom stole „nasolená a sušená, privezená v sudoch zo severných morí“ (sleď a treska nepomenované).
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- [[osoby/hildegarda-z-bingenu]], [[plodiny/raz]], [[plodiny/chmel]], [[plodiny/pivo]], [[pramene/chlieb-chmel-post]].
+- Kvások vysvetlený v kap. 7 – tu len spätne (prečo ho raž potrebuje). Splnený sľub z kap. 2 (otočné mlynské kamene pri chlebe v strednej Európe).
 
 ## Obrázky
-—
+- 16-01 Hildegarda v Rupertsbergu – AI (autor); voľnosť: biely namiesto čierneho závoja.
+- 16-04 mapa (SVG, Natural Earth); 16-05 schéma kolobehu námeľa (SVG).
+- Isenheimský oltár (Grünewald, Pokušenie sv. Antona) – sťahuje sa z Commons; plán zo Sankt Gallenu a Köhlerova tabuľa chmeľu – Wikimedia obmedzila požiadavky.
 
 ## Otvorené otázky
-—
+- Adalhard z Corbie (822) a chmeľ – neoverené, v texte nie je.
+- Slovenské mestské várečné právo – bez konkrétneho prameňa, v texte len všeobecne.

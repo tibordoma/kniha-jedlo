@@ -169,3 +169,8 @@
 
 ## [2026-12-10] lint | Lint wiki č. 1
 - 26 nových stránok (13 osôb, 9 plodín a jedál, 4 pojmy), zosúladené zastarané tvrdenia na stránkach prameňov s opravami z kontrol, stavy kapitol v index.md. Správa: [[kontroly/lint-1]]. Na rozhodnutie: stav kap. 1 – 6, dva drobné spätné odkazy v texte (kap. 8, 12).
+
+## [2026-12-10] kapitola | Kap. 16 Chlieb, chmeľ a pôst napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). **Etalón prečítaný pred písaním: E3 (Pšenica a jačmeň) celý; hlas.md (nové druhé príklady) a jazyk.md.**
+- Rešerš: [[pramene/chlieb-chmel-post]]; raw/pramene/hildegarda-physica-siligo-hoppho.txt (PL 197), forme-of-cury-loseyns.txt. Recept z prameňa – rezance v mandľovom mlieku (Forme of Cury). Mýtus – Reinheitsgebot. Splnený sľub z kap. 2 (otočné mlyny). Krok 6: Na zamyslenie zmenené (kap. 13, 15 a 16 mali dve otázky s druhou na „A…“); koniec bez návratu k scéne a bez samostatného mosta.
+- Obrázky: AI Hildegarda, mapa, schéma námeľa; Isenheim, plán zo Sankt Gallenu a tabuľa chmeľu – Wikimedia obmedzuje požiadavky.
