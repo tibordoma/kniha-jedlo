@@ -29,7 +29,8 @@ raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pô
 ## Obrázky
 - 16-01 Hildegarda v Rupertsbergu – AI (autor); voľnosť: biely namiesto čierneho závoja.
 - 16-04 mapa (SVG, Natural Earth); 16-05 schéma kolobehu námeľa (SVG).
-- Isenheimský oltár (Grünewald, Pokušenie sv. Antona) – sťahuje sa z Commons; plán zo Sankt Gallenu a Köhlerova tabuľa chmeľu – Wikimedia obmedzila požiadavky.
+- 16-02 Isenheimský oltár (Grünewald, Pokušenie sv. Antona, WGA10765) – voľné dielo; wikitext licencie sa nestiahol (posúdené samostatne).
+- Plán zo Sankt Gallenu a botanická tabuľa chmeľu – Wikimedia obmedzila požiadavky, odkazy poslané autorovi.
 
 ## Otvorené otázky
 - Adalhard z Corbie (822) a chmeľ – neoverené, v texte nie je.
