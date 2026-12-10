@@ -166,3 +166,6 @@
 
 ## [2026-12-10] štýl | hlas.md: druhé príklady k miestam, kde bol jediný vzor
 - Podľa autora: k E3-2/bodu 2 (odsek za scénou), bodu 3 (koniec podkapitoly) a bodu 8 / E3-4 (záver) pridané odlišné úryvky z E2 (r. 14, 40, 130, 235). Sledovať pri kap. 16 – 18, či to tiky rozbije, alebo vznikne nový.
+
+## [2026-12-10] lint | Lint wiki č. 1
+- 26 nových stránok (13 osôb, 9 plodín a jedál, 4 pojmy), zosúladené zastarané tvrdenia na stránkach prameňov s opravami z kontrol, stavy kapitol v index.md. Správa: [[kontroly/lint-1]]. Na rozhodnutie: stav kap. 1 – 6, dva drobné spätné odkazy v texte (kap. 8, 12).

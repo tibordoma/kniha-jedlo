@@ -1,7 +1,7 @@
 # Kapitola 1: Oheň: prečo človek varí
 
 - Časť: I. Prvé sústa
-- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká na pripomienky autora
 - Opravy po kontrole: Zoharová, Barnham ako malý príbeh s výhradou, Zink a Lieberman 2016 (alternatíva k Wranghamovi), Aiellovej odpoveď vypustená, kamyšník, čísla (141 nálezísk, takmer desaťtisíc rokov), U nás o Bojniciach prepísané, Na cestách presunuté do textu.
 - Súbor: `typst/kapitoly/ch01.typ`
 - Predchádzajúca: — · Nasledujúca: [[kapitoly/kap-02-psenica-a-jacmen]]

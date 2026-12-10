@@ -1,7 +1,7 @@
 # Kapitola 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne
 
 - Časť: I. Prvé sústa
-- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká na pripomienky autora
 - Opravy po kontrole: bez rámčekov Mýtus a pojem domestikácia (domestikačný syndróm v texte), karty presunuté k textu, Abbo a Gopher, Diamond s výhradou a osteologický paradox, tisíce mlynských kameňov, Jarmo, vika, záverečný odsek Ôsmich zakladateľov. Kandidát na 3. etalón (redaktor).
 - Súbor: `typst/kapitoly/ch02.typ`
 - Predchádzajúca: [[kapitoly/kap-01-ohen]] · Nasledujúca: [[kapitoly/kap-03-ryza-a-proso]]
@@ -20,7 +20,7 @@ Etalón pred písaním: E1 (cestopis kap. 1) a kap. 1 tejto knihy, ak ju autor s
 2. *Klas, ktorý sa nerozpadne: ako sa z divej trávy stalo obilie.* Rozpadavé vreteno klasu a jeho dve gény u jačmeňa, väčšie zrno, klíčenie naraz, zrno, ktoré sa dá ľahko vymlátiť. Domestikácia ako nechcený výsledok kosenia a siatia. Pojem *domestikácia* sa zavádza tu.
 3. *Tri tisícročia pomalej zmeny: domestikácia nebola revolúcia.* Tanno a Willcox (2006): klasy, ktoré sa nerozpadajú, pribúdali v nálezoch počas zhruba troch tisícročí. Mladší dryas ako možný spúšťač (overiť, sporné).
 4. *Göbekli Tepe: chrám pred poľom?* Kamenné piliere spred 11 tisíc rokov, Klaus Schmidt a jeho „najprv chrám, potom mesto“. Nové vykopávky (domy, mlynské kamene, nádrže na vodu) obraz menia. Hypotéza o pive (Dietrich a i. 2012) – dôkazy sú nepresvedčivé. Krátko spor „žili ľudia kedysi len z piva?“ (Braidwood 1953) a most na kap. 7.
-5. *Ôsmi zakladatelia: pšenica, jačmeň a ich spoločníci.* Jednozrnka, dvojzrnka, jačmeň, šošovica, hrach, cícer, horký vikev, ľan. Ako vznikla chlebová pšenica: kríženie dvojzrnky s divou trávou mnohoštetom (*Aegilops tauschii*) niekde pri Kaspickom mori, šesť sád chromozómov.
+5. *Ôsmi zakladatelia: pšenica, jačmeň a ich spoločníci.* Jednozrnka, dvojzrnka, jačmeň, šošovica, hrach, cícer, vika horká, ľan. Ako vznikla chlebová pšenica: kríženie dvojzrnky s divou trávou mnohoštetom (*Aegilops tauschii*) niekde pri Kaspickom mori, šesť sád chromozómov.
 6. *Cena poľa: najväčší omyl v dejinách ľudstva?* (poučná záverečná podkapitola) Roľníci boli menší, mali horšie zuby a viac chorôb ako lovci a zberači; Diamondova provokácia (1987). Prečo sa poľnohospodárstvo napriek tomu rozšírilo: viac ľudí z rovnakej pôdy. Príchod roľníkov na Slovensko (kultúra s lineárnou keramikou, asi 5500 pred n. l.). Most na kap. 3: v tej istej dobe a celkom nezávisle domestikovali ľudia ryžu a proso v Číne.
 
 **Rámčeky (výber)**

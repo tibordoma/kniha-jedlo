@@ -1,7 +1,7 @@
 # Kapitola 12: Kadidlová cesta
 
 - Časť: III. Cesty vône
-- Stav: napísaná (2026-12-06), čaká na pripomienky autora
+- Stav: napísaná (2026-12-06), opravená a rozšírená po kontrole časti III (2026-12-09 – 10, [[kontroly/cast-3]]); čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch12.typ`
 - Predchádzajúca: [[kapitoly/kap-11-sol]] · Nasledujúca: [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]]
 

@@ -1,7 +1,7 @@
 # Kapitola 13: Korenie Indického oceánu a monzúny
 
 - Časť: III. Cesty vône
-- Stav: napísaná (2026-12-09), čaká na pripomienky autora
+- Stav: napísaná (2026-12-09), opravená a rozšírená po kontrole časti III (2026-12-09 – 10, [[kontroly/cast-3]]); čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch13.typ`
 - Predchádzajúca: [[kapitoly/kap-12-kadidlova-cesta]] · Nasledujúca: [[kapitoly/kap-14-indicky-stol]]
 

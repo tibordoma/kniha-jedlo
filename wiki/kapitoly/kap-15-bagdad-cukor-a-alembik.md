@@ -1,7 +1,7 @@
 # Kapitola 15: Bagdad, cukor a alembik
 
 - Časť: III. Cesty vône
-- Stav: napísaná (2026-12-09)
+- Stav: napísaná (2026-12-09), opravená a rozšírená po kontrole časti III (2026-12-09 – 10, [[kontroly/cast-3]]); čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch15.typ`
 - Predchádzajúca: [[kapitoly/kap-14-indicky-stol]] · Nasledujúca: [[kapitoly/kap-16-chlieb-chmel-a-post]]
 
