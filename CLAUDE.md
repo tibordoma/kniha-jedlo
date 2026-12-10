@@ -17,7 +17,7 @@ Hlas knihy sa drží podľa etalónových kapitol v `raw/etalon/` (najviac tri; 
 3. Rešerš: pramene do `raw/`, fakty do stránok osôb, plodín, miest, pojmov a prameňov – nie rovno do textu. Citáty a čísla doslovne so stranou alebo odkazom.
 4. Pred písaním: etalón, `hlas.md`, `jazyk.md`, stránky pojmov a osôb, ktoré kapitola použije.
 5. Napísať kapitolu z wiki; pri každom pojme a osobe overiť, či už nie sú vysvetlené inde (inde len spätný odkaz).
-6. Skontrolovať koncept proti `drift.md`, preložiť knihu, skontrolovať sadzbu, poslať autorovi **len zmenené súbory** z `typst/`.
+6. Skontrolovať koncept proti `drift.md`: najprv položiť vedľa seba odsek za scénou, rámčeky a koniec tejto kapitoly a troch predchádzajúcich; čo sa opakuje rovnakým tvarom, zmeniť podľa látky. Potom preložiť knihu, skontrolovať sadzbu, poslať autorovi **len zmenené súbory** z `typst/`.
 7. Aktualizovať stránku kapitoly (stav, most dnu a von), nové stránky wiki, `index.md` a riadok v `log.md`.
 
 Nezávislé kontroly (fakty, jazyk, logika, objektivita) bežia po celých častiach knihy a na pokyn autora – po dokončení časti mu to pripomenúť. Lint wiki len na pokyn autora.

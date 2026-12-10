@@ -9,7 +9,7 @@
 
 ## Štýl
 - [[styl/hlas]] – osem úryvkov z etalónu s komentárom, čo v nich funguje.
-- [[styl/drift]] – príklady driftu a opráv (kap. 1 – 6); čítať až nad konceptom.
+- [[styl/drift]] – kontrolné otázky proti tikom a driftu podľa miesta v kapitole; čítať až nad konceptom. História: [[kontroly/drift-historia]].
 - [[styl/jazyk]] – jazykové konvencie určené autorom.
 
 ## Kontroly

@@ -160,3 +160,6 @@
 
 ## [2026-12-09] obrázky | Nové AI ilustrácie 11.1, 14.1, 15.1
 - Pregenerované podľa promptov z kontroly časti III a zaradené v origináli. Zostatkové voľnosti: 14.1 – miska so žltými zrnami pripomína kukuricu (mohol by to byť aj lúpaný cícer), úradník číta z listu podobného papieru; 15.1 – červené plody v mise môžu pôsobiť ako paradajky, v nakladanej zelenine je karfiol.
+
+## [2026-12-10] štýl | drift.md prepísaný na kontrolné otázky
+- So súhlasom autora: drift.md usporiadaný podľa miesta v kapitole (susedia, scéna, stred, rámčeky, koniec a most, mapy), bez predpisov náhradného tvaru; pôvodné znenie v [[kontroly/drift-historia]]. CLAUDE.md krok 6 doplnený o porovnanie s tromi predchádzajúcimi kapitolami. Kontrola faktov doplnkov kap. 11 – 15 beží (prerušená limitom, pokračuje).
