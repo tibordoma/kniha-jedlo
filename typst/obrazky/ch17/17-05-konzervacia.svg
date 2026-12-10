@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="200pt" viewBox="0 0 453.5 200">
+<rect width="453.5" height="200" fill="white"/>
+<text x="75.6" y="16.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. Vietor</text>
+<text x="75.6" y="27.0" font-family="Lato" font-size="7.2" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">sušená treska (stockfish)</text>
+<text x="226.8" y="16.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. Soľ a skala</text>
+<text x="226.8" y="27.0" font-family="Lato" font-size="7.2" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">solená sušená treska (bacalhau)</text>
+<line x1="151.16666666666666" y1="10" x2="151.16666666666666" y2="190" stroke="#ddd" stroke-width="0.6"/>
+<text x="377.9" y="16.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. Soľ a sud</text>
+<text x="377.9" y="27.0" font-family="Lato" font-size="7.2" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">sleď v slanom náleve</text>
+<line x1="302.3333333333333" y1="10" x2="302.3333333333333" y2="190" stroke="#ddd" stroke-width="0.6"/>
+<line x1="30.0" y1="150" x2="48.0" y2="58" stroke="#8C6A43" stroke-width="2.4"/><line x1="66.0" y1="150" x2="48.0" y2="58" stroke="#8C6A43" stroke-width="2.4"/>
+<line x1="88.0" y1="150" x2="106.0" y2="58" stroke="#8C6A43" stroke-width="2.4"/><line x1="124.0" y1="150" x2="106.0" y2="58" stroke="#8C6A43" stroke-width="2.4"/>
+<line x1="38.0" y1="64" x2="118.0" y2="64" stroke="#8C6A43" stroke-width="2"/>
+<g transform="rotate(90 46.0 80)"><path d="M33.0,80 Q46.0,74.28 53.0,80 Q46.0,85.72 33.0,80 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M52.0,80 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 58.0 80)"><path d="M45.0,80 Q58.0,74.28 65.0,80 Q58.0,85.72 45.0,80 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M64.0,80 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 70.0 80)"><path d="M57.0,80 Q70.0,74.28 77.0,80 Q70.0,85.72 57.0,80 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M76.0,80 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 82.0 80)"><path d="M69.0,80 Q82.0,74.28 89.0,80 Q82.0,85.72 69.0,80 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M88.0,80 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 94.0 80)"><path d="M81.0,80 Q94.0,74.28 101.0,80 Q94.0,85.72 81.0,80 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M100.0,80 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 106.0 80)"><path d="M93.0,80 Q106.0,74.28 113.0,80 Q106.0,85.72 93.0,80 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M112.0,80 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<line x1="38.0" y1="98" x2="118.0" y2="98" stroke="#8C6A43" stroke-width="2"/>
+<g transform="rotate(90 46.0 114)"><path d="M33.0,114 Q46.0,108.28 53.0,114 Q46.0,119.72 33.0,114 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M52.0,114 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 58.0 114)"><path d="M45.0,114 Q58.0,108.28 65.0,114 Q58.0,119.72 45.0,114 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M64.0,114 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 70.0 114)"><path d="M57.0,114 Q70.0,108.28 77.0,114 Q70.0,119.72 57.0,114 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M76.0,114 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 82.0 114)"><path d="M69.0,114 Q82.0,108.28 89.0,114 Q82.0,119.72 69.0,114 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M88.0,114 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 94.0 114)"><path d="M81.0,114 Q94.0,108.28 101.0,114 Q94.0,119.72 81.0,114 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M100.0,114 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(90 106.0 114)"><path d="M93.0,114 Q106.0,108.28 113.0,114 Q106.0,119.72 93.0,114 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/><path d="M112.0,114 l7,-5 l0,10 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6"/></g>
+<path d="M8.0,70 q8,-4 16,0" fill="none" stroke="#9AB7C2" stroke-width="1"/>
+<path d="M8.0,84 q8,-4 16,0" fill="none" stroke="#9AB7C2" stroke-width="1"/>
+<path d="M8.0,98 q8,-4 16,0" fill="none" stroke="#9AB7C2" stroke-width="1"/>
+<text x="75.6" y="170.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">treska visí po pároch na stojane,</text>
+<text x="75.6" y="179.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">mráz a vietor ju za dva-tri mesiace</text>
+<text x="75.6" y="188.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vysušia bez soli</text>
+<path d="M165.16666666666666,150 Q191.16666666666666,112 227.16666666666666,118 Q269.16666666666663,108 289.16666666666663,150 Z" fill="#A9A397" stroke="#7E786C" stroke-width="0.8"/>
+<path d="M179.16666666666666,122 l16,-9 l16,9 l-16,9 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6" transform="rotate(-12 195.16666666666666 122)"/>
+<path d="M213.16666666666666,116 l16,-9 l16,9 l-16,9 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6" transform="rotate(4 229.16666666666666 116)"/>
+<path d="M247.16666666666663,120 l16,-9 l16,9 l-16,9 Z" fill="#C9C2A8" stroke="#8E8670" stroke-width="0.6" transform="rotate(14 263.16666666666663 120)"/>
+<rect x="185.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="192.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="199.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="206.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="213.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="220.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="227.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="234.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="241.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="248.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="255.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="262.16666666666663" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="185.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="192.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="199.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="206.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="213.16666666666666" y="112" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="220.16666666666666" y="117" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<circle cx="271.16666666666663" cy="58" r="10" fill="#F0B43C"/>
+<text x="226.8" y="170.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">rozložená treska sa nasolí,</text>
+<text x="226.8" y="179.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">soľ vytiahne vodu a ryba sa potom</text>
+<text x="226.8" y="188.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">suší na skalách alebo roštoch</text>
+<path d="M347.91666666666663,52 Q337.91666666666663,100 347.91666666666663,150 L407.91666666666663,150 Q417.91666666666663,100 407.91666666666663,52 Z" fill="#B58A5A" stroke="#6E5235" stroke-width="1"/>
+<path d="M344.91666666666663,64 Q377.91666666666663,67 410.91666666666663,64" fill="none" stroke="#5A5A5A" stroke-width="2"/>
+<path d="M344.91666666666663,138 Q377.91666666666663,141 410.91666666666663,138" fill="none" stroke="#5A5A5A" stroke-width="2"/>
+<path d="M350.91666666666663,70 Q342.91666666666663,100 350.91666666666663,132 L404.91666666666663,132 Q412.91666666666663,100 404.91666666666663,70 Z" fill="#DCE7EA" opacity="0.55"/>
+<g transform="rotate(180 361.91666666666663 80)"><path d="M352.91666666666663,80 Q361.91666666666663,76.04 364.91666666666663,80 Q361.91666666666663,83.96 352.91666666666663,80 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M363.91666666666663,80 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(180 377.91666666666663 80)"><path d="M368.91666666666663,80 Q377.91666666666663,76.04 380.91666666666663,80 Q377.91666666666663,83.96 368.91666666666663,80 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M379.91666666666663,80 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(180 393.91666666666663 80)"><path d="M384.91666666666663,80 Q393.91666666666663,76.04 396.91666666666663,80 Q393.91666666666663,83.96 384.91666666666663,80 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M395.91666666666663,80 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<rect x="355.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="361.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="367.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="373.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="379.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="385.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="391.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="397.91666666666663" y="85" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<g transform="rotate(0 361.91666666666663 94)"><path d="M352.91666666666663,94 Q361.91666666666663,90.04 364.91666666666663,94 Q361.91666666666663,97.96 352.91666666666663,94 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M363.91666666666663,94 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(0 377.91666666666663 94)"><path d="M368.91666666666663,94 Q377.91666666666663,90.04 380.91666666666663,94 Q377.91666666666663,97.96 368.91666666666663,94 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M379.91666666666663,94 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(0 393.91666666666663 94)"><path d="M384.91666666666663,94 Q393.91666666666663,90.04 396.91666666666663,94 Q393.91666666666663,97.96 384.91666666666663,94 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M395.91666666666663,94 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<rect x="355.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="361.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="367.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="373.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="379.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="385.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="391.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="397.91666666666663" y="99" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<g transform="rotate(180 361.91666666666663 108)"><path d="M352.91666666666663,108 Q361.91666666666663,104.04 364.91666666666663,108 Q361.91666666666663,111.96 352.91666666666663,108 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M363.91666666666663,108 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(180 377.91666666666663 108)"><path d="M368.91666666666663,108 Q377.91666666666663,104.04 380.91666666666663,108 Q377.91666666666663,111.96 368.91666666666663,108 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M379.91666666666663,108 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(180 393.91666666666663 108)"><path d="M384.91666666666663,108 Q393.91666666666663,104.04 396.91666666666663,108 Q393.91666666666663,111.96 384.91666666666663,108 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M395.91666666666663,108 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<rect x="355.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="361.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="367.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="373.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="379.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="385.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="391.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="397.91666666666663" y="113" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<g transform="rotate(0 361.91666666666663 122)"><path d="M352.91666666666663,122 Q361.91666666666663,118.04 364.91666666666663,122 Q361.91666666666663,125.96 352.91666666666663,122 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M363.91666666666663,122 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(0 377.91666666666663 122)"><path d="M368.91666666666663,122 Q377.91666666666663,118.04 380.91666666666663,122 Q377.91666666666663,125.96 368.91666666666663,122 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M379.91666666666663,122 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<g transform="rotate(0 393.91666666666663 122)"><path d="M384.91666666666663,122 Q393.91666666666663,118.04 396.91666666666663,122 Q393.91666666666663,125.96 384.91666666666663,122 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/><path d="M395.91666666666663,122 l7,-5 l0,10 Z" fill="#BFC6CC" stroke="#8E8670" stroke-width="0.6"/></g>
+<rect x="355.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="361.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="367.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="373.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="379.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="385.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="391.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<rect x="397.91666666666663" y="127" width="2" height="2" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="0.3"/>
+<text x="377.9" y="170.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vypitvané sleďe sa ukladajú</text>
+<text x="377.9" y="179.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">po vrstvách so soľou; vytečie z nich</text>
+<text x="377.9" y="188.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">šťava a vznikne slaný nálev</text>
+</svg>

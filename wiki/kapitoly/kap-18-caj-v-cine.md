@@ -12,7 +12,7 @@ Lu Jü, čaj za dynastie Sung, čajovo-konská cesta.
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (z kap. 17): koniec pri Røste a Sandrigu (bacalà); žiadny priamy most – kap. 18 začína nanovo v Číne.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

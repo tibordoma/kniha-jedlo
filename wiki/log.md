@@ -174,3 +174,9 @@
 - Plán schválený (AI ilustrácia + „pokračuj“). **Etalón prečítaný pred písaním: E3 (Pšenica a jačmeň) celý; hlas.md (nové druhé príklady) a jazyk.md.**
 - Rešerš: [[pramene/chlieb-chmel-post]]; raw/pramene/hildegarda-physica-siligo-hoppho.txt (PL 197), forme-of-cury-loseyns.txt. Recept z prameňa – rezance v mandľovom mlieku (Forme of Cury). Mýtus – Reinheitsgebot. Splnený sľub z kap. 2 (otočné mlyny). Krok 6: Na zamyslenie zmenené (kap. 13, 15 a 16 mali dve otázky s druhou na „A…“); koniec bez návratu k scéne a bez samostatného mosta.
 - Obrázky: AI Hildegarda, mapa, schéma námeľa; Isenheim, plán zo Sankt Gallenu a tabuľa chmeľu – Wikimedia obmedzuje požiadavky.
+
+## [2026-12-10] kapitola | Kap. 17 Sleď a treska napísaná
+- Plán schválený (AI ilustrácia Røst + „skontroluj, pokračuj“). **Etalón prečítaný pred písaním: E2 (r. 20 – 129) a E3; hlas.md a jazyk.md.**
+- Rešerš: [[pramene/sled-treska]]; raw/pramene/querini-rost-kerr1811.txt, soncino-1497-cabot.txt. Nové stránky: [[osoby/pietro-querini]], [[plodiny/treska-a-sled]], [[pojmy/vodna-aktivita]].
+- Rámčeky: Z prameňa (Soncino 1497), Ako to funguje, karta, Mýtus (Beukelszoon), U nás, Na cestách, Na zamyslenie (jedna otázka). Desať neoverených tvrdení vypustených pred odoslaním (pomer soli a sudu, pamätník Queriniho, sleď v Uhorsku a i.).
+- Obrázky: AI Røst (hory v pozadí sú voľnosť), mapa 17-04 (písmo zväčšené, aby pri šírke 78 % malo ≥ 7 pt), schéma 17-05. Kniha 207 strán, kap. 17 na s. 175 – 181.

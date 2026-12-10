@@ -1,25 +1,38 @@
 # Kapitola 17: Sleď a treska: more ako pôstna špajza
 
 - Časť: IV. Stredoveké stoly
-- Stav: osnova
+- Stav: napísaná (2026-12-10), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch17.typ`
 - Predchádzajúca: [[kapitoly/kap-16-chlieb-chmel-a-post]] · Nasledujúca: [[kapitoly/kap-18-caj-v-cine]]
 
 ## Z osnovy
 Hanza, Holandsko, nasolené ryby.
 
-## Plán
-*(zatiaľ nie je)*
+## Plán (schválený 2026-12-10)
+- Scéna: Pietro Querini a preživší na Røste (Lofoty), zima 1432; sušená treska na stojanoch (z Queriniho správy).
+- 17.1 Ryba, ktorá vydrží rok: sušenie vetrom (stockfish), solenie a sušenie (klipfisk), nálev; Ako to funguje – voda dostupná pre baktérie (spätne kap. 11).
+- 17.2 Sleď a Hanza: Skåne, Lübeck, soľ z Lüneburgu, Bergen a kontor (obilie za tresku).
+- 17.3 Holanďania: kaken, buizen, „Amsterdam na sleďových kostiach“; Mýtus – Willem Beukelszoon.
+- 17.4 Treska a Atlantik: Baskovia, Newfoundland (Cabot 1497), bacalhau, baccalà v Benátkach (overiť súvis s Querinim).
+- 17.5 U nás: slanečky, zavináče, pôstna ryba zďaleka.
+- Rámčeky: Z prameňa (Querini), Mýtus, Ako to funguje, karta (treska, sleď), schéma troch spôsobov uchovania, mapa, Na cestách.
+- Etalón: E2 a E3.
 
 ## Most
 - Dnu (z kap. 16): pôstny kalendár, ryba na pôstnom stole, „nasolená a sušená, privezená v sudoch zo severných morí“.
-- Von (prvá veta nasledujúcej kapitoly): —
+- Scéna: Querini na Røste, rybári vešajú tresku na stojany – 17.1 na ňu nadväzuje sušením tresky na Lofotoch a Queriniho opisom; na konci 17.4 sa kapitola vracia k Querinimu (Sandrigo – Røst).
+- Von: koniec pri Sandrigu a Røste – „Ryba, ktorú vietor sušil za polárnym kruhom, sa tak po šiestich storočiach vracia na ten istý ostrov ako hosť.“ Bez samostatného mosta do kap. 18 (skok do Číny).
 
 ## Pojmy, osoby, plodiny, miesta
-—
+[[osoby/pietro-querini]], [[plodiny/treska-a-sled]], [[plodiny/sol]], [[pojmy/vodna-aktivita]], [[pramene/sled-treska]].
+
+## Rámčeky
+Z prameňa (Soncino 1497), Ako to funguje (prečo sušená a solená ryba nehnije), karta (treska a sleď), Mýtus (Beukelszoon), U nás, Na cestách, Na zamyslenie (jedna otázka), Zhrnutie. Recept z prameňa nie je.
 
 ## Obrázky
-—
+- 17-01 Røst 1432 – AI (autor); voľnosti: hory v pozadí (Røst je plochý); ražný chlieb a pivo sedia s Queriniho správou.
+- 17-04 mapa (SVG, mapa17.py): cesty tresky, sleďa a Queriniho; „cesty sú len približné“; písmo po zmenšení na 78 % ≥ 7 pt.
+- 17-05 schéma troch spôsobov uchovania (SVG, ryby.py).
 
 ## Otvorené otázky
-—
+- Porekadlo „Amsterdam stojí na sleďových kostiach“ nepoužité (bez prameňa).

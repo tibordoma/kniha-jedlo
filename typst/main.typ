@@ -146,7 +146,7 @@
 
 #part[Stredoveké stoly]
 #include "kapitoly/ch16.typ"
-// #include "kapitoly/ch17.typ"  // 17. Sleď a treska: more ako pôstna špajza
+#include "kapitoly/ch17.typ"
 // #include "kapitoly/ch18.typ"  // 18. Čaj v Číne: od lieku po čaj za kone
 // #include "kapitoly/ch19.typ"  // 19. Sója, saké a umami: kvasená Ázia
 // #include "kapitoly/ch20.typ"  // 20. Japonský stôl: ryža, ryby a zákaz mäsa

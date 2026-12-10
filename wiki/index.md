@@ -35,7 +35,7 @@
 - [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná, po kontrole časti III)
 - [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (napísaná, po kontrole časti III)
 - [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (napísaná)
-- [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (osnova)
+- [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (napísaná)
 - [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)
 - [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (osnova)
 - [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (osnova)
@@ -75,6 +75,7 @@
 - [[osoby/patrick-mcgovern]] – Ťia-chu, najstaršie víno (kap. 3, 8).
 - [[osoby/alexander-velky]] – kadidlo a Leonides, Nearchos (kap. 12, 14).
 - [[osoby/hildegarda-z-bingenu]] – Physica, chmeľ a raž (kap. 16).
+- [[osoby/pietro-querini]] – benátsky kupec stroskotaný na Røste 1432 (kap. 17).
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 
 ## Miesta
@@ -100,6 +101,7 @@
 - [[pojmy/destilacia]] – alembik, kap. 15 (ďalej 27, 30 len spätne).
 - [[pojmy/kvasenie]] – alkoholové kvasenie (kap. 3, 7, 8, 11, 15; ďalej 16, 19, 30).
 - [[pojmy/ahinsa]] – nenásilie (kap. 14, ďalej 20, 35).
+- [[pojmy/vodna-aktivita]] – prečo sušené a solené jedlo nehnije (kap. 11, Ako to funguje v kap. 17).
 
 ## Plodiny
 - [[plodiny/psenica]] – jednozrnka, dvojzrnka, chlebová pšenica (kap. 1, 2, ďalej 7, 16, 32, 36).
@@ -121,6 +123,7 @@
 - [[plodiny/garum]] – rímska rybacia omáčka (kap. 10, 13, ďalej 19).
 - [[plodiny/raz]] – raž, ražný chlieb, námeľ (kap. 16).
 - [[plodiny/chmel]] – chmeľ, gruit, Reinheitsgebot (kap. 16).
+- [[plodiny/treska-a-sled]] – sušená a solená treska, nasolený sleď (kap. 17).
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
 
 ## Pramene
@@ -136,6 +139,8 @@
 - Kap. 10: [[pramene/rim-olej-garum]].
 - Kap. 9: [[pramene/bravcove-tabu]].
 - Kap. 8: [[pramene/vino]].
+- Kap. 16: [[pramene/chlieb-chmel-post]].
+- Kap. 17: [[pramene/sled-treska]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
