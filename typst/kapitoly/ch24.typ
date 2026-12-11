@@ -65,15 +65,13 @@ Pisateľ zrejme myslel na vojnu, ktorú Holanďania sami viedli celé desaťroč
 
 Mnohí dnešní historici nazývajú dobytie Bandy genocídou. Slovo je o vyše tri storočia mladšie ako udalosti, ktoré opisuje, a niekto by mohol namietať, že staré činy meriame novými mierami. Lenže tu sa obe miery stretnú. Riaditelia spoločnosti počítali so zničením obyvateľov ostrovov už sedem rokov vopred, a že išlo o krutosť, videli aj ľudia, ktorí pri tom boli. Kde si to súčasníci dokázali povedať sami, tam sa nedá hovoriť o dnešnom pohľade.
 
-Prázdne ostrovy spoločnosť znovu osídlila. Rozdelila ich na plantáže, ktorým sa hovorilo _perken_, a prenajala ich holandským plantážnikom, _perkenierom_. Pracovali na nich otroci, ktorých spoločnosť privážala z ostrovov dnešnej Indonézie, z Indie aj z Číny. Zotročení boli aj pôvodní ostrovania a museli nováčikov naučiť, ako sa muškát a muškátový kvet zbierajú a sušia. Zaobchádzanie bolo také tvrdé, že pôvodných Banďanov bolo v roku 1681 už len okolo sto, a aby počet otrokov na ostrovoch neklesol pod štyritisíc, privážali ich každý rok dvesto nových @banda-conquest-wiki. Keď Holanďania obsadili ostrovček Run, ktorý držali Angličania, mužov zabili alebo zotročili a ženy a deti vyhnali. Potom na ňom vyrúbali všetky muškátovníky, aby sa tam Angličania nemali prečo vracať @run-wiki. Rovnaký monopol chcela spoločnosť aj na klinčeky, no klinčekovníky rástli po celých Molukách a ustrážiť sa nedali @clove-wiki. Muškát rástol len na Bande, a tak ho mala spoločnosť celý vo svojich rukách.
+Prázdne ostrovy spoločnosť znovu osídlila. Rozdelila ich na plantáže, ktorým sa hovorilo _perken_, a prenajala ich holandským plantážnikom, _perkenierom_. Pracovali na nich otroci, ktorých spoločnosť privážala z ostrovov dnešnej Indonézie, z Indie aj z Číny. Zotročení boli aj pôvodní ostrovania a museli nováčikov naučiť, ako sa muškát a muškátový kvet zbierajú a sušia. Zaobchádzanie bolo také tvrdé, že pôvodných Banďanov bolo v roku 1681 už len okolo sto, a aby počet otrokov na ostrovoch neklesol pod štyritisíc, privážali ich každý rok dvesto nových @banda-conquest-wiki. Keď Holanďania obsadili ostrovček Run, ktorý držali Angličania, mužov zabili alebo zotročili a ženy a deti vyhnali. Potom na ňom vyrúbali všetky muškátovníky, aby sa tam Angličania nemali prečo vracať @run-wiki. Rovnaký monopol chcela spoločnosť aj na klinčeky, no klinčekovníky rástli po celých Molukách a ustrážiť sa nedali @clove-wiki. Muškát rástol len na Bande, a tak ho mala spoločnosť celý vo svojich rukách (obrázok~@fig:belgica).
 
-/* BELGICA – čaká na fotku od autora
 #figure(
   image("../obrazky/ch24/24-06-belgica.jpg", width: 100%),
   placement: auto,
-  caption: [Pevnosť Belgica, ktorú Holanďania postavili od roku 1611 na kopci nad pevnosťou Nassau na Banda Neira. Foto: David Stanley (CC~BY~2.0), Wikimedia Commons],
+  caption: [Pevnosť Belgica na Banda Neira. Holanďania ju začali stavať v roku 1611 na kopci nad pevnosťou Nassau, neskôr ju prestavali do päťuholníka s okrúhlymi vežami. Pohľad z hradieb na vnútorné nádvorie, v pozadí more a zalesnený breh susedného ostrova. Foto: David Stanley (CC~BY~2.0), Wikimedia Commons],
 ) <fig:belgica>
-*/
 
 == Ostrov za ostrov
 

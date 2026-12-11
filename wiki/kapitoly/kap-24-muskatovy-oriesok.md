@@ -1,7 +1,7 @@
 # Kapitola 24: Muškátový oriešok: Banda a VOC
 
 - Časť: V. Výmena svetov
-- Stav: napísaná (2026-12-11), čaká na fotku Fort Belgica od autora
+- Stav: napísaná (2026-12-11), obrázky kompletné
 - Súbor: `typst/kapitoly/ch24.typ`
 - Predchádzajúca: [[kapitoly/kap-23-kava]] · Nasledujúca: [[kapitoly/kap-25-kolumbovska-vymena]]
 
@@ -27,7 +27,7 @@ ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 - Hlas sprievodcu: otázka „Bolo sprisahanie… skutočné?“ (detektív: Van der Chijs, chýbajúce spisy), stanovisko ku genocíde (súčasníci 1622), „Kam sa všetok ten muškát podel?“.
 
 ## Obrázky
-- 24-01 AI scéna (autor). 24-02 Köhler 1887 (PD). 24-03 mapa Bandy z cestopisu 2. holandskej výpravy, Amsterdam 1600, Rijksmuseum (PD). 24-04 mapa (Natural Earth, výrez Banda schematicky; skript mapa24.py). 24-05 schéma plodu (plod24.py). 24-06 Fort Belgica, David Stanley, CC BY 2.0 – nestiahnuté (429), v texte zakomentované, čaká na autora.
+- 24-01 AI scéna (autor). 24-02 Köhler 1887 (PD). 24-03 mapa Bandy z cestopisu 2. holandskej výpravy, Amsterdam 1600, Rijksmuseum (PD). 24-04 mapa (Natural Earth, výrez Banda schematicky; skript mapa24.py). 24-05 schéma plodu (plod24.py). 24-06 Fort Belgica, David Stanley, CC BY 2.0 (dodal autor).
 - Licencie: raw/licencie/Fort_Belgica_48250814991.txt, Kaart_van_de_Banda-eilanden_1599.txt, Myristica_fragrans_Kohler.txt.
 
 ## Otvorené otázky

@@ -261,3 +261,4 @@
 - Etalón pred písaním: E3 (celý, v tejto relácii), E2 (časti o korení a Molukách), hlas.md.
 - Hlas sprievodcu podľa rozhodnutia 2026-12-11: otázka bez istej odpovede (sprisahanie; spisy sa nezachovali), stanovisko (genocída – kritika už v roku 1622), detektív (Van der Chijs). Krok 6: scéna sa nezačína dátumom (dátum v 2. vete), odsek za scénou protikladom, koniec úvahou s krátkym návratom k ohrade a mostom k Atlantiku (kap. 21 – 23 sa k scéne nevracali).
 - Obrázky: 24-01 AI, 24-02 Köhler, 24-03 mapa 1600, 24-04 mapa, 24-05 schéma plodu; 24-06 Fort Belgica čaká na autora (Wikimedia 429). Kniha 291 strán, nič pod 7 pt.
+- Fort Belgica (24-06) dodal autor, obrázok zapnutý.
