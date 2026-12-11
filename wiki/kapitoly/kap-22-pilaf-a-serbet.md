@@ -37,6 +37,7 @@ palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
 - 22-04 mapa (Natural Earth): dve ríše, hranica zo Zuhábu ≈ dnešná hranica Iránu (ne_110m), Dernschwamova cesta, výrez Marmara s cestou ľadu, jachčále.
 - 22-05 schéma čelou a tahdig (+ Chardinovo pilo inak).
 - 22-06 jachčál v Majbode, Soheil46, CC BY-SA 4.0 (dodal autor).
+- 22-07 schéma jachčálu (SVG, skript jachcal.py v pracovnom priečinku relácie), doplnená pri kontrole časti IV.
 - Licencie: raw/licencie/Surname_22b.txt, Palace_kitchens_Topkapi_2007_002.txt, Yakhchal_meybod.txt.
 
 ## Otvorené otázky

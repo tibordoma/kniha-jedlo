@@ -3,7 +3,7 @@
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8A4B2F"/></marker></defs>
 <text x="56.7" y="14.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">1. namočiť</text>
 <text x="170.1" y="14.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">2. krátko uvariť</text>
-<text x="283.4" y="14.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. sceďiť</text>
+<text x="283.4" y="14.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">3. scediť</text>
 <text x="396.8" y="14.0" font-family="Lato" font-size="8.4" fill="#8A4B2F" text-anchor="middle" font-weight="bold" font-style="normal">4. dusiť v pare</text>
 <path d="M16.6875,68 Q56.6875,130 96.6875,68 Z" fill="#BFD9E3" stroke="#555" stroke-width="1.4"/>
 <ellipse cx="45.1" cy="83.7" rx="3.1" ry="1.15" transform="rotate(-12 45.1 83.7)" fill="#F4EFDF" stroke="#C9BFA0" stroke-width="0.45"/>

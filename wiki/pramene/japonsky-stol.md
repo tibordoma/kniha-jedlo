@@ -22,3 +22,8 @@
 - Kacuobuši: varenie, údenie až mesiac, 12 – 15 cyklov, pleseň Aspergillus glaucus, menej ako 20 % pôvodnej hmotnosti, „ako kus dreva“; kombu + kacuobuši = dáši.
 - Kombu: od Muromači sušenie; v Edo cez Hokkaidó rozšírené po Japonsku; Okinawa – najvyššia spotreba na domácnosť (od Edo). Kitamaebune: Ósaka – Seto – Kanmon – Hokuriku – Hokkaidó, od pol. 17. stor.; obchod sleďom, sardinkami, ryžou (kombu na en Wikipédii nie je).
 - Cesta kombu (ja Wikipedia 北前船 §昆布ロード, コンブ §歴史): kombu z Hokkaida (Macumae – „macumae“ ako prezývka kombu) loďami kitamaebune západnou cestou cez Šimonoseki do Ósaky a Sakai (tororo, šio kombu, oboro kombu); ďalej do Sacumy a cez kráľovstvo Rjúkjú do Čchingskej Číny – pašovanie počas uzavretia krajiny; vo vnútrozemí Číny endemická struma z nedostatku jódu → dopyt; Čína brala len široké „haitai“, dlhé kombu ostávalo na Okinawe (kombu ako zelenina); Sacuma zbohatla, kupovala zbrane, prispelo k jej vzostupu pred Meidži; obchodníci s liekmi z Tojamy („Sacuma-gumi“) – kombu tam, čínske liečivé suroviny späť; trasa Hokkaidó – Ečú – Sacuma – Rjúkjú – Čching sa dnes volá „cesta kombu“ (昆布ロード); Tojama, Aomori, Morioka – najvyššia spotreba kombu.
+
+## Kontrola časti IV (2026-12-11)
+- Kegare (rituálna nečistota) a ľudia, ktorí pracovali so smrťou zvierat – _eta_, dnes _burakumin_; mená zrušil zákon v roku 1871, diskriminácia trvala ešte dlho potom (en Wikipedia Burakumin; kľúč burakumin-wiki).
+- Panstvo Macumae v období Edo ovládalo obchod s Ainuami na Ezo (Hokkaido) a kupovalo od nich aj kombu (en Wikipedia Matsumae Domain; kľúč matsumae-wiki).
+- Perry 1854 – otvorenie Japonska; mäso sa verejne vracia za Meidži (1872).

@@ -26,3 +26,9 @@
 
 ## Saké
 - Wikipedia (Sake, Kuchikamizake): kučikamizake – kvasenie so slinami, na Okinawe obrady do 30. rokov 20. stor.; budhistické chrámy a šintoistické svätyne varili saké od 10. stor. a boli 500 rokov hlavnými výrobcami; Tamon-in nikki (denník mníchov kláštora Kófukudži 1478 – 1618) opisuje metódy chrámu Šórjakudži vrátane zohrievania (hi-ire); v Edo bolo 80 % vypitého saké z Nada-Gogó.
+
+## Kontrola časti IV (2026-12-11)
+- Domestikácia sóje je sporná: archeológia (Lee a kol. 2011) – viac miest; genetika (Sedivy a kol. 2017 podľa en Wikipédie Soybean) – jedna domestikácia v severnej/strednej Číne. V texte, karte aj Zhrnutí podané ako spor (soybean-wiki).
+- Pestovatelia sóje 2022 (FAO cez en Wikipédiu List of countries by soybean production): Brazília 120,7 mil. t, USA 116,4, Argentína 43,9, Čína 20,3.
+- Tofu: Liou Ana ako vynálezcu menuje už Ču Si (12. stor.) v poznámke k básni o tofu, zachovanej v sungskej encyklopédii Ku-ťin che-pi š'-lej pej-jao (zh Wikisource, kľúč cu-si-tofu); Li Š'-čen (1578) legendu len opakuje.
+- Budhizmus a vegetariánstvo: mäsa sa vzdali čínski budhistickí mnísi, na rozdiel od indických predchodcov – spätný odkaz „ako sme videli pri indickom stole“ protirečil kap. 14, opravený.

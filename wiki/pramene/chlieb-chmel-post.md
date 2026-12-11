@@ -30,3 +30,7 @@
 - Maslová veža (Tour de Beurre) v Rouene: základný kameň 1485 (arcibiskup Robert de Croismare), financovaná z poplatkov za povolenie jesť maslo a mlieko v pôste (podľa tradície; iní vykladajú meno farbou kameňa).
 - Bernikly: Gerald z Walesu, Topographia Hibernica (asi 1188) – niektorí kresťania ich jedli v pôste, lebo vraj nerastú z vajec; pápež Inocent III. to zakázal (dátum neistý).
 - U nás: Štedrý večer pôstny (u katolíkov do 2. vatikánskeho koncilu prísny pôst), oblátky s medom a cesnakom, pôstna kapustnica s hubami a sušenými slivkami, strukovinové polievky, opekance (bobáľky) s makom; ryba až po 2. svetovej vojne (etnologička K. Nádaská – sita.sk, startitup.sk); evanjelici pôst pred Vianocami nedržali. Regionálne rozdiely.
+
+## Kontrola časti IV (2026-12-11)
+- Xantenské letopisy (Annales Xantenses): podľa en Wikipédie ich písali zrejme v Lorschi (neskôr Kolín), nie v Xantene – meno majú od miesta, kde sa našiel rukopis. V texte „letopisy písané zrejme v Lorschi“; Xanten vypadol z mapy 16-04.
+- Inocent III. a pivo/kvas – len „podľa neskoršieho podania“; antoniti a ergotizmus „zrejme“ (objektivita).

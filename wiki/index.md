@@ -16,6 +16,7 @@
 - [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí); nálezy schválené a opravené 2026-12-04.
 - [[kontroly/cast-2]] – nezávislá kontrola časti II (7 rolí), 2026-12-06.
 - [[kontroly/cast-3]] – nezávislá kontrola časti III (7 rolí), 2026-12-09 – 10; rozhodnutia autora zapracované.
+- [[kontroly/cast-4]] – nezávislá kontrola časti IV (7 rolí), 2026-12-11; oddiel A čaká na autora.
 - [[kontroly/lint-1]] – prvý lint wiki (2026-12-10).
 
 ## Kapitoly

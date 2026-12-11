@@ -26,3 +26,7 @@
 
 ## Mechanizmus
 - Baktérie potrebujú voľnú vodu (vodná aktivita); sušenie ju odstráni, soľ ju naviaže; sušená treska z Lofot vydrží roky. Klipfisk – solená a sušená na skalách.
+
+## Kontrola časti IV (2026-12-11)
+- Willem Beukelszoon: nl Wikipédia (Willem Beukelszoon) – doložený v roku 1312 ako prísediaci (schepen) v Biervliete; mýtus o vynáleze kakenu vznikol neskôr (pozri vyššie). Kľúč beukelszoon-nl-wiki.
+- Munkeliv 1455: text hovorí len o vypálení kláštora (Bergen, Wikipedia). Podľa objektivity muži z kontoru predtým zabili miestodržiteľa Olava Nilssona, biskupa Torleiva a ďalších – **neoverené**, treba prameň (napr. Store norske leksikon), pozri [[kontroly/cast-4]] A9.

@@ -226,3 +226,10 @@
 - Krok 6: odsek za scénou končí zdôvodnením zákazu (nie otázkou ani aforizmom); rámčeky karta + Z prameňa + Mýtus + U nás (bez Na cestách, Na zamyslenie); koniec mostom k Holanďanom, nie návratom k scéne (kap. 21 sa vrátila); vymenené „o štyristo rokov“ a dvojité „pri ohni“.
 - Obrázky: 23-01 AI, 23-02 Melling, 23-03 Mokka, 23-04 mapa, 23-05 schéma, 23-06 londýnska kaviareň. Kniha 275 strán.
 - Časť IV (kap. 16 – 23) dokončená – pripomenúť autorovi nezávislú kontrolu časti IV.
+
+## [2026-12-11] kontrola | Nezávislá kontrola časti IV (kap. 16 – 23)
+- Sedem rolí (fakty 16 – 19 a 20 – 23, jazyk, logika, objektivita, čitateľ, schémy a mapy, redaktor s etalónmi E1 – E3). Správa: [[kontroly/cast-4]].
+- Opravené rovno: vecné chyby (Xanten → Lorsch, Beukelszoon 1312, Ču Si a tofu, Chardinova ryža, Evliyov mlyn, pestovatelia sóje, Malta, Mokka), výhrady a chýbajúce strany (domestikácia sóje ako spor, burakumin, Ainuovia, Duerr proti Eliasovi, Kogurjo, Oxford), hlas (Gibbons, Pasteur, Bergen cez rybára, závery kap. 17, 20, 21 bez návratu k scéne, ohlasovacie formulky), jazyk vrátane 28 čiarok pred „a“, riadok U nás z kariet kap. 17 – 19.
+- Mapy a schémy prekreslené: 16-04, 17-04, 17-05, 18-04, 18-05, 19-04, 19-05, 20-04, 21-05, 22-04, 22-05, 23-04, 23-05; nová schéma 22-07 jachčál (rozhodnutie 2026-12-04 o chladiacich zariadeniach).
+- Nové kľúče v literatura.bib: beukelszoon-nl-wiki, cu-si-tofu, soybean-wiki, burakumin-wiki, matsumae-wiki. Fakty do [[pramene/chlieb-chmel-post]], [[pramene/sled-treska]], [[pramene/soja-kvasenie]], [[pramene/japonsky-stol]], [[pramene/pribor]], [[pramene/kava]].
+- Na autora: oddiel A v cast-4.md (A1 – A12). Návrhy do drift.md (oddiel C) nezapísané. Kniha 277 strán, nič pod 7 pt.

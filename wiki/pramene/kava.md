@@ -27,3 +27,8 @@
 
 ## U nás
 - Košice: v starej radnici, od 16. stor. nevyužívanej, zriadili v roku 1756 kaviareň, „niečo nové“, spoločenské centrum; na jej mieste divadlo 1788 – 1790, v budove znovu kaviareň (sk Wikipedia Národné divadlo Košice, podľa O. Šotha).
+
+## Kontrola časti IV (2026-12-11)
+- Pozor: hlavička súboru raw/pramene/dzaziri-sacy-1826-kava-mekka.txt uvádza „asi 1558“ – správne je 1587 (Wikipedia, Umdat as-safwa). Raw sa nemení, platí tento záznam.
+- Evliyov mlyn a pražiareň kávy nie sú z opisu sprievodu z roku 1638 (spomína matku Mehmeda IV.), v texte „inde vo svojej knihe“.
+- Mokka ako prístav vývozu kávy: prelom 15. a 16. stor.; zelené zrno obsahuje cukry, pri pražení karamelizujú a reagujú s aminokyselinami.

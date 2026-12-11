@@ -22,3 +22,6 @@
 - Erazmus, De civilitate morum puerilium 1530 (raw/pramene/erazmus-1530-pri-stole.txt): pre jedenásťročného Henricha Burgundského; okamžitý úspech, mnohé preklady, písmo „civilité“ (Wikipedia). Pri stole: nesiahať hneď po jedle („to robia vlci“); strkať prsty do omáčky je sedliacke – vziať nožíkom alebo vidličkou (cultello fuscinave); nevyberať z celej misy; čo sa nedá prstami, na tanierik (quadra); oblizovať mastné prsty alebo ich utierať o kabát neslušné – obrúskom; podávané brať tromi prstami alebo tanierikom; ohrýzať kosti je psie, očistiť nožíkom slušné; tri prsty v soľničke – „znak sedliakov“, soľ nožíkom; lízať misku so sladkým – mačky, nie ľudia; krájať mäso na tanieriku na malé kúsky, žuť s chlebom.
 - Elias, Über den Prozeß der Zivilisation (Bazilej 1939): rastúce prahy hanby a odporu, nové pocity trápnosti (Wikipedia).
 - Komenský, Orbis pictus (1658), kap. Hostina (vyd. 1887, archive.org cu31924032499455): sluhovia prestrú koberec a obrus, taniere, lyžice, nože s vidličkami (cum fuscinulis), obrúsky, chlieb a soľničku; hostia si umývajú ruky, krájač porcuje.
+
+## Kontrola časti IV (2026-12-11)
+- Nemecký etnológ Hans Peter Duerr namietal Eliasovi, že prísne pravidlá stolovania mali ľudia na Západe aj inde odjakživa (en Wikipedia The Civilizing Process, kritika; kľúč elias-wiki).
