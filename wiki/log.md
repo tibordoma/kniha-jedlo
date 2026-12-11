@@ -238,3 +238,7 @@
 - Podľa [[kontroly/cast-4]] (oddiel „Rozhodnutia autora“): vrátené pútavé zvraty v novom znení (kap. 16, 18, 19, 20, 23), „dodnes“ preriedené, premenované podkapitoly, nové názvy kap. 19 a 20 a časti IV (*Stoly starého sveta*), koniec kap. 22 podľa A3 (a), záverečný odsek časti v kap. 23, Wang Pao, devširme, Munkeliv (overené), kap. 20 prestavaná, tabuľka 22.1 Topkapı, glutaman v celej knihe.
 - Zapísané do [[rozhodnutia]] a [[styl/jazyk]]. Etalón pred písaním nových viet: E3 celý, začiatky E1 a E2, hlas.md.
 - Nové kľúče: olav-nilsson-wiki, devsirme-wiki. Kniha 277 strán, nič pod 7 pt.
+
+## [2026-12-11] analýza | Porovnanie štýlu č. 1
+- Na pokyn autora: slovakistka, redaktor a štylometrista porovnali hlavný text kap. 1 – 4, 5 – 7, 16 – 18 a 21 – 23 (štylometrista celé 1 – 23 a E1, E2). Súhrn [[kontroly/styl-1]], plné správy v kontroly/styl-1/. Bez rozhodnutí.
+- Kap. 24: AI obrázok 24-01 skontrolovaný a uložený; plán čaká na výslovné schválenie.
