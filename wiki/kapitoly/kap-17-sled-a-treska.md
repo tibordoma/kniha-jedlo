@@ -1,6 +1,6 @@
 # Kapitola 17: Sleď a treska: more ako pôstna špajza
 
-- Časť: IV. Stredoveké stoly
+- Časť: IV. Stoly starého sveta
 - Stav: napísaná (2026-12-10), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch17.typ`
 - Predchádzajúca: [[kapitoly/kap-16-chlieb-chmel-a-post]] · Nasledujúca: [[kapitoly/kap-18-caj-v-cine]]
@@ -10,7 +10,7 @@ Hanza, Holandsko, nasolené ryby.
 
 ## Plán (schválený 2026-12-10)
 - Scéna: Pietro Querini a preživší na Røste (Lofoty), zima 1432; sušená treska na stojanoch (z Queriniho správy).
-- 17.1 Ryba, ktorá vydrží rok: sušenie vetrom (stockfish), solenie a sušenie (klipfisk), nálev; Ako to funguje – voda dostupná pre baktérie (spätne kap. 11).
+- 17.1 Vietor a soľ: ako ryba vydrží rok: sušenie vetrom (stockfish), solenie a sušenie (klipfisk), nálev; Ako to funguje – voda dostupná pre baktérie (spätne kap. 11).
 - 17.2 Sleď a Hanza: Skåne, Lübeck, soľ z Lüneburgu, Bergen a kontor (obilie za tresku).
 - 17.3 Holanďania: kaken, buizen, „Amsterdam na sleďových kostiach“; Mýtus – Willem Beukelszoon.
 - 17.4 Treska a Atlantik: Baskovia, Newfoundland (Cabot 1497), bacalhau, baccalà v Benátkach (overiť súvis s Querinim).

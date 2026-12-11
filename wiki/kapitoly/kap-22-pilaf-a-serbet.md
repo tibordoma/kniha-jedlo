@@ -1,6 +1,6 @@
 # Kapitola 22: Pilaf a šerbet: Istanbul a Isfahán
 
-- Časť: IV. Stredoveké stoly
+- Časť: IV. Stoly starého sveta
 - Stav: napísaná (2026-12-11), poslaná autorovi
 - Súbor: `typst/kapitoly/ch22.typ`
 - Predchádzajúca: [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] · Nasledujúca: [[kapitoly/kap-23-kava]]
@@ -26,7 +26,7 @@ palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
 
 ## Štruktúra
 - Scéna: sprievod cechov 1638 (Evliya). Odsek za scénou: Bagdad, mier zo Zuhábu, dve ríše a spoločné jedlo – bez otázky, koniec slovami pilav/polou; Evliya v samostatnom krátkom odseku.
-- Podkapitoly: Kuchyne pod Sinanovými komínmi; Šerbet a sneh z Olympu; Ryža, ktorá padá zrnko po zrnku; Šafranová ryža medzi dvoma ríšami.
+- Podkapitoly: Kuchyne sultánovho paláca Topkapı; Šerbet a sneh z Olympu; Ryža, ktorá padá zrnko po zrnku; Šafranová ryža medzi dvoma ríšami.
 - Rámčeky: Recept z prameňa (Chardin, pilo), U nás (Dernschwam, začína citátom o kapuste; Novozámocký ejálet), Na cestách, Zhrnutie. Bez Mýtu (Marco Polo a zmrzlina jednou vetou v texte so spätným odkazom na cestoviny) a bez Na zamyslenie.
 - Etalón: E2 (celý) a E3 (celý), hlas.md, jazyk.md.
 

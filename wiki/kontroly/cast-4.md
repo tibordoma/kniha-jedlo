@@ -189,3 +189,40 @@ Po kapitolách. Rola je v zátvorke: F fakty, J jazyk, L logika, O objektivita, 
 - *Končí sa podkapitola uznaním alebo „dodnes“?*
 - *Ak je kapitola posledná v časti, uzatvára časť?*
 - *Ak most niečo sľúbi, splní to ďalšia kapitola?*
+
+## Rozhodnutia autora (2026-12-11) a čo sa urobilo
+
+- **Vypustené zvraty:** nemali sa vypúšťať, len preformulovať. Vrátené v novom znení:
+  - kap. 16: LSD ako koniec cesty od ohňa svätého Antona;
+  - kap. 18: veta o Ujguroch ako zárodok obchodu s koňmi; „Ďalej ich už neviezli čínske karavány, ale európske lode“;
+  - kap. 19: „Vynálezcu nemá“ pri sójovej omáčke; teaser pred pasterizáciou a „pasterizovali saké dávno predtým, ako pasterizácia dostala meno“;
+  - kap. 20: lode zo severu do Ósaky;
+  - kap. 23: súfiji vedeli, že káva nedá zaspať, Runge 1819, potom mechanizmus.
+- **A1:** podkapitoly sa nespájajú.
+- **A2:**
+  - Mýtus ostáva.
+  - „Dodnes“ v kap. 16 – 23 som preriedil z 31 na 17 (odvtedy, doteraz, aj teraz, ešte vždy, traduje sa a pod.).
+  - Premenované podkapitoly:
+    - 17 „Vietor a soľ: ako ryba vydrží rok“;
+    - 19 „Prečo sa sója nedá jesť surová“, „Kódži: domestikovaná pleseň“;
+    - 20 „Koku: ryža ako mena“, „Dáši: riasa a ryba v hrnci“, „Od kvasenej ryby k suši“;
+    - 22 „Kuchyne sultánovho paláca Topkapı“.
+  - Na zamyslenie a scény ostávajú. Tik „scéna = človek, ktorý píše“ nepochádza z etalónov (tie stoja na čine: Eratostenes meria, Victoria pripláva, Harlan žne); vznikol tým, že kapitoly časti IV stoja na dobových prameňoch a scéna dramatizovala ich autora.
+- **A3 (a):**
+  - Argumenty mäsiarov o cukre a káve a Evliyov „šejk“ sú teraz v odseku o spore.
+  - Kap. 22 sa končí pilafom na Balkáne, v Indii a v angličtine a vetou o dvoch ríšach.
+  - Návrat „Vráťme sa…“ je preč.
+- **A4:** záverečný odsek časti IV je v kap. 23 za mostom k Holanďanom.
+- **A5:** scéna kap. 19 ostáva; názvy kap. 19 a 20 vymenené podľa redaktora.
+- **A6, A7, A8:** bez zmeny. „Glutamát“ → „glutaman“ v celej knihe (kap. 10, 19, 20, schémy 19-05 a 20-05) a „kyselina glutámová“ v kap. 10.
+- **A9:**
+  - Wang Pao: veta, že smiech padá na kúpeného človeka bez výberu.
+  - Devširme: tri vety v kap. 22 (@devsirme-wiki).
+  - Munkeliv: overené podľa Wikipédie (Olav Nilsson, Munkeliv Abbey; Norsk biografisk leksikon) a doplnené: Olav Nilsson, jeho syn, biskup a asi 60 Nórov zahynuli (@olav-nilsson-wiki).
+  - Jáva: zapísaná do otvorených otázok kap. 24.
+- **A10:**
+  - Kap. 20 je prestavaná: najprv „Tisíc rokov bez mäsa“ (nadväzuje na odsek za scénou), potom „Koku“ s prechodovou vetou a teaserom k lodiam s kombu, ktorý vedie rovno do „Dáši“. Opravené trojnásobné „vyrovnať sa Západu“; obdobie Edo vysvetlené pri prvej zmienke, „šógun“ vysvetlený; Zhrnutie v novom poradí.
+  - Kap. 22: nová tabuľka 22.1 „Kuchyne paláca Topkapı v číslach“ (budovy, stravníci, kuchári, zelenina, porcelán); text skrátený o súpisy. V styl.typ pribudol prvok `tabulka-udajov`.
+  - Názov časti: *Stoly starého sveta*.
+- **A11:** bez prechyľovania; mená vedcov ostávajú (tabuľka nebola potrebná).
+- **C:** drift.md sa nemení.

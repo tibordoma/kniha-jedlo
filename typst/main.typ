@@ -144,7 +144,7 @@
 #include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru
 #include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik
 
-#part[Stredoveké stoly]
+#part[Stoly starého sveta]
 #include "kapitoly/ch16.typ"
 #include "kapitoly/ch17.typ"
 #include "kapitoly/ch18.typ"

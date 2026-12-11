@@ -1,6 +1,6 @@
 # Kapitola 23: Káva: z Etiópie a Jemenu do kaviarní
 
-- Časť: IV. Stredoveké stoly
+- Časť: IV. Stoly starého sveta
 - Stav: napísaná (2026-12-11), poslaná autorovi
 - Súbor: `typst/kapitoly/ch23.typ`
 - Predchádzajúca: [[kapitoly/kap-22-pilaf-a-serbet]] · Nasledujúca: [[kapitoly/kap-24-muskatovy-oriesok]]

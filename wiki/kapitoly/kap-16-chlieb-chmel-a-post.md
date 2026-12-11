@@ -1,6 +1,6 @@
 # Kapitola 16: Chlieb, chmeľ a pôst: stredná Európa
 
-- Časť: IV. Stredoveké stoly
+- Časť: IV. Stoly starého sveta
 - Stav: napísaná (2026-12-10)
 - Súbor: `typst/kapitoly/ch16.typ`
 - Predchádzajúca: [[kapitoly/kap-15-bagdad-cukor-a-alembik]] · Nasledujúca: [[kapitoly/kap-17-sled-a-treska]]

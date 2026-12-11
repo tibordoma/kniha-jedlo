@@ -29,4 +29,4 @@
 
 ## Kontrola časti IV (2026-12-11)
 - Willem Beukelszoon: nl Wikipédia (Willem Beukelszoon) – doložený v roku 1312 ako prísediaci (schepen) v Biervliete; mýtus o vynáleze kakenu vznikol neskôr (pozri vyššie). Kľúč beukelszoon-nl-wiki.
-- Munkeliv 1455: text hovorí len o vypálení kláštora (Bergen, Wikipedia). Podľa objektivity muži z kontoru predtým zabili miestodržiteľa Olava Nilssona, biskupa Torleiva a ďalších – **neoverené**, treba prameň (napr. Store norske leksikon), pozri [[kontroly/cast-4]] A9.
+- Munkeliv 1455 (overené 2026-12-11): Olav Nilsson, veliteľ Bergenhusu a súper Hanzy, sa ukryl v kláštore; hanzovní kupci ho prepadli a podpálili, zahynul Olav, jeho syn, bergenský biskup Leif Thor Olafsson a asi 60 ďalších Nórov (en Wikipedia Olav Nilsson, Munkeliv Abbey – podľa Norsk biografisk leksikon, E. Opsahl; no Wikipedia Munkeliv kloster). Kľúč olav-nilsson-wiki.

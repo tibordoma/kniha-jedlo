@@ -1,6 +1,6 @@
 # Kapitola 18: Čaj v Číne: od lieku po čaj za kone
 
-- Časť: IV. Stredoveké stoly
+- Časť: IV. Stoly starého sveta
 - Stav: napísaná (2026-12-10), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch18.typ`
 - Predchádzajúca: [[kapitoly/kap-17-sled-a-treska]] · Nasledujúca: [[kapitoly/kap-19-soja-sake-a-umami]]

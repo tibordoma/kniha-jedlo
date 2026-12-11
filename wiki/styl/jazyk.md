@@ -14,3 +14,5 @@ Len konvencie, ktoré určil autor. Sú to pravidlá spisovnosti, nie štýlu.
 - Čínske mená v slovenskej transkripcii (Jang-c'-ťiang, Lu Jü), pri prvej zmienke dôležitého mena v zátvorke pinyin.
 - Letopočty s *pred n. l.* a *n. l.*; *n. l.* sa vynecháva, kde je to zrejmé.
 - Cudzie ženské priezviská sa prechyľujú (Rosalind Franklinová, Lise Meitnerová, Alexandra Rosatiová) – tak to robia cestopis aj dejepis.
+- Výnimka: čínske, kórejské a japonské ženské mená sa neprechyľujú (archeologička Lee Kjong-a). Východoázijské mená v domácom poradí, priezvisko prvé (Ikeda Kikunae, Kim Pu-sik). – Autor 2026-12-11.
+- Soli a anióny podľa slovenského názvoslovia na -an: glutaman sodný, glutaman, inozinan (nie glutamát, inozinát); kyselina glutámová. – Autor 2026-12-11.

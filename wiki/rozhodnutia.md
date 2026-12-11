@@ -53,6 +53,9 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-10 – drift.md prepísaný na kontrolné otázky podľa miesta v kapitole (bez predpísaných náhradných tvarov, s rôznymi príkladmi); história v wiki/kontroly/drift-historia.md. CLAUDE.md, krok 6: pred kontrolou proti driftu porovnať odsek za scénou, rámčeky a koniec s tromi predchádzajúcimi kapitolami. Návrh doplniť do hlas.md druhé príklady k bodom E3-2, 2, 3 a 8 čaká na autora. – Autor.
 - 2026-12-10 – hlas.md doplnený o druhé, odlišné úryvky z E2 k odseku za scénou (bez otázky), ku koncu podkapitoly (faktom, dneškom) a k záveru (bez kruhu a mosta); úvod hovorí, že viac úryvkov k jednému miestu sú možnosti, nie tvar. „Uvidíme, čo to spraví.“ – Autor.
 - 2026-12-10 – Rámčeky sa môžu opakovať v susedných kapitolách, keď je na ne látka; nemajú byť nasilu. drift.md upravený (oddiel 0 a 3). – Autor.
+- 2026-12-11 – Kontrola časti IV: časť IV sa volá *Stoly starého sveta* (predtým Stredoveké stoly). Kap. 19 *Sója, pleseň a saké: kvasená Ázia*, kap. 20 *Japonský stôl: zákaz mäsa, dáši a umami*. – Autor (cast-4 A5, A10).
+- 2026-12-11 – Rámček Mýtus ostáva; iný tvar mýtu je vítaný, keď sa nájde, no nedá sa to žiadať vždy. Pútavé zvraty a ohlasovacie vety sa pri opravách nevypúšťajú, ale preformulúvajú; opakované „dodnes“ sa prerieďuje synonymami a inými obratmi. Podkapitoly v kap. 21 sa nespájajú. – Autor (cast-4 A1, A2).
+- 2026-12-11 – Ženské mená z východnej Ázie sa neprechyľujú; mená vedcov v texte ostávajú. Slovenské názvoslovie solí: glutaman sodný, inozinan (jazyk.md). – Autor (cast-4 A7, A11).
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)

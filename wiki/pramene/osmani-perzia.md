@@ -33,3 +33,7 @@
 - en Wikipedia Scorched rice: tahdig – tah „dno“ + díg „hrniec“; nevyhnutná súčasť každého varenia ryže, tradične sa podáva hosťom; varianty s jogurtom a šafranom, chlebom, zemiakom.
 - en Wikipedia Pilaf: Perry – pilaf je inovácia východných Arabov po 10. stor.; Kitáb al-Wusla (Ibn al-Adím, Aleppo, začiatok 13. stor.) – prvý recept na jedlo podobné pilafu (ryža, mäso, cícer, cesnak); prvý recept pod menom pilaf – Kár-náme 1521, Muhammad-Alí Bávarčí-je Bagdádí, kuchár dvora Ismaila I.; texty 13. stor.: zrná ako zrnká korenia, nijaká kašovitosť, každé zvlášť; najstaršia perzská zmienka – Ubajd Zákání, Myš a mačka (14. stor.); angl. pilau 1609 z perz. pulaw cez turečtinu; Alexander a pilaf v Samarkande – podľa Boardmana apokryfné.
 - Safavidský Irán (en Wikipedia): hlavné mestá Tabríz 1501 – 1555, Kazvín 1555 – 1598, Isfahán 1598 – 1736; Naqš-e Džahán; Chardin – roľníci v Iráne žijú lepšie ako v najúrodnejších krajinách Európy.
+
+## Kontrola časti IV (2026-12-11)
+- Devširme (en Wikipedia Devshirme): odvod kresťanských chlapcov (7 – 20 rokov) z Balkánu, prevoz do Istanbulu, násilné obrátenie na islam, výchova za janičiarov a úradníkov; rodičia odvody nenávideli; od 1594 mohli miesta zaujať moslimovia, odvody kresťanov prakticky skončili okolo 1648 (iné údaje 1638). Kľúč devsirme-wiki.
+

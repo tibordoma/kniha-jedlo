@@ -12,7 +12,7 @@ ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 *(zatiaľ nie je)*
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (posledná veta predchádzajúcej kapitoly): kap. 23 sa končí uzavretím časti IV – „…a kto to chcel mať, musel sa oň postarať na druhom konci sveta.“ Predtým: Holanďania odniesli sadenice kávovníka do Východnej Indie.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta
@@ -22,4 +22,4 @@ ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 —
 
 ## Otvorené otázky
-—
+- Kontrola časti IV (A9, autor 2026-12-11): kap. 23 končí tým, že Holanďania odniesli sadenice kávovníka do kolónií. Kap. 24 má povedať, kto kávu na Jáve pestoval: od začiatku 18. stor. ju miestni roľníci museli odvádzať Holanďanom v povinných dodávkach (overiť v prameni; neskôr kultúrny systém 19. stor.).

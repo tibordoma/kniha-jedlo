@@ -1,6 +1,6 @@
-# Kapitola 19: Sója, saké a umami: kvasená Ázia
+# Kapitola 19: Sója, pleseň a saké: kvasená Ázia
 
-- Časť: IV. Stredoveké stoly
+- Časť: IV. Stoly starého sveta
 - Stav: napísaná (2026-12-10), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch19.typ`
 - Predchádzajúca: [[kapitoly/kap-18-caj-v-cine]] · Nasledujúca: [[kapitoly/kap-20-japonsky-stol]]
@@ -10,7 +10,7 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 
 ## Plán (schválený 2026-12-10)
 - Scéna: Kjongdžu 683, kráľ Sinmun a dcéra Kim Hum-una; svadobné dary (Samguk sagi, zv. 8): 15 vozov hodvábu, 135 vozov ryže, vína, oleja, medu, čangu (醤), kvasených bôbov (豉), sušeného mäsa a nakladaného; 150 vozov obilia; v 5. mesiaci sprievod manželiek hodnostárov a stareniek z dvoch štvrtí, nevesta na voze do paláca. raw/pramene/samguk-sagi-sinmun-683.txt.
-- Podkapitoly podľa látky: sója (nestráviteľná surová, jedlo chudobných); kódži – domestikovaná pleseň, Čchi-min jao-šu (Recept z prameňa), glutamát a umami v texte (Ikeda až v kap. 20); pasta, omáčka a miso (ťiang, medžu a čang, miso, šóju, Juasa); tofu (Mýtus Liou An, „malé baránčatá“, nigari, budhisti – spätne kap. 14); ryžové víno a saké (čchü, spätne kap. 3 Ťia-chu, kučikami, kódži, zohrievanie 1568).
+- Podkapitoly podľa látky: sója (nestráviteľná surová, jedlo chudobných); kódži – domestikovaná pleseň, Čchi-min jao-šu (Recept z prameňa), glutaman a umami v texte (Ikeda až v kap. 20); pasta, omáčka a miso (ťiang, medžu a čang, miso, šóju, Juasa); tofu (Mýtus Liou An, „malé baránčatá“, nigari, budhisti – spätne kap. 14); ryžové víno a saké (čchü, spätne kap. 3 Ťia-chu, kučikami, kódži, zohrievanie 1568).
 - Rámčeky: Recept z prameňa, Mýtus (Liou An), karta (sója), U nás, Na cestách, Na zamyslenie (iný tvar ako kap. 17 a 18). Ako to funguje nie – výklad v texte.
 - Obrázky: 19-01 AI (autor), medžu (Wikimedia), saké z Nihon sankai meisan zue (1799), mapa východnej Ázie, schéma kódži → miso, šóju, saké.
 - Etalón: E3 a E1.
@@ -27,8 +27,8 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 - Legenda o Kakušinovi a Juase (japonská Wikipédia: 心地覚心, 金山寺味噌, 湯浅町): Kakušin 1207 – 1298, v Číne 1249 – 1254, kláštor Ťing-šan pri Chang-čou, kinzandži miso (tradícia), opát v Jure 1258; Juasa – tekutina z kadí s misom (言い伝え), vplyv na japonskú šóju „確実視“ (醸造の事典 2021); Japan Heritage „Prvá kvapka“; dielňa Kadočó od 1841.
 
 ## Napísané
-- Podkapitoly: Fazuľa, ktorá sa nedá jesť surová; Pleseň, ktorú ľudia skrotili; Pasta v džbánoch a omáčka; Syr z bôbov; Ryžové víno a saké (bez dvojbodiek).
-- Splnený sľub z kap. 3 (plesne namiesto sladu, Ťia-chu). Umami: glutamát vysvetlený, objaviteľ len naznačený („jeden japonský chemik … v ďalšej kapitole“) – kap. 20 musí Ikedu priniesť.
+- Podkapitoly: Prečo sa sója nedá jesť surová; Kódži: domestikovaná pleseň; Pasta v džbánoch a omáčka; Syr z bôbov; Ryžové víno a saké (bez dvojbodiek).
+- Splnený sľub z kap. 3 (plesne namiesto sladu, Ťia-chu). Umami: glutaman vysvetlený, objaviteľ len naznačený („jeden japonský chemik … v ďalšej kapitole“) – kap. 20 musí Ikedu priniesť.
 - Rámčeky: Recept z prameňa (Čchi-min jao-šu, domáce kvasené bôby), karta (sója), Mýtus (Liou An – zapísal ho Li Š'-čen 1578; Wikipedia o Liu An sa mýli), U nás (niva, sója na juhu, sójová omáčka), Na cestách, Na zamyslenie (jedna otázka bez úvodu), Zhrnutie. Sada Mýtus + karta + Recept je rovnaká ako v kap. 18; každý má látku, a to stačí (autor 2026-12-10: rámčeky áno, keď je látka, len nie nasilu).
 - Koniec: Pasteur a mnísi z Kófukudži (fakt, nie návrat k scéne, nie dnešok).
 

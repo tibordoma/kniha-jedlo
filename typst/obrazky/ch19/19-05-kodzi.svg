@@ -17,7 +17,7 @@
 <rect x="335.5" y="56" width="112" height="48" rx="3" fill="white" stroke="#bbb" stroke-width="0.6"/>
 <text x="391.5" y="69.0" font-family="Lato" font-size="7.6" fill="#586B2C" text-anchor="middle" font-weight="bold" font-style="normal">proteázy</text>
 <text x="391.5" y="80.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">bielkoviny → aminokyseliny</text>
-<text x="391.5" y="90.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">medzi nimi glutamát:</text>
+<text x="391.5" y="90.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">medzi nimi glutaman:</text>
 <text x="391.5" y="99.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">chuť umami</text>
 <line x1="226.75" y1="102" x2="77.0" y2="138" stroke="#8A4B2F" stroke-width="1.2" marker-end="url(#a)"/>
 <line x1="226.75" y1="102" x2="226.75" y2="138" stroke="#8A4B2F" stroke-width="1.2" marker-end="url(#a)"/>

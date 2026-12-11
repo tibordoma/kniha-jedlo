@@ -25,12 +25,12 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 14. **Indický stôl: ghí, posvätná krava a kryštál cukru** – vegetariánstvo, posvätnosť kravy, India ako miesto, kde vznikol kryštálový cukor.
 15. **Bagdad, cukor a alembik** – arabská kuchyňa, šírenie cukrovej trstiny, zrod destilácie.
 
-## IV. Stredoveké stoly
+## IV. Stoly starého sveta
 16. **Chlieb, chmeľ a pôst: stredná Európa** – raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pôstna náhrada kravského), námeľ. „U nás“ v celej kapitole.
 17. **Sleď a treska: more ako pôstna špajza** – Hanza, Holandsko, nasolené ryby.
 18. **Čaj v Číne: od lieku po čaj za kone** – Lu Jü, čaj za dynastie Sung, čajovo-konská cesta.
-19. **Sója, saké a umami: kvasená Ázia** – sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno a saké, Kórea a Čína.
-20. **Japonský stôl: ryža, ryby a zákaz mäsa** – budhistické zákazy, suši ako konzerva, objav umami.
+19. **Sója, pleseň a saké: kvasená Ázia** – sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno a saké, Kórea a Čína.
+20. **Japonský stôl: zákaz mäsa, dáši a umami** – budhistické zákazy, suši ako konzerva, objav umami.
 21. **Prsty, paličky a vidlička: ako sa jedlo dostane do úst** – jedenie rukami, paličkami, lyžicou a vidličkou v rôznych kútoch sveta; byzantská princezná s vidličkou v Benátkach, paličky v Číne a Japonsku, pravá ruka v Indii a na Blízkom východe, cesta vidličky Európou a vznik spôsobov pri stole. *(téma autora, 2026-12-06)*
 22. **Pilaf a šerbet: Istanbul a Isfahán** – palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
 23. **Káva: z Etiópie a Jemenu do kaviarní** – Mokka, súfiji, osmanské a európske kaviarne.

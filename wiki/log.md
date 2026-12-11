@@ -233,3 +233,8 @@
 - Mapy a schémy prekreslené: 16-04, 17-04, 17-05, 18-04, 18-05, 19-04, 19-05, 20-04, 21-05, 22-04, 22-05, 23-04, 23-05; nová schéma 22-07 jachčál (rozhodnutie 2026-12-04 o chladiacich zariadeniach).
 - Nové kľúče v literatura.bib: beukelszoon-nl-wiki, cu-si-tofu, soybean-wiki, burakumin-wiki, matsumae-wiki. Fakty do [[pramene/chlieb-chmel-post]], [[pramene/sled-treska]], [[pramene/soja-kvasenie]], [[pramene/japonsky-stol]], [[pramene/pribor]], [[pramene/kava]].
 - Na autora: oddiel A v cast-4.md (A1 – A12). Návrhy do drift.md (oddiel C) nezapísané. Kniha 277 strán, nič pod 7 pt.
+
+## [2026-12-11] kontrola | Časť IV – rozhodnutia autora zapracované
+- Podľa [[kontroly/cast-4]] (oddiel „Rozhodnutia autora“): vrátené pútavé zvraty v novom znení (kap. 16, 18, 19, 20, 23), „dodnes“ preriedené, premenované podkapitoly, nové názvy kap. 19 a 20 a časti IV (*Stoly starého sveta*), koniec kap. 22 podľa A3 (a), záverečný odsek časti v kap. 23, Wang Pao, devširme, Munkeliv (overené), kap. 20 prestavaná, tabuľka 22.1 Topkapı, glutaman v celej knihe.
+- Zapísané do [[rozhodnutia]] a [[styl/jazyk]]. Etalón pred písaním nových viet: E3 celý, začiatky E1 a E2, hlas.md.
+- Nové kľúče: olav-nilsson-wiki, devsirme-wiki. Kniha 277 strán, nič pod 7 pt.

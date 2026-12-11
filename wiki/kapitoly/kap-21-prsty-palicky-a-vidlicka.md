@@ -1,6 +1,6 @@
 # Kapitola 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst
 
-- Časť: IV. Stredoveké stoly
+- Časť: IV. Stoly starého sveta
 - Stav: napísaná (2026-12-11), čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch21.typ`
 - Predchádzajúca: [[kapitoly/kap-20-japonsky-stol]] · Nasledujúca: [[kapitoly/kap-22-pilaf-a-serbet]]
