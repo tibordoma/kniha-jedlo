@@ -251,3 +251,7 @@
 - Pilot kap. 19 schválený; autor zjednodušil dve súvetia v kap. 19 (Pasteur, kódži v Japonsku) – bez nového pravidla.
 - Kap. 16, 17, 18, 21, 22, 23 po jednej (1 – 4 zásahy), kap. 20 bez zásahu. Tvary v [[kontroly/hlas-redakcia]]; „dávať za pravdu“ sa objavilo trikrát, v 21 a 23 nahradené. Kniha 277 strán, nič pod 7 pt.
 - Ďalej: kap. 10 – 15 (podľa rozhodnutia o rozsahu), plán kap. 24 čaká na schválenie.
+
+## [2026-12-11] redakcia | Hlas sprievodcu v kap. 10 – 15; plán kap. 24 schválený
+- Kap. 11 (zdvojená veta), 12 (stanovisko k ťavám v Biblii), 13 a 14 (formulka „…, nevieme.“), kap. 10 a 15 bez zásahu. [[kontroly/hlas-redakcia]].
+- Plán kap. 24 schválený autorom a zapísaný do stránky kapitoly; začína rešerš.

@@ -24,3 +24,16 @@ Podľa [[kontroly/styl-1]] a rozhodnutia autora z 2026-12-11. Vracia sa funkcia,
 | 23 | káva a triezvosť | stanovisko z vlastných dokladov kapitoly | „Franklinov kolega … pil … sedemdesiat rokov po …, takže zo dňa na deň … nestalo. Isté je niečo skromnejšie: …“ |
 
 Poznámka: pri prechode sa trikrát objavilo „dávať za pravdu“ (19, 21, 23); v kap. 21 a 23 nahradené. Pri ďalších kapitolách sa tomuto obratu vyhnúť.
+
+## Kap. 10 – 15
+
+| Kap. | Miesto | Funkcia | Tvar |
+|---|---|---|---|
+| 10 | – | bez zásahu | hlas sprievodcu drží (otázky, spor o nápisy z Monte Testaccio, záver, most) |
+| 11 | Bunge | jazyková chyba | zdvojená veta o potrebe soli zlúčená; „podporujú“ namiesto „dávajú pravdu“ |
+| 12 | ťavy v Biblii | stanovisko v spore | „Obe strany môžu byť poctivé, no nestoja na rovnakom: prví majú v rukách kosti, druhí zatiaľ len možnosť.“ |
+| 13 | korenie v Ramessovom nose | priznaná nevedomosť bez formulky „…, nevieme.“ | „Cestu, ktorou … , si môžeme len domýšľať.“ |
+| 14 | kryštály cukru | to isté | „Kedy presne, to pramene neprezradia, no …“ |
+| 15 | – | bez zásahu | hlas drží (Watson a kritici, prečo z destilátu nebol nápoj) |
+
+Zistenie: časť III (kap. 11 – 15) má hlas sprievodcu zachovaný lepšie, ako naznačovala štylometria; zlom sa prejavuje skôr v type scény a hustote údajov ako v neprítomnosti úvah.

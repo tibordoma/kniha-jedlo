@@ -77,7 +77,7 @@ Jedna z chutí na indickom tanieri mala celkom zvláštny pôvod. Sladkosť pozn
   ([Dnes], [najviac sa jej dopestuje v Brazílii a Indii]),
 ))
 
-Šťava z trstiny sa dala piť alebo zahustiť na hnedú hmotu, ktorá dnes v Indii nesie meno gur (obrázok~@fig:gur). Indovia však prišli aj na to, ako zo šťavy vyrobiť niečo, čo sa nepokazí, dá sa sypať a prepravovať na veľké vzdialenosti: kryštály cukru. Kedy presne, nevieme, no najneskôr v polovici 1.~tisícročia nášho letopočtu ich vedeli variť a predávať. Indické slová pre cukor prežili v jazykoch celého sveta. Sanskritské _šarkara_, pôvodne „zrnká, štrk“, prešlo cez perzštinu a arabčinu do taliančiny a nemčiny a prišlo k nám ako _cukor_. A slovo _khanda_, čiže „kúsok“, sa cez perzštinu, arabčinu a francúzštinu dostalo do angličtiny ako _candy_, cukrík.
+Šťava z trstiny sa dala piť alebo zahustiť na hnedú hmotu, ktorá dnes v Indii nesie meno gur (obrázok~@fig:gur). Indovia však prišli aj na to, ako zo šťavy vyrobiť niečo, čo sa nepokazí, dá sa sypať a prepravovať na veľké vzdialenosti: kryštály cukru. Kedy presne, to pramene neprezradia, no najneskôr v polovici 1.~tisícročia nášho letopočtu ich vedeli variť a predávať. Indické slová pre cukor prežili v jazykoch celého sveta. Sanskritské _šarkara_, pôvodne „zrnká, štrk“, prešlo cez perzštinu a arabčinu do taliančiny a nemčiny a prišlo k nám ako _cukor_. A slovo _khanda_, čiže „kúsok“, sa cez perzštinu, arabčinu a francúzštinu dostalo do angličtiny ako _candy_, cukrík.
 
 #figure(
   image("../obrazky/ch14/14-03-gur.jpg", width: 75%),
