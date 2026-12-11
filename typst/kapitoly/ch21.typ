@@ -33,7 +33,13 @@ Z Číny sa paličky dostali do Kórey, Japonska a Vietnamu, a každá krajina s
 
 == Nôž a lyžica
 
-V Európe bol najstarším príborom nôž. Nosil ho každý pri pase, krájal ním chlieb aj mäso na spoločnej mise a jedlo si ním nabodával do úst. Zvláštny nôž určený na stôl dlho nikto nepoznal @table-knife-wiki. Ako vyzerala hostina bez vidličiek, ukazuje januárová miniatúra z modlitebnej knižky francúzskeho vojvodu z Berry z čias okolo roku 1410: na stole ležia nože, misy a chlieb, a vidličku nenájdete nikde (obrázok~@fig:berry). Polievky a kaše sa jedli lyžicou, často zo spoločnej misy, a hustejšie jedlá sa kládli na hrubé krajce chleba, ktoré slúžili namiesto tanierov.
+V Európe bol najstarším príborom nôž. Nosil ho každý pri pase, krájal ním chlieb aj mäso na spoločnej mise a jedlo si ním nabodával do úst. Zvláštny nôž určený na stôl dlho nikto nepoznal @table-knife-wiki. Ako vyzerala hostina bez vidličiek, ukazuje tapiséria z Bayeux z 11.~storočia. Biskup Odo pri nej žehná jedlo a nápoj, na stole ležia misy, chlieb a ryby, hostia pijú z misiek a jedlo berú rukami (obrázok~@fig:bayeux). Polievky a kaše sa jedli lyžicou, často zo spoločnej misy, a hustejšie jedlá sa kládli na hrubé krajce chleba, ktoré slúžili namiesto tanierov.
+
+#figure(
+  image("../obrazky/ch21/21-02-bayeux-hostina.jpg", width: 80%),
+  placement: auto,
+  caption: [Hostina na tapisérii z Bayeux, vyšitej po roku 1066. Nápis hovorí: „A tu biskup žehná jedlo a nápoj.“ Na stole sú misy, chlieb a ryby, vidlička nie. Voľné dielo, Wikimedia Commons],
+) <fig:bayeux>
 
 Ešte v 16.~storočí boli príbory pre každého hosťa zvláštnosťou. Na jednej talianskej hostine v roku 1536 dostal každý hosť nôž, lyžicu a vidličku, čo bolo zrejme vzácnosťou @table-knife-wiki. Až v 17.~storočí začali hostitelia z vyšších vrstiev prestierať príbory sami. A s tým sa zmenil aj nôž. Podľa tradície dal francúzsky kardinál Richelieu okolo roku 1637 svojim hosťom obrúsiť špičky nožov, lebo mu vadilo, že si nimi pri stole čistia zuby. Doložené je, že Ľudovít XIV. v roku 1669 zakázal vo flámskych provinciách špicaté nože a nariadil, aby mali tupé konce @table-knife-wiki. Nôž so zaoblenou špičkou, ktorý dnes leží pri každom tanieri, sa už nedal použiť ako zbraň. Tupý nôž si pri stole mohli dovoliť aj preto, že jedlo už nabodávala vidlička.
 
@@ -74,7 +80,7 @@ Nemecký sociológ Norbert Elias, ktorý utiekol pred nacistami do Anglicka, si 
 ]
 
 #na-cestach[
-  V *An-jangu* v provincii Che-nan sa dá navštíviť nálezisko Jin-sü, posledné hlavné mesto Šangov, ktoré patrí k svetovému dedičstvu UNESCO. V zámku *Chantilly* pri Paríži sa v Condého múzeu uchováva modlitebná knižka vojvodu z Berry, z ktorej je januárová hostina.
+  V *An-jangu* v provincii Che-nan sa dá navštíviť nálezisko Jin-sü, posledné hlavné mesto Šangov, ktoré patrí k svetovému dedičstvu UNESCO. V normandskom meste *Bayeux* je v múzeu vystavená celá tapiséria aj s hostinou biskupa Oda.
 ]
 
 #na-zamyslenie[

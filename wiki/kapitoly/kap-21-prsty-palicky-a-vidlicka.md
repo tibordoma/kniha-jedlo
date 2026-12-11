@@ -30,6 +30,8 @@ jedenie rukami, paličkami, lyžicou, nožom a vidličkou v rôznych kútoch sve
 
 ## Obrázky
 - 21-01 Coryat v hostinci – AI (autor). Voľnosť: poháre s rovnými stenami pôsobia dnešne.
+- 21-02 Bayeux, hostina biskupa Oda (PD-old). Prebohaté hodinky (január) sa nestiahli – nahradené Bayeux.
+- 21-05 schéma vidličiek (vidlicky.py).
 
 ## Otvorené otázky
 —

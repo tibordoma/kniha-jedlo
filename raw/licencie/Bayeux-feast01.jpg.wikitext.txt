@@ -1,0 +1,14 @@
+https://commons.wikimedia.org/wiki/File:Bayeux-feast01.jpg (stiahnuté 2026-12-11)
+
+== {{int:filedesc}} ==
+The feast of William the Conqueror. Detail from the [[:en:Bayeux Tapestry|Bayeux Tapestry]].
+
+Scanned from Maggie Black's "Den medeltida kokboken", Swedish translation of ''The Medieval Cookbook'' {{ISBN|91-7712-380-8}}.
+
+== {{int:license-header}} ==
+{{PD-old}}
+[[Category:Meals in art]]
+[[Category:Food in art]]
+[[Category:People depicted on the Bayeux Tapestry]]
+[[Category:Media missing infobox template]]
+[[Category:History of food and drink]]

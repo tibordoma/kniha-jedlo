@@ -204,3 +204,10 @@
 - Pramene: Nihon šoki (edikt 675, originál – jeleň a diviak nezakázané, mesiace pri rybích hatiach); ja Wikipedia (Ikeda, dejiny jedenia mäsa, kitamaebune a cesta kombu, kombu); en Wikipedia (Umami, MSG, Glutamate flavoring, Japanese cuisine, Tenzo kyōkun, Buddhist cuisine, History of sushi, Funazushi, Katsuobushi, Kombu, Koku, Yayoi, Dōjima). [[pramene/japonsky-stol]], nové [[osoby/ikeda-kikunae]], [[pojmy/umami]], [[plodiny/kombu]].
 - Krok 6: odsek za scénou s otázkou (16 – 19 bez otázky); rámčeky: Mýtus (glutamát) – Recept z prameňa nie je (Rjóri monogatari ani Tófu hjakučin nedostupné), karta nie je; Na zamyslenie výrok + otázka (19 jedna otázka, 18 výzva); koniec faktom (Ikeda medzi vynálezcami). Kapitola doplnená z 2 350 na asi 2 700 slov (Kaga, Dódžima, liečivé poľovačky, výnimky, 1872 mnísi, Sakai, ocot z kalu saké).
 - Obrázky: 20-01 AI, 20-02 funazuši (CC0), mapa 20-04, schéma 20-05. Kniha 243 strán.
+
+## [2026-12-11] kapitola | Kap. 21 Prsty, paličky a vidlička napísaná; kap. 20 Hirošige
+- Kap. 20: doplnený Hirošigeho drevorez (dodal autor).
+- Kap. 21: plán schválený (AI ilustrácia Coryat + „skontroluj, pokračuj“). **Etalón: E2 (r. 1 – 70) a E3 (čítané v relácii); hlas.md, jazyk.md.**
+- Pramene v origináli: Coryat 1611 (archive.org), Erazmus 1530 (Opera omnia 1703, archive.org), Li-ťi Čchü-li I (Wikizdroje), Komenský Orbis pictus (vyd. 1887, archive.org); Wikipedia (Fork, Maria Argyropoulina, Table knife, Catherine de' Medici, Chopsticks en/zh, Adab, Indian dining, Civilizing Process, On Civility in Children, Orbis pictus cs). [[pramene/pribor]], nové [[osoby/thomas-coryat]], [[osoby/erazmus-rotterdamsky]].
+- Krok 6: odsek za scénou výrok bez otázky (kap. 20 mala otázku); Na zamyslenie výzva (20 výrok + otázka); koniec Eliasom a návratom k Coryatovým Talianom v poslednej vete. Vypustené neoverené (eunuchovia Márie, Boží trest, Ľudovít XIV. rukami, slovenský lyžičník).
+- Obrázky: 21-01 AI, 21-02 Bayeux, schéma 21-05. Kniha 251 strán.
