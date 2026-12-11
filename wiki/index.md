@@ -40,7 +40,7 @@
 - [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (napísaná)
 - [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (napísaná)
 - [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (napísaná)
-- [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (osnova)
+- [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (napísaná)
 - [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (osnova)
 - [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (osnova)
 - [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena (osnova)
@@ -82,6 +82,9 @@
 - [[osoby/ikeda-kikunae]] – glutamát z kombu, umami (kap. 20).
 - [[osoby/thomas-coryat]] – vidličky v Taliansku 1608 (kap. 21).
 - [[osoby/erazmus-rotterdamsky]] – O slušnosti detí 1530 (kap. 21).
+- [[osoby/evliya-celebi]] – sprievod cechov v Istanbule 1638 (kap. 22).
+- [[osoby/jean-chardin]] – Perzia, ryža a pilo, šerbet (kap. 22).
+- [[osoby/hans-dernschwam]] – faktor v Banskej Bystrici, Konštantínopol 1553 – 1555 (kap. 22).
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 
 ## Miesta
@@ -156,6 +159,7 @@
 - Kap. 19: [[pramene/soja-kvasenie]].
 - Kap. 20: [[pramene/japonsky-stol]].
 - Kap. 21: [[pramene/pribor]].
+- Kap. 22: [[pramene/osmani-perzia]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
