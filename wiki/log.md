@@ -242,3 +242,7 @@
 ## [2026-12-11] analýza | Porovnanie štýlu č. 1
 - Na pokyn autora: slovakistka, redaktor a štylometrista porovnali hlavný text kap. 1 – 4, 5 – 7, 16 – 18 a 21 – 23 (štylometrista celé 1 – 23 a E1, E2). Súhrn [[kontroly/styl-1]], plné správy v kontroly/styl-1/. Bez rozhodnutí.
 - Kap. 24: AI obrázok 24-01 skontrolovaný a uložený; plán čaká na výslovné schválenie.
+
+## [2026-12-11] redakcia | Protiváha v drift.md, pilot hlasu sprievodcu v kap. 19
+- drift.md: nový oddiel „Protiváha“ (autor). Rozhodnutie zapísané v [[rozhodnutia]].
+- Pilot jemnej redakcie v kap. 19 (štyri zásahy), evidencia tvarov v [[kontroly/hlas-redakcia]]. Etalón: E3 (prečítaný v tejto relácii), hlas.md. Čaká sa na autorov úsudok o dávke; potom kap. 16 – 23 po jednej.
