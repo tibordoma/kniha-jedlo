@@ -32,6 +32,12 @@ palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
 
 ## Obrázky
 - 22-01 sprievod cechov 1638 – AI (autor). Voľnosti: ľad ako dnešné kocky, zopár malých červených čiapok v dave pripomína fez (fez až po 1829).
+- 22-02 Levni, Surname-i Vehbi fol. 22b (1720), janičiari bežia k misám pilafu – voľné dielo (dodal autor).
+- 22-03 kuchyne Topkapı, Gryffindor 2007 – voľné dielo (dodal autor).
+- 22-04 mapa (Natural Earth): dve ríše, hranica zo Zuhábu ≈ dnešná hranica Iránu (ne_110m), Dernschwamova cesta, výrez Marmara s cestou ľadu, jachčále.
+- 22-05 schéma čelou a tahdig (+ Chardinovo pilo inak).
+- 22-06 jachčál v Majbode, Soheil46, CC BY-SA 4.0 (dodal autor).
+- Licencie: raw/licencie/Surname_22b.txt, Palace_kitchens_Topkapi_2007_002.txt, Yakhchal_meybod.txt.
 
 ## Otvorené otázky
 —

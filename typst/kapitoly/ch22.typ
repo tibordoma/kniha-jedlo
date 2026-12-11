@@ -26,9 +26,9 @@ Keď Osmani v roku 1453 dobyli Konštantínopol, postavili si sultáni na kopci 
 Kuchyne viedli účty. Knihy palácovej kuchyne, _matbah-i amire defterleri_, zaznamenávajú suroviny a mená jedál, a z palácových archívov sa dá zistiť, že už za Mehmeda~II., ktorý Konštantínopol dobyl, kupovali kuchári mrkvu, uhorky, baklažány, petržlen, špenát a mangold @ottoman-cuisine-wiki. Z takých účtov historici vedia, čo sa varilo, často presnejšie ako z receptov, lebo z 18.~storočia sa zachovalo len zopár rukopisov s receptami. Jedlo sa nosilo na stôl v čínskom porceláne. V 16.~storočí ho bolo v paláci asi štyristo kusov, v 17.~storočí vyše tritisícšesťsto a v 18.~storočí 16~566 kusov, a zbierka, ktorá z neho ostala, je dnes jednou z najväčších na svete @topkapi-wiki. Aj Evliyovi šerbetári niesli svoje nápoje v porcelánových miskách.
 
 #figure(
-  image("../obrazky/ch22/22-03-topkapi-kuchyne.jpg", width: 100%),
+  image("../obrazky/ch22/22-03-topkapi-kuchyne.jpg", width: 50%),
   placement: auto,
-  caption: [Kuchyne paláca Topkapı s komínmi, ktoré im po požiari v roku 1574 pridal Mimar Sinan. Dnes je v nich vystavená zbierka čínskeho porcelánu. FOTO-ZDROJ],
+  caption: [Kuchyne paláca Topkapı z druhého nádvoria. Nad kupolami a stĺporadím trčia komíny, ktoré kuchyniam po požiari v roku 1574 pridal Mimar Sinan. Dnes je v budovách vystavená zbierka čínskeho porcelánu. Foto: Gryffindor, 2007. Voľné dielo],
 ) <fig:kuchyne>
 
 Kuchyňa bola v Osmanskej ríši aj vojenskou vecou. Janičiari, sultánova pešia garda, boli rozdelení do práporov, ktoré sa volali _orta_, a na čele každého stál _çorbacı_, doslova polievkar. Celému zboru sa hovorilo _ocak_, ohnisko, a mnohé hodnosti mali mená podľa kuchynských úradov @janicari-wiki. Jedlo od sultána bolo znakom vernosti. Keď sultán janičiarom pri slávnosti dal pilaf a oni ho prijali, ukázali, že sú s ním spokojní. Keby ho odmietli, bolo by to verejné vyhlásenie nespokojnosti (obrázok~@fig:surname). Janičiari sa za tie stáročia vzbúrili mnohokrát a v roku 1622 zajali a zavraždili sultána Osmana~II. Zbor zrušil až v roku 1826 sultán Mahmud~II., keď dal jeho kasárne ostreľovať delami a tisíce janičiarov pobiť @janicari-wiki.
@@ -36,7 +36,7 @@ Kuchyňa bola v Osmanskej ríši aj vojenskou vecou. Janičiari, sultánova peš
 #figure(
   image("../obrazky/ch22/22-02-surname-pilaf.jpg", width: 55%),
   placement: auto,
-  caption: [Sultán hostí janičiarov šafranovým pilafom. Miniatúra z knihy _Surname-i Vehbi_, ktorá opisuje slávnosti v Istanbule v roku 1720. Palác Topkapı. Voľné dielo],
+  caption: [Janičiari sa pri sultánovej hostine rozbiehajú k misám so šafranovým pilafom. Tým, že jedlo prijali, dávali najavo, že sú so sultánom spokojní. Miniatúra maliara Levního z knihy _Surname-i Vehbi_, ktorá opisuje slávnosti v Istanbule v roku 1720. Palác Topkapı. Voľné dielo],
 ) <fig:surname>
 
 == Šerbet a sneh z Olympu
@@ -54,7 +54,7 @@ V Perzii si ľudia ľad aj vyrábali. Na okrajoch púští Dašt-e Kavír a Daš
 #figure(
   image("../obrazky/ch22/22-06-jachcal.jpg", width: 100%),
   placement: auto,
-  caption: [Jachčál, perzská ľadáreň. Pod kupolou z nepálených tehál je hlboký sklad na ľad. FOTO-ZDROJ],
+  caption: [Jachčál v Majbode v iránskej provincii Jazd. Pod hlinenou kupolou je hlboký sklad na ľad, pred ňou stojí dlhý múr, ktorý tienil nádrže s vodou. Foto: Soheil46, CC~BY-SA~4.0],
 ) <fig:jachcal>
 
 Európa sa od Osmanov naučila šerbet piť skôr, ako ho vedela zmraziť. Toskánsky veľkovojvoda Francesco~I. Medicejský si vraj v roku 1577 vyžiadal recept na „turecký sorbetto“ @ottoman-cuisine-wiki. Ako sa dá jedlo zmraziť, o tom európske pramene pred 16.~storočím nič nevedia. Najstarší známy opis, ako vyrobiť ľad umelo, zapísal v 13.~storočí sýrsky lekár a životopisec lekárov Ibn Abí Usajbia a pripísal ho ešte staršiemu autorovi. Európania sa naučili trik, na ktorý stačí ľad a soľ. Keď sa do ľadu nasype soľ, ľad sa začne topiť aj pod nulou, berie si na to teplo z okolia a zmes sa ochladí hlboko pod bod mrazu. Nádoba so smotanou alebo so šerbetom, ponorená do takej zmesi, zamrzne. V roku 1665 sa v Montpellieri predával zmrazený sorbet v nádobách ponorených do ľadu so sanitrou a v roku 1694 vyšli v knihe talianskeho kuchára Antonia Latiniho recepty na _sorbetti_, ktoré mali mať jemnosť „cukru a snehu“ @ice-cream-wiki. Z tureckého šerbetu sa po taliansky stal _sorbetto_ a po francúzsky _sorbet_ @sorbet-wiki. Často sa opakuje, že zmrzlinu priniesol do Talianska z Číny Marco Polo, no v jeho knihe o nej nie je ani slovo @ice-cream-wiki. S cestovinami to bolo rovnako.

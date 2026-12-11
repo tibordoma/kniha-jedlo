@@ -211,3 +211,10 @@
 - Pramene v origináli: Coryat 1611 (archive.org), Erazmus 1530 (Opera omnia 1703, archive.org), Li-ťi Čchü-li I (Wikizdroje), Komenský Orbis pictus (vyd. 1887, archive.org); Wikipedia (Fork, Maria Argyropoulina, Table knife, Catherine de' Medici, Chopsticks en/zh, Adab, Indian dining, Civilizing Process, On Civility in Children, Orbis pictus cs). [[pramene/pribor]], nové [[osoby/thomas-coryat]], [[osoby/erazmus-rotterdamsky]].
 - Krok 6: odsek za scénou výrok bez otázky (kap. 20 mala otázku); Na zamyslenie výzva (20 výrok + otázka); koniec Eliasom a návratom k Coryatovým Talianom v poslednej vete. Vypustené neoverené (eunuchovia Márie, Boží trest, Ľudovít XIV. rukami, slovenský lyžičník).
 - Obrázky: 21-01 AI, 21-02 Bayeux, schéma 21-05. Kniha 251 strán.
+
+## [2026-12-11] kapitola | Kap. 22 Pilaf a šerbet napísaná
+- Plán schválený (AI ilustrácia sprievodu cechov + „skontroluj, pokračuj“). **Etalón: E2 a E3 (celé, čítané v relácii); hlas.md, jazyk.md.**
+- Pramene v origináli: Evliya Çelebi, Hammer 1846 (archive.org) – cechy, ľadári, spor mäsiarov s kupcami, zerde, káva; Chardin 1720 zv. 2 (archive.org) – ryža, pilo, šerbet, maslo. Wikipedia: Topkapı Palace, Ottoman cuisine, Janissary, Murad IV, Sharbat, Yakhchāl, Ice cream, Sorbet, Safavid Iran, Jean Chardin, Iranian cuisine, Pilaf, Scorched rice, Hans Dernschwam (de/en), Novozámocký ejálet (sk). [[pramene/osmani-perzia]], nové [[osoby/evliya-celebi]], [[osoby/jean-chardin]], [[osoby/hans-dernschwam]].
+- Vypustené neoverené: prevracanie kotlov janičiarmi (bez prameňa), shade-wall výšky, sarúdž, „400 pred n. l.“ pre šerbet so snehom.
+- Krok 6: odsek za scénou bez otázky, Evliya v samostatnom odseku; bez Mýtu a Na zamyslenie (Marco Polo vetou v texte); U nás začína citátom; vymenené formulky „ešte sa dostaneme“ a „…, nevieme.“; most nevyzrádza Šázilího (kap. 23).
+- Obrázky: 22-01 AI, 22-02 Surname 22b, 22-03 Topkapı, 22-04 mapa, 22-05 schéma, 22-06 jachčál (fotky dodal autor). Kniha 265 strán.
