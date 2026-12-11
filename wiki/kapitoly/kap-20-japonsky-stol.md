@@ -29,7 +29,7 @@ budhistické zákazy, suši ako konzerva, objav umami.
 - Koniec: uznanie umami (1985, 2000) a Ikeda medzi desiatimi vynálezcami (fakt).
 
 ## Obrázky
-- 20-02 funazuši, Maibara 2022 (WikiTaro, CC0). Hirošige „Bowl of Sushi“ sa nestiahol (Wikimedia obmedzuje) – odkaz autorovi.
+- 20-02 funazuši, Maibara 2022 (WikiTaro, CC0). 20-03 Hirošige, misa so suši – dodal autor (PD).
 - 20-04 mapa cesty kombu (mapa20.py), 20-05 schéma dáši (dasi.py).
 - 20-01 Ikeda v laboratóriu – AI (autor). Voľnosti: vzorce na tabuli v dnešnom zápise, kadičky so stupnicou skôr neskoršie.
 

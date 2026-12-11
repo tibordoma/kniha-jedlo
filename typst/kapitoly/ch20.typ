@@ -65,7 +65,13 @@ Pre takto naloženú rybu sa v čínskych záznamoch od 2.~storočia používal 
   image("../obrazky/ch20/20-02-funazusi.jpg", width: 72%),
   placement: auto,
   caption: [Funazuši z karasa, ktorý mesiace kvasil v ryži, v reštaurácii v Maibare pri jazere Biwa (2022). Oranžové sú ikry. Foto: WikiTaro (CC0), Wikimedia Commons],
-) <fig:funazusi> V 14. až 16.~storočí si Japonci zvykli nechať rybu kvasiť kratšie a jesť ju aj s ryžou, ktorá bola trochu kyslá. A v období Edo kvasenie vynechali úplne. Ryžu namiesto neho okyslili octom, a suši sa tak dalo jesť hneď. Kuchárska kniha z roku 1689 už opisuje „rýchle suši“ a iná z roku 1728 radí poliať octom suši lisované v drevenej forme @sushi-wiki. Edoský ocot na suši bol červený a robil sa z kalu, ktorý ostal po lisovaní saké. Suši teda stálo na dvoch kvaseniach z predchádzajúcej kapitoly naraz. V 20. rokoch 19.~storočia, ako sa traduje, začal kuchár Hanaja Johei v edoskej štvrti Rjógoku tlačiť do ruky hrudky ryže s plátkom čerstvej ryby navrchu @sushi-wiki. Bolo to rýchle jedlo edoských mešťanov a hrudky ryže boli asi trikrát väčšie ako dnes. Z konzervy sa stalo rýchle občerstvenie a z rýchleho občerstvenia o poldruha storočia neskôr jedno z najslávnejších jedál sveta.
+) <fig:funazusi> V 14. až 16.~storočí si Japonci zvykli nechať rybu kvasiť kratšie a jesť ju aj s ryžou, ktorá bola trochu kyslá. A v období Edo kvasenie vynechali úplne. Ryžu namiesto neho okyslili octom, a suši sa tak dalo jesť hneď. Kuchárska kniha z roku 1689 už opisuje „rýchle suši“ a iná z roku 1728 radí poliať octom suši lisované v drevenej forme @sushi-wiki. Edoský ocot na suši bol červený a robil sa z kalu, ktorý ostal po lisovaní saké. Suši teda stálo na dvoch kvaseniach z predchádzajúcej kapitoly naraz. V 20. rokoch 19.~storočia, ako sa traduje, začal kuchár Hanaja Johei v edoskej štvrti Rjógoku tlačiť do ruky hrudky ryže s plátkom čerstvej ryby navrchu @sushi-wiki. Bolo to rýchle jedlo edoských mešťanov a hrudky ryže boli asi trikrát väčšie ako dnes. Ako vyzerala misa edoského suši, ukazuje drevorez majstra Hirošigeho z 19.~storočia (obrázok~@fig:hirosige).
+
+#figure(
+  image("../obrazky/ch20/20-03-hirosige-susi.jpg", width: 85%),
+  placement: auto,
+  caption: [Misa so suši na drevoreze Utagawu Hirošigeho (1797 – 1858), určenom na vejár. Navrchu sú nigiri s krevetou a rybou, vpredu rolky. Voľné dielo, Wikimedia Commons],
+) <fig:hirosige> Z konzervy sa stalo rýchle občerstvenie a z rýchleho občerstvenia o poldruha storočia neskôr jedno z najslávnejších jedál sveta.
 
 == Piata chuť
 
