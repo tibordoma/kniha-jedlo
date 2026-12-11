@@ -246,3 +246,8 @@
 ## [2026-12-11] redakcia | Protiváha v drift.md, pilot hlasu sprievodcu v kap. 19
 - drift.md: nový oddiel „Protiváha“ (autor). Rozhodnutie zapísané v [[rozhodnutia]].
 - Pilot jemnej redakcie v kap. 19 (štyri zásahy), evidencia tvarov v [[kontroly/hlas-redakcia]]. Etalón: E3 (prečítaný v tejto relácii), hlas.md. Čaká sa na autorov úsudok o dávke; potom kap. 16 – 23 po jednej.
+
+## [2026-12-11] redakcia | Hlas sprievodcu v kap. 16 – 23
+- Pilot kap. 19 schválený; autor zjednodušil dve súvetia v kap. 19 (Pasteur, kódži v Japonsku) – bez nového pravidla.
+- Kap. 16, 17, 18, 21, 22, 23 po jednej (1 – 4 zásahy), kap. 20 bez zásahu. Tvary v [[kontroly/hlas-redakcia]]; „dávať za pravdu“ sa objavilo trikrát, v 21 a 23 nahradené. Kniha 277 strán, nič pod 7 pt.
+- Ďalej: kap. 10 – 15 (podľa rozhodnutia o rozsahu), plán kap. 24 čaká na schválenie.
