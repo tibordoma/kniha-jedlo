@@ -150,7 +150,7 @@
 #include "kapitoly/ch18.typ"
 #include "kapitoly/ch19.typ"
 #include "kapitoly/ch20.typ"
-// #include "kapitoly/ch21.typ"  // 21. Prsty, paličky a vidlička: ako sa jedlo dostane do úst
+#include "kapitoly/ch21.typ"
 // #include "kapitoly/ch22.typ"  // 22. Pilaf a šerbet: Istanbul a Isfahán
 // #include "kapitoly/ch23.typ"  // 23. Káva: z Etiópie a Jemenu do kaviarní
 

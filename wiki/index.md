@@ -39,7 +39,7 @@
 - [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (napísaná)
 - [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (napísaná)
 - [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (napísaná)
-- [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (osnova)
+- [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (napísaná)
 - [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (osnova)
 - [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (osnova)
 - [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (osnova)
@@ -80,6 +80,8 @@
 - [[osoby/lu-ju]] – Kniha o čaji (kap. 18).
 - [[osoby/chuej-cung]] – cisár, Rozprava o čaji (kap. 18).
 - [[osoby/ikeda-kikunae]] – glutamát z kombu, umami (kap. 20).
+- [[osoby/thomas-coryat]] – vidličky v Taliansku 1608 (kap. 21).
+- [[osoby/erazmus-rotterdamsky]] – O slušnosti detí 1530 (kap. 21).
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 
 ## Miesta
@@ -153,6 +155,7 @@
 - Kap. 18: [[pramene/caj-cina]].
 - Kap. 19: [[pramene/soja-kvasenie]].
 - Kap. 20: [[pramene/japonsky-stol]].
+- Kap. 21: [[pramene/pribor]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
