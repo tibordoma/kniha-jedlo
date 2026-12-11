@@ -1,7 +1,7 @@
 # Kapitola 24: Muškátový oriešok: Banda a VOC
 
 - Časť: V. Výmena svetov
-- Stav: plán schválený, rešerš
+- Stav: napísaná (2026-12-11), čaká na fotku Fort Belgica od autora
 - Súbor: `typst/kapitoly/ch24.typ`
 - Predchádzajúca: [[kapitoly/kap-23-kava]] · Nasledujúca: [[kapitoly/kap-25-kolumbovska-vymena]]
 
@@ -20,13 +20,15 @@ ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 
 ## Most
 - Dnu (posledná veta predchádzajúcej kapitoly): kap. 23 sa končí uzavretím časti IV – „…a kto to chcel mať, musel sa oň postarať na druhom konci sveta.“ Predtým: Holanďania odniesli sadenice kávovníka do Východnej Indie.
-- Von (prvá veta nasledujúcej kapitoly): —
+- Von: „Kým Holanďania strážili stromy na niekoľkých ostrovčekoch na druhom konci sveta, cez Atlantik už dávno putovali rastliny, ktoré strážiť nevedel nikto.“ (kap. 25 Kolumbovská výmena)
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- [[plodiny/muskatovy-oriesok]], [[osoby/jan-pieterszoon-coen]], [[pramene/banda-voc]]. Vysvetlené tu: VOC (akcie, burza), orang kaya, perken/perkenier, uti possidetis, myristicín, punč (arak). Spätne: kap. 13 (korenie z ruky do ruky), predhovor (Breda), kap. 23 (sadenice kávovníka).
+- Hlas sprievodcu: otázka „Bolo sprisahanie… skutočné?“ (detektív: Van der Chijs, chýbajúce spisy), stanovisko ku genocíde (súčasníci 1622), „Kam sa všetok ten muškát podel?“.
 
 ## Obrázky
-—
+- 24-01 AI scéna (autor). 24-02 Köhler 1887 (PD). 24-03 mapa Bandy z cestopisu 2. holandskej výpravy, Amsterdam 1600, Rijksmuseum (PD). 24-04 mapa (Natural Earth, výrez Banda schematicky; skript mapa24.py). 24-05 schéma plodu (plod24.py). 24-06 Fort Belgica, David Stanley, CC BY 2.0 – nestiahnuté (429), v texte zakomentované, čaká na autora.
+- Licencie: raw/licencie/Fort_Belgica_48250814991.txt, Kaart_van_de_Banda-eilanden_1599.txt, Myristica_fragrans_Kohler.txt.
 
 ## Otvorené otázky
 - Kontrola časti IV (A9, autor 2026-12-11): kap. 23 končí tým, že Holanďania odniesli sadenice kávovníka do kolónií. Kap. 24 má povedať, kto kávu na Jáve pestoval: od začiatku 18. stor. ju miestni roľníci museli odvádzať Holanďanom v povinných dodávkach (overiť v prameni; neskôr kultúrny systém 19. stor.).

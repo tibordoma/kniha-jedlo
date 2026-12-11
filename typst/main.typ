@@ -154,8 +154,8 @@
 #include "kapitoly/ch22.typ"  // 22. Pilaf a šerbet: Istanbul a Isfahán
 #include "kapitoly/ch23.typ"  // 23. Káva: z Etiópie a Jemenu do kaviarní
 
-// #part[Výmena svetov]
-// #include "kapitoly/ch24.typ"  // 24. Muškátový oriešok: Banda a VOC
+#part[Výmena svetov]
+#include "kapitoly/ch24.typ"  // 24. Muškátový oriešok: Banda a VOC
 // #include "kapitoly/ch25.typ"  // 25. Kolumbovská výmena
 // #include "kapitoly/ch26.typ"  // 26. Čili dobýva svet: Sečuán, kimči, kari, paprika
 // #include "kapitoly/ch27.typ"  // 27. Cukor a rum

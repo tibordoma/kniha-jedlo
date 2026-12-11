@@ -255,3 +255,9 @@
 ## [2026-12-11] redakcia | Hlas sprievodcu v kap. 10 – 15; plán kap. 24 schválený
 - Kap. 11 (zdvojená veta), 12 (stanovisko k ťavám v Biblii), 13 a 14 (formulka „…, nevieme.“), kap. 10 a 15 bez zásahu. [[kontroly/hlas-redakcia]].
 - Plán kap. 24 schválený autorom a zapísaný do stránky kapitoly; začína rešerš.
+
+## [2026-12-11] kapitola | Kap. 24 Muškátový oriešok: Banda a VOC napísaná – začiatok časti V
+- Pramene v origináli: Van der Chijs 1886, s. 156 – 159 (mučenie, súd a poprava 8. 5. 1621 v lejaku, „myn Heeren, en isser dan geen genade?“, Verhael 1622: 44 popravených, „bojovali za slobodu svojej krajiny“) – raw/pramene/chijs-1886-banda-1621.txt; Osbeck 1771 (recept na arakový punč s muškátom, poznámka prekladateľa) – raw/pramene/osbeck-1771-punc.txt. Wikipedia: Dutch conquest of the Banda Islands, Nutmeg, Myristicin, Run, Treaty of Breda, Coen, VOC, Clove, Poivre, Grenada, Punch, Coffee production in Indonesia. [[pramene/banda-voc]], [[plodiny/muskatovy-oriesok]], [[osoby/jan-pieterszoon-coen]].
+- Etalón pred písaním: E3 (celý, v tejto relácii), E2 (časti o korení a Molukách), hlas.md.
+- Hlas sprievodcu podľa rozhodnutia 2026-12-11: otázka bez istej odpovede (sprisahanie; spisy sa nezachovali), stanovisko (genocída – kritika už v roku 1622), detektív (Van der Chijs). Krok 6: scéna sa nezačína dátumom (dátum v 2. vete), odsek za scénou protikladom, koniec úvahou s krátkym návratom k ohrade a mostom k Atlantiku (kap. 21 – 23 sa k scéne nevracali).
+- Obrázky: 24-01 AI, 24-02 Köhler, 24-03 mapa 1600, 24-04 mapa, 24-05 schéma plodu; 24-06 Fort Belgica čaká na autora (Wikimedia 429). Kniha 291 strán, nič pod 7 pt.

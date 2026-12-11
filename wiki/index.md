@@ -44,7 +44,7 @@
 - [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (napísaná)
 - [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (napísaná)
 - [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (napísaná)
-- [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (osnova)
+- [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (napísaná)
 - [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena (osnova)
 - [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (osnova)
 - [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum (osnova)

@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = Fort Belgica (1611) at Banda Neira, Central Maluku, is the largest extant Dutch fort in Indonesia.
+| Source      = [https://www.flickr.com/photos/davidstanleytravel/48250814991/ Fort Belgica]
+| Date        = 2019-03-27 15:17
+| Author      = [https://www.flickr.com/people/79721788@N00 David Stanley] from Nanaimo, Canada
+| Permission  = 
+| other_versions=
+}}
+{{Location dec|-4.525906|129.898545|source:Flickr}}
+
+=={{int:license-header}}==
+{{cc-by-2.0}}
+{{FlickreviewR|status=passed|author=D-Stanley|sourceurl=https://flickr.com/photos/79721788@N00/48250814991|archive=https://web.archive.org/web/20200509215632/https://flickr.com/photos/79721788@N00/48250814991|reviewdate=2019-07-18 11:43:46|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}
+Category:Bandanaira
+
+[[Category:Fort Belgica]]
+[[Category:Photographs by David Stanley]]
