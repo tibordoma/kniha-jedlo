@@ -41,7 +41,7 @@
 - [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (napísaná)
 - [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (napísaná)
 - [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (napísaná)
-- [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (osnova)
+- [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (napísaná)
 - [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (osnova)
 - [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena (osnova)
 - [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (osnova)
@@ -85,6 +85,8 @@
 - [[osoby/evliya-celebi]] – sprievod cechov v Istanbule 1638 (kap. 22).
 - [[osoby/jean-chardin]] – Perzia, ryža a pilo, šerbet (kap. 22).
 - [[osoby/hans-dernschwam]] – faktor v Banskej Bystrici, Konštantínopol 1553 – 1555 (kap. 22).
+- [[osoby/dzaziri]] – kniha na obranu kávy, zápisnica z Mekky 1511 (kap. 23).
+- [[osoby/pasqua-rosee]] – prvá londýnska kaviareň 1652 (kap. 23).
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 
 ## Miesta
@@ -138,6 +140,7 @@
 - [[plodiny/caj]] – čajovník, zelený a čierny čaj, čaj za kone, čaj/tea (kap. 18).
 - [[plodiny/soja]] – sója, pasty, omáčka, tofu (kap. 19).
 - [[plodiny/kombu]] – riasa, cesta kombu, dáši (kap. 20).
+- [[plodiny/kava]] – kávovník arabský, kofeín (kap. 23).
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
 
 ## Pramene
@@ -160,6 +163,7 @@
 - Kap. 20: [[pramene/japonsky-stol]].
 - Kap. 21: [[pramene/pribor]].
 - Kap. 22: [[pramene/osmani-perzia]].
+- Kap. 23: [[pramene/kava]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 

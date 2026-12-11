@@ -152,7 +152,7 @@
 #include "kapitoly/ch20.typ"
 #include "kapitoly/ch21.typ"
 #include "kapitoly/ch22.typ"  // 22. Pilaf a šerbet: Istanbul a Isfahán
-// #include "kapitoly/ch23.typ"  // 23. Káva: z Etiópie a Jemenu do kaviarní
+#include "kapitoly/ch23.typ"  // 23. Káva: z Etiópie a Jemenu do kaviarní
 
 // #part[Výmena svetov]
 // #include "kapitoly/ch24.typ"  // 24. Muškátový oriešok: Banda a VOC

@@ -218,3 +218,11 @@
 - Vypustené neoverené: prevracanie kotlov janičiarmi (bez prameňa), shade-wall výšky, sarúdž, „400 pred n. l.“ pre šerbet so snehom.
 - Krok 6: odsek za scénou bez otázky, Evliya v samostatnom odseku; bez Mýtu a Na zamyslenie (Marco Polo vetou v texte); U nás začína citátom; vymenené formulky „ešte sa dostaneme“ a „…, nevieme.“; most nevyzrádza Šázilího (kap. 23).
 - Obrázky: 22-01 AI, 22-02 Surname 22b, 22-03 Topkapı, 22-04 mapa, 22-05 schéma, 22-06 jachčál (fotky dodal autor). Kniha 265 strán.
+
+## [2026-12-11] kapitola | Kap. 23 Káva napísaná – koniec časti IV
+- Plán schválený (AI ilustrácia Mekka 1511 + „skontroluj, pokračuj“). **Etalón: E2 a E3 (celé, čítané v relácii); hlas.md, jazyk.md.**
+- Pramene v origináli: al-Džazírí vo franc. preklade de Sacy 1826 (archive.org) – zápisnica z Mekky 917/1511, Ibn Abd al-Ghaffár o súfijoch pri al-Azhare; leták Pasqua Rosée 1652 (prepis z fotografie); Evliya (Hammer 1846) – meddahovia, mlyn a pražiareň kávy; Rauwolf 1573 cez Ukers 1922. Wikipedia: History of coffee, Coffea arabica, Caffeine, Coffee roasting, Ottoman coffeehouse, Pasqua Rosée, English coffeehouses, Coffeehouse, Kulczycki, Národné divadlo Košice (sk). [[pramene/kava]], nové [[osoby/dzaziri]], [[osoby/pasqua-rosee]], [[plodiny/kava]].
+- Nepoužité: Ukers ako prameň pre Istanbul a Köprülü (chyby), Pečevího originál (nedostupný – len cez Wikipediu), Soliman Aga 1669 (citation needed), Green o „opitom Anglicku“ len ako sporný názor.
+- Krok 6: odsek za scénou končí zdôvodnením zákazu (nie otázkou ani aforizmom); rámčeky karta + Z prameňa + Mýtus + U nás (bez Na cestách, Na zamyslenie); koniec mostom k Holanďanom, nie návratom k scéne (kap. 21 sa vrátila); vymenené „o štyristo rokov“ a dvojité „pri ohni“.
+- Obrázky: 23-01 AI, 23-02 Melling, 23-03 Mokka, 23-04 mapa, 23-05 schéma, 23-06 londýnska kaviareň. Kniha 275 strán.
+- Časť IV (kap. 16 – 23) dokončená – pripomenúť autorovi nezávislú kontrolu časti IV.
