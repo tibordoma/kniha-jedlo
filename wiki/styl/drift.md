@@ -16,6 +16,9 @@ Doteraz sa takto opakovali:
 - hádankový most v samostatnom odseku (kap. 10 – 14);
 - formulky „lepšie ako ktokoľvek“, „ešte sa k tomu dostaneme“, „…, nevieme.“
 
+## Protiváha
+Je v kapitole miesto, kde rozprávač s čitateľom premýšľa, váži alebo prizná, čo nevieme? To je hlas knihy, tikom je len rovnaký tvar. Pri oprave tiku sa preformuluje tvar, funkcia ostane (autor 2026-12-11; pozri `wiki/kontroly/styl-1.md`).
+
 ## 1. Scéna a odsek za ňou
 Je v scéne udalosť alebo skutočný človek? Neprešiel do scény výklad?
 - Zvrhlo sa: kap. 1 (výklad v kurzíve scény), kap. 4 – 6 (anonymné scény pri ohni), kap. 11 – 15 (rovnaké otázky za scénou).
