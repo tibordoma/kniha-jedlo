@@ -59,7 +59,7 @@ Plavbe z Afriky do Ameriky hovorili Angličania prostredná cesta. Na britských
 
 #mapa(
   image("../obrazky/ch27/27-03-mapa.svg", width: 100%),
-  [Atlantický obchod v 17. a 18.~storočí. Najväčšie toky ľudí smerovali do Brazílie a na karibské ostrovy, často priamo, bez zastávky v Európe. Natural Earth],
+  [Atlantický obchod s ľuďmi, cukrom a rumom, najsilnejší v 18.~storočí. Najväčšie toky ľudí smerovali do Brazílie a na karibské ostrovy. Lode z Brazílie sa plavili do Angoly a späť priamo, bez cesty cez Európu. Natural Earth],
   placement: auto,
 ) <map:atlantik>
 

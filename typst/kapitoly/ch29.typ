@@ -79,7 +79,7 @@ Na jar 1840 vyplávala z Indie flotila šestnástich vojnových lodí a vyše tr
 #figure(
   image("../obrazky/ch29/29-02-nemesis.jpg", width: 100%),
   placement: auto,
-  caption: [Loď _Nemesis_ (vpravo vzadu) ničí 7.~januára 1841 čínske vojnové džonky v bitke pri Čchuan-pi. O pol roka skôr sa stala prvou železnou loďou, ktorá obišla mys Dobrej nádeje @nemesis-wiki. Farebná rytina podľa Edwarda Duncana (1843), voľné dielo, Wikimedia Commons],
+  caption: [Loď _Nemesis_ (vpravo vzadu) ničí 7.~januára 1841 čínske vojnové džonky v bitke pri Čchuan-pi. O pol roka skôr sa stala prvou železnou loďou, ktorá obišla mys Dobrej nádeje @nemesis-wiki. Farebná akvatinta Edwarda Duncana (1843), voľné dielo, Wikimedia Commons],
 ) <fig:nemesis>
 
 Mier podpísali 29.~augusta 1842 na britskej lodi _Cornwallis_ pred Nankingom. Čína musela otvoriť britským kupcom päť prístavov – Kanton, Sia-men, Fu-čou, Ning-po a Šanghaj –, navždy postúpiť Hongkong a zaplatiť dvadsaťjeden miliónov strieborných dolárov. Šesť miliónov z nich zmluva výslovne určila ako hodnotu ópia, ktoré kupci v roku 1839 vydali Linovi, ďalšie išli na dlhy kupcov z Kohongu a na náklady vojny @nanking1842. O tom, či je obchod s ópiom dovolený, však zmluva nepovedala ani slovo. Doplnková zmluva z nasledujúceho roka potom vyňala Britov v Číne spod čínskych súdov @first-opium-war-wiki.

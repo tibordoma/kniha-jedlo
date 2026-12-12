@@ -96,7 +96,7 @@ Monopol, za ktorý zaplatili životom tisíce ľudí, sa napokon zlomil tak ľah
 
 #mapa(
   image("../obrazky/ch24/24-04-mapa.svg", width: 100%),
-  [Ostrovy korenia a cesty muškátu. Výrez: súostrovie Banda s Banda Neira, Lontorom, Runom a Ai. Veľká mapa: Moluky s Ternate a Ambonom, Malaka, Batávia a cesty, ktorými sa sadenice muškátovníka a klinčekovníka dostali na Maurícius, Cejlón, Zanzibar a Grenadu. Natural Earth],
+  [Ostrovy korenia a cesty muškátu. Výrez: súostrovie Banda s Banda Neira, Lontorom, Runom a Ai. Veľká mapa: Moluky s Ternate a Ambonom, Malaka, Batávia a cesty, ktorými sa sadenice muškátovníka a klinčekovníka dostali cez Penang a Bencoolen na Cejlón, na Maurícius, Zanzibar a Grenadu. Singapur založili Briti až v roku 1819. Natural Earth],
   placement: auto,
 ) <map:banda>
 

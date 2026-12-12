@@ -17,6 +17,7 @@
 - [[kontroly/cast-2]] – nezávislá kontrola časti II (7 rolí), 2026-12-06.
 - [[kontroly/cast-3]] – nezávislá kontrola časti III (7 rolí), 2026-12-09 – 10; rozhodnutia autora zapracované.
 - [[kontroly/cast-4]] – nezávislá kontrola časti IV (7 rolí), 2026-12-11; oddiel A čaká na autora.
+- [[kontroly/cast-5]] – nezávislá kontrola časti V (7 rolí), 2026-12-12; oddiel A (33 bodov) čaká na autora; správy a protokoly opráv v kontroly/cast-5/.
 - [[kontroly/styl-1]] – porovnanie štýlu hlavného textu kap. 1 – 4, 5 – 7, 16 – 18, 21 – 23 (slovakistka, redaktor, štylometrista), 2026-12-11; len analýza.
 - [[kontroly/lint-1]] – prvý lint wiki (2026-12-10).
 

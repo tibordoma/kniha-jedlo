@@ -82,7 +82,7 @@ Takmer storočie po príchode bolo čili v Číne kvetinou. Jesť ho začali naj
 
 #mapa(
   image("../obrazky/ch26/26-03-mapa.svg", width: 100%),
-  [Ako čili obišlo svet. Letopočty sú najstaršie písomné zmienky, nie dátumy príchodu. Cesty do Indie a do Číny sú len pravdepodobné a historici sa o ne prú. Natural Earth],
+  [Ako čili obišlo svet. Letopočty sú najstaršie písomné zmienky, nie dátumy príchodu; pri Japonsku sú to dva tradované roky príchodu. Cesty do Indie a do Číny sú len pravdepodobné a historici sa o ne prú. Natural Earth],
   placement: auto,
 ) <map:cili>
 
