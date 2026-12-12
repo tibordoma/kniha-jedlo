@@ -262,3 +262,9 @@
 - Hlas sprievodcu podľa rozhodnutia 2026-12-11: otázka bez istej odpovede (sprisahanie; spisy sa nezachovali), stanovisko (genocída – kritika už v roku 1622), detektív (Van der Chijs). Krok 6: scéna sa nezačína dátumom (dátum v 2. vete), odsek za scénou protikladom, koniec úvahou s krátkym návratom k ohrade a mostom k Atlantiku (kap. 21 – 23 sa k scéne nevracali).
 - Obrázky: 24-01 AI, 24-02 Köhler, 24-03 mapa 1600, 24-04 mapa, 24-05 schéma plodu; 24-06 Fort Belgica čaká na autora (Wikimedia 429). Kniha 291 strán, nič pod 7 pt.
 - Fort Belgica (24-06) dodal autor, obrázok zapnutý.
+
+## [2026-12-12] kapitola | Kap. 25 Kolumbovská výmena napísaná
+- Pramene v origináli: Major 1870 (Chanca – zelenina za 8 dní, ages, tretina chorá; Kolumbov memoriál pre Torresa 30. 1. 1494 – pšenica, vinič, trstina sa ujala, „tu niet zvierat…“, jazdci vymenili kone) – raw/pramene/major-1870-kolumbus-druha-vyprava.txt; Fridrich II. 1756/1757 (cez de.wikipedia/Lipius 1763) – raw/pramene/fridrich-1756-kartoffelbefehl.txt; Nunn – Qian 2011 (abstrakt cez OpenAlex). Wikipedia: Columbian exchange, La Isabela, Plains Indians, Population history…, Cassava, Sweet potato, Tomato, Latini, History of the potato, Potato Edict, Parmentier, Peruvian/Chilean wine, sk Ľuľok zemiakový. [[pramene/kolumbovska-vymena]].
+- Etalón: E3 (celý v relácii), E2 (časť o dobytí a chorobách – neopakovať), hlas.md. 6 podkapitol, ~3200 slov.
+- Hlas sprievodcu: otázka „Bola to choroba?“ so stanoviskom (Reséndez), rozpätie odhadov, otvorené polia, Earle, Nunn – Qian; otázky zredukované z 5 na 3 (aby sa neopakovalo „Prečo…?“). Krok 6: scéna obrazom, dátum v 2. vete; koniec návratom k La Isabele a hádankovým mostom k čili (kap. 24 mala obyčajný most).
+- Obrázky: 25-01 AI, 25-04 mapa, 25-05 schéma; Clusius a Warthmüller čakajú na autora (Wikimedia 429). Kniha 299 strán, nič pod 7 pt.
