@@ -1,7 +1,7 @@
 # Kapitola 4: Sorgo, jam a africká ryža
 
 - Časť: I. Prvé sústa
-- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká na pripomienky autora
 - Opravy po kontrole: Djenné-Djeno (pôvodný pravopis), scéna s cudzím člnom (meď a korálky zo severu), mesto bez citadely, Tilemsi na severovýchode, Ibn Battúta (spísané 1355, pochvala Mali), Fields-Blacková, Mýtus o melóne, Na cestách a fotka mešity pri delte Nigeru.
 - Súbor: `typst/kapitoly/ch04.typ`
 - Predchádzajúca: [[kapitoly/kap-03-ryza-a-proso]] · Nasledujúca: [[kapitoly/kap-05-kukurica-a-fazula]]

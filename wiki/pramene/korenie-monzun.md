@@ -5,7 +5,7 @@
 - https://ioa.ucla.edu/press/berenike ; https://bmcr.brynmawr.edu/?p=25117 ; https://www1.udel.edu/researchmagazine/issue/vol3_no1_humanities/secrets_of_berenike.html
 
 ## Ramesse II.
-- Zrnká čierneho korenia v nosových dierkach múmie (zomrel 1213 pred n. l.) – pri balzamovaní; najstarší doklad korenia mimo Indie. Kto ich našiel a kedy – nejednoznačné (nie nutne pri parížskom výskume 1976). https://australian.museum/learn/news/blog/food-culture-what-happened-to-pepper/
+- Zrnká čierneho korenia v nosových dierkach múmie (zomrel 1213 pred n. l.) – pri balzamovaní; „najstarší doklad korenia mimo Indie“ zdroj netvrdí – v knihe „jeden z najstarších dokladov“ [opravené pri lint-1]. Kto ich našiel a kedy – nejednoznačné (nie nutne pri parížskom výskume 1976). https://australian.museum/learn/news/blog/food-culture-what-happened-to-pepper/
 
 ## Plínius (raw/pramene/plinius-vi-100-106-india-rackham.txt, plinius-xii-26-29-korenie-rackham.txt)
 - VI 101: India každý rok odčerpá najmenej 50 miliónov sesterciov, tovar sa predáva so stonásobným ziskom.

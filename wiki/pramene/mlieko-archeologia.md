@@ -1,5 +1,5 @@
 # Mlieko v archeológii
 - `evershed2008` (Nature 455: 528–531): vyše 2200 nádob z Blízkeho východu a juhovýchodnej Európy (7. – 5. tisícročie pred n. l.); mlieko sa používalo už v 7. tisícročí pred n. l., najmä v severozápadnej Anatólii (dobytok); pred rokom 6500 pred n. l. sa mlieko spracúvalo a skladovalo. ISTÉ.
 - `salque2013` (Nature 493: 522–525): sitká z Kujávie (Poľsko), asi 7000 rokov (5. tisícročie? – „6. tisícročie pred n. l.“ v názve; správy 7000 – 7500 rokov); mliečny tuk v sitkách → oddeľovanie zrazeniny od srvátky = syr; najstarší priamy doklad. ISTÉ.
-- `outram2009` (Science 323: 1332–1335): Botai (Kazachstan), asi 3500 pred n. l., kobylie mlieko v nádobách, opotrebenie zubov od zubadla. ISTÉ.
+- `outram2009` (Science 323: 1332–1335): Botai (Kazachstan), asi 3500 pred n. l., kobylie mlieko v nádobách, opotrebenie zubov od zubadla. ISTÉ podľa autorov; výklad zubadla je dnes sporný (Taylor a Barrón-Ortiz 2021; botajské kone sú predkami Převaľského koní, Gaunitz 2018) – oprava z kontroly časti I.
 - `wilkin2021` (Nature 598: 629–633): bielkoviny mlieka v zubnom kameni 56 ľudí zo stepi; pred dobou bronzovou vyše 90 % bez mlieka, v ranej dobe bronzovej (jamová kultúra) 94 % pilo mlieko (krava, ovca, koza, výnimočne kôň); laktáza bola vtedy zriedkavá – zrejme kvasené mlieko. ISTÉ.

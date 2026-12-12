@@ -1,7 +1,7 @@
 # Kapitola 6: Stádo a mlieko: laktáza, kumys a bryndza
 
 - Časť: I. Prvé sústa
-- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká, kým ju autor prečíta
+- Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká na pripomienky autora
 - Opravy po kontrole: nová podkapitola „Stádo: od praturov a diviakov k domácim zvieratám“ (Zeder a Hesse 2000, Bollongino 2012, Frantz 2019, pratur 1627), africké mlieko (Dunne 2012 Takarkori, Tishkoff 2007), laktóza: netvorenie laktázy ≠ choroba, Evershed 2022 ako hypotéza, Botai sporné, valasi (salašníctvo, valašské právo), pojem laktáza zrušený, šípka valašskej kolonizácie na mape.
 - Súbor: `typst/kapitoly/ch06.typ`
 - Predchádzajúca: [[kapitoly/kap-05-kukurica-a-fazula]] · Nasledujúca: [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]]

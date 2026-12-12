@@ -1,7 +1,7 @@
 # Kapitola 11: Soľ: od Hallstattu po Solivar
 
 - Časť: III. Cesty vône
-- Stav: napísaná (2026-12-06), čaká na pripomienky autora
+- Stav: napísaná (2026-12-06), opravená a rozšírená po kontrole časti III (2026-12-09 – 10, [[kontroly/cast-3]]); čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch11.typ`
 - Predchádzajúca: [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] · Nasledujúca: [[kapitoly/kap-12-kadidlova-cesta]]
 

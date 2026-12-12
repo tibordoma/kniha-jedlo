@@ -144,21 +144,21 @@
 #include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru
 #include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik
 
-// #part[Stredoveké stoly]
-// #include "kapitoly/ch16.typ"  // 16. Chlieb, chmeľ a pôst: stredná Európa
-// #include "kapitoly/ch17.typ"  // 17. Sleď a treska: more ako pôstna špajza
-// #include "kapitoly/ch18.typ"  // 18. Čaj v Číne: od lieku po čaj za kone
-// #include "kapitoly/ch19.typ"  // 19. Sója, saké a umami: kvasená Ázia
-// #include "kapitoly/ch20.typ"  // 20. Japonský stôl: ryža, ryby a zákaz mäsa
-// #include "kapitoly/ch21.typ"  // 21. Prsty, paličky a vidlička: ako sa jedlo dostane do úst
-// #include "kapitoly/ch22.typ"  // 22. Pilaf a šerbet: Istanbul a Isfahán
-// #include "kapitoly/ch23.typ"  // 23. Káva: z Etiópie a Jemenu do kaviarní
+#part[Stoly starého sveta]
+#include "kapitoly/ch16.typ"
+#include "kapitoly/ch17.typ"
+#include "kapitoly/ch18.typ"
+#include "kapitoly/ch19.typ"
+#include "kapitoly/ch20.typ"
+#include "kapitoly/ch21.typ"
+#include "kapitoly/ch22.typ"  // 22. Pilaf a šerbet: Istanbul a Isfahán
+#include "kapitoly/ch23.typ"  // 23. Káva: z Etiópie a Jemenu do kaviarní
 
-// #part[Výmena svetov]
-// #include "kapitoly/ch24.typ"  // 24. Muškátový oriešok: Banda a VOC
-// #include "kapitoly/ch25.typ"  // 25. Kolumbovská výmena
-// #include "kapitoly/ch26.typ"  // 26. Čili dobýva svet: Sečuán, kimči, kari, paprika
-// #include "kapitoly/ch27.typ"  // 27. Cukor a rum
+#part[Výmena svetov]
+#include "kapitoly/ch24.typ"  // 24. Muškátový oriešok: Banda a VOC
+#include "kapitoly/ch25.typ"  // 25. Kolumbovská výmena
+#include "kapitoly/ch26.typ"  // 26. Čili dobýva svet: Sečuán, kimči, kari, paprika
+#include "kapitoly/ch27.typ"  // 27. Cukor a rum
 // #include "kapitoly/ch28.typ"  // 28. Kakao a čokoláda
 // #include "kapitoly/ch29.typ"  // 29. Ópium a ukradnutý čaj
 

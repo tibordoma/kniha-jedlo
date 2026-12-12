@@ -93,7 +93,7 @@ Symposion nebol obyčajnou pitkou. Mal svoj poriadok: na začiatku sa trochu nez
   Rozumným miešam len tri kratery. Prvý pre zdravie, ten vypijú ako prvý. Druhý pre lásku a potešenie. Tretí pre spánok, a keď ho dopijú, múdri hostia idú domov. Štvrtý už nie je náš, ale patrí násiliu. Piaty kriku, šiesty bujarej pitke, siedmy modrinám pod okom. Ôsmy patrí strážnikovi, deviaty žlči a desiaty šialenstvu a hádzaniu nábytku.
 ]
 
-Tieto slová vkladá komediograf Eubulos do úst samotnému Dionýzovi. Agatónovi hostia sa chceli, Eubulovými slovami, zastaviť pri prvých troch krateroch. Alkibiades prišiel z hostiny, kde sa zrejme dostali oveľa ďalej.
+Tieto slová vkladá komediograf Eubulos do úst samotnému Dionýzovi. Jeho hra sa nezachovala a jej úryvok poznáme len vďaka Athénaiovi, gréckemu spisovateľovi, ktorý o vyše päťsto rokov neskôr zbieral všetko, čo sa kedy napísalo o jedle, víne a hostinách. Agatónovi hostia sa chceli, Eubulovými slovami, zastaviť pri prvých troch krateroch. Alkibiades prišiel z hostiny, kde sa zrejme dostali oveľa ďalej.
 
 #figure(
   image("../obrazky/ch08/08-02-kottabos.jpg", width: 62%),

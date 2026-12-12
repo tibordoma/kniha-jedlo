@@ -1,0 +1,18 @@
+https://commons.wikimedia.org/wiki/File:Funazushi_鮒寿司_Maibara_City_Shiga_Japan_2022-10-06.jpg (stiahnuté 2026-12-10)
+
+=={{int:filedesc}}==
+{{Information
+|description={{ja|1=鮒寿司(ふなずし)。 滋賀県米原市下多良１丁目５７「和食すし処 番野」で撮影。{{PD-self}}}}
+{{en|1=Funazushi, a Japanese fermented food made of carassius and rice. This photo was taken at a sushi restaurant in Maibara City, Shiga Prefecture, Japan. {{PD-self}}}}
+|date=2022-10-06
+|source={{own}}
+|author=[[User:ウィキ太郎|ウィキ太郎(WikiTaro)]]
+|permission=
+|other versions=
+}}
+{{Location|35.315759|136.286092}}
+
+=={{int:license-header}}==
+{{self|cc-zero}}
+
+[[Category:Funa-zushi]]

@@ -17,7 +17,7 @@
 ## Destilácia
 - Alexandria: Mária Židovka (asi 1. – 3. stor.), Zosimos z Panopolisu – ambix (grécky „pohár, nádoba“), arab. al-anbík → alembik.
 - al-Kindí († asi 873), Kniha o chémii voňaviek a destilácií (Kitáb kímijá al-itr wa t-tas'ídát) – ružová voda; Inoue, Orient 52. https://www.jstage.jst.go.jp/article/orient/52/0/52_72/_article
-- Destilácia vína doložená v arabských spisoch pripisovaných al-Kindímu a al-Fárábímu; v Jábirovom korpuse soľ do vriaceho vína zvyšuje horľavosť pár. Najstarší latinský návod: Magister Salernus asi 1150 (Mappae clavicula), aqua ardens; nápoj až v 13. stor. https://muse.jhu.edu/books/9781469617626/9781469617626-10.pdf
+- Destilácia vína doložená v arabských spisoch pripisovaných al-Kindímu a al-Fárábímu; v Jábirovom korpuse soľ do vriaceho vína zvyšuje horľavosť pár. Najstarší latinský návod: Magister Salernus asi 1150 (Mappae clavicula); výraz aqua ardens priamo u neho neoverený (v recepte „aqua“), v knihe „v latinských textoch“; nápoj až v 13. stor. [lint-1] https://muse.jhu.edu/books/9781469617626/9781469617626-10.pdf
 - al-kuhl – jemný antimónový prášok na oči; Paracelsus (16. stor.) alcohol vini = „najjemnejšia časť vína“.
 - Body varu: etanol 78 °C, voda 100 °C.
 - Abú Nuwás († asi 814) – básnik vína na dvore Hárúna ar-Rašída.

@@ -28,7 +28,7 @@
 - Ibn Battúta 1352: domy a mešita zo soľných dosiek, strechy z ťavích koží; ťava nesie dve dosky; obyvatelia – otroci Messúfov ťažiaci soľ; ťavia náklad vo Walate 8 – 10 mitkálov zlata, v Mali 20 – 30, niekedy 40; soľ ako peniaze. Text: raw/pramene/ibnbattuta-taghaza-defremery1858.txt (Defrémery IV, s. 377 – 379).
 
 ## Wieliczka a Bochnia
-- Kamenná soľ objavená v 13. storočí, ťažba do 1996; Bochnia podzemná ťažba od 1252 (iné zdroje 1248 – neoverené); kaplnka sv. Kingy (dcéra Bela IV.) tesaná 1896 – 1963; UNESCO 1978 (prvý zoznam). https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine
+- Kamenná soľ objavená v 13. storočí, ťažba do 1996; Bochnia podzemná ťažba od 1252 (iné zdroje 1248 – neoverené); kaplnka sv. Kingy (dcéra Bela IV.) tesaná 1896 – 1963; UNESCO: Wieliczka 1978 (prvý zoznam), Bochnia až 2013 ako rozšírenie [opravené pri lint-1]. https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine
 
 ## Solivar (Prešov)
 - Soľanka zo slaných prameňov v stredoveku; šachta Leopold (pôvodne Cisárska) od 1571, hĺbková ťažba od 1572; 1752 zaplavenie → odvtedy varenie soli zo soľanky; gápeľ (konský žentúr) na čerpanie; NKP, Slovenské technické múzeum. Prvá písomná zmienka: 13. storočie vs. 1570 – nezjednotené. https://stm-ke.sk/en/branches/saltworks-museum-in-presov

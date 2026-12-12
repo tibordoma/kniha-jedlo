@@ -157,3 +157,118 @@
 
 ## [2026-12-09] kontrola | Časť III, druhé kolo podľa autora
 - Kap. 15: Recept z prameňa (sikbádž kráľa Chosraua, al-Warráq podľa Nasrallah 2007) a príbeh kuchárky Bidby; raw/pramene/warraq-sikbadz-nasrallah2007.txt. Kap. 12: Maribská priehrada, ťavy v Levante a v Biblii. Kap. 14: Megasthenova indická večera (Athénaios IV 153); raw/pramene/megasthenes-indicka-vecera-athenaios.txt. Kap. 11: ženy a deti v bani (NHM). Oddiel C vyriešený, drift.md a rozhodnutia.md doplnené podľa autora.
+
+## [2026-12-09] obrázky | Nové AI ilustrácie 11.1, 14.1, 15.1
+- Pregenerované podľa promptov z kontroly časti III a zaradené v origináli. Zostatkové voľnosti: 14.1 – miska so žltými zrnami pripomína kukuricu (mohol by to byť aj lúpaný cícer), úradník číta z listu podobného papieru; 15.1 – červené plody v mise môžu pôsobiť ako paradajky, v nakladanej zelenine je karfiol.
+
+## [2026-12-10] štýl | drift.md prepísaný na kontrolné otázky
+- So súhlasom autora: drift.md usporiadaný podľa miesta v kapitole (susedia, scéna, stred, rámčeky, koniec a most, mapy), bez predpisov náhradného tvaru; pôvodné znenie v [[kontroly/drift-historia]]. CLAUDE.md krok 6 doplnený o porovnanie s tromi predchádzajúcimi kapitolami. Kontrola faktov doplnkov kap. 11 – 15 beží (prerušená limitom, pokračuje).
+
+## [2026-12-10] štýl | hlas.md: druhé príklady k miestam, kde bol jediný vzor
+- Podľa autora: k E3-2/bodu 2 (odsek za scénou), bodu 3 (koniec podkapitoly) a bodu 8 / E3-4 (záver) pridané odlišné úryvky z E2 (r. 14, 40, 130, 235). Sledovať pri kap. 16 – 18, či to tiky rozbije, alebo vznikne nový.
+
+## [2026-12-10] lint | Lint wiki č. 1
+- 26 nových stránok (13 osôb, 9 plodín a jedál, 4 pojmy), zosúladené zastarané tvrdenia na stránkach prameňov s opravami z kontrol, stavy kapitol v index.md. Správa: [[kontroly/lint-1]]. Na rozhodnutie: stav kap. 1 – 6, dva drobné spätné odkazy v texte (kap. 8, 12).
+
+## [2026-12-10] kapitola | Kap. 16 Chlieb, chmeľ a pôst napísaná
+- Plán schválený (AI ilustrácia + „pokračuj“). **Etalón prečítaný pred písaním: E3 (Pšenica a jačmeň) celý; hlas.md (nové druhé príklady) a jazyk.md.**
+- Rešerš: [[pramene/chlieb-chmel-post]]; raw/pramene/hildegarda-physica-siligo-hoppho.txt (PL 197), forme-of-cury-loseyns.txt. Recept z prameňa – rezance v mandľovom mlieku (Forme of Cury). Mýtus – Reinheitsgebot. Splnený sľub z kap. 2 (otočné mlyny). Krok 6: Na zamyslenie zmenené (kap. 13, 15 a 16 mali dve otázky s druhou na „A…“); koniec bez návratu k scéne a bez samostatného mosta.
+- Obrázky: AI Hildegarda, mapa, schéma námeľa; Isenheim, plán zo Sankt Gallenu a tabuľa chmeľu – Wikimedia obmedzuje požiadavky.
+
+## [2026-12-10] kapitola | Kap. 17 Sleď a treska napísaná
+- Plán schválený (AI ilustrácia Røst + „skontroluj, pokračuj“). **Etalón prečítaný pred písaním: E2 (r. 20 – 129) a E3; hlas.md a jazyk.md.**
+- Rešerš: [[pramene/sled-treska]]; raw/pramene/querini-rost-kerr1811.txt, soncino-1497-cabot.txt. Nové stránky: [[osoby/pietro-querini]], [[plodiny/treska-a-sled]], [[pojmy/vodna-aktivita]].
+- Rámčeky: Z prameňa (Soncino 1497), Ako to funguje, karta, Mýtus (Beukelszoon), U nás, Na cestách, Na zamyslenie (jedna otázka). Desať neoverených tvrdení vypustených pred odoslaním (pomer soli a sudu, pamätník Queriniho, sleď v Uhorsku a i.).
+- Obrázky: AI Røst (hory v pozadí sú voľnosť), mapa 17-04 (písmo zväčšené, aby pri šírke 78 % malo ≥ 7 pt), schéma 17-05. Kniha 207 strán, kap. 17 na s. 175 – 181.
+
+## [2026-12-10] kapitola | Kap. 18 Čaj v Číne napísaná; kap. 17 doplnená fotografia
+- Plán schválený (AI ilustrácia Wang Pao + „skontroluj, pokračuj“). Autor sa pýtal, či štyri podkapitoly nie sú tik: kap. 13, 15 – 17 mali po štyri a kapitoly sa skracujú (kap. 17 je najkratšia); kap. 18 má päť podľa látky. **Etalón prečítaný pred písaním: E3 celý, E2 (r. 1 – 70); hlas.md a jazyk.md.**
+- Rešerš z čínskych originálov (Wikizdroje): Wang Pao, Lu Jü (Čcha-ťing 1 – 3, 5 – 7; Nová kniha Tchangov), Chuej-cung, Dejiny Sungov a Mingov; Lu a kol. 2016, Jiang a kol. 2021 (PMC); WALS 138. [[pramene/caj-cina]], nové stránky [[osoby/wang-pao]], [[osoby/lu-ju]], [[osoby/chuej-cung]], [[plodiny/caj]].
+- Krok 6: odsek za scénou v kap. 16 a 17 mal rovnaký tvar („X je jedným z prvých/mála svedectiev“) – v kap. 18 protiklad bez otázky; rámček Ako to funguje (kap. 16, 17) nahradený výkladom v texte; Na zamyslenie (kap. 14 – 17 vždy výrok + otázka) – v kap. 18 výzva bez otázky. Sľub „matcha v kap. o japonskom stole“ vypustený (v osnove kap. 20 nie je).
+- Obrázky: 18-03 miska z Ťien-jangu (Met, CC0), mapa 18-04, mapa čaj/tea 18-05 (body jazykov z WALS). Kap. 17: 17-03 stojany v Reine (CC BY-SA 2.0). Čaká sa: 17-02 Olaus Magnus, 18-02 nosiči čaju (Wikimedia obmedzuje).
+- Doplnené obrázky od autora: 17-02 Olaus Magnus (skånsky trh), 18-02 Literárne stretnutie (Chuej-cung). Kniha 219 strán, písmo ≥ 7 pt.
+
+## [2026-12-10] kapitola | Kap. 17 rozšírená (súhlas autora)
+- Nová 17.3 o kontore v Bergene (Wikipedia Bryggen, Bergen, Hanseatic League, Hanseatic Museum; SNL Det tyske kontor), Baskovia v Red Bay, záver kolapsom tresky 1992/2024. Oprava 1764 → 1754. Vypustené porekadlo „Amsterdam na sleďových kostiach“ (v hlásení autorovi som omylom tvrdil, že nebolo použité). Celibát a „hry“ v kontore nepodložené – nepoužité. Kniha 221 strán.
+
+## [2026-12-10] kapitola | Kap. 19 Sója, saké a umami napísaná
+- Plán schválený (AI ilustrácia Silla + „skontroluj, pokračuj“). Autor sa pýtal na dvojbodky v nadpisoch: v osnove 27 z 36 kapitol, v etalónoch len E3; podkapitoly 43 z 88 – v kap. 19 žiadna dvojbodka. **Etalón prečítaný pred písaním: E3 (už v relácii), E1 (r. 1 – 70); hlas.md a jazyk.md.**
+- Pramene v čínskom origináli: Samguk sagi (683), Rady bojujúcich štátov, Čchi-min jao-šu kap. 72, Čching-i lu (malé baránča), Pen-cchao kang-mu (tofu, Liou An). Lee a kol. 2011, Gibbons a kol. 2012; Wikipedia (Soy sauce, Meju, Miso, Tofu, Sake, A. oryzae, Kuchikamizake), sk Wikipedia (Niva). Oprava: Li Š'-čen legendu o Liou Anovi zapísal (Wikipedia tvrdí opak).
+- Krok 6: odsek za scénou iný ako v kap. 16 – 18; koniec faktom (Pasteur), nie návratom ani dneškom; Na zamyslenie jedna otázka bez úvodu; sada rámčekov ako v kap. 18 – zapísané na stránku kapitoly. Vypustené neoverené: Kakušin a Juasa, „prvá prochutina v Európe“, jar pri medžu.
+- Obrázky: 19-01 AI, 19-02 medžu (mspphoto, CC0), mapa 19-04, schéma kódži 19-05; drevorez varenia saké sa pre obmedzenia Wikimedie nestiahol. Kniha 231 strán.
+- Kap. 19 doplnená na pokyn autora: legenda o Kakušinovi a Juase (ako tradícia), Na cestách Juasa; obrázok 19-03 drevorez z Nihon sankai meisan zue (Internet Archive – Wikimedia obmedzovala). Kniha 233 strán. Autor: rámčeky sa môžu opakovať, keď je na ne látka – návrh úpravy drift.md čaká na súhlas.
+- drift.md: oddiel 0 („rovnaká sada rámčekov … aj tam, kde nebola látka“) a oddiel 3 (rovnaké rámčeky v susedných kapitolách nie sú chyba, ak majú látku) – súhlas autora.
+
+## [2026-12-10] kapitola | Kap. 20 Japonský stôl napísaná
+- Plán schválený (AI ilustrácia Ikeda + „skontroluj, pokračuj“). **Etalón: E3 a E1 (čítané v relácii pred kap. 19); hlas.md, jazyk.md.**
+- Pramene: Nihon šoki (edikt 675, originál – jeleň a diviak nezakázané, mesiace pri rybích hatiach); ja Wikipedia (Ikeda, dejiny jedenia mäsa, kitamaebune a cesta kombu, kombu); en Wikipedia (Umami, MSG, Glutamate flavoring, Japanese cuisine, Tenzo kyōkun, Buddhist cuisine, History of sushi, Funazushi, Katsuobushi, Kombu, Koku, Yayoi, Dōjima). [[pramene/japonsky-stol]], nové [[osoby/ikeda-kikunae]], [[pojmy/umami]], [[plodiny/kombu]].
+- Krok 6: odsek za scénou s otázkou (16 – 19 bez otázky); rámčeky: Mýtus (glutamát) – Recept z prameňa nie je (Rjóri monogatari ani Tófu hjakučin nedostupné), karta nie je; Na zamyslenie výrok + otázka (19 jedna otázka, 18 výzva); koniec faktom (Ikeda medzi vynálezcami). Kapitola doplnená z 2 350 na asi 2 700 slov (Kaga, Dódžima, liečivé poľovačky, výnimky, 1872 mnísi, Sakai, ocot z kalu saké).
+- Obrázky: 20-01 AI, 20-02 funazuši (CC0), mapa 20-04, schéma 20-05. Kniha 243 strán.
+
+## [2026-12-11] kapitola | Kap. 21 Prsty, paličky a vidlička napísaná; kap. 20 Hirošige
+- Kap. 20: doplnený Hirošigeho drevorez (dodal autor).
+- Kap. 21: plán schválený (AI ilustrácia Coryat + „skontroluj, pokračuj“). **Etalón: E2 (r. 1 – 70) a E3 (čítané v relácii); hlas.md, jazyk.md.**
+- Pramene v origináli: Coryat 1611 (archive.org), Erazmus 1530 (Opera omnia 1703, archive.org), Li-ťi Čchü-li I (Wikizdroje), Komenský Orbis pictus (vyd. 1887, archive.org); Wikipedia (Fork, Maria Argyropoulina, Table knife, Catherine de' Medici, Chopsticks en/zh, Adab, Indian dining, Civilizing Process, On Civility in Children, Orbis pictus cs). [[pramene/pribor]], nové [[osoby/thomas-coryat]], [[osoby/erazmus-rotterdamsky]].
+- Krok 6: odsek za scénou výrok bez otázky (kap. 20 mala otázku); Na zamyslenie výzva (20 výrok + otázka); koniec Eliasom a návratom k Coryatovým Talianom v poslednej vete. Vypustené neoverené (eunuchovia Márie, Boží trest, Ľudovít XIV. rukami, slovenský lyžičník).
+- Obrázky: 21-01 AI, 21-02 Bayeux, schéma 21-05. Kniha 251 strán.
+
+## [2026-12-11] kapitola | Kap. 22 Pilaf a šerbet napísaná
+- Plán schválený (AI ilustrácia sprievodu cechov + „skontroluj, pokračuj“). **Etalón: E2 a E3 (celé, čítané v relácii); hlas.md, jazyk.md.**
+- Pramene v origináli: Evliya Çelebi, Hammer 1846 (archive.org) – cechy, ľadári, spor mäsiarov s kupcami, zerde, káva; Chardin 1720 zv. 2 (archive.org) – ryža, pilo, šerbet, maslo. Wikipedia: Topkapı Palace, Ottoman cuisine, Janissary, Murad IV, Sharbat, Yakhchāl, Ice cream, Sorbet, Safavid Iran, Jean Chardin, Iranian cuisine, Pilaf, Scorched rice, Hans Dernschwam (de/en), Novozámocký ejálet (sk). [[pramene/osmani-perzia]], nové [[osoby/evliya-celebi]], [[osoby/jean-chardin]], [[osoby/hans-dernschwam]].
+- Vypustené neoverené: prevracanie kotlov janičiarmi (bez prameňa), shade-wall výšky, sarúdž, „400 pred n. l.“ pre šerbet so snehom.
+- Krok 6: odsek za scénou bez otázky, Evliya v samostatnom odseku; bez Mýtu a Na zamyslenie (Marco Polo vetou v texte); U nás začína citátom; vymenené formulky „ešte sa dostaneme“ a „…, nevieme.“; most nevyzrádza Šázilího (kap. 23).
+- Obrázky: 22-01 AI, 22-02 Surname 22b, 22-03 Topkapı, 22-04 mapa, 22-05 schéma, 22-06 jachčál (fotky dodal autor). Kniha 265 strán.
+
+## [2026-12-11] kapitola | Kap. 23 Káva napísaná – koniec časti IV
+- Plán schválený (AI ilustrácia Mekka 1511 + „skontroluj, pokračuj“). **Etalón: E2 a E3 (celé, čítané v relácii); hlas.md, jazyk.md.**
+- Pramene v origináli: al-Džazírí vo franc. preklade de Sacy 1826 (archive.org) – zápisnica z Mekky 917/1511, Ibn Abd al-Ghaffár o súfijoch pri al-Azhare; leták Pasqua Rosée 1652 (prepis z fotografie); Evliya (Hammer 1846) – meddahovia, mlyn a pražiareň kávy; Rauwolf 1573 cez Ukers 1922. Wikipedia: History of coffee, Coffea arabica, Caffeine, Coffee roasting, Ottoman coffeehouse, Pasqua Rosée, English coffeehouses, Coffeehouse, Kulczycki, Národné divadlo Košice (sk). [[pramene/kava]], nové [[osoby/dzaziri]], [[osoby/pasqua-rosee]], [[plodiny/kava]].
+- Nepoužité: Ukers ako prameň pre Istanbul a Köprülü (chyby), Pečevího originál (nedostupný – len cez Wikipediu), Soliman Aga 1669 (citation needed), Green o „opitom Anglicku“ len ako sporný názor.
+- Krok 6: odsek za scénou končí zdôvodnením zákazu (nie otázkou ani aforizmom); rámčeky karta + Z prameňa + Mýtus + U nás (bez Na cestách, Na zamyslenie); koniec mostom k Holanďanom, nie návratom k scéne (kap. 21 sa vrátila); vymenené „o štyristo rokov“ a dvojité „pri ohni“.
+- Obrázky: 23-01 AI, 23-02 Melling, 23-03 Mokka, 23-04 mapa, 23-05 schéma, 23-06 londýnska kaviareň. Kniha 275 strán.
+- Časť IV (kap. 16 – 23) dokončená – pripomenúť autorovi nezávislú kontrolu časti IV.
+
+## [2026-12-11] kontrola | Nezávislá kontrola časti IV (kap. 16 – 23)
+- Sedem rolí (fakty 16 – 19 a 20 – 23, jazyk, logika, objektivita, čitateľ, schémy a mapy, redaktor s etalónmi E1 – E3). Správa: [[kontroly/cast-4]].
+- Opravené rovno: vecné chyby (Xanten → Lorsch, Beukelszoon 1312, Ču Si a tofu, Chardinova ryža, Evliyov mlyn, pestovatelia sóje, Malta, Mokka), výhrady a chýbajúce strany (domestikácia sóje ako spor, burakumin, Ainuovia, Duerr proti Eliasovi, Kogurjo, Oxford), hlas (Gibbons, Pasteur, Bergen cez rybára, závery kap. 17, 20, 21 bez návratu k scéne, ohlasovacie formulky), jazyk vrátane 28 čiarok pred „a“, riadok U nás z kariet kap. 17 – 19.
+- Mapy a schémy prekreslené: 16-04, 17-04, 17-05, 18-04, 18-05, 19-04, 19-05, 20-04, 21-05, 22-04, 22-05, 23-04, 23-05; nová schéma 22-07 jachčál (rozhodnutie 2026-12-04 o chladiacich zariadeniach).
+- Nové kľúče v literatura.bib: beukelszoon-nl-wiki, cu-si-tofu, soybean-wiki, burakumin-wiki, matsumae-wiki. Fakty do [[pramene/chlieb-chmel-post]], [[pramene/sled-treska]], [[pramene/soja-kvasenie]], [[pramene/japonsky-stol]], [[pramene/pribor]], [[pramene/kava]].
+- Na autora: oddiel A v cast-4.md (A1 – A12). Návrhy do drift.md (oddiel C) nezapísané. Kniha 277 strán, nič pod 7 pt.
+
+## [2026-12-11] kontrola | Časť IV – rozhodnutia autora zapracované
+- Podľa [[kontroly/cast-4]] (oddiel „Rozhodnutia autora“): vrátené pútavé zvraty v novom znení (kap. 16, 18, 19, 20, 23), „dodnes“ preriedené, premenované podkapitoly, nové názvy kap. 19 a 20 a časti IV (*Stoly starého sveta*), koniec kap. 22 podľa A3 (a), záverečný odsek časti v kap. 23, Wang Pao, devširme, Munkeliv (overené), kap. 20 prestavaná, tabuľka 22.1 Topkapı, glutaman v celej knihe.
+- Zapísané do [[rozhodnutia]] a [[styl/jazyk]]. Etalón pred písaním nových viet: E3 celý, začiatky E1 a E2, hlas.md.
+- Nové kľúče: olav-nilsson-wiki, devsirme-wiki. Kniha 277 strán, nič pod 7 pt.
+
+## [2026-12-11] analýza | Porovnanie štýlu č. 1
+- Na pokyn autora: slovakistka, redaktor a štylometrista porovnali hlavný text kap. 1 – 4, 5 – 7, 16 – 18 a 21 – 23 (štylometrista celé 1 – 23 a E1, E2). Súhrn [[kontroly/styl-1]], plné správy v kontroly/styl-1/. Bez rozhodnutí.
+- Kap. 24: AI obrázok 24-01 skontrolovaný a uložený; plán čaká na výslovné schválenie.
+
+## [2026-12-11] redakcia | Protiváha v drift.md, pilot hlasu sprievodcu v kap. 19
+- drift.md: nový oddiel „Protiváha“ (autor). Rozhodnutie zapísané v [[rozhodnutia]].
+- Pilot jemnej redakcie v kap. 19 (štyri zásahy), evidencia tvarov v [[kontroly/hlas-redakcia]]. Etalón: E3 (prečítaný v tejto relácii), hlas.md. Čaká sa na autorov úsudok o dávke; potom kap. 16 – 23 po jednej.
+
+## [2026-12-11] redakcia | Hlas sprievodcu v kap. 16 – 23
+- Pilot kap. 19 schválený; autor zjednodušil dve súvetia v kap. 19 (Pasteur, kódži v Japonsku) – bez nového pravidla.
+- Kap. 16, 17, 18, 21, 22, 23 po jednej (1 – 4 zásahy), kap. 20 bez zásahu. Tvary v [[kontroly/hlas-redakcia]]; „dávať za pravdu“ sa objavilo trikrát, v 21 a 23 nahradené. Kniha 277 strán, nič pod 7 pt.
+- Ďalej: kap. 10 – 15 (podľa rozhodnutia o rozsahu), plán kap. 24 čaká na schválenie.
+
+## [2026-12-11] redakcia | Hlas sprievodcu v kap. 10 – 15; plán kap. 24 schválený
+- Kap. 11 (zdvojená veta), 12 (stanovisko k ťavám v Biblii), 13 a 14 (formulka „…, nevieme.“), kap. 10 a 15 bez zásahu. [[kontroly/hlas-redakcia]].
+- Plán kap. 24 schválený autorom a zapísaný do stránky kapitoly; začína rešerš.
+
+## [2026-12-11] kapitola | Kap. 24 Muškátový oriešok: Banda a VOC napísaná – začiatok časti V
+- Pramene v origináli: Van der Chijs 1886, s. 156 – 159 (mučenie, súd a poprava 8. 5. 1621 v lejaku, „myn Heeren, en isser dan geen genade?“, Verhael 1622: 44 popravených, „bojovali za slobodu svojej krajiny“) – raw/pramene/chijs-1886-banda-1621.txt; Osbeck 1771 (recept na arakový punč s muškátom, poznámka prekladateľa) – raw/pramene/osbeck-1771-punc.txt. Wikipedia: Dutch conquest of the Banda Islands, Nutmeg, Myristicin, Run, Treaty of Breda, Coen, VOC, Clove, Poivre, Grenada, Punch, Coffee production in Indonesia. [[pramene/banda-voc]], [[plodiny/muskatovy-oriesok]], [[osoby/jan-pieterszoon-coen]].
+- Etalón pred písaním: E3 (celý, v tejto relácii), E2 (časti o korení a Molukách), hlas.md.
+- Hlas sprievodcu podľa rozhodnutia 2026-12-11: otázka bez istej odpovede (sprisahanie; spisy sa nezachovali), stanovisko (genocída – kritika už v roku 1622), detektív (Van der Chijs). Krok 6: scéna sa nezačína dátumom (dátum v 2. vete), odsek za scénou protikladom, koniec úvahou s krátkym návratom k ohrade a mostom k Atlantiku (kap. 21 – 23 sa k scéne nevracali).
+- Obrázky: 24-01 AI, 24-02 Köhler, 24-03 mapa 1600, 24-04 mapa, 24-05 schéma plodu; 24-06 Fort Belgica čaká na autora (Wikimedia 429). Kniha 291 strán, nič pod 7 pt.
+- Fort Belgica (24-06) dodal autor, obrázok zapnutý.
+
+## [2026-12-12] kapitola | Kap. 25 Kolumbovská výmena napísaná
+- Pramene v origináli: Major 1870 (Chanca – zelenina za 8 dní, ages, tretina chorá; Kolumbov memoriál pre Torresa 30. 1. 1494 – pšenica, vinič, trstina sa ujala, „tu niet zvierat…“, jazdci vymenili kone) – raw/pramene/major-1870-kolumbus-druha-vyprava.txt; Fridrich II. 1756/1757 (cez de.wikipedia/Lipius 1763) – raw/pramene/fridrich-1756-kartoffelbefehl.txt; Nunn – Qian 2011 (abstrakt cez OpenAlex). Wikipedia: Columbian exchange, La Isabela, Plains Indians, Population history…, Cassava, Sweet potato, Tomato, Latini, History of the potato, Potato Edict, Parmentier, Peruvian/Chilean wine, sk Ľuľok zemiakový. [[pramene/kolumbovska-vymena]].
+- Etalón: E3 (celý v relácii), E2 (časť o dobytí a chorobách – neopakovať), hlas.md. 6 podkapitol, ~3200 slov.
+- Hlas sprievodcu: otázka „Bola to choroba?“ so stanoviskom (Reséndez), rozpätie odhadov, otvorené polia, Earle, Nunn – Qian; otázky zredukované z 5 na 3 (aby sa neopakovalo „Prečo…?“). Krok 6: scéna obrazom, dátum v 2. vete; koniec návratom k La Isabele a hádankovým mostom k čili (kap. 24 mala obyčajný most).
+- Obrázky: 25-01 AI, 25-04 mapa, 25-05 schéma; Clusius a Warthmüller čakajú na autora (Wikimedia 429). Kniha 299 strán, nič pod 7 pt.
+- 2026-12-12 · kap. 25: doplnené obrázky od autora – 25-02 Clusius 1601 (Samuel Austin, CC BY-SA 3.0) a 25-06 Warthmüller 1886 (voľné dielo); licencie v raw/licencie/. Kniha 301 strán, nič pod 7 pt, sadzba skontrolovaná.
+- 2026-12-12 · kap. 26 Čili dobýva svet napísaná. Etalón: E3 celý, E2 (Gama, mýtus o korení, kolumbovská výmena), hlas.md, jazyk.md. Pramene: I Su-gwang 1614 (originál z wikisource), Čcheng Ťie 2020 (Kao Lien 1591 je neskorší dodatok, prvý doklad 1621), Cchao Jü 2019 (Kuej-čou 1721), Magyar Néprajzi Lexikon (paprika), Clusius 1611 (Brno 1585, overené v origináli), Krondl 2020 (koncept), Kolumbus 15. 1. 1493, Tewksbury 2001, Bromham 2021, Hagura 2013, NLM Szent-Györgyi. Obrázky: AI, Fuchs 1543, mapa, Scoville, Kaloča. Krok 6: zmenený odsek za scénou a koniec. Kniha 313 strán, nič pod 7 pt.
+- 2026-12-12 · kap. 27 Cukor a rum napísaná (5 podkapitol po otázke autora na tik). Etalón E3, E2, hlas.md, jazyk.md. Pramene: Ligon 1657 (originál archive.org), Equiano 1789 (Gutenberg), SlaveVoyages odhady, en.wiki (rum, grog – Vernonov rozkaz, obchod s otrokmi, Williams, cukor, repa, Fox), SPPK (cukrovary na Slovensku). Obrázky: AI varňa, Brookes 1788, mapa atlantického obchodu, schéma cukor – rum. Krok 6: odsek za scénou a koniec zmenené. Kniha 323 strán, nič pod 7 pt.
+- 2026-12-12 · kap. 27: AI obrázok 27-01 nahradený druhou verziou (stojaté valce, bez veterného mlyna). Kniha 323 strán.

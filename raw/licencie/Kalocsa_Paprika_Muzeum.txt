@@ -1,0 +1,7 @@
+File:Kalocsa Paprika Múzeum.jpg (Wikimedia Commons)
+Údaje z API imageinfo/extmetadata (2026-12-12; wikitext nestiahnutý pre obmedzenie požiadaviek):
+- ImageDescription: Paprika fűzérek a Paprika Múzeumban Kalocsán (Šnúry papriky v Múzeu papriky v Kaloči)
+- Artist: János Korom Dr.
+- DateTimeOriginal: 2010-09-02
+- LicenseShortName: CC BY-SA 2.0
+- Originál 1642 × 1101 px; v knihe orezaný okraj s podpisom, zmenšené na 1000 × 655 px (26-05-kaloca.jpg). Úprava (orezanie) je v popise obrázka uvedená len ako zdroj a licencia; CC BY-SA 2.0 orezanie dovoľuje.

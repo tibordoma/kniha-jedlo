@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="197pt" viewBox="0 0 453.5 197">
+<rect width="453.5" height="197" fill="#FBFAF5"/>
+<line x1="150.0" y1="10" x2="150.0" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
+<text x="150.0" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">100</text>
+<line x1="202.7" y1="10" x2="202.7" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
+<text x="202.7" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">1 000</text>
+<line x1="255.5" y1="10" x2="255.5" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
+<text x="255.5" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">10 000</text>
+<line x1="308.2" y1="10" x2="308.2" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
+<text x="308.2" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">100 000</text>
+<line x1="360.9" y1="10" x2="360.9" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
+<text x="360.9" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">1 milión</text>
+<line x1="413.6" y1="10" x2="413.6" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
+<text x="413.6" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">10 miliónov</text>
+<text x="295.0" y="192.0" font-family="Lato" font-size="7.4" text-anchor="middle" font-weight="bold" fill="#2B2B2B">Scovilleove jednotky (logaritmická stupnica)</text>
+<text x="142.0" y="25.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">sladká paprika</text>
+<text x="152.0" y="25.1" font-family="Lato" font-size="7.4" text-anchor="start" font-weight="normal" fill="#555">0 – nepáli</text>
+<text x="142.0" y="42.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">poblano (Mexiko)</text>
+<rect x="202.7" y="34.5" width="21.0" height="10" rx="2" fill="#E2B07D"/>
+<text x="142.0" y="59.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">jalapeño (Mexiko)</text>
+<rect x="223.7" y="51.5" width="31.7" height="10" rx="2" fill="#D9955B"/>
+<text x="142.0" y="76.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">čchongjang (Kórea)</text>
+<rect x="255.5" y="68.5" width="21.0" height="10" rx="2" fill="#CF7A44"/>
+<text x="142.0" y="93.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">kajenské korenie, tabasco</text>
+<rect x="276.4" y="85.5" width="15.9" height="10" rx="2" fill="#C4623A"/>
+<text x="142.0" y="110.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">vtáčie oko (Thajsko)</text>
+<rect x="292.3" y="102.5" width="15.9" height="10" rx="2" fill="#B54E31"/>
+<text x="142.0" y="127.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">habanero (Karibik)</text>
+<rect x="308.2" y="119.5" width="28.7" height="10" rx="2" fill="#A23B28"/>
+<text x="142.0" y="144.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">Carolina Reaper (USA)</text>
+<rect x="370.2" y="136.5" width="11.7" height="10" rx="2" fill="#7F2A1F"/>
+<text x="142.0" y="161.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">čistý kapsaicín</text>
+<circle cx="424.4" cy="158.5" r="4" fill="#5A1B15"/>
+<text x="417.4" y="161.1" font-family="Lato" font-size="7.3" text-anchor="end" font-weight="normal" fill="#555">asi 16 miliónov</text>
+</svg>

@@ -1,7 +1,7 @@
 # Kapitola 14: Indický stôl: ghí, posvätná krava a kryštál cukru
 
 - Časť: III. Cesty vône
-- Stav: napísaná (2026-12-09), čaká na pripomienky autora
+- Stav: napísaná (2026-12-09), opravená a rozšírená po kontrole časti III (2026-12-09 – 10, [[kontroly/cast-3]]); čaká na pripomienky autora
 - Súbor: `typst/kapitoly/ch14.typ`
 - Predchádzajúca: [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] · Nasledujúca: [[kapitoly/kap-15-bagdad-cukor-a-alembik]]
 

@@ -1,0 +1,20 @@
+I Su-gwang (李睟光, 1563–1628): Čibong jusol (芝峰類說, Jibong yuseol), dokončené 1613, vydané 1614.
+Zväzok 20, oddiel 卉木部 (byliny a stromy), časť 木 (stromy).
+Zdroj textu: ko.wikisource.org, „번역:지봉유설/20권“ (stiahnuté 2026-12-12), riadok 66.
+
+Pôvodný text:
+南蠻椒有大毒。始自倭國來。故俗謂倭芥子。今往往種之酒家。利其猛烈。或和燒酒以市之。飮者多死。
+
+Bežné členenie: 今往往種之。酒家利其猛烈，或和燒酒以市之，飮者多死。
+
+Kórejský preklad z ko.wikipedia (heslo 고추, stiahnuté 2026-12-12):
+„남만초(南蠻椒: 고추)에는 강한 독이 있다. 왜국(倭國: 일본)에서 처음으로 들어왔기 때문에 흔히 왜겨자(倭芥子)라고도 불리는데 최근에는 이것을 재배하는 농가를 자주 볼 수 있게 되었다. 주막에서는 소주와 함께 팔았는데 이것을 먹고 목숨을 잃은 자가 적지 않다“
+
+Pracovný slovenský preklad (môj, doslovný):
+„Korenie južných barbarov je veľmi jedovaté. Prvý raz prišlo z Japonska, a preto ho ľudia volajú japonská horčica. Teraz ho tu a tam pestujú. Krčmári využívajú jeho prudkosť a niekedy ho primiešavajú do páleného (sodžu) a predávajú. Mnohí z tých, čo to pijú, zomrú.“
+
+Poznámky:
+- 南蠻 (nanman, kór. namman) = „južní barbari“, v Japonsku a Kórei označenie Portugalcov a Španielov.
+- Japonské pramene tvrdia opak: Kaibara Ekiken, Jamato honzó (大和本草, 1709) – podľa ko.wikipedia (heslo 고추): „옛날에 일본에는 없었고 히데요시 공이 조선을 정벌할 때 그 나라에서 종자를 가지고 들어왔다. 때문에 코라이코쇼라고 한다“ (v Japonsku kedysi nebolo, semená priniesli z tej krajiny, keď Hidejoši tiahol na Kóreu, preto sa volá kórai košó, kórejské korenie). Pôvodný japonský text som neoveril – citovať len nepriamo.
+- ja.wikipedia (トウガラシ): dve teórie príchodu do Japonska – 1542 s Portugalcami spolu s tabakom, alebo semená z Kórey pri ťažení 1592; široké pestovanie od polovice obdobia Edo.
+- ko.wikipedia: Kórejský inštitút pre výskum potravín (한국식품연구원) 2009 – tvrdenie, že papričky boli v Kórei už pred vojnou Imdžin (Yonhap, 18. 2. 2009).

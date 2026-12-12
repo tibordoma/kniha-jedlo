@@ -1,0 +1,23 @@
+https://commons.wikimedia.org/wiki/File:Loaded_Drying_Racks_for_Stockfish_at_Reine,_Lofoten,_Norway.jpg (stiahnuté 2026-12-10)
+
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Loaded Drying Racks for Stockfish at Reine}}
+|date={{Taken on|2019-03-11 07:33:38|location=Norway}}
+|source=https://www.flickr.com/photos/78904630@N08/33729001618/
+|author=Christoph Strässler
+|permission=
+|other versions=
+}}
+{{Location|67.933267|13.092717|heading:52}}
+
+=={{int:license-header}}==
+{{cc-by-sa-2.0}}{{FlickreviewR|status=passed|author=Christoph Strässler|sourceurl=https://flickr.com/photos/78904630@N08/33729001618|archive=|reviewdate=2024-03-19 21:17:29|reviewlicense=cc-by-sa-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Reine]]
+[[Category:Fish racks in Norway]]
+[[Category:Festhæltinden]]
+[[Category:Photographs of Norway by Christoph Strässler]]
+[[Category:Snowy landscapes in Nordland]]
+[[Category:Mountains with snow in Norway]]
+[[Category:Blue sky in Norway]]

@@ -361,6 +361,26 @@
   )
 }
 #let rok(r, t) = [#text(weight: "bold")[#r] #t \ ]
+// ---------------------------------------------------------------------
+// Tabuľka údajov: doplňujúce čísla, ktoré by v texte boli len súpisom.
+//   #figure(tabulka-udajov(([Údaj], [Číslo]), (([a], [b]), ...)),
+//           kind: table, caption: [...]) <tab:x>
+// ---------------------------------------------------------------------
+#let tabulka-udajov(hlavicka, riadky, stlpce: none) = context {
+  let p = states.colors.get().primary
+  set text(size: 0.85em)
+  set par(justify: false, first-line-indent: 0pt)
+  table(
+    columns: if stlpce == none { (auto,) + (1fr,) * (hlavicka.len() - 1) } else { stlpce },
+    inset: (x: 5pt, y: 5pt),
+    align: left + top,
+    stroke: (x, y) => (bottom: 0.4pt + p.lighten(60%)),
+    fill: (x, y) => if y == 0 { p } else if calc.even(y) { p.lighten(92%) },
+    table.header(..hlavicka.map(t => text(fill: white, weight: "bold", t))),
+    ..riadky.flatten(),
+  )
+}
+
 #let rok-hl(r, t) = context [#text(weight: "bold", fill: states.colors.get().primary)[#r #t] \ ]
 
 // ---------------------------------------------------------------------

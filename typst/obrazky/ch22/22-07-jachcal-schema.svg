@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="230pt" viewBox="0 0 453.5 230">
+<rect width="453.5" height="230" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4F8597"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B5531E"/></marker></defs>
+<rect x="0" y="8" width="453.5" height="142" fill="#EEF2F6"/>
+<rect x="0" y="150" width="453.5" height="54" fill="#D9CBB0"/>
+<line x1="0" y1="150" x2="453.5" y2="150" stroke="#9C7C4E" stroke-width="1"/>
+<circle cx="30" cy="22" r="1.1" fill="#7A8796"/>
+<circle cx="70" cy="16" r="1.1" fill="#7A8796"/>
+<circle cx="120" cy="28" r="1.1" fill="#7A8796"/>
+<circle cx="380" cy="18" r="1.1" fill="#7A8796"/>
+<circle cx="420" cy="30" r="1.1" fill="#7A8796"/>
+<circle cx="330" cy="40" r="1.1" fill="#7A8796"/>
+<text x="65.0" y="44.0" font-family="Lato" font-size="7.2" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">jasná a suchá zimná noc</text>
+<rect x="15" y="144" width="100" height="6" fill="#9CC6D8" stroke="#9C7C4E" stroke-width="0.6"/>
+<rect x="115" y="92" width="9" height="58" fill="#C9A878" stroke="#9C7C4E" stroke-width="0.8"/>
+<line x1="35" y1="140" x2="35" y2="102" stroke="#B5531E" stroke-width="1" stroke-dasharray="2,2" marker-end="url(#r)"/>
+<line x1="65" y1="140" x2="65" y2="102" stroke="#B5531E" stroke-width="1" stroke-dasharray="2,2" marker-end="url(#r)"/>
+<line x1="95" y1="140" x2="95" y2="102" stroke="#B5531E" stroke-width="1" stroke-dasharray="2,2" marker-end="url(#r)"/>
+<text x="65.0" y="164.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">plytká nádrž: voda v noci</text>
+<text x="65.0" y="173.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="normal" font-style="normal">vyžaruje teplo do oblohy a zamrzne</text>
+<text x="119.0" y="87.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">tieniaci múr</text>
+<path d="M193,150 C199,80 241,38 255,32 C269,38 311,80 317,150 Z" fill="#C9A878" stroke="#9C7C4E" stroke-width="1.2"/>
+<path d="M207,150 C213,92 245,52 255,47 C265,52 297,92 303,150 Z" fill="#F4EEE2" stroke="#9C7C4E" stroke-width="0.6"/>
+<path d="M207,150 L217,192 L293,192 L303,150 Z" fill="#F4EEE2" stroke="#9C7C4E" stroke-width="0.8"/>
+<rect x="224.9" y="158.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="224.9" y="169.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="223.1" y="180.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="235.7" y="158.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="237.2" y="169.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="237.0" y="180.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="249.3" y="158.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="248.6" y="169.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="249.2" y="180.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="261.7" y="158.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="261.7" y="169.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="260.8" y="180.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="273.9" y="158.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="273.8" y="169.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="274.4" y="180.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="287.5" y="158.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="287.4" y="169.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<rect x="286.6" y="180.0" width="10" height="9" fill="#DCEEF5" stroke="#7FB0C2" stroke-width="0.5"/>
+<line x1="215" y1="147" x2="295" y2="147" stroke="#C2A46A" stroke-width="2.5" stroke-dasharray="3,1.5"/>
+<path d="M126,136 Q165,116 209,138" fill="none" stroke="#4F8597" stroke-width="1.2" stroke-dasharray="4,2" marker-end="url(#a)"/>
+<text x="178.0" y="104.0" font-family="Lato" font-size="7.2" fill="#4F8597" text-anchor="middle" font-weight="normal" font-style="normal">ľad sa ukladá do skladu</text>
+<line x1="309" y1="110" x2="341" y2="90" stroke="#777" stroke-width="0.5"/>
+<text x="343.0" y="88.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">kupola s hrubými stenami</text>
+<text x="343.0" y="97.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">nad skladom</text>
+<line x1="297" y1="178" x2="341" y2="178" stroke="#777" stroke-width="0.5"/>
+<text x="343.0" y="176.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">hlboký sklad pod zemou,</text>
+<text x="343.0" y="185.0" font-family="Lato" font-size="7.2" fill="#2B2B2B" text-anchor="start" font-weight="normal" font-style="normal">ľad v ňom vydrží do leta</text>
+<path d="M447.5,202 L291,202 L287,193" fill="none" stroke="#9CC6D8" stroke-width="4"/>
+<text x="445.5" y="213.0" font-family="Lato" font-size="7.2" fill="#4F8597" text-anchor="end" font-weight="normal" font-style="normal">podzemný kanál s vodou (kanát)</text>
+<text x="226.8" y="222.0" font-family="Lato" font-size="7.2" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">Schéma je zjednodušená. Jachčále sa líšia tvarom, niektoré mali aj vetracie veže (bádgír).</text>
+</svg>

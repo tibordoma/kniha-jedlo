@@ -1,0 +1,22 @@
+https://commons.wikimedia.org/wiki/File:Olausmagnus_scaniamarket.jpg (stiahnuté 2026-12-10)
+
+== {{int:filedesc}} ==
+{{Information
+|Description=Woodcut depicting herring fishing in Scania 
+|Source=Historia om de nordiska folken (History of the Nordic People), first published 1555
+|Date=1555
+|Author=Olaus Magnus (1490-1558)
+|Permission={{PD-old-100}}
+|other_versions=http://www.vastarvet.se/kulturvast_templates/Kultur_ArticlePage.aspx?id=6092
+}}
+
+== {{int:license-header}} ==
+{{PD-old-100}}
+
+
+[[Category:Fish markets]]
+[[Category:Herring in art]]
+[[Category:History of Skåne]]
+[[Category:Economic history of Lübeck]]
+[[Category:Historia de gentibus septentrionalibus]]
+[[Category:Herring fishing]]

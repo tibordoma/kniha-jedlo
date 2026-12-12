@@ -1,43 +1,45 @@
-# Drift: takto sa to zvrhlo / takto sme to opravili
+# Drift: kontrolné otázky nad hotovým konceptom
 
-Skutočné príklady z tejto knihy, keď sa text zvrhol na kroniku faktov, učebnicu alebo zoznam, vedľa opravenej verzie. Dopĺňa sa, keď autor drift odhalí. Čítať až nad hotovým konceptom kapitoly, nie pred písaním.
+Čítať až nad hotovým konceptom kapitoly, nie pred písaním. Záznamy opisujú, čo si všímať, nie čím to nahradiť: predpísaný tvar sa stane ďalším tikom. Príklady sú zámerne rôzne. História nálezov je v `wiki/kontroly/` (pôvodné znenie tohto súboru v `wiki/kontroly/drift-historia.md`). Nový záznam sa pripisuje ako otázka a príklady, nie ako pravidlo.
 
-## Kap. 1 – výklad vo vnútri úvodnej scény (2026-12-04)
-Takto to bolo: úvodná scéna mala dva odseky kurzívou a druhý už nebol príbehom, ale výkladom: „Kto presne boli, ako sa dorozumievali… Takmer osemstotisíc rokov neskôr ich izraelskí a nemeckí vedci vložili do röntgenového prístroja… Boli upečené.“
-Takto sme to opravili: v kurzíve ostal len prvý odsek (večer pri jazere Chula), druhý odsek ide bežným textom hneď za scénou, pred obsahom kapitoly.
+## 0. Susedia
+Polož vedľa seba odsek za scénou, rámčeky a koniec tejto kapitoly a troch predchádzajúcich. Robí táto kapitola na tom istom mieste to isté rovnakým tvarom? Ak áno, zmeň to podľa látky, nie podľa zoznamu.
 
-## Kap. 1 – 4 – rovnaký počet podkapitol (2026-12-04)
-Takto to bolo: kap. 1, 2 a 3 mali každá šesť podkapitol a aj plán kap. 4 mal šesť, hoci téma „Perlové proso a fonio“ by na samostatnú podkapitolu nevydala. Autor si všimol, že počet je „umelo 6“.
-Takto sme to opravili: plán kap. 4 má päť podkapitol (sorgo, perlové proso a fonio spolu). Počet podkapitol sa riadi látkou kapitoly.
+Doteraz sa takto opakovali:
+- počet podkapitol (kap. 1 – 4);
+- rovnaká sada rámčekov v každej kapitole, aj tam, kde na ne nebola látka (kap. 1 – 6), Mýtus v každej kapitole (kap. 7 – 15);
+- typ scény: anonymný výjav pri ohni (kap. 4 – 6);
+- otázky za scénou, posledná na „A…“ (kap. 11 – 15);
+- Na zamyslenie: tri otázky s poslednou na „A…“ (časť I), „a my dnes?“ (kap. 7 – 10);
+- miesto odkazu na mapu (kap. 7 – 10);
+- návrat k scéne v závere (kap. 9 – 15);
+- hádankový most v samostatnom odseku (kap. 10 – 14);
+- formulky „lepšie ako ktokoľvek“, „ešte sa k tomu dostaneme“, „…, nevieme.“
 
-## Kap. 1 – 6 – rešeršný hlas (kontrola časti I, 2026-12-04)
-Takto to bolo: asi tridsaťkrát vzorec „[národnosť] [profesia] [meno] v roku … so spolupracovníkmi rozobral N vzoriek a zistil“; na 14 000 slov okolo 45 štúdií. Kap. 3 „Ryža z bažín“ bola kronika nálezísk (Šang-šan, Kchua-chu-čchiao, Che-mu-tu, Tchien-luo-šan, každé „v provincii X, staré Y rokov, tím zistil“).
-Takto sme to opravili: dve-tri štúdie na kapitolu ako príbeh (kto, prečo, čo mu stálo v ceste, kedy nastal zlom), ostatné vedľajšou vetou alebo do tabuľky. Pozri opravenú kap. 3 a 4.
+## Protiváha
+Je v kapitole miesto, kde rozprávač s čitateľom premýšľa, váži alebo prizná, čo nevieme? To je hlas knihy, tikom je len rovnaký tvar. Pri oprave tiku sa preformuluje tvar, funkcia ostane (autor 2026-12-11; pozri `wiki/kontroly/styl-1.md`).
 
-## Kap. 1 – 6 – nová šablóna po oprave „vždy 6 podkapitol“ (2026-12-04)
-Takto to bolo: každá kapitola mala tú istú sadu rámčekov (Mýtus, U nás, Na cestách, Na zamyslenie s tromi otázkami a poslednou na „A…“, Z prameňa, Ako to funguje) a tú istú kostru: scéna → „čo zostalo a kto to našiel“ → spätný most → „Táto kapitola rozpráva“ → … → zovšeobecňujúci odsek → hádankový most → tri rámčeky za mostom. Motív „kto koho domestikoval“ šesťkrát v piatich kapitolách.
-Takto sme to opravili: rámčeky len kde je látka; kapitola končí mostom alebo krátko za ním; motív vzájomnej domestikácie nechaný naplno len v závere kap. 6; formulky obmieňané, nie zakázané.
+## 1. Scéna a odsek za ňou
+Je v scéne udalosť alebo skutočný človek? Neprešiel do scény výklad?
+- Zvrhlo sa: kap. 1 (výklad v kurzíve scény), kap. 4 – 6 (anonymné scény pri ohni), kap. 11 – 15 (rovnaké otázky za scénou).
+- Fungovalo, každé inak: kap. 2 (Harlan a meranie, otázka vyplynie z výsledku), kap. 11 („Mýlili sa.“ scénu obráti), kap. 15 (odsek povie, kam kapitola smeruje, bez otázky).
 
-## Kap. 4, 5 – scéna bez udalosti (2026-12-04)
-Takto to bolo: päť zo šiestich scén bol anonymný praveký výjav, štyri z nich „ľudia pri ohni pripravujú jedlo“; kap. 4 pohľadnica (volavky, dym, „večer sa bude jesť ryža s rybou“), kap. 6 s tézou kapitoly v kurzíve.
-Takto sme to opravili: do scény udalosť alebo skutočný človek (ako Harlan v kap. 2); v časti II scény z písomných dokladov s menovanými ľuďmi.
+## 2. Stred kapitoly
+Rozpovedá podkapitola jednu vec, alebo prechádza miestami a storočiami? Koľko štúdií je podaných vzorcom „X v roku Y zistil“?
+- Zvrhlo sa: kap. 1 – 6 (rešeršný hlas), kap. 3 (kronika nálezísk), kap. 11 – 13 (prehliadky ako pôvodné „Soľ a moc“).
+- Fungovalo: kap. 2 (mechanizmus ako malý príbeh), kap. 13 (monzún), kap. 14 (ghí), kap. 11 (spor o soľ a železo).
 
-## Kap. 7 – 10 – rovnaký typ otázky a mapy (kontrola časti II, 2026-12-06)
-Takto to bolo: Na zamyslenie bolo vo všetkých štyroch kapitolách typu „a my dnes?“ (bločky, alkohol dnes, mäso, ktoré by ste nejedli, sto kilometrov od domu). Odkaz na mapu stál vo všetkých štyroch na konci úvodného odseku, trikrát vnútri pointovanej otázky („Kde sa vzal (mapa 9.3)?“).
-Takto sa to má: otázku na zamyslenie striedať (dilema historickej postavy, „čo keby“, otázka, na ktorú pramene nedávajú odpoveď) a niekedy aj dnešnú. Odkaz na mapu tam, kde sa o mieste prvý raz hovorí.
+## 3. Rámčeky
+Je rámček tam, lebo má látku, alebo lebo bol aj v minulej kapitole? Neopakuje text vedľa seba?
+- Zvrhlo sa: Mýtus bez skutočného omylu, Z prameňa rovnaký ako scéna (kap. 14), Mýtus zopakoval odsek nad sebou (kap. 15).
+- Rozhodnutie autora: Mýtus len tam, kde je rozšírený omyl.
+- Rovnaké rámčeky v susedných kapitolách nie sú chyba, ak má každý svoju látku. Chybou je rámček bez látky (autor 2026-12-10).
 
-## Kap. 7 – 9 – most, ktorý vyzradí ďalšiu kapitolu (2026-12-06)
-Takto to bolo: most do kap. 8 opísal Tutanchamonove džbány s ročníkom a menom vinára, ktoré kap. 8 potom rozpráva celé; most do kap. 9 vyrozprával Herodotových egyptských pastierov svíň.
-Takto sa to má: most fakt ďalšej kapitoly len naznačí (obraz, otázka). V hotových kapitolách sa to plošne neopravuje.
+## 4. Koniec kapitoly a most
+Ako sa skončili posledné tri kapitoly a končí táto rovnako? Nekončí aforizmom alebo ponaučením? Nevyzradí most fakt ďalšej kapitoly?
+- Zvrhlo sa: most vyzradil fakty ďalšej kapitoly (kap. 7 – 9), návrat k scéne osemkrát za sebou (kap. 7, 9 – 15), hádankový most v samostatnom odseku (kap. 10 – 14), zhrnutie pred mostom (kap. 11).
+- Fungovalo, každé inak: kap. 7 (uzavretá ľuďmi zo štrajku), kap. 13 (otvorená otázka džbánu), kap. 15 (uzavretie celej časti, takmer bez mosta), kap. 2 (Karadža).
+- Most nie je povinný.
 
-## Príklad dobrého konca: kap. 7 (2026-12-06)
-Nie je to pravidlo ani šablóna, len ukážka, ako môže koniec fungovať, keď na to látka dáva príležitosť. Kontrolná otázka nad konceptom: nekončí kapitola ponaučením alebo aforizmom tam, kde by sa dala uzavrieť ľuďmi alebo vecami z príbehu?
-Takto to je: kapitola sa začína štrajkom robotníkov z Dér el-Medíny a posledná podkapitola povie, ako sa štrajk skončil – prídel prišiel o dva dni, sýpky sa znova vyprázdnili, pisár Amennacht zapisoval ďalšie štrajky, Ramessa III. o dva roky zavraždili. Kruh sa uzavrie konkrétnymi ľuďmi, nie ponaučením. Podobne kap. 2 s Harlanom a Karadžou. Nemá sa to opakovať v každej kapitole – inak sa z dobrého konca stane tik.
-
-## Kap. 9 – 15 – návrat k scéne v každom závere (kontrola časti III, 2026-12-09)
-Takto to bolo: osem kapitol za sebou (7, 9 – 15) sa končilo návratom k človeku alebo predmetu zo scény (Antiochos, Scaurus, muž v soli, Hatšepsutine stromy, džbán v Berenike, Ašokove pávy, al-Mustakfí), v kap. 11 a 14 ešte s aforizmom. Dobrý koniec z kap. 7 sa stal tikom, pred ktorým tento súbor varoval.
-Takto sa to má: návrat k scéne len tam, kde nesie novú vec (osud kalifa, otvorená otázka džbánu). Inak kapitolu uzavrieť miestom alebo vecou, ktorá trvá dodnes, otvorenou otázkou, alebo ju nechať doznieť bez kruhu.
-
-## Kap. 11 – 15 – otázky za scénou (kontrola časti III, 2026-12-09)
-Takto to bolo: odsek za scénou sa vo všetkých piatich kapitolách končil dvoma-troma otázkami, posledná na „A…“ („Prečo…? A ako…?“). Ten istý tik sa v časti I našiel pri Na zamyslenie.
-Takto sa to má: za scénou jedna otázka a k nej oznamovacia veta, ktorá naznačí, kam kapitola smeruje, alebo žiadna otázka. Dvojica otázok len výnimočne, keď nesie dve polovice kapitoly (kap. 14).
+## 5. Mapy a odkazy
+Je odkaz na mapu pri prvej zmienke miesta, a nie vo vnútri pointovanej otázky?

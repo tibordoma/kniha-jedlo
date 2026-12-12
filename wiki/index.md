@@ -9,42 +9,45 @@
 
 ## Štýl
 - [[styl/hlas]] – osem úryvkov z etalónu s komentárom, čo v nich funguje.
-- [[styl/drift]] – príklady driftu a opráv (kap. 1 – 6); čítať až nad konceptom.
+- [[styl/drift]] – kontrolné otázky proti tikom a driftu podľa miesta v kapitole; čítať až nad konceptom. História: [[kontroly/drift-historia]].
 - [[styl/jazyk]] – jazykové konvencie určené autorom.
 
 ## Kontroly
 - [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí); nálezy schválené a opravené 2026-12-04.
 - [[kontroly/cast-2]] – nezávislá kontrola časti II (7 rolí), 2026-12-06.
-- [[kontroly/cast-3]] – nezávislá kontrola časti III (7 rolí), 2026-12-09; oddiel A čaká na autora.
+- [[kontroly/cast-3]] – nezávislá kontrola časti III (7 rolí), 2026-12-09 – 10; rozhodnutia autora zapracované.
+- [[kontroly/cast-4]] – nezávislá kontrola časti IV (7 rolí), 2026-12-11; oddiel A čaká na autora.
+- [[kontroly/styl-1]] – porovnanie štýlu hlavného textu kap. 1 – 4, 5 – 7, 16 – 18, 21 – 23 (slovakistka, redaktor, štylometrista), 2026-12-11; len analýza.
+- [[kontroly/lint-1]] – prvý lint wiki (2026-12-10).
 
 ## Kapitoly
-- [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná)
-- [[kapitoly/kap-02-psenica-a-jacmen]] – kap. 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne (napísaná)
-- [[kapitoly/kap-03-ryza-a-proso]] – kap. 3: Ryža a proso: dve Číny (napísaná)
-- [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (napísaná)
-- [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (napísaná)
+- [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná, po kontrole časti I)
+- [[kapitoly/kap-02-psenica-a-jacmen]] – kap. 2: Pšenica a jačmeň: klas, ktorý sa nerozpadne (napísaná, po kontrole časti I)
+- [[kapitoly/kap-03-ryza-a-proso]] – kap. 3: Ryža a proso: dve Číny (napísaná, po kontrole časti I)
+- [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]] – kap. 4: Sorgo, jam a africká ryža (napísaná, po kontrole časti I)
+- [[kapitoly/kap-05-kukurica-a-fazula]] – kap. 5: Kukurica a fazuľa: teosinte a nixtamalizácia (napísaná, po kontrole časti I)
 - [[kapitoly/kap-06-mlieko]] – kap. 6: Stádo a mlieko: laktáza, kumys a bryndza (napísaná, opravená)
-- [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (napísaná)
-- [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (napísaná)
-- [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (napísaná)
-- [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] – kap. 10: Olivy, garum a rímske amfory (napísaná)
-- [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (napísaná)
-- [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (napísaná)
-- [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (napísaná)
-- [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná)
-- [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (napísaná)
-- [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (osnova)
-- [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (osnova)
-- [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (osnova)
-- [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, saké a umami: kvasená Ázia (osnova)
-- [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: ryža, ryby a zákaz mäsa (osnova)
-- [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (osnova)
-- [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (osnova)
-- [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (osnova)
-- [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (osnova)
-- [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena (osnova)
-- [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (osnova)
-- [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum (osnova)
+- [[kapitoly/kap-07-pivo-a-chlieb-mezopotamie-a-egypta]] – kap. 7: Pivo a chlieb Mezopotámie a Egypta (napísaná, po kontrole časti II)
+- [[kapitoly/kap-08-vino]] – kap. 8: Víno: od Kaukazu po symposion (napísaná, po kontrole časti II)
+- [[kapitoly/kap-09-ciste-a-neciste]] – kap. 9: Čisté a nečisté: bravčové a prvé tabu (napísaná, po kontrole časti II)
+- [[kapitoly/kap-10-olivy-garum-a-rimske-amfory]] – kap. 10: Olivy, garum a rímske amfory (napísaná, po kontrole časti II)
+- [[kapitoly/kap-11-sol]] – kap. 11: Soľ: od Hallstattu po Solivar (napísaná, po kontrole časti III)
+- [[kapitoly/kap-12-kadidlova-cesta]] – kap. 12: Kadidlová cesta (napísaná, po kontrole časti III)
+- [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu a monzúny (napísaná, po kontrole časti III)
+- [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná, po kontrole časti III)
+- [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik (napísaná, po kontrole časti III)
+- [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (napísaná)
+- [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (napísaná)
+- [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (napísaná)
+- [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, pleseň a saké: kvasená Ázia (napísaná)
+- [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: zákaz mäsa, dáši a umami (napísaná)
+- [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (napísaná)
+- [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (napísaná)
+- [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (napísaná)
+- [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (napísaná)
+- [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena: čo sa plavilo cez Atlantik (napísaná)
+- [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (napísaná)
+- [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum (napísaná)
 - [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda (osnova)
 - [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj (osnova)
 - [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (osnova)
@@ -62,6 +65,31 @@
 - [[osoby/joseph-goldberger]] – rodák z Giraltoviec, pelagra (kap. 5).
 - [[osoby/charles-darwin]] – Darwin a jeho veta o ohni (kap. 1).
 - [[osoby/richard-wrangham]] – primatológ, hypotéza varenia (kap. 1).
+- [[osoby/plinius-starsi]] – Prírodopis; olej, soľ, kadidlo, korenie (kap. 10 – 13).
+- [[osoby/herodotos]] – Skýti, pyramídy, víno, prasa (kap. 6 – 9).
+- [[osoby/ibn-battuta]] – Walata a Taghaza (kap. 4, 11).
+- [[osoby/marvin-harris]] – bravčové a posvätná krava (kap. 9, 14).
+- [[osoby/apicius]] – rímska kuchárska kniha (kap. 10, 13).
+- [[osoby/ramesse-ii]], [[osoby/ramesse-iii]] – korenie v múmii (kap. 13); štrajk (kap. 7, 10).
+- [[osoby/tutanchamon]] – vínne džbány (kap. 7, 8).
+- [[osoby/athenaios]] – Hostina učencov; Eubulos, Megasthenés (kap. 8, 14).
+- [[osoby/lidar-sapir-hen]] – prasacie kosti, ťavy (kap. 9, 12).
+- [[osoby/patrick-mcgovern]] – Ťia-chu, najstaršie víno (kap. 3, 8).
+- [[osoby/alexander-velky]] – kadidlo a Leonides, Nearchos (kap. 12, 14).
+- [[osoby/hildegarda-z-bingenu]] – Physica, chmeľ a raž (kap. 16).
+- [[osoby/pietro-querini]] – benátsky kupec stroskotaný na Røste 1432 (kap. 17).
+- [[osoby/wang-pao]] – Zmluva so sluhom, 59 pred n. l. (kap. 18).
+- [[osoby/lu-ju]] – Kniha o čaji (kap. 18).
+- [[osoby/chuej-cung]] – cisár, Rozprava o čaji (kap. 18).
+- [[osoby/ikeda-kikunae]] – glutamát z kombu, umami (kap. 20).
+- [[osoby/thomas-coryat]] – vidličky v Taliansku 1608 (kap. 21).
+- [[osoby/erazmus-rotterdamsky]] – O slušnosti detí 1530 (kap. 21).
+- [[osoby/evliya-celebi]] – sprievod cechov v Istanbule 1638 (kap. 22).
+- [[osoby/jean-chardin]] – Perzia, ryža a pilo, šerbet (kap. 22).
+- [[osoby/hans-dernschwam]] – faktor v Banskej Bystrici, Konštantínopol 1553 – 1555 (kap. 22).
+- [[osoby/dzaziri]] – kniha na obranu kávy, zápisnica z Mekky 1511 (kap. 23).
+- [[osoby/pasqua-rosee]] – prvá londýnska kaviareň 1652 (kap. 23).
+- [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 
 ## Miesta
 - [[miesta/gesher-benot-jaakov]] – oheň a pečené ryby pred 780 000 rokmi (kap. 1).
@@ -82,6 +110,13 @@
 - [[pojmy/nixtamalizacia]], [[pojmy/pelagra]] – zavedené v kap. 5.
 - [[pojmy/laktaza]] – kap. 6 (v texte, bez rámčeka).
 - [[pojmy/slad]] – zavedený v kap. 7.
+- [[pojmy/monzun]] – vysvetlený v kap. 13 (použitý v kap. 4).
+- [[pojmy/destilacia]] – alembik, kap. 15 (ďalej 27, 30 len spätne).
+- [[pojmy/kvasenie]] – alkoholové kvasenie (kap. 3, 7, 8, 11, 15; ďalej 16, 19, 30).
+- [[pojmy/ahinsa]] – nenásilie (kap. 14, ďalej 20, 35).
+- [[pojmy/umami]] – piata chuť (kap. 20; glutamát už v kap. 19).
+- [[pojmy/kodzi]] – domestikovaná pleseň Aspergillus oryzae (kap. 19).
+- [[pojmy/vodna-aktivita]] – prečo sušené a solené jedlo nehnije (kap. 11, Ako to funguje v kap. 17).
 
 ## Plodiny
 - [[plodiny/psenica]] – jednozrnka, dvojzrnka, chlebová pšenica (kap. 1, 2, ďalej 7, 16, 32, 36).
@@ -93,6 +128,25 @@
 - [[plodiny/kukurica]] – teosinte, nixtamalizácia, pelagra (kap. 5, ďalej 25, 36).
 - [[plodiny/zemiak]] – Andy, čuňo (kap. 5, ďalej 25, 32).
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
+- [[plodiny/vinic-a-vino]] – vinič, víno (kap. 8; aj 3, 10, 15, ďalej 16, 30).
+- [[plodiny/olivovnik]] – olivovník, olej (kap. 10).
+- [[plodiny/cukrova-trstina]] – trstina a cukor (kap. 14, 15, ďalej 22, 27).
+- [[plodiny/korenie-cierne]] – čierne a dlhé korenie (kap. 13, 14, ďalej 24, 26).
+- [[plodiny/kadidlo-a-myrha]] – kadidlo a myrha (kap. 12).
+- [[plodiny/sol]] – soľ (kap. 11; aj 10, 15, ďalej 17).
+- [[plodiny/pivo]] – pivo (kap. 3, 7, 11, ďalej 16).
+- [[plodiny/garum]] – rímska rybacia omáčka (kap. 10, 13, ďalej 19).
+- [[plodiny/raz]] – raž, ražný chlieb, námeľ (kap. 16).
+- [[plodiny/chmel]] – chmeľ, gruit, Reinheitsgebot (kap. 16).
+- [[plodiny/treska-a-sled]] – sušená a solená treska, nasolený sleď (kap. 17).
+- [[plodiny/caj]] – čajovník, zelený a čierny čaj, čaj za kone, čaj/tea (kap. 18).
+- [[plodiny/soja]] – sója, pasty, omáčka, tofu (kap. 19).
+- [[plodiny/kombu]] – riasa, cesta kombu, dáši (kap. 20).
+- [[plodiny/kava]] – kávovník arabský, kofeín (kap. 23).
+- [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
+- [[plodiny/muskatovy-oriesok]] – muškátovník, muškátový oriešok a kvet (kap. 24).
+- [[plodiny/cukrova-repa]] – Marggraf, Achard, cukrovary na Slovensku (kap. 27).
+- [[plodiny/cili]] – paprika ročná, kapsaicín, Scoville, sečuánske korenie (kap. 26).
 
 ## Pramene
 - [[pramene/india-stol]] – India: Ašoka, ghí, krava, Pew 2021, šesť chutí, cukor
@@ -107,6 +161,18 @@
 - Kap. 10: [[pramene/rim-olej-garum]].
 - Kap. 9: [[pramene/bravcove-tabu]].
 - Kap. 8: [[pramene/vino]].
+- Kap. 16: [[pramene/chlieb-chmel-post]].
+- Kap. 17: [[pramene/sled-treska]].
+- Kap. 18: [[pramene/caj-cina]].
+- Kap. 19: [[pramene/soja-kvasenie]].
+- Kap. 20: [[pramene/japonsky-stol]].
+- Kap. 21: [[pramene/pribor]].
+- Kap. 22: [[pramene/osmani-perzia]].
+- Kap. 23: [[pramene/kava]].
+- Kap. 24: [[pramene/banda-voc]].
+- Kap. 25: [[pramene/kolumbovska-vymena]].
+- Kap. 26: [[pramene/cili-sirenie]].
+- Kap. 27: [[pramene/cukor-rum]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
