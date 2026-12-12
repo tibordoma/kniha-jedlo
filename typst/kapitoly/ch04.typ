@@ -46,6 +46,12 @@ Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou met
   ([U nás], [pestuje sa ako krmivo a na energiu, kedysi aj metlový cirok]),
 ))
 
+#figure(
+  image("../obrazky/ch04/04-06-sorgo.jpg", width: 60%),
+  placement: auto,
+  caption: [Cirok (sorgo) s metlinou zrna na vrchole stebla. Rastlina pripomína kukuricu, no zrná nesie navrchu. Foto: Daniel Georg Döhne (CC~BY-SA~3.0), Wikimedia Commons],
+) <fig:sorgo>
+
 Sorgo je rastlinou suchých krajov. Ako proso a kukurica patrí medzi trávy, ktoré si pri fotosyntéze oxid uhličitý najprv nahromadia, o čom bola reč pri prose v predchádzajúcej kapitole, a vďaka tomu znesie horúčavu a sucho, pri ktorých by pšenica uschla. Keď je sucho, prestane rásť a počká, a keď príde dážď, pokračuje. Preto sa z Afriky rozšírilo do celého sveta. Asi pred štyritisíc rokmi sa spolu s perlovým prosom a fazuľou čiernookou dostalo cez Arabské more do Indie, kde patrí k najdôležitejším plodinám dodnes, a neskôr sa ho naučili pestovať v Číne aj v Amerike. Dnes je piatou najdôležitejšou obilninou sveta. V Afrike sa z neho varí kaša, pečú placky a najmä pivo. Sorgové pivo, kalné, kyslasté a výživné, ktoré sa pije čerstvé, kým ešte kvasí, varia ženy po celej subsaharskej Afrike, od burkinského dola až po juhoafrické umqombothi. Je to jedlo aj nápoj zároveň a pri spoločných prácach na poli, pri svadbách a pohreboch sa bez neho nezaobíde nijaká slávnosť.
 
 Na západ od Nílu, v suchom Saheli na území dnešného Mali, si ľudia domestikovali perlové proso, inú trávu s dlhými valcovitými klasmi, ktoré pripomínajú sviečky. Perlové proso sa uspokojí s ešte menším množstvom dažďa ako sorgo a rastie aj na piesočnatých pôdach na okraji púšte. Plne domestikované perlové proso sa na severovýchode Mali, v údolí Tilemsi, objavuje v druhej polovici tretieho tisícročia pred~n.~l. a odvtedy je hlavnou potravinou Sahelu. A ešte ďalej na západ, v horách dnešnej Guiney, ľudia pestujú fonio, jedno z najdrobnejších obilí sveta, ktorého zrná sú len o málo väčšie ako zrnká piesku. Fonio dozrie za šesť až osem týždňov, rýchlejšie ako ktorákoľvek iná obilnina, a v mnohých dedinách je prvým jedlom, ktoré po dlhom suchom období dozreje, keď sú zásoby z minulého roka dávno zjedené.

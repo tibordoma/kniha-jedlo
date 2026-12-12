@@ -53,6 +53,7 @@ Etalón pred písaním: E2 (dejiny, obchod, pramene) a E1. Rozsah 4 – 5 tisíc
 - Odkazy dopredu: kap. 6 (mlieko), kap. 7 (Egypt), kap. 23 (káva), časť V (plodiny cestujú, palmový olej).
 
 ## Obrázky (stav)
+- 04-06 Sorgo, foto D. G. Döhne (CC BY-SA 3.0), od autora 2026-12-12.
 - `04-01-delta-nigeru-ai.jpg` – AI ilustrácia od autora (originál). Drobnosť: metliny pripomínajú ázijskú ryžu.
 - `04-02-mapa-afrika.svg` – vlastná SVG mapa, Natural Earth (pevnina, Niger, Níl); pás zelenej Sahary a obrys Mega-Čadu len schematicky.
 - `04-03-zaplava-mazdiar.svg` – vlastná technická schéma (plávajúca ryža a záplava, mažiar a tĺk).

@@ -28,6 +28,7 @@ Mapa: od Kaukazu po Massaliu. Most von: obeta a mäso na hostine → zákazy jed
 - Spätné odkazy: Ťia-chu (kap. 3), Skýti a kobylie mlieko (kap. 6), pivo a slad (kap. 7).
 
 ## Obrázky
+- 08-06 Vinič hroznorodý, Köhler 1887 (voľné dielo), od autora 2026-12-12, 48 % šírky.
 - `08-01-symposion-ai.jpg` – AI ilustrácia od autora (1672 × 941); drobnosti: stolíky so sústruženými nohami, chlieb ako dnešné bochníky.
 - `08-02-kottabos.jpg` – kylix, Louvre CA1585, Bibi Saint-Pol, PD-self, 960 px.
 - `08-03-kvevri.jpg` – Tomasz Przechlewski (Flickr), CC BY 2.0, 960 px.

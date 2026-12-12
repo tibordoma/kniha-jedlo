@@ -32,6 +32,12 @@ Raž medzi prvými plodinami Úrodného polmesiaca nebola. Pre roľníkov, ktor�
   ([U nás], [ražný a pšenično-ražný chlieb; raž sa pestuje najmä na severe a v podhorí]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch16/16-07-raz-masclef.jpg"),
+  [Raž siata na tabuli z atlasu francúzskych rastlín Amédéa Masclefa (1891). Kvitnúci klas s visiacimi peľnicami, zrelý klas s dlhými osťami, podrobnosti kvietkov a zrná. Voľné dielo, Wikimedia Commons],
+  sirka: 50%,
+) <fig:raz>
+
 Hildegarda poznala aj raž. Je vraj teplá, no studenšia ako pšenica, a má veľa síl. Chlieb z nej je dobrý pre zdravých ľudí a robí ich silnými, a tým, čo majú tučné telo, pomôže schudnúť, no kto má studený žalúdok, ten ho ťažko strávi @hildegarda-physica. Ražný chlieb bol tmavý, hutný a kyslý a v stredoveku bol chlebom chudobných. Kto si to mohol dovoliť, jedol biely pšeničný a farba chleba na stole prezrádzala, kto je kto.
 
 Kyslý nebol ražný chlieb náhodou. Pri chlebe z Egypta sme videli, ako kvások cesto nadvihne a dodá mu kyslastú chuť. Pri raži je však kvások nevyhnutný. Bielkoviny ražnej múky nevytvoria pružnú sieť, akú vytvorí pšeničný lepok a ktorá v ceste drží bublinky plynu. Ražná múka má zato veľa slizovitých látok, ktoré viažu vodu, a veľa enzýmov, ktoré pri pečení rozkladajú škrob. Bez kvásku by sa cesto roztieklo a striedka by bola mazľavá a lepkavá. Mliečne baktérie v kvásku cesto okyslia, a v kyslom prostredí enzýmy ochabnú a slizovité látky napučia, takže chlieb drží tvar. Kto chcel piecť z raže, musel mať kvások a kvások sa v domácnostiach dedil ako rodinný poklad.

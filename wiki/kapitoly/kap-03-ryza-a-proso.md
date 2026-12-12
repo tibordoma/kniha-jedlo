@@ -55,6 +55,7 @@ Etalón pred písaním: E1 (veda ako príbeh) a E2 (dejiny, pramene, mýty). Roz
 - Odkazy dopredu: kap. 5 a 25 (zemiaky, kukurica), kap. 7 (slad, pivo), kap. 19 (plesne, saké), kap. 20 (Japonsko), kap. 36 (metán).
 
 ## Obrázky (stav)
+- 03-06 Proso siate, N. T. Host 1801 – 1809 (voľné dielo, BHL), od autora 2026-12-12.
 - `03-01-latia-ai.jpg` – AI ilustrácia od autora (2000 × 1117, originál). Drobnosti: nôž vľavo dole pôsobí ako moderný oceľový, rezance sú hrubé, snopy pripomínajú pšenicu.
 - `03-02-ryza-kohler.jpg` – Köhler, voľné dielo (PD-old), 452 px (väčší sken na Commons nie je); wikitext v `raw/licencie/`. Botanická tabuľa na úvod (šírka 48 %).
 - `03-03-mokre-pole.svg` – vlastná technická schéma (terasy, hrádzky, aerenchým).

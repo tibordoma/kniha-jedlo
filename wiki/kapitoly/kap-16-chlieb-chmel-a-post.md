@@ -27,6 +27,7 @@ raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pô
 - Kvások vysvetlený v kap. 7 – tu len spätne (prečo ho raž potrebuje). Splnený sľub z kap. 2 (otočné mlynské kamene pri chlebe v strednej Európe).
 
 ## Obrázky
+- 16-07 Raž siata, Masclef 1891 (voľné dielo), od autora 2026-12-12, 50 % šírky.
 - 16-01 Hildegarda v Rupertsbergu – AI (autor); voľnosť: biely namiesto čierneho závoja.
 - 16-04 mapa (SVG, Natural Earth); 16-05 schéma kolobehu námeľa (SVG).
 - 16-02 Isenheimský oltár (Grünewald, Pokušenie sv. Antona, WGA10765) – voľné dielo; wikitext licencie sa nestiahol (posúdené samostatne).

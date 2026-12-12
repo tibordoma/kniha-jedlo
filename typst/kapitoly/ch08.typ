@@ -33,6 +33,12 @@ Kedy a kde sa to stalo, sa dá vyčítať z dedičného materiálu dnešných vi
   ([U nás], [šesť vinohradníckych oblastí od Malých Karpát po Tokaj]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch08/08-06-vinic-kohler.jpg"),
+  [Vinič hroznorodý na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Vetvička s listami, súkvetím a úponkami, strapec zrelého hrozna, podrobnosti kvetu, bobule a semená. Voľné dielo, Wikimedia Commons],
+  sirka: 48%,
+) <fig:vinic>
+
 Pri víne sa nemuselo vymýšľať nič také zložité ako slad. Hrozno má cukru dosť a žijú na ňom aj kvasinky, najmä na popraskaných bobuliach, ku ktorým ich prinesie hmyz. Jemný sivý povlak na hrozne, ktorý ľudia za kvasinky často pokladajú, je pritom vosk. Keď sa zrelé bobule rozpučia, mušt sa s kvasinkami premieša a začne kvasiť sám, v teple za deň či dva. Kto mal nádobu, ktorá udržala tekutinu, a strapce, ktoré mohol uschovať, dostal víno takmer náhodou. Ťažšie bolo zabrániť, aby sa víno ďalej zmenilo na ocot. To sa podarí len v nádobe, kam sa nedostane vzduch, a preto sú dejiny vína zároveň dejinami nádob.
 
 == Najstaršie vinárne: od Gadachrili Gory po Areni

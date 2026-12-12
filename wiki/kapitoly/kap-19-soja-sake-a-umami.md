@@ -33,6 +33,7 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 - Koniec: Pasteur a mnísi z Kófukudži (fakt, nie návrat k scéne, nie dnešok).
 
 ## Obrázky
+- 19-06 Sója, Seikei zusecu 1804, Leiden University Library (CC BY 4.0), od autora 2026-12-12, 50 % šírky.
 - 19-01 svadobný sprievod v Kjongdžu – AI (autor). Voľnosti: spája dary (2. mesiac) a príchod nevesty (5. mesiac); domy s bielou omietkou skôr neskoršie.
 - 19-02 medžu na slame (mspphoto, Pixabay → Commons, CC0).
 - 19-04 mapa (mapa19.py), 19-05 schéma kódži (kodzi.py).

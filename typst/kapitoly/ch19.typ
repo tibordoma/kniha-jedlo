@@ -31,6 +31,12 @@ Pestovať sóju bolo ľahké. Jesť ju bolo ťažšie. Surové bôby obsahujú l
   ([Dnes], [najdôležitejší zdroj oleja zo semien a bielkovinového krmiva pre kurčatá a ošípané; najviac jej pestujú Brazília, USA a Argentína]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch19/19-06-soja-seikei.jpg"),
+  [Sója na ilustrácii z japonskej encyklopédie poľnohospodárstva _Seikei zusecu_ (1804) so znakmi 大豆, „veľká fazuľa“. Chlpaté struky a drobné fialové kvety. Leiden University Library (CC~BY~4.0), Wikimedia Commons],
+  sirka: 50%,
+) <fig:soja>
+
 Lenže práve tieto bôby, ťažko stráviteľné a bez chuti, mali v sebe niečo, čo obilie nemá: veľa bielkovín. A čínski roľníci prišli na spôsob, ako ich odomknúť. Už v hrobke šľachtičnej v Ma-wang-tuej (_Mawangdui_) pri dnešnom meste Čchang-ša, ktorú zapečatili okolo roku 165 pred~n.~l., stáli medzi zásobami na druhý svet nádoby s nápisom, že sú v nich kvasené čierne bôby, a na bambusových doštičkách so zoznamom milodarov bola zapísaná aj sójová pasta @soy-sauce-wiki. Mŕtva si brala na cestu to, čo mala rada živá, a nebola to už obyčajná sója. Bola spracovaná tak, ako to dodnes robia kuchári v celej východnej Ázii: plesňou.
 
 == Kódži: domestikovaná pleseň
