@@ -100,7 +100,7 @@ Jedna z chutí na indickom tanieri mala celkom zvláštny pôvod. Sladkosť pozn
   caption: [Od trstiny ku kryštálu: lisovanie, varenie, kryštalizácia pri chladnutí a oddelenie melasy],
 ) <fig:cukor>
 
-Cukor bol vynález, o ktorý sa zaujímali aj vládcovia iných krajín. V 7.~storočí poslal čínsky cisár Tchaj-cung z dynastie Tchang (pinyin _Tàizōng_) poslov do indickej krajiny Magadha, ktorá ležala okolo Pátaliputry, starého Ašokovho hlavného mesta (mapa~@map:india). Medzi úlohami, ktoré dostali, bolo aj naučiť sa, ako sa varí cukor @mazumdar1998. Čínske kroniky zaznamenali, že poslovia sa vrátili s tým, čo sa naučili, a že cisár potom dal trstinu spracúvať v kraji pri Jang-c'-ťiangu a cukor tam bol vraj lepší ako ten, ktorý prichádzal zo západu. Pramene sa líšia v tom, kedy presne poslovia putovali, uvádzajú sa roky 643 až 648. Indický cukor sa tak dostal na východ v podobe receptu skôr, ako sa v Európe stal niečím viac než vzácnym liekom.
+Cukor bol vynález, o ktorý sa zaujímali aj vládcovia iných krajín. V 7.~storočí poslal čínsky cisár Tchaj-cung z dynastie Tchang (_Taizong_) poslov do indickej krajiny Magadha, ktorá ležala okolo Pátaliputry, starého Ašokovho hlavného mesta (mapa~@map:india). Medzi úlohami, ktoré dostali, bolo aj naučiť sa, ako sa varí cukor @mazumdar1998. Čínske kroniky zaznamenali, že poslovia sa vrátili s tým, čo sa naučili, a že cisár potom dal trstinu spracúvať v kraji pri Jang-c'-ťiangu a cukor tam bol vraj lepší ako ten, ktorý prichádzal zo západu. Pramene sa líšia v tom, kedy presne poslovia putovali, uvádzajú sa roky 643 až 648. Indický cukor sa tak dostal na východ v podobe receptu skôr, ako sa v Európe stal niečím viac než vzácnym liekom.
 
 #mapa(
   image("../obrazky/ch14/14-04-mapa-india.svg", width: 100%),

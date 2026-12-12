@@ -82,7 +82,7 @@ Kresťanstvo, ktoré vzišlo zo židovstva, zákaz bravčového väčšinou nepr
 Na opačnom konci Ázie je prasa kráľom. V Číne ho chovajú vyše deväťtisíc rokov, bravčové je tam dodnes mäsom, ktorého sa zje najviac, a žije tam asi polovica všetkých prasiat sveta. Mnohí hinduisti v Indii, ku ktorým sa ešte dostaneme, zasa uctievajú kravu a jej mäso nejedia, hoci Európan nad hovädzím ani nezaváha.
 
 #vedeli-ste[
-  Čínsky znak pre domov a rodinu, 家 (ťia, pinyin _jiā_), sa skladá z dvoch častí: hore je strecha a pod ňou prasa. Podľa jedného z výkladov bol domov tam, kde máš pod strechou prasa. Najstarší čínsky slovník znakov však prasa v ňom vysvetľuje inak, ako náznak výslovnosti; iní bádatelia v znaku vidia obetné prasa v chráme predkov.
+  Čínsky znak pre domov a rodinu, 家 (ťia, _jia_), sa skladá z dvoch častí: hore je strecha a pod ňou prasa. Podľa jedného z výkladov bol domov tam, kde máš pod strechou prasa. Najstarší čínsky slovník znakov však prasa v ňom vysvetľuje inak, ako náznak výslovnosti; iní bádatelia v znaku vidia obetné prasa v chráme predkov.
 ]
 
 Antiochova ríša sa asi o storočie neskôr rozpadla a jej zvyšky pohltil Rím. Zákaz, ktorý chcela zlomiť, ju prežil o vyše dvetisíc rokov. Rimania, ktorí po nej prevzali vládu aj nad Judskom, mali k prasaťu ešte bližšie ako Gréci. Pochúťkou bolo pre nich prasacie vemeno a v kuchárskych receptoch, ktoré sa po nich zachovali, bravčové korenili rascou a koriandrom a polievali omáčkou z rýb, ktorá pri výrobe páchla na celé okolie. Napriek tomu patrila k najdrahším veciam na rímskom stole.
