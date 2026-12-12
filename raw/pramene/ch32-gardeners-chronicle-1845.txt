@@ -1,0 +1,19 @@
+Prameň: The Gardeners' Chronicle and Agricultural Gazette 1845 (redaktor John Lindley), ročník na archive.org: https://archive.org/details/gardenerschronic1845unse (OCR: gardenerschronic1845unse_djvu.txt). Stiahnuté 2026-12-12. OCR prepis opravený len v zjavných chybách (MunnAiN = Murrain, iu = in, beeiii = been); pred tlačou porovnať s faksimile (PDF na tej istej stránke).
+
+=== 23. 8. 1845 (vodný článok; v OCR hlavička čísla chybne „AUGUSTUS, 1843“) ===
+„A FATAL malady has broken out among the Potato Crop. On all sides we hear of the destruction that has overtaken this valuable product, excepting in the north of England. In Belgium the fields are said to have been entirely desolated. There is hardly a sound sample in Covent Garden Market. In fact the murrain seems to have been transferred from cattle to Potatoes.“
+„Dr. Bell Salter last week called attention to the symptoms of the disorder as manifested in the Isle of Wight“ (= číslo 16. 8. 1845).
+„As to cure for this distemper – there is none. One of our correspondents is angry at our not telling the public how to stop it; but he ought to consider that man has no power to arrest the dispensations of Providence. We are visited by a great calamity; which we must bear.“
+Lindley ako príčinu vidí počasie: hniloba „has continued almost unchecked ever since the 16th of July, when the cold and unfavourable weather first began to declare itself“; radí kosiť vňať, vykopať, sušiť; „thorough drainage prevents the appearance of the Potato-murrain“ (omyl). Pozn.: wiki cituje „A fearful malady“ a „completely desolated“ – originál má „A FATAL malady“ a „entirely desolated“.
+
+=== 13. 9. 1845 (redakčná správa na začiatku čísla) – DOSLOVNE ===
+„We stop the Press, with very great regret, to announce that the Potato Murrain has unequivocally declared itself in Ireland. The crops about Dublin are suddenly perishing. The conversion of Potatoes into flour, by the processes described by Mr. Babington and others in to-day's Paper, becomes then a process of the first national importance; for where will Ireland be, in the event of a universal Potato rot?“
+(Kinealy dáva dátum 16. 9. – podľa wiki; originál ročníka má jednoznačne číslo zo soboty 13. 9. 1845.)
+
+=== Ďalšie dobové údaje (cez wiki Great Famine (Ireland) a D. Moore) ===
+- Freeman's Journal 11. 9. 1845: „the appearance of what is called 'cholera' in potatoes in Ireland, especially in the north“.
+- Peel Grahamovi v polovici októbra 1845: správy „very alarming“, ale „always a tendency to exaggeration in Irish news“.
+- Mansion House Committee, Dublin, 19. 11. 1845: „considerably more than one-third of the entire of the potato crop ... has been already destroyed“.
+- Rev. Miles Joseph Berkeley (King's Cliffe, Northamptonshire) 1845/1846: pleseň je príčinou, nie následkom (Botrytis infestans); Lindley nesúhlasil. Meno Phytophthora infestans dal Anton de Bary 1876 (doplniť z wiki P. infestans).
+- Dr. Charles Morren (Belgicko) odporúčal odstraňovať napadnutú vňať (D. Moore, Slayers, Saviors, Servants and Sex, 2000, kap. 2: https://davidmoore.org.uk/21st_Century_Guidebook_to_Fungi_PLATINUM/Assets/Potato_Murrain_Resources.html) – sekundárne, neoverené.
+- Policajný obežník D. McGregora z 16. 9. 1845 (Dublin Castle) – dôverné hlásenia o úrode (D. Moore).

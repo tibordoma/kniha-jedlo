@@ -1,0 +1,41 @@
+Dusík dnes: výroba amoniaku, energia a CO2, mŕtve zóny, N2O, údaje pre graf – výťahy (stiahnuté 2026-12-12).
+Pramene:
+[usgs2026] U.S. Geological Survey, Mineral Commodity Summaries 2026: Nitrogen (Fixed)—Ammonia, https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf
+[iea2021] IEA, Ammonia Technology Roadmap (Paris, 2021), Executive summary, https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary (cez vyhľadávanie; text overiť)
+[noaa2025] NOAA, „NOAA and partners find smaller-than-anticipated hypoxic zone in Gulf of America“, 31. 7. 2025 (a coastalscience.noaa.gov), cez vyhľadávanie
+[diaz2008] R. J. Diaz, R. Rosenberg, „Spreading Dead Zones and Consequences for Marine Ecosystems“, Science 321 (5891), 2008, s. 926 – 929, doi:10.1126/science.1156401 (abstrakt cez vyhľadávanie)
+[tian2020] H. Tian et al., „A comprehensive quantification of global nitrous oxide sources and sinks“, Nature 586, 2020, s. 248 – 256, doi:10.1038/s41586-020-2780-0 (abstrakt cez vyhľadávanie)
+[ipcc-ar6-7sm] IPCC AR6 WGI, Chapter 7 Supplementary Material, tab. 7.SM.7 (GWP) – cez vyhľadávanie
+[owid-fert] Our World in Data, „Fertilizer use by nutrient“ (FAO, Land, Inputs and Sustainability: Fertilizers by Nutrient, verzia 2026), https://ourworldindata.org/grapher/fertilizer-use-nutrient (CSV)
+[owid-nprod] Our World in Data, „Fertilizer production by nutrient type“ (FAO 2026), https://ourworldindata.org/grapher/fertilizer-production-by-nutrient-type-npk
+[owid-pop] Our World in Data, Population (various sources 2024), https://ourworldindata.org/grapher/population ; a „World population with and without synthetic nitrogen fertilizers“ (Erisman et al. 2008 + OWID), https://ourworldindata.org/grapher/world-population-with-and-without-fertilizer
+[hbv-de] de.wiki Haber-Bosch-Verfahren; [haberprocess-en] en.wiki Haber process
+[vroomen2013] H. Vroomen, „The History of Ammonia to 2012“ (prezentácia, The Fertilizer Institute), http://www.firt.org/sites/default/files/2vroomen.pdf (údaje Morrison 1937, Smil 2001)
+
+== Výroba amoniaku ==
+[usgs2026] svetová výroba amoniaku (v dusíku): 2024 – 156 000 tis. t N; 2025 (odhad) – 160 000 tis. t N. → asi 156 – 160 mil. t N = asi 190 – 195 mil. t NH3 (prepočet ×17/14 = 1,214). Najväčší: Čína 49 mil. t N, Rusko 15, India 15, USA 13,6 – 14. „The availability of nitrogen from the atmosphere for fixed nitrogen production is unlimited. Mineralized occurrences of sodium and potassium nitrates, such as those found in the Atacama Desert of Chile, contribute minimally to the global nitrogen supply.“ „Nitrogen is an essential plant nutrient that has no substitute.“ V USA asi 88 % amoniaku ide na hnojivá.
+[hbv-de]: 2017 asi 150 mil. t (amoniaku); [haberprocess-en] 2018 „230 million tonnes of anhydrous ammonia“ – nekonzistentné s USGS, NEPOUŽÍVAŤ.
+Smil 1999: asi 130 mil. t amoniaku ročne, štyri pätiny na hnojivá.
+FAO cez [owid-nprod]: svetová výroba N-hnojív (v N) 1961: 12,9 mil. t; 1980: 62,8; 2000: 85,1; 2020: 125,5.
+FAO cez [owid-fert]: poľnohospodárske použitie N 1961: 11,5 mil. t; 1970: 31,6; 1980: 60,6; 1990: 77,2; 2000: 81,0; 2010: 101,3; 2020: 115,0; 2024: 115,2.
+Historicky [vroomen2013] podľa Morrisona (1937): 1913 svetová výroba viazaného dusíka 0,844 mil. (short) t N, z toho čilský liadok 58 %, koksárenský čpavok 36 %, kyanamid 5 %, Haber – Bosch 2 %; 1934: 1,972 mil. t N, Haber – Bosch 64 %, kyanamid 11 %, vedľajší produkt 18 %, Čile 7 %. → Výborný kontrast: za dvadsať rokov sa poradie otočilo.
+
+== Energia a CO2 ==
+[iea2021]: „Global ammonia production today accounts for around 2% (8.6 EJ) of total final energy consumption“; „1.3% of CO2 emissions from the energy system“; priame emisie 450 Mt CO2 ročne, nepriame asi 170 Mt.
+[hbv-de]: asi 1 % svetovej spotreby energie, 3 – 5 % globálnych emisií CO2 (prehnané?); [haberprocess-en]: „1–2% of global energy consumption, 3% of global carbon emissions, and 3% to 5% of natural gas consumption“.
+Erisman 2008: denitrifikáciou stratená energia ≈ 1 % svetovej primárnej energie.
+→ Pre knihu: „asi jedno až dve percentá všetkej energie, ktorú ľudstvo spotrebuje, a zhruba percento emisií oxidu uhličitého“ (IEA).
+Vodík dnes zo zemného plynu (parné reformovanie metánu, Ni katalyzátor; v Číne zo splyňovania uhlia); prvý prechod na zemný plyn – Standard Oil, Baton Rouge 1931 (licencia IG Farben, [hbv-de]).
+
+== Mŕtve zóny ==
+[noaa2025]: mŕtva zóna v Mexickom (dnes v USA úradne „Americkom“) zálive v júli 2025 asi 4 402 štvorcových míľ (≈ 11 400 km²), 15. najmenšia od začiatku meraní; päťročný priemer 4 755 mi² (≈ 12 300 km²), viac ako dvojnásobok cieľa na rok 2035 (pod 1 900 mi² ≈ 4 900 km²). LUMCON uvádza 4 772 mi² – drobný rozdiel. Rekord 2017: 8 776 mi² (≈ 22 700 km²; z NOAA, overiť). → Porovnanie: priemerná mŕtva zóna je asi štvrtina rozlohy Slovenska (49 035 km²), rekordná takmer polovica.
+Príčina: dusík a fosfor z povodia Mississippi (hlavne kukuričný pás) → kvitnutie rias → rozklad spotrebuje kyslík pri dne.
+[diaz2008]: „Dead zones have now been reported from more than 400 systems, affecting a total area of more than 245,000 square kilometers“; 1995 ich bolo 305. U nás: Baltské more patrí k najväčším mŕtvym zónam sveta; Čierne more 70. – 80. roky (Dunaj!) – overiť, ak sa použije v rámčeku U nás.
+
+== N2O ==
+[ipcc-ar6-7sm]: N2O – životnosť 109 rokov, GWP100 = 273 (molekula oxidu dusného otepľuje za sto rokov asi 273-krát viac ako CO2); tretí najdôležitejší skleníkový plyn po CO2 a metáne; zároveň dnes najväčšia látka ničiaca ozón (Ravishankara et al. 2009, Science – neoverené tu).
+[tian2020]: celkové emisie N2O 2007 – 2016 asi 17 Tg N ročne; ľudské 7,3 (4,2 – 11,4) Tg N, „dominated by nitrogen additions to croplands, increased by 30% over the past four decades“; ľudské zdroje 43 % celku.
+
+== Údaje pre graf (CSV) ==
+Pozri /tmp/claude-0/s/969253563341/scratchpad/k32/dusik-populacia.csv (populácia [owid-pop], N-hnojivá: 1900 Smil Hignett 1999 a Ambio 2002; 1910 – 1950 odhady; 1960 – 2020 FAO cez [owid-fert]).
+Podiel ľudí živených syntetickým dusíkom [owid-pop/Erisman]: 1900 0 %; 1910 0,5 %; 1920 2,8 %; 1930 5,0 %; 1940 7,0 %; 1950 8,0 %; 1960 13 %; 1970 24 %; 1980 30 %; 1990 40 %; 2000 44 %; 2008 48 %, potom OWID predpokladá konštantne 48 %. Pozor: hodnoty pre 1910 – 1930 sú odčítané z grafu Erismana 2008 (Fig. 1) – v 1910 ešte priemyselná syntéza neexistovala, takže nenulová hodnota je artefakt odčítania/interpolácie.

@@ -1,0 +1,25 @@
+Rámček „Ako to funguje“: prečo je dusík nečinný, ako ho viažu baktérie a blesky, čo robí Haber – Bosch – výťahy (stiahnuté 2026-12-12).
+Pramene: [nitrogen-en] en.wiki „Nitrogen“ (cituje Greenwood & Earnshaw, Chemistry of the Elements, 2. vyd. 1997); [nfix-en] en.wiki „Nitrogen fixation“; [nitrogenase-en] en.wiki „Nitrogenase“; [haberprocess-en] en.wiki „Haber process“; [hbv-de] de.wiki „Haber-Bosch-Verfahren“; [haber1920] Haberova Nobelova prednáška (raw ch32-haber-bosch-nobel-prednasky.txt); [smil1999] (raw ch32-smil-1999-detonator.txt); [crookes1899] (raw ch32-crookes-1898-wheat-problem.txt); [erisman2008].
+
+== Trojitá väzba ==
+[nitrogen-en]: N2 – bezfarebný plyn bez chuti a zápachu; „Dinitrogen is mostly unreactive at room temperature … This is due to its bonding … N≡N triple bond. Triple bonds have short bond lengths (in this case, 109.76 pm) and high dissociation energies (in this case, 945.41 kJ/mol), and are thus very strong, explaining dinitrogen's low level of chemical reactivity.“ (Porovnanie pre text: dvojitá väzba O=O asi 498 kJ/mol – štandardná hodnota, z inej literatúry.)
+Vzduch: 78 % dusíka (Erisman 2008). Crookes 1898: nad každým štvorcovým yardom asi 7 ton dusíka; v sále Colston Hall 27 t.
+Pre čitateľa: dva atómy dusíka sa držia troma pármi elektrónov – na ich roztrhnutie treba skoro dvakrát toľko energie ako pri kyslíku; preto dusík vo vzduchu „nič nerobí“ a rastliny pri ňom hladujú ako stroskotanci uprostred mora pri vode, ktorú nemôžu piť (obraz na zváženie, pozor na tik).
+
+== Biologická fixácia ==
+[nfix-en]: rovnica nitrogenázy: N2 + 16 ATP + 16 H2O + 8 e− + 8 H+ → 2 NH3 + H2 + 16 ADP + 16 Pi – baktéria platí 16 molekúl ATP (energetickú „menu“ bunky) za dve molekuly amoniaku; aktívne centrum FeMoco (železo-molybdénový kofaktor). [nitrogenase-en]: novšie odhady minimálne asi 25 ATP na N2; aktivačná energia bez katalyzátora 230 – 420 kJ/mol. Nitrogenázu ničí kyslík – preto hrčky na koreňoch strukovín majú leghemoglobín (červenkastá farba hrčiek), sinice heterocysty.
+Rhizobium v hrčkách strukovín – SPÄTNE kap. 2 (osem zakladateľských plodín: „Strukoviny navyše na koreňoch hostia baktérie, ktoré viažu dusík zo vzduchu“), kap. 3 (sinice v ryžových poliach), kap. 5 (milpa – fazuľa hnojí). NEVYSVETĽOVAŤ znova, len pomenovať enzým a cenu (ATP).
+Objav: [nfix-en] Hellriegel a Wilfarth 1886 – 1888 (hrčky a baktérie), Beijerinck 1888 izoloval Rhizobium, 1901 Azotobacter. Crookes 1898 o tom vedel („the discovery of Hellriegel and Wilfarth“), no myslel, že ďatelina nestačí.
+
+== Blesky ==
+[haber1920]: „… during thunderstorms, lightning combines nitrogen and oxygen in the upper layers of the atmosphere, which is then washed down by the rain.“ [nfix-en]: blesk rozbije trojitú väzbu, vzniká NOx → NO2 → kyselina dusičná/dusitá v daždi → dusičnany v pôde. Rádovo niekoľko Tg N ročne (presné číslo nemám z prameňa – nepoužiť, alebo overiť, napr. ~5 Tg N/rok podľa Schumann & Huntrieser 2007).
+Rovnaký princíp – elektrický oblúk: Cavendish 1784; Birkelandov – Eydeov proces 1903 v Nórsku (Crookes 1898 navrhoval Niagaru).
+
+== Haber – Bosch ==
+Rovnica: N2 + 3 H2 ⇌ 2 NH3, ΔH = −92,28 kJ na mól N2 (−46 kJ na mól NH3) [haberprocess-en]. Exotermická, zo 4 objemov plynu vzniknú 2.
+Le Chatelierov princíp jednoducho [hbv-de]: „Da die Reaktion exotherm ist, verschiebt sich das Gleichgewicht der Reaktion bei niedrigeren Temperaturen auf die Seite des Ammoniaks. Weiterhin entstehen aus vier Volumenteilen der Rohmaterialien zwei Volumenteile von Ammoniak. Gemäß dem Prinzip vom kleinsten Zwang begünstigt ein hoher Druck daher ebenfalls die Entstehung von Ammoniak.“ → Rovnováha chce chlad a tlak; chlad však reakciu takmer zastaví → kompromis: vysoký tlak, stredne vysoká teplota a katalyzátor, ktorý urýchli pomalý krok (roztrhnutie N≡N na povrchu železa). Amoniak sa priebežne odvádza (skvapalní), zvyšok plynu ide dookola.
+Podmienky: Haber 1909 – 200 atm (lebo viac kompresor nedal), ~500 – 600 °C, osmium; Haber 1920: priemysel ~200 atm a 500 – 600 °C. Dnes [hbv-de] asi 150 – 350 bar, 400 – 500 °C; [haberprocess-en] výťažok jedného prechodu asi 15 %; pri 1000 °C a normálnom tlaku by výťažok bol pod 0,01 % [hbv-de].
+Katalyzátor: železo z magnetitu (Fe3O4) s promótormi Al2O3, K2O, CaO, MgO (Mittasch); od 1992 aj ruténium (KAAP).
+Vodík: Haber v laboratóriu elektrolytický; BASF z vodného plynu (koks + para); dnes parné reformovanie zemného plynu: CH4 + H2O → CO + 3 H2 (ΔH = +206 kJ/mol) + konverzia CO; preto je hnojivo „zemný plyn v inej podobe“ a cena hnojív kopíruje cenu plynu (2022). Dusík zo vzduchu (spaľovaním kyslíka v sekundárnom reformeri alebo destiláciou vzduchu).
+Energetická náročnosť: Smil – najlepšie závody < 27 GJ/t NH3, teoretické minimum 20,9 GJ/t; priemer 40 – 45 GJ/t (raw ch32-smil-hignett-1999-sciam-1997.txt).
+Gerhard Ertl – Nobelova cena 2007 za mechanizmus na povrchu (železo, plochy Fe(111)).

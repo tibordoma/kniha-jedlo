@@ -1,0 +1,41 @@
+Guáno: Humboldt, peruánska „éra guána“, ostrovy Chincha, vojna so Španielskom – výťahy z encyklopédií a sekundárnej literatúry.
+Pramene (stiahnuté 2026-12-12):
+[guano-wiki] en.wiki „Guano“ (API extrakt); [guanoera-wiki] en.wiki „History of Peru (1845–1866)“ (Guano Era), rev. 1379579538; [chincha-wiki] en.wiki „Chincha Islands“, rev. 1370478532; [chinchawar-wiki] en.wiki „Chincha Islands War“, rev. 1383914730; [humboldt-wiki] en.wiki „Alexander von Humboldt“;
+[gootenberg-guano] Paul Gootenberg, „Guano Industry“, Encyclopedia of Latin American History and Culture (Gale), cez https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/guano-industry ;
+[mucke2004] Ulrich Mücke, Political Culture in Nineteenth-Century Peru: The Rise of the Partido Civil (Pittsburgh: University of Pittsburgh Press, 2004), ukážka kap. 1, https://upittpress.org/wp-content/uploads/2019/07/9780822961987exr.pdf , s. 20 – 21 (autor a titul určený podľa ISBN v URL – overiť);
+[travis2013] Anthony S. Travis, „Dirty Business“, Distillations (Science History Institute), 17. 4. 2013, https://www.sciencehistory.org/stories/magazine/dirty-business .
+Cushman 2013 (Guano and the Opening of the Pacific World) som NEČÍTAL – nedostupný; čísla z neho nemám.
+
+== Humboldt ==
+[guano-wiki]: „In November 1802, Prussian geographer and explorer Alexander von Humboldt first encountered guano and began investigating its fertilising properties at Callao in Peru, and his subsequent writings on this topic made the subject well known in Europe.“
+[humboldt-wiki]: v Callao pozoroval 9. 11. [1802] prechod Merkúra a „studied the fertilizing properties of guano, rich in nitrogen, the subsequent introduction of which into Europe was due mainly to his writings.“
+[travis2013]: „In 1805 the two chemists published an analysis of Humboldt's guano sample, demonstrating its nitrogen content.“ (chemici Antoine-François Fourcroy a Louis-Nicolas Vauquelin, Paríž). Iné zdroje uvádzajú 1806 – SPORNÉ (1805/1806); Humboldt sa vrátil do Európy v auguste 1804.
+Pozor: Humboldt guáno „neobjavil“ pre Európu – Španieli ho poznali od 16. stor. (Garcilaso 1609; [guano-wiki]: „The earliest European records noting the use of guano as fertiliser date back to 1548“, prvé zásielky do Španielska okolo 1700). Liebig 1855 sám píše, že „Humboldt and Boussingault had long before pointed out the value of guano“ (raw ch32-liebig-1840-1855.txt).
+Humphry Davy, Elements of Agricultural Chemistry (1813) – guáno robí „sterile plains“ Peru úrodnými ([guano-wiki]).
+
+== Inkovia ==
+[guano-wiki]: archeologické doklady – zber guána na pobreží Peru možno už 5 000 rokov; „Spanish colonial documents suggest that the rulers of the Inca Empire greatly valued guano, restricted access to it, and punished any disturbance of the birds with death.“ Hlavný producent: kormorán guanay (Leucocarbo bougainvillii), ďalej pelikán peruánsky a sula peruánska. → Doslovne Garcilaso: raw ch32-garcilaso-1609-guano-inkovia.txt.
+
+== Začiatok obchodu a štát ==
+[guano-wiki]: 1840 Francisco Quirós y Ampudia – dohoda s liverpoolským obchodným domom a Francúzmi; guáno sa stalo výhradným majetkom štátu, „which became the country's largest source of revenue“; časť príjmov šla na oslobodenie viac ako 25 000 čiernych otrokov a zrušenie indiánskej dane z hlavy (1854, otroctvo 1855 – [guanoera-wiki]).
+[gootenberg-guano]: medzi 1841 a 1879 „roughly 11.5 million tons of bird manure made its way to Britain, France“ [a ďalej], „at prices fluctuating between $25 and $50 a ton“; „the aggregate market value of the trade reached about $750 million“; „Overall, the Peruvian state deftly managed to capture an impressive 60 percent of final sales, or nearly $500 million“; vrchol v 60. rokoch, „annual sales of over $20 million“; štátny monopol vyhlásený 1841; predaj cez konsignačné zmluvy; „Modest numbers of convicts, coolies, and other hapless laborers funneled the unprocessed and toxic dung“.
+[mucke2004], s. 21: fázy: 1841 – 1848 rôzne obchodné domy; 1849 – 1861 monopol britskej firmy Gibbs na britský trh; 1862 – 1869 peruánske konzorcium; 1869 – 1879 opäť zahraničné domy (Dreyfus). „Guano was a monopoly without production costs.“ (citát v citáte). Štát dostával asi dve tretiny ziskov. „While guano revenues made up less than 10 percent of the national budget in 1846, fifteen years later they amounted to almost 80 percent.“
+[chinchawar-wiki]: ostrovy Chincha 1864 „produced almost 60% of the government's annual revenue“.
+→ Pre knihu: „v šesťdesiatych rokoch tvorilo guáno väčšinu, podľa niektorých výpočtov až štyri pätiny príjmov peruánskeho štátu“.
+Dovoz do Británie: [travis2013] „in 1851 over 200,000 tons of guano reached its shores“. [guano-wiki]: do 1846 z ostrova Ichaboe (Namíbia) do Británie 462 057 t (guánová horúčka na Ichaboe 1843 – 1845).
+Vrchol peruánskeho vývozu 1870: „more than 700,000 tonnes“ ([guano-wiki]); [guanoera-wiki]: „Guano exports dropped from 575,000 tons in 1869 to less than 350,000 tons in 1873 and the Chincha Islands and other guano islands were depleted or close to be so.“
+[chincha-wiki]: tri ostrovy 21 km od pobrežia pri Pisco; najväčší 1,3 × 1,0 km, 34 m vysoký; „supplies were mostly exhausted by 1874“. [travis2013]: guáno pokrývalo ostrovy „to 150 feet in places“ (asi 45 m).
+Hypotéza: lode s guánom mohli priniesť do Európy pleseň zemiakovú ([guano-wiki]: „has been suggested as the vehicle“) – súvis s podkap. 2 (Yoshida 2013 – mimo mojej časti).
+
+== Robotníci (pozri raw ch32-stewart-1951-chinese-bondage.txt) ==
+[guano-wiki]: najprv čierni otroci, potom „blackbirding“ z Tichomoria a južnej Číny; „By 1852, Chinese labourers comprised two-thirds of Peru's guano miners“; zmluva na osem rokov; mnohí boli oklamaní, že idú do zlatých baní v Kalifornii; pľúcne choroby z prachu, zasypanie, pády do mora.
+George Washington Peck (Melbourne, and the Chincha Islands, 1854) podľa [guano-wiki]: „I observed Coolies shoveling and wheeling as if for dear life and yet their backs were covered with great welts... It is easy to distinguish Coolies who have been at the islands a short time from the new comers. They soon become emaciated and their faces have a wild desparing expression. That they are worked to death is as apparent as that the hack horses in our cities are used up in the same manner.“ (originál Peck 1854 neoverený – je na archive.org, overiť stranu.)
+Veľkonočný ostrov 1862: z asi 800 odvlečených a v 1863 repatriovaných prežilo cestu domov 12 ([guano-wiki]) – číslo overiť.
+[chincha-wiki]: „in 1860, it was calculated that of the 4,000 coolies brought to the Chinchas since the trade began, not one had survived“ – bez overiteľného prameňa, NEPOUŽÍVAŤ.
+Dnes: peruánski zberači guána (2018) zarábajú asi 750 USD mesačne, ťaží sa ručne raz za niekoľko rokov na každom ostrove (štátna agentúra AGRO RURAL) – [guano-wiki].
+
+== Vojna o Chinchu (stručne) ==
+[chinchawar-wiki]: 14. 4. 1864 španielska eskadra (admirál Luis Hernández-Pinzón) obsadila ostrovy Chincha, 400 námorných pešiakov, guvernér zatknutý; Španielsko neuznávalo nezávislosť Peru (uznalo 1879). Zmluva Vivanco – Pareja 27. 1. 1865 – v Peru odpor, pád prezidenta Pezeta 7. 11. 1865. Spojenectvo Peru a Čile (5. 12. 1865), vojnu Španielsku vyhlásili Čile (1865), Peru (14. 1. 1866), Ekvádor, Bolívia. 31. 3. 1866 Španieli bombardovali Valparaíso, 2. 5. 1866 boj pri Callao, potom Španieli odplávali. Prímerie 1871, mier s Peru 1879. → Pre knihu stačí: kvôli vtáčiemu trusu sa Španielsko pokúsilo vrátiť do bývalej kolónie a vznikla vojna, v ktorej Peru a Čile bojovali spolu – o trinásť rokov neskôr proti sebe.
+
+== Koniec éry guána ==
+[guanoera-wiki] a en.wiki War of the Pacific: 70. roky „a decade of crisis and change“; 1875 peruánsky monopol na liadok (estanco 1873), 1876 vyvlastňovanie liadkových podnikov; peruánske dlhy; koniec éry s Tichomorskou vojnou.

@@ -1,0 +1,99 @@
+Na cestách – miesta ku kap. 32 (hladomor a hnojivá). Výťahy stiahnuté 2026-12-12 (curl s UA kniha-jedlo-research/1.0, resp. WebFetch/WebSearch).
+Údaje o otváracích hodinách sa menia – do knihy len všeobecne (predhovor má vetu o overení pred cestou).
+
+1) SKIBBEREEN HERITAGE CENTRE (Skibbereen, West Cork, Írsko)
+- https://skibbheritage.com/ – adresa: „Old Gasworks Building, Upper Bridge Street, Skibbereen, West Cork, Ireland, P81 WK06“.
+- https://skibbheritage.com/home/about-us/: „Skibbereen Heritage Centre opened in 2000 as a result of a co-operative venture between Cork County Council,
+  Skibbereen Urban District Council, OPW and Dúchas.“ … „Skibbereen Heritage Centre has two primary exhibitions – one on the Great Famine, the second
+  on Lough Hyne, and also provides a genealogy service for the greater West Cork area.“
+- https://skibbheritage.com/home/old-gasworks/: „The Skibbereen Gas Light and Coke Company was created by a group of local businessmen in December 1866.“
+  … „Forty street lamps, fuelled from the gasworks, were lit for the first time … in August 1868.“ … „In 1922 the company converted to electricity“
+  … budovy boli bez striech, obnova od septembra 1999 (OPW, architekt Ciarán O’Connor, cena RIAI).
+- https://skibbheritage.com/great-irish-famine/exhibition/: „The Skibbereen Union area lost over a third of its people during the Great Famine, one of
+  the biggest losses of any union in the country.“ … „As early as 28 October 1845, Dr Dan Donovan, the famous Famine doctor, reported that ‘one third
+  of the entire crop was lost’“ … „Between 8,000 and 10,000 unidentified souls are buried in the infamous Famine burial pits at Abbeystrowry; one of
+  three mass burial sites used during the Great Famine in Skibbereen“. Expozícia: audiovizuálne scény (polievková kuchyňa, chudobinec, vysťahovanie
+  vdovy Ganeyovej, emigrácia…), titulky aj FR/DE/IR.
+- Otváracie hodiny (https://skibbheritage.com/opening-hours-and-prices/, stav 12/2026): 4. 3. – 30. 4. ut – so 10 – 18; máj – sept. po – so 10 – 18;
+  okt. ut – so; nov. – 4. 3. len po a pi 10 – 17. (Dôchodca/študent 4,50 €, rodina 14 €.)
+
+2) STROKESTOWN PARK A NATIONAL FAMINE MUSEUM (Strokestown, grófstvo Roscommon)
+- https://www.strokestownpark.ie/national-famine-museum/: „Explore the parallel lives of Strokestown Park’s aristocratic landlords and their tenants
+  during the Great Irish Famine at our state-of-the-art National Famine Museum.“ … „Engage with the landlord’s perspective, his power, dilemmas, and
+  controversial assassination.“ [statkár major Denis Mahon zastrelený 1847 – overiť v rešerši o Írsku] Audiosprievodca v 6 jazykoch.
+- https://www.strokestownpark.ie/about/: Jim Callery našiel v dome „over 50,000 documents from the famine“ (Strokestown Park Famine Archive);
+  „The re-launch of the National Famine Museum in Summer 2022 marks the beginning of an exciting new chapter“. Prevádzkuje Irish Heritage Trust.
+  „Strokestown Park & The National Famine Museum is open daily from 10.30am to 4pm“ (stav 2026).
+- Pôvodné otvorenie múzea – v mojich prameňoch neuvedené (často sa uvádza 1994 – NEOVERENÉ). Znovuotvorenie: leto 2022 (RTÉ 3. 7. 2022: po dvoch
+  rokoch zatvorenia a investícii 5 mil. €; https://www.rte.ie/news/regional/2022/0703/1308219-famine-museum).
+- National Famine Way: „Trace the footsteps of 1,490 poor and hungry people forced to walk 165km from the Strokestown Park Estate to Dublin in 1847“
+  (strokestownpark.ie). Trasa väčšinou pozdĺž Royal Canal, končí pri pamätníku Famine na dublinských dokoch; vysťahovalci sa preplavili do Liverpoolu
+  a odtiaľ do Severnej Ameriky („Missing 1490“).
+- Partnerstvo: Grosse Île bola 25. 5. 1998 „twinned … with the National Famine Museum of Strokestown Park in Ireland“ (Parks Canada, nižšie).
+
+3) DOOLOUGH (grófstvo Mayo) – Famine Walk
+- Udalosť: piatok 30. 3. 1849 – inšpektori chudobinskej únie Westport nevykonali kontrolu v Louisburghu a hladujúcim povedali, aby prišli ráno
+  o 7.00 do Delphi Lodge (asi 19 km); tam ich odmietli a cestou späť v zlom počasí zomierali. Počet mŕtvych neistý: „at least seven (and perhaps
+  20 or significantly more)“; miestna tradícia hovorí o stovkách (en.wikipedia.org/wiki/Doolough_Tragedy, s odkazmi na Villiers-Tuthill, RTÉ 2021;
+  New Statesman 2009: „Estimates range wildly from 20 to 400“). Dátum niekde 31. 3. 1849 (deň pochodu do Delphi).
+- Pamätník (https://irishfaminememorials.com/2014/01/16/doolough-co-mayo-1994/): kríž pri ceste Louisburgh – Doolough; nápisy: „Unveiled by Karen
+  Gearon, Dunnes Stores Strikers, 7th May 1994. Erected by AFrI.“ – „To Commemorate The Hungry Poor who walked here in 1849 and walk the Third World
+  today“ – citát Desmonda Tutu („In 1991 we walked AFrI’s Great Famine walk at Doolough…“). Gándhího citát („How can men feel themselves honoured by
+  the humiliation of their fellow beings?“) – na ďalšej tabuli (podľa Wikipédie).
+- Famine Walk: prvý v roku 1988 (AFrI – Action from Ireland, Don Mullan a Joe Murray) – podľa výpisu vyhľadávania (developmenteducation.ie); každoročne
+  v máji. [stredná istota]
+
+4) DUBLIN – „Famine“ (Custom House Quay)
+- Bronzové súsošie Rowana Gillespieho, 1997, Custom House Quay: šesť vychudnutých postáv s uzlíkmi a pes, kráčajú k prístavu. Tabuľa: dar Normy
+  Smurfitovej, 29. 5. 1997 (https://irishfaminememorials.com/2014/01/16/dublin-co-dublin-1997/; buildingsofireland.ie). Miesto zvolené, lebo odtiaľ
+  odchádzali vysťahovalecké lode. Pendant: „Arrival“ v Ireland Park v Toronte (Gillespie, 2007) – NEOVERENÉ v tejto relácii.
+- Neďaleko loď-múzeum Jeanie Johnston (replika vysťahovaleckej lode) – NEOVERENÉ v tejto relácii.
+
+5) GROSSE ÎLE (Québec, Kanada) – Grosse Île and the Irish Memorial National Historic Site
+- https://parks.canada.ca/culture/designation/lieu-site/grosse-ile: národná historická pamiatka od 1974; karanténna stanica prístavu Québec
+  „between 1832 and 1937“; „Grosse Île also serves as a memorial to the tragic events endured by Irish immigrants here, chiefly during the typhus
+  epidemic of 1847, when nearly 100,000 people, the majority escaping the Great Famine then ravaging Ireland, set sail for Canada. More than five
+  thousand ended their journey buried on this island.“ … „as well as a Celtic Cross erected in 1909 to commemorate the Irish immigrants who died there.“
+  (Iná stránka Parks Canada píše chybne „typhoid“ – správne typhus, škvrnitý týfus.)
+- Pamätník Parks Canada (sklenené steny s menami), 1998, autorka Lucienne Cornet (podľa výpisu vyhľadávania – overiť).
+- Prístup (https://parks.canada.ca/lhn-nhs/qc/grosseile): „take either the Croisières Lachance boat from Berthier-sur-Mer, or the plane from Montmagny
+  (Air Montmagny)“. Sezóna približne máj – polovica októbra (2024: 9. 5. – 13. 10.).
+
+6) ROTHAMSTED A BROADBALK (Harpenden, Hertfordshire)
+- https://www.era.rothamsted.ac.uk/experiment/rbk1: „Started in 1843, Broadbalk is the longest running scientific experiment in the world. Wheat is
+  grown every year on all or part of the experiment. … A control strip has received no fertilizer or organic manures since 1843. It was started by
+  Lawes and Gilbert in autumn 1843, and the first crop was harvested in summer 1844.“
+- https://www.rothamsted.ac.uk/long-term-experiments: „Rothamsted Research (Harpenden, Hertfordshire) is home to the oldest continuing agricultural
+  field experiments in the world.“ … archív vzoriek „over 300,000 samples“.
+- Návšteva: Rothamsted Harpenden Walks – Science Trail (PDF, https://www.rothamsted.ac.uk/sites/default/files/Download/Rothamsted_Harpenden_Walks_Science_Trail.pdf):
+  okruh 4,5 km, asi 1 hodina, štart „The car park by the restaurant at Rothamsted Research“; zastávky Park Grass (1856), Broadbalk Wilderness
+  („part of the main wheat field until 1882“) a Broadbalk: „The Broadbalk field experiment (6) is the oldest continuous arable experiment in the world.
+  Parts of the site have been sown with nothing but wheat every year since 1843. The different strips running up the field receive different
+  fertilizer treatments“. Podmienka: „The land that this walk takes in is privately owned by the Lawes Agricultural Trust, and you are invited to walk
+  here with consent, not as a right.“ → Broadbalk sa dá vidieť z vychádzkového okruhu; organizované dni otvorených dverí som neoveril.
+
+7) HUMBERSTONE A SANTA LAURA (púšť Atacama, región Tarapacá, Chile)
+- UNESCO: zapísané 2005 a v tom istom roku na zoznam ohrozeného dedičstva; vyradené zo zoznamu ohrozených 2019 (zasadnutie v Baku) – podľa výpisu
+  dokumentov whc.unesco.org (stránka /en/list/1178 vracia 403 automatom).
+- en.wikipedia (Humberstone and Santa Laura Saltpeter Works): obe založené 1872 (Santa Laura – Guillermo Wendell Nitrate Extraction Company; La Palma =
+  neskorší Humberstone – Peru Nitrate Company, James Thomas Humberstone), keď územie patrilo Peru; „Both works were abandoned in 1960“; „48.1 km east
+  of the city of Iquique“. Obnovu presadila Corporación Museo del Salitre (bývalí „pampinos“).
+- Návštevné hodiny – nemám oficiálny prameň (neuvádzať).
+
+8) BASF VISITOR CENTER (Ludwigshafen)
+- Leták BASF „Discover BASF – Visitor Center“ (PDF z roku 2018, https://basf.com:443/dam/jcr:c8cdd096-9b7a-36e5-badb-acf787680325/Flyer_Visitor_Center_en.pdf):
+  „BASF Visitor Center, Carl-Bosch-Straße 38 – Tor 2, 67063 Ludwigshafen“; expozícia „Covering five floors and 2,000 square meters“, poschodie
+  „History of BASF and Treasure Room“; „It’s free!“; po – pi, prehliadky závodu autobusom (site tour) s registráciou. Električka 7, zastávka
+  „BASF Tor 1 und 2“ (tlačová správa BASF 2021). Aktuálne hodiny 2026 – NEOVERENÉ.
+- Oppau: dnes časť závodu Ludwigshafen (Oppau je mestská časť Ludwigshafenu); na cintoríne v Oppau pamätník obetiam výbuchu 1921 (Commons:
+  „Friedhof Ludwigshafen-Oppau – Ehrenmal Explosionsunglück 1921“, „Ludwigshafen-Oppau Gedenkstein 1921“) – existenciu potvrdzujú len názvy súborov
+  na Commons, podrobnosti NEOVERENÉ.
+
+9) BERLÍN-DAHLEM – Fritz-Haber-Institut a „Haberova vila“
+- Fritz-Haber-Institut der Max-Planck-Gesellschaft, Faradayweg 4 – 6, 14195 Berlin.
+- https://www.fhi.mpg.de/1634765/2024-11-19-Stele: informačná stéla „Clara Immerwahr-Haber“ odhalená v novembri 2024 (podľa berlin.de 11. 11. 2024),
+  „located in front of the so-called Haber Villa at the corner of Hittorfstraße and Faradayweg, 14195 Berlin“, „erected by the district office of
+  Steglitz-Zehlendorf“; text stély napísala historička Annette Vogt. Vila Faradayweg 8 / Hittorfstraße 24 – Haberovci tu bývali, Clara Immerwahrová
+  si tu 2. 5. 1915 vzala život (záhrada za vilou riaditeľa).
+- Pamätnú tabuľu priamo Fritzovi Haberovi v Dahleme som NENAŠIEL (zoznam Berliner Gedenktafeln Steglitz-Zehlendorf uvádza napr. Willstättera na
+  Faradayweg 10). → Do Na cestách skôr stéla Clary Immerwahrovej pred Haberovou vilou.

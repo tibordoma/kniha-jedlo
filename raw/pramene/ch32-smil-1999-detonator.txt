@@ -1,0 +1,25 @@
+Vaclav Smil, „Detonator of the population explosion“, Nature 400 (6743), 29. 7. 1999, s. 415 (Millennium Essay). doi:10.1038/22672.
+PDF z autorovej stránky: https://home.cc.umanitoba.ca/~vsmil/pdf_pubs/originalpdfs/nature7.pdf , stiahnuté 2026-12-12. Celý text (2 strany) – výťahy doslovne.
+
+== Podtitul ==
+„Without ammonia, there would be no inorganic fertilizers, and nearly half the world would go hungry. Of all the century's technological marvels, the Haber–Bosch process has made the most difference to our survival.“
+
+== Úvod ==
+„What is the most important invention of the twentieth century? Aeroplanes, nuclear energy, space flight, television and computers will be the most common answers. Yet none of these can match the synthesis of ammonia from its elements. The world might be better off without Microsoft and CNN, and neither nuclear reactors nor space shuttles are critical to human well-being. But the world's population could not have grown from 1.6 billion in 1900 to today's six billion without the Haber–Bosch process.“
+
+== Dusík v strave ==
+„Every one of us has to eat ten essential amino acids …“ [pozn.: dnes sa uvádza deväť esenciálnych aminokyselín pre dospelých – Smil píše desať]; „Agricultural crops and animals fed on crops supply almost nine-tenths of these amino acids in food proteins … The yield of intensive agriculture is almost always limited by the availability of the nitrogen needed to produce these proteins.“
+„Nitrogen comes from biofixation (by Rhizobium bacteria symbiotic with legumes and by cyanobacteria), from atmospheric deposition, and from the recycling of crop residues and animal manures. But these sources only add up to about half the global need: the other half must come from inorganic nitrogen fertilizers …“ (spätne kap. 2, 3, 5 – strukoviny, sinice v ryžových poliach)
+
+== 2. – 3. júl 1909 (najlepší prameň k scéne v laboratóriu) ==
+„The archives of Badische Anilin- Und Soda-Fabrik (BASF) in Ludwigshafen, Germany, contain a letter that Haber … sent on 3 July 1909 to the company's directors. In it, Haber describes the events of the previous day, when two BASF chemists came to his laboratory to see the synthesis demonstrated: "Yesterday we began operating the large ammonia apparatus with gas circulation in the presence of Dr [Alwin] Mittasch, and were able to run it for about five hours without interruption. During this whole time it functioned correctly and produced liquid ammonia continuously … All parts of the apparatus were tight and functioned well, so it was easy to conclude that the experiment could be repeated."
+Twenty years later, Robert Le Rossignol, Haber's English assistant, remembered that both Bosch and Mittasch came to witness the morning experiment. Paul Krassa, another of Haber's students, recalled the tension that tends to accompany such momentous events, and the fear of Tücke des Objekts (the spite of things). Indeed, one of the bolts of the high-pressure apparatus sprang during the tightening, delaying the demonstration for several hours; Bosch could not stay in the afternoon and returned to Ludwigshafen.“
+→ Dátum: pokus 2. 7. 1909 (Haberov list 3. 7.). Ráno praskla skrutka, Bosch odišiel, popoludní pod Mittaschovým dohľadom päť hodín nepretržite kvapkal kvapalný amoniak.
+Bernthsen (šéf laboratórií BASF): „One hundred atmospheres! Just yesterday we had an autoclave under a mere seven atmospheres flying into the air!“ Bosch: „I believe it can go. I know exactly the capability of the steel industry. It should be risked.“
+„… commercial production of ammonia began on 9 September 1913, just four years and two months after Haber's laboratory demonstration.“
+
+== Dnes (1999) ==
+„Global output of ammonia is now about 130 million tonnes a year; four-fifths of this goes into fertilizers, of which urea is the most important.“
+„For several decades, virtually all the fixed nitrogen added to the fields of China, Egypt and Indonesia has come from synthetic fertilizers.“
+Výplň (rámik v článku) – výborné na koniec podkapitoly alebo Na zamyslenie: „When you travel in Hunan or Jiangsu, through the Nile Delta or the manicured landscapes of Java, remember that the children running around or leading docile water buffalo got their body proteins, via the urea their parents spread on the fields, from the Haber–Bosch synthesis of ammonia. Without this, almost two-fifths of the world's population would not be here — and our dependence will only increase as the global count moves from six to nine or ten billion people.“
+Pozn.: Smil píše „almost two-fifths“ (takmer 40 %), nie polovicu. „Polovica dusíka v našich telách“ je iná formulácia (de.wiki: „etwa 40 Prozent des im menschlichen Körper enthaltenen Stickstoffs“ u obyvateľov priemyselných krajín; en.wiki: „Nearly 50%“ – zdroje nepresné). Plán kapitoly hovorí „polovica dusíka v telách podľa Smila“ – v Smilovom texte 1999 to tak nie je; bezpečne: „asi dve pätiny až polovica ľudí“ (Smil ~40 %, Erisman 2008 48 %).
