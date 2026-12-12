@@ -1,0 +1,51 @@
+Ďalšie webové zdroje ku kap. 30 (gin): abstrakt Warner et al. 2001, Irish Times o Coffeym, Cleal 2016, popisy obrázkov z Wikimedia Commons. Stiahnuté 2026-12-12.
+
+== 1. Warner, J.; Her, M.; Gmel, G.; Rehm, J.: Can legislation prevent debauchery? Mother gin and public health in 18th-century England. American Journal of Public Health 91 (3), 2001, s. 375 – 384. doi:10.2105/ajph.91.3.375, PMC1446560, PMID 11236401 ==
+Zdroj: metadáta a abstrakt cez NCBI E-utilities (efetch db=pmc id=1446560). Plný text (PDF) sa nepodarilo stiahnuť (PMC/vydavateľ – ochrana proti robotom). Afiliácia: Department of History, University of Toronto.
+Abstrakt doslovne:
+The "gin epidemic" of 1720 to 1751 in England was the first time that government intervened in a systematic fashion to regulate and control sales of alcohol. The epidemic therefore provides an opportunity to gauge the effects of multiple legislative interventions over time. Toward that end, we employed time series analysis in conjunction with qualitative methodologies to test the interplay of multiple independent variables, including real wages and taxes, on the consumption of distilled spirits from 1700 through 1771. The results showed that each of the 3 major gin acts was successful in the short term only, consistent with the state's limited resources for enforcement at the local level, and that in each instance consumption actually increased shortly thereafter. This was true even of the Gin Act of 1751, which, contrary to the assumptions of contemporaries and many historians, succeeded by accident rather than by design. The results also suggest that the epidemic followed the inverse U-shaped trajectory of more recent drug scares and that consumption declined only after the more deleterious effects of distilled spirits had been experienced by large numbers of people.
+
+== 2. Mary Mulvihill: Distilled genius that kick-started the whisky industry. The Irish Times, 26. 2. 2004. https://www.irishtimes.com/news/distilled-genius-that-kick-started-the-whisky-industry-1.1306727 ==
+(Text prečítaný nástrojom WebFetch, citáty doslovne podľa jeho výstupu – pred citovaním v knihe overiť na stránke.)
+„Aeneas Coffey, a Dublin-born customs and excise inspector, spent years hunting illicit whiskey makers“
+„In 1810, during a raid on poteen makers in Donegal, Coffey was stabbed and left for dead.“
+„switch in 1824 and open his own distillery“
+„Coffey's apparatus, patented in 1830, was radically different.“
+„It consisted of two tall columns - the analyser and the rectifier - connected by pipes“
+„Steam could rise, and liquid fall, through the perforations, each plate acting as a small distillation chamber.“
+„Coffey used the heat from the outgoing vapour to warm the incoming liquid, making this the first known heat exchanger“
+„It could produce 2,000 gallons of strong alcohol a day“
+„at the top came spirit that was about 90 per cent ethanol“
+„It also suited Scottish distillers, who were happy to blend in a little malt to flavour their whisky.“
+Pozn.: viaceré weby (whisky blogy, 88bamboo.co, masterofmalt) uvádzajú patent č. 5974 udelený 5. 2. 1831 (prihláška 1830); primárny záznam patentu (Woodcroft, Titles of Patents) som neoveril.
+
+== 3. Hannah Cleal: The London Gin Craze, c. 1700-1760. Poster, Oxford Brookes University, Dept. of History, Philosophy and Religion, 2016. https://radar.brookes.ac.uk/radar/file/f369040d-81fe-4176-aeb2-29dcc9814f6f/1/cleal.2016.SRconf.gin%282%29.pdf ==
+(študentský poster – len ako ukážka, že číslo 2,2 galónu na hlavu v r. 1743 sa preberá z literatúry; nie samostatný dôkaz)
+Department of History, Philosophy and Religion
+
+Hannah Cleal
+
+The London Gin Craze, c. 1700-1760
+Introduction
+During the early eighteenth century, the production and consumption of gin increased rapidly, especially among the
+lower classes. By 1720 London was experiencing a gin epidemic and contemporaries were horrified by the rise in
+crime, poverty and immorality. During the gin craze (1720-1751) there were approximately 6,000 sellers of gin and it’s
+estimated consumption per capita in 1743 was 2.2 gallons.1 Eight Acts of Parliament were passed between 1729-
+1751 in order to control the production and consumption of gin, with only the final Act of 1751 bringing the craze to an
+end. What most concerned critics of gin was the apparent rise in crime. This study aims to interpret the actual levels
+of criminality and argues that contemporary concerns were unfounded and part of a ‘moral panic’.
+
+Rising from the ashes of the Great Fire of 1666, London had, by 1700, expanded to become the largest city in
+Europe.2 The population surged as thousands flocked to the capital with the lure of employment, anonymity and the
+
+== 4. Wikimedia Commons – popisy obrázkov (prečítané nástrojom WebFetch zo stránok súborov) ==
+a) File:GinLane.jpg – https://commons.wikimedia.org/wiki/File:GinLane.jpg
+   William Hogarth (1697 – 1764), Gin Lane, február 1751; British Museum, inv. č. 1868,0822.1595 (odkaz Felix Slade 1868); rozmer 374 × 318 mm; súbor 3 964 × 4 858 px; licencia: voľné dielo (PD-Art; Public Domain Mark 1.0; v USA PD – vydané pred 1931). Presunuté z en.wiki (User:NotFromUtrecht).
+b) File:William Hogarth - Gin Lane.jpg – https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Gin_Lane.jpg
+   Hogarth, Gin Lane (1750 – 1751), ale ide o neskoršie preryté vydanie (Samuel Davenport, asi 1806 – 1809), tlač asi z 1880; 4 000 × 4 638 px; voľné dielo.
+c) File:William Hogarth - Beer Street - Google Art Project.jpg – https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Beer_Street_-_Google_Art_Project.jpg
+   Hogarth, Beer Street, 1751; National Gallery of Art, Washington, inv. č. 1944.5.86 (Google Art Project); 3 554 × 4 182 px; voľné dielo.
+d) File:The Funeral Procession of Madam Geneva (BM 1868,0808.3921).jpg
+   anonym, The Funeral Procession of Madam Geneva, 1751 (29. 9. 1751) – reedícia tlače BM Satires 2277 k ginovému zákonu 1736 (zmenený len odkaz na zákon 1751); British Museum 1868,0808.3921; obraz 229 × 348 mm. Licencia na Commons nejednoznačná: šablóna PD/PD-scan, ale v poli Permission „© The Trustees of the British Museum, released as CC BY-NC-SA 4.0“ – ak sa použije, overiť.
+e) File:Juniperus communis - Köhler–s Medizinal-Pflanzen-082.jpg – https://commons.wikimedia.org/wiki/File:Juniperus_communis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-082.jpg
+   Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, 1897 (tabuľa 82); zdroj „List of Koehler Images“ (pharm1.pharmazie.uni-greifswald.de); 468 × 592 px (malé rozlíšenie!); voľné dielo (PD-old, Public Domain Mark 1.0).

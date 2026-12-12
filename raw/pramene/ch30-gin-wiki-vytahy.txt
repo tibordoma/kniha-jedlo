@@ -1,0 +1,655 @@
+Výťahy z Wikipédie (wikitext cez action=raw, poznámky <ref> odstránené) a z niekoľkých ďalších webových zdrojov ku kap. 30 (gin, jenever, kolóna, borievka, metanol).
+Stiahnuté 2026-12-12. Wikipédia je len východisko; čo je v nej bez zdroja alebo sporné, je označené v wiki/pramene/palenka-gin.md.
+URL vzor: https://<jazyk>.wikipedia.org/w/index.php?title=<Názov>&action=raw
+
+====== en: Gin Craze ======
+In the first half of the 18th century, the consumption of [[gin]] increased rapidly in Great Britain, especially in London. This so-called '''Gin Craze''' was the result of legislation that encouraged domestic gin production and restricted brandy imports. As gin production and consumption spread, public drunkenness and alcoholism became major public concerns. 
+
+Parliament passed five major acts, in 1729, 1736, 1743, 1747 and 1751, designed to control the consumption of gin. By 1757, increasingly restrictive licensing requirements and the rising price of grain had brought the Gin Craze to an end.
+
+==Causes==
+{{anchor|London Guild of Distillers}}
+
+Gin was popularised in England following the accession of [[William III of England|William of Orange]] in 1688. Gin provided an alternative to French [[brandy]] at a time of both political and religious conflict between Britain and France. Between 1689 and 1697, the Government passed a range of legislation aimed at restricting brandy imports and encouraging gin production. Most importantly, the [[monopoly]] of the London Guild of Distillers was broken in 1690, thereby opening up the market in gin distillation.  The production and consumption of English gin, which was then popular among politicians and even [[Anne, Queen of Great Britain|Queen Anne]], was encouraged by the government. This encouragement was shown in the reduced taxes on the distillation of spirits. No licenses were needed to make spirits and distillers could have smaller, simpler workshops than brewers, who were required to serve food and provide shelter for patrons.
+
+[[Protectionism|Economic protectionism]] was a major factor in beginning the Gin Craze; as the price of food dropped and income grew, consumers suddenly had the opportunity to spend excess funds on spirits. By 1721, [[Middlesex]] [[magistrate]]s were already decrying gin as "the principal cause of all the vice & debauchery committed among the inferior sort of people". In 1736, the Middlesex Magistrates complained,
+
+<blockquote>It is with the deepest concern your committee observe the strong Inclination of the inferior Sort of People to these destructive Liquors, and how surprisingly this Infection has spread within these few Years ... it is scarce possible for Persons in low Life to go anywhere or to be anywhere, without being drawn in to taste, and, by Degrees, to like and approve of this pernicious Liquor.</blockquote>[[Daniel Defoe]] commented: "the Distillers have found out a way to hit the palate of the Poor, by their new fashion'd compound Waters called Geneva, so that the common People seem not to value the French-brandy as usual, and even not to desire it".
+
+Although it is commonly thought gin or jenever was the particular drink that became popular, at that time the word "gin" was also used as a general term for drinks [[Liquor|distilled]] from [[grain]].{{Citation needed|date=April 2026}}
+
+== Legislative responses ==
+{{Main|Gin Act 1751}}
+The British government tried a number of times to restrict the flow of gin. The [[Gin Act 1736]] taxed retail sales at a rate of 20 shillings a gallon on spirits and required licensees to take out a £50 annual licence to sell gin, a fee equivalent to about £{{formatnum:{{Inflation|UK|50|1736|r=-3}}}} today. The aim was to effectively prohibit the trade by making it economically unfeasible. Only two licences were ever taken out. The trade became illegal, consumption dipped but then continued to rise and the law was effectively repealed in 1743 following mass law-breaking and violence (particularly towards informers who were paid £5 to reveal the whereabouts of illegal gin shops). The illegally distilled gin which was produced following the 1736 Act was less reliable and more likely to result in poisoning.
+
+By 1743, the English were drinking 2.2 [[Imperial (UK) gallon#Measures of volume|gallons]] (10 litres) of gin per person per year, equivalent to about 27 ml (one [[Shot glass|measure]]) per person per day. As consumption increased, a campaign for more effective legislation began to emerge, led by the [[Bishop of Sodor and Man]], Thomas Wilson, who, in 1736, had complained that gin produced a "drunken ungovernable set of people". Prominent anti-gin campaigners included [[Henry Fielding]] (whose 1751 "Enquiry into the Late Increase in Robbers" blamed gin consumption for increased crime and increased ill health among children), [[Josiah Tucker]], [[Daniel Defoe]] (who had originally campaigned for the liberalisation of distilling, but later complained that drunken mothers were threatening to produce a "fine spindle-shanked generation" of children) and – briefly – [[William Hogarth]]. Hogarth's engraving ''[[Gin Lane]]'' is a well known image of the gin craze, and is often paired with ''[[Beer Street]]'', creating a contrast between the miserable lives of gin drinkers and the healthy and enjoyable lives of beer drinkers.
+
+== End of the Gin Craze ==
+The Gin Craze began to diminish after the [[Gin Act 1751]]. This Act lowered the annual licence fees, but encouraged "respectable" gin selling by requiring licensees to trade from premises rented for at least £10 a year. Historians suggest that gin consumption was reduced not as a result of legislation but because of the rising cost of grain. Landowners could afford to abandon the production of gin and this, coupled with population growth and a series of poor harvests, resulted in lower wages and increased [[food prices]].
+
+The Gin Craze had mostly ended by 1757. The government tried to ensure this by temporarily banning the manufacture of spirits from domestic grain. There was a resurgence of gin consumption during the [[Victorian era]], with numerous "[[gin palace]]s" appearing. In 1840, the amount of gin consumed in London (but by that time with a population in excess of one million) finally matched that from when prohibition ended in 1743.
+
+====== en: Gin Act 1736 (Spirit Duties Act 1735, 9 Geo. 2 c. 23) ======
+The '''Spirit Duties Act 1735''' ([[9 Geo. 2]]. c. 23), commonly known as the '''Gin Act 1736''', was an [[Act of Parliament (United Kingdom)|act]] of the [[Parliament of Great Britain]] that established a retail tax on gin and annual licenses for gin sellers. Designed to curb gin consumption, the law was widely disobeyed and then repealed in 1743.
+
+== Background ==
+Gin consumption in the United Kingdom increased markedly during the late 17th and early 18th centuries during the [[Gin Craze]]. As consumption continued to grow, gin began to be blamed for a variety of social ills including crime, prostitution and mental illness.
+
+Pushed forward by social reformers such as [[Joseph Jekyll]], the act attempted to curb gin consumption by instituting a 20 shilling per gallon [[Excise|excise tax]] as well as a £50 annual license (equivalent to £{{Inflation|UK|50|1735|fmt=c|r=-3}} today) for all gin sellers. Passed in 1735, it was set to take effect in September 1736. The law proved immensely unpopular and provoked public rioting. [[George II of Great Britain|King George II]] issued a proclamation requiring compliance with the law and an end to public disorder against it. After just a year, though, enforcement began to wane and the public began to defy the law more openly. It is said that only two of the annual licenses were ever purchased. [[Moonshine]] also became widespread as people produced their own gins, sometimes using dangerous ingredients such as [[turpentine]] and [[sulfuric acid]].
+
+== Subsequent developments ==
+By 1743, gin production had actually increased to an all-time high of {{convert|8|e6impgal|e6L|abbr=off}} and enforcement of the law was considered impossible. The financial strain of the [[War of the Austrian Succession]] also played a role as the government sought a solution which would generate more income. The act was virtually repealed by the [[Gin Act 1743]] ([[16 Geo. 2]]. c. 8) which set much lower taxes and fees.
+
+====== en: Gin Act 1751 (Sale of Spirits Act 1750, 24 Geo. 2 c. 40) ======
+The '''Sale of Spirits Act 1750''' ([[24 Geo. 2]]. c. 40) (commonly known as the '''Gin Act 1751''') was an [[Act of Parliament (United Kingdom)|act]] of the [[Parliament of Great Britain]] which was enacted in order to reduce the consumption of [[gin]] and other [[Distilled beverage|distilled spirits]], a popular pastime that was regarded as one of the primary causes of [[Crime in England|crime in London]]. By prohibiting gin distillers from selling to unlicensed merchants and increasing fees charged to merchants, it eliminated small gin shops, thereby restricting the distribution of gin to larger distillers and retailers in the [[Kingdom of Great Britain]].
+
+== History ==
+[[File:The_Funeral_Procession_of_Madam_Geneva_(BM_1868,0808.3921).jpg|thumb|''The Funeral Procession of Madam Geneva'' (reissue of a 1736 print) — a half-naked beggar leads a long procession of publicans to [[St_Giles_in_the_Fields#St_Giles_churchyard|the churchyard of St Giles, London]]. Ragged street people buy gin by the glass. One pub has an enormous stock of spirits that it cannot sell, and idle [[prostitutes]] who cannot find customers. Further disorder is suggested by two women fighting; upturned [[cart]]s; a [[Shoeshiner|shoe-black]] who has abandoned his tools; and [[the stocks]].]]
+First imported from the [[Netherlands]] in the 1690s, [[gin]] began to rival [[beer]] as the most popular drink in the [[Kingdom of England]]. In 1689, the English government opened the distilling trade to all English people who paid certain [[Alcohol law|taxes]]. Over the next sixty years, however, the government regulated the sale of gin with inconsistent taxation policy. The ready availability and low cost of gin led to a [[Alcohol consumption in the United Kingdom|massive rise in alcohol consumption in England]], which became historically known as the "[[Gin Craze]]"; by the 1730s, consumption in London had risen to the equivalent of 2 pints (1.1 litres) per week per Londoner.
+
+Politicians and religious leaders argued that gin drinking encouraged laziness and criminal behaviour. Parliament passed the [[Taxation (No. 2) Act 1728]] ([[2 Geo. 2]]. c. 17) which increased the retail tax to 5 shillings per gallon. With the [[Gin Act 1736]] ([[9 Geo. 2]]. c. 23) the government imposed a high license fee for gin retailers and a 20 shillings retail tax per gallon. These actions were unpopular with the working-classes and resulted in riots in London in 1743. The license fee and tax were lowered significantly within a few years.
+
+== Provisions ==
+[[File:A Modern Contrast (BM 1868,0808.3927).jpg|thumb|Printed satire on the Gin Act (W. Proud, 1752), showing the discarding of {{cvt|400|impgal|L}} of spirits in [[The Highway, London|the Ratcliffe Highway]] for sale without a licence: a mock-tragic caption quotes [[Book of Lamentations|Lamentations 1:12]], ''Is it nothing to you, all ye that pass by? Look and see if there be any sorrow like unto my sorrow?'' One innkeeper is reduced to penury by the loss of his stock, while another is overjoyed: he has a license and has now lost his competitor. A French onlooker is disgusted by the scene. A drunken [[Lady Justice]] leans on her sword for support.]]
+The act prohibited gin distillers from selling to unlicensed merchants, restricted retail licenses to substantial property holders and charged high fees to those merchants eligible for retail licenses. To offer the masses another invigorating (and non-alcoholic) beverage the import of [[tea]] was also encouraged. Also, men were encouraged to drink beer.
+
+====== en: Beer Street and Gin Lane – úvod, pozadie, Gin Lane (vrátane Townleyho veršov), Beer Street (verše) ======
+'''''Beer Street''''' and '''''Gin Lane''''' are two prints issued in 1751 by English artist [[William Hogarth]] in support of what would become the [[Gin Act 1751|Gin Act]]. Designed to be viewed alongside each other, they depict the evils of the consumption of gin (then a generic term for grain-based distilled spirits) as a contrast to the merits of drinking [[beer]]. At almost the same time and on the same subject, Hogarth's friend [[Henry Fielding]] published ''An Inquiry into the Late Increase in Robbers''. Issued together with ''[[The Four Stages of Cruelty]]'', the prints continued a movement started in ''[[Industry and Idleness]]'', away from depicting the laughable foibles of fashionable society (as he had done with ''[[Marriage A-la-Mode (Hogarth)|Marriage A-la-Mode]]'') and towards a more cutting satire on the problems of poverty and crime.
+
+On the simplest level, Hogarth portrays the inhabitants of Beer Street as happy and healthy, nourished by the native English [[small beer]] and [[ale]], and those who live in Gin Lane as destroyed by their addiction to the foreign spirit of gin; but, as with so many of Hogarth's works, closer inspection uncovers other targets of his satire, and reveals that the poverty of Gin Lane and the prosperity of Beer Street are more intimately connected than they at first appear. ''Gin Lane'' shows shocking scenes of [[infanticide]], [[starvation]], madness, decay, and [[suicide]], while ''Beer Street'' depicts industry, health, bonhomie, and thriving commerce; but there are contrasts and subtle details which some critics{{Citation needed|date=May 2020}} believe allude to the prosperity of Beer Street as the cause of the misery found in Gin Lane.
+{{TOC left}}{{clear}}
+
+==Background==
+===Gin Craze===
+{{Main|Gin Craze}}
+The gin crisis was severe. From 1689 onward the English government encouraged the industry of [[Distillation|distilling]], as it helped prop up grain prices, which were then low, and increase trade, particularly with England's [[British Empire|colonial possessions]]. Imports of French wine and spirits were banned to encourage the industry at home. Indeed, [[Daniel Defoe]] and [[Charles Davenant]], among others, particularly [[Whigs (British political party)|Whig]] economists, had seen distilling as one of the pillars of British prosperity in the balance of trade. (Both later changed their minds&nbsp;– by 1703 Davenant was warning that {{"'}}Tis a growing fad among the common people and may in time prevail as much as opium with the Turks", while by 1727 Defoe was arguing in support of anti-gin legislation.)
+
+In the heyday of the industry there was no [[quality control]] whatsoever; gin was frequently mixed with [[turpentine]], and licences for distilling required only the application. When it became apparent that copious gin consumption was causing social problems, efforts were made to control the production of the spirit. The [[Gin Act 1736]] imposed high taxes on sales of gin, forbade the sale of the spirit in quantities of less than two gallons, and required an annual payment of [[pound sterling|£]]50 for a retail licence. These measures had little effect beyond increasing smuggling and driving the distilling trade underground.
+
+Various loopholes were exploited to avoid the taxes, including selling gin under pseudonyms such as ''Ladies' Delight'', ''Bob'', ''Cuckold's Delight'', and the none-too-subtle ''Parliament gin''. The prohibitive duty was gradually reduced and finally abolished in 1743. [[Francis Place]] later wrote that enjoyments for the poor of this time were limited: They often had only two: "sexual intercourse and drinking", and that "drunkenness is by far the most desired" as it was cheaper and its effects more enduring. By 1750 over a quarter of all residences in [[St Giles Circus|St Giles]] parish in London were gin shops, and most of these also operated as receivers of stolen goods and co-ordinating spots for prostitution.
+
+===Prints===
+The two prints were issued a month after Hogarth's friend [[Henry Fielding]] published his contribution to the debate on gin: ''An Inquiry into the Late Increase in Robbers'', and they aim at the same targets, though Hogarth's work lays more blame for the gin craze on oppression by the governing class and focuses less on the choice of crime as a ticket to a life of ease.
+
+Hogarth advertised their issue in the ''London Evening Post'' between 14 and 16 February 1751 alongside the prints of ''[[The Four Stages of Cruelty]]'', which were issued the following week:
+
+{{poemquote|''This Day are publish'd, Price 1 s. each.''
+Two large Prints, design'd and etch'd by Mr. Hogarth called
+BEER-STREET and GIN-LANE
+A Number will be printed in a better Manner for the Curious, at 1s. 6d. each.
+And on Thursday following will be publish'd four Prints on the Subject of Cruelty, Price and Size the same.
+N.B. As the Subjects of these Prints are calculated to reform some reigning Vices peculiar to the lower Class of People, in hopes to render them of more extensive use, the Author has published them in the cheapest Manner possible.
+To be had at the Golden Head in Leicester-Fields, Where may be had all his other Works.}}
+
+The prints, like ''The Four Stages of Cruelty'', had moralising verses composed by Rev [[James Townley]] and, on the surface, had a similar intent&nbsp;– to shock the lower classes into reforming. Engraved directly from drawings, no paintings of the two scenes exist, although there are preliminary sketches. By reducing his prices, Hogarth hoped to reach "the lower Class of People", and while one [[Shilling (British coin)|shilling]] was still prohibitively expensive for most of the poor, the lower prices did allow him to reach a larger market, and more importantly rendered the prints cheap enough to display in taverns and coffee houses before a wider audience. Hogarth also had an eye on his copyright: the lower prices meant there was less chance of the images being reproduced and sold without Hogarth's permission. Although Hogarth had been instrumental in pushing through the [[Engraving Copyright Act 1734]], so much so that the Act is commonly known as "Hogarth's Act", keeping costs down provided further insurance against infringement.
+
+==Gin Lane==
+[[File:GinLane.jpg|right|thumb|''Gin Lane'']]
+Set in the parish of [[St Giles, London|St Giles]]&nbsp;– a notorious slum district that Hogarth depicted in several works around this time&nbsp;– ''Gin Lane'' depicts the squalor and despair of a community raised on gin. Desperation, death and decay pervade the scene. The only businesses that flourish serve the gin industry: gin sellers; a distiller (the aptly named Kilman); the [[pawnbroker]] where the avaricious Mr Gripe greedily takes the vital possessions (the carpenter offers his saw and the housewife her cooking utensils) of the [[alcoholism|alcoholic]] residents of the street in return for a few pennies to feed their habit; and the undertaker, for whom Hogarth implies at least a handful of new customers from this scene alone.
+
+Most shockingly, the focus of the picture is a woman in the foreground, who, addled by gin and driven to prostitution by her habit&nbsp;– as evidenced by the [[Syphilis|syphilitic]] sores on her legs&nbsp;– lets her baby slip unheeded from her arms and plunge to its death in the stairwell of the gin cellar below. Half-naked, she has no concern for anything other than a pinch of [[Snuff (tobacco)|snuff]].{{Ref label|a|a|none}} This mother was not such an exaggeration as she might appear: in 1734, Judith Dufour reclaimed her two-year-old daughter, Mary, from the [[workhouse]] where she had been given a new set of clothes; she then strangled the girl and left her body in a ditch so that she could sell the clothes (for 1s&nbsp;4d) to buy gin.<!--Removed self-published source: -->
+
+In another case, an elderly woman, Mary Estwick, let a toddler burn to death while she slept in a gin-induced stupor. Such cases provided a focus for anti-gin campaigners such as [[Thomas Wilson (bishop)|Thomas Wilson]], and the image of the neglectful and/or abusive mother became increasingly central to anti-gin propaganda. Sir [[John Gonson]], featured in Hogarth's earlier ''[[A Harlot's Progress]]'', turned his attention from prostitution to gin and began prosecuting gin-related crimes with severity.
+
+The gin cellar ''Gin Royal'' below advertises its wares with the slogan:
+
+{{poemquote|Drunk for a penny
+Dead drunk for twopence
+Clean straw for nothing}}
+
+Other images of despair and madness fill the scene: a disturbed man cavorts in the street, beating himself over the head with a pair of bellows while holding a baby impaled on a spike&nbsp;– the dead child's mother rushes from the house screaming in horror; a barber has taken his own life in the dilapidated attic of his barber-shop, ruined because nobody can afford a haircut or shave; on the steps, below the woman who has let her baby fall, a skeletal pamphlet-seller rests, perhaps dead of starvation, as the unsold moralising pamphlet on the evils of gin-drinking ''The Downfall of Mrs Gin'' slips from his basket. An ex-soldier, he has pawned most of his clothes to buy the gin in his basket, next to the pamphlet that denounces it. Next to him sits a black dog, a symbol of despair and depression. Outside the distiller a fight has broken out, and a crazed cripple raises his crutch to strike his blind compatriot.
+
+[[File:William Hogarth - The First Stage of Cruelty- Children Torturing Animals - Google Art Project.jpg|right|thumb|''The First Stage of Cruelty'': Tom Nero is at the centre torturing a dog.]]
+Images of children on the path to destruction also litter the scene: aside from the dead baby on the spike and the child falling to its death, a baby is quieted by its mother with a cup of gin, and in the background of the scene an orphaned infant bawls naked on the floor as the body of its mother is loaded into a coffin on orders of the [[beadle]]. Two young girls who are wards of the parish of St Giles&nbsp;– indicated by the badge on the arm of one of the girls&nbsp;– each take a glass.
+
+Hogarth also chose the slum of St Giles as setting for the first scene of ''[[The Four Stages of Cruelty]]'', which he issued almost simultaneously with ''Beer Street'' and ''Gin Lane''. Tom Nero, the central character of the ''Cruelty'' series, wears an identical arm badge.
+
+In front of the pawnbroker's door a starving boy and a dog fight over a bone, while next to them a girl has fallen asleep; approaching her is a snail, emblematic of the sin of [[sloth (deadly sin)|sloth]].
+
+In the background the church of [[St George's, Bloomsbury|St. George's Church, Bloomsbury]], can be seen, but it is a faint and distant image, and the picture is composed so the pawnbroker's sign forms a huge corrupted cross for the steeple: the people of Gin Lane have chosen to worship elsewhere.
+
+Townley's verses are equally strong in their condemnation of the spirit:
+{{poemquote|Gin, cursed Fiend, with Fury fraught,
+:Makes human Race a Prey.
+It enters by a deadly Draught
+:And steals our Life away.
+
+Virtue and Truth, driv'n to Despair
+:Its Rage compells to fly,
+But cherishes with hellish Care
+:Theft, Murder, Perjury.
+
+Damned Cup! that on the Vitals preys
+:That liquid Fire contains,
+Which Madness to the heart conveys,
+:And rolls it thro' the Veins.}}
+
+==Beer Street==
+[[File:William Hogarth - Beer Street - Google Art Project.jpg|thumb|right|The first and second states of ''Beer Street'' featured the blacksmith lifting a Frenchman with one hand. The 1759 reissue replaced him with a joint of meat and added the pavior and housemaid.]]
+[[File:Beer Street - Calle de la cerveza.jpg|thumb|right|''Beer Street'' 1759 issue]]
+In comparison to the sickly hopeless denizens of Gin Lane, the happy people of Beer Street sparkle with robust health and bonhomie. "Here all is joyous and thriving. Industry and jollity go hand in hand". The only business that is in trouble is the pawnbroker: Mr. Pinch lives in the one poorly maintained, crumbling building in the picture. In contrast to his Gin Lane counterpart, the prosperous Gripe, who displays expensive-looking cups in his upper window (a sign of his flourishing business), Pinch displays only a wooden contraption, perhaps a mousetrap, in his upper window, while he is forced to take his beer through a window in the door, which suggests his business is so unprofitable as to put the man in fear of being [[debtors' prison|seized for debt]]. The sign-painter is also shown in rags, but his role in the image is unclear.
+
+The rest of the scene is populated with doughty and good-humoured English workers. It is [[George II of Great Britain|George II's]] birthday (30 October) (indicated by the flag flying on the church of [[St Martin-in-the-Fields]] in the background) and the inhabitants of the scene are no doubt toasting his health. Under the sign of the ''Barley Mow'', a blacksmith or [[Cooper (profession)|cooper]] sits with a foaming tankard in one hand and a leg of meat in the other in the later states. In the first states he holds or lifts a Frenchman by the belt.  Together with a butcher&nbsp;– his steel hangs at his side&nbsp;– they laugh with the [[Worshipful Company of Paviors|pavior]] (sometimes identified as a [[drayman]]) as he courts a housemaid (the key she holds is a symbol of domesticity).
+
+[[Ronald Paulson]] suggests a parallel between the trinity of signs of ill-omen in ''Gin Lane'', the pawnbroker, distiller, and undertaker, and the trinity of English "worthies" here, the blacksmith, pavior, and butcher. Close by a pair of fish-sellers rest with a pint and a porter sets down his load to refresh himself. In the background, two men carrying a [[Litter (vehicle)|sedan chair]] pause for drink, while the passenger remains wedged inside, her large hoop skirt pinning her in place.{{Ref label|b|b|none}} On the roof, the builders, who are working on the publican's house above the "Sun" tavern share a toast with the master of a tailor's workshop. In this image it is a barrel of beer that hangs from a rope above the street, in contrast to the body of the barber in ''Gin Lane''.
+
+The inhabitants of both Beer Street and Gin Lane are drinking rather than working, but in Beer Street the workers are resting after their labours&nbsp;– all those depicted are in their place of work, or have their wares or the tools of their trade about them&nbsp;– while in Gin Lane the people drink instead of working. Exceptions to this rule come, most obviously, in the form of those who profit from the vice in ''Gin Lane'', but in ''Beer Street'' Hogarth takes the opportunity to make another satirical statement. Aside from the enigmatic sign-painter, the only others engaged in work in the scene are the tailors in an attic. The wages of journeyman tailors were the subject of an ongoing dispute, which was finally settled by arbitration at the 1751 July [[Court of quarter sessions|Quarter Sessions]] (in the journeymen's favour). Some believe that the tailors serve another purpose, in that Hogarth shows them continuing to toil while all the other inhabitants of the street, including their master, pause to refresh themselves. Much as the tailors are ignored by their master and left to continue working, the occupants of Beer Street are oblivious to the suffering on Gin Lane.
+
+Hogarth also takes the opportunity to comment on artistic pretensions. Tied up together in a basket and destined for use as scrap at the trunk-maker are [[George Turnbull (theologian)|George Turnbull]]'s ''On Ancient Painting'', ''Hill on Royal Societies'', ''Modern Tragedies'', ''Polticks vol. 9999'' and [[William Lauder (forger)|William Lauder]]'s ''Essay on Milton's Use and Imitation of the Moderns in Paradise Lost'', all examples, real and imagined, of the type of literature that Hogarth thought fabricated connections between art and politics and sought out aesthetic connections that did not exist. Lauder's work was a hoax that painted [[John Milton|Milton]] as a plagiarist.
+
+The picture is a counterpoint to the more powerful ''Gin Lane''&nbsp;– Hogarth intended ''Beer Street'' to be viewed first to make ''Gin Lane'' more shocking&nbsp;– but it is also a celebration of Englishness and depicts the benefits of being nourished by the native beer. No foreign influences pollute what is a fiercely nationalistic image. An early impression showed a scrawny Frenchman being ejected from the scene by the burly blacksmith who in later prints holds aloft a leg of mutton or ham (Paulson suggests the Frenchman was removed to prevent confusion with the ragged sign-painter).
+
+There is a celebration of English industriousness in the midst of the jollity: the two fish-sellers sing the ''New Ballad on the Herring Fishery'' (by Hogarth's friend, the poet [[John Lockman (author)|John Lockman]]), while their overflowing baskets bear witness to the success of the revived industry; the King's speech displayed on the table makes reference to the "Advancement of Our Commerce and the cultivating Art of Peace"; and although the workers have paused for a break, it is clear they are not idle. The builders have not left their workplace to drink; the master tailor toasts them from his window but does not leave the attic; the men gathered around the table in the foreground have not laid their tools aside. Townley's patriotic verses further refer to the contrast between England and France:
+
+{{poemquote|Beer, happy Produce of our Isle
+:Can sinewy Strength impart,
+And wearied with Fatigue and Toil
+:Can cheer each manly Heart.
+
+Labour and Art upheld by Thee
+:Successfully advance,
+We quaff Thy balmy Juice with Glee
+:And Water leave to France.
+
+Genius of Health, thy grateful Taste
+:Rivals the Cup of Jove,
+And warms each English generous Breast
+:With Liberty and Love!}}
+
+====== en: James Townley ======
+Rev. '''James Townley''' (6 May 1714 – 15 July 1778) was an English dramatist, the second son of Charles Townley, a merchant.
+
+==Early life, education and marriage==
+Townley was born in 1714 probably at [[Tower Hill]], London, the second son of Charles Townley, of Clapham, [[Surrey]] and Sarah Wilde, daughter of William Wilde of Long-Whatton in [[Leicestershire]]. His mother died shortly after his birth. His elder brother was the [[officer of arms]] [[Charles Townley (officer of arms)|Sir Charles Townley]]. Following his mother's death, his father remarried and had many more children. Townley was a descendant of a younger branch of the [[Towneley (family)|Town(e)ley family]] of [[Towneley Park|Towneley Hall]], [[Burnley]], [[Lancashire]], the head of which at this time was the antiquary [[Charles Towneley]].
+
+He was educated at [[Merchant Taylors' School, Northwood|Merchant Taylors' School]], London, and at [[St John's College, Oxford]].
+
+Around 1740, James married Jane, the daughter of Peter Bonnin of Lisbon, and they went on to have eight children: Charles, a noted [[engraver]], James, George-Stephen, Jane, Sarah, Catherine, Mary and Elizabeth.
+
+==Career==
+He took [[holy orders]] and was ordained an [[Anglican]] priest on 28 May 1738. He was lecturer at [[St Dunstan-in-the-East|St. Dunstan's in the East]], chaplain to the lord mayor, then under-master at Merchant Taylors' School until 1753, when he became grammar master at [[Christ's Hospital]]. In 1760, he became head master of Merchant Taylors' School, where in 1762 and 1763 he revived the custom of dramatic performances. He retained his headmastership until his death on 5 July 1778.{{sfn|Chisholm|1911}}
+
+He was a friend and collaborator of [[William Hogarth]] and verses by him accompanied the artist's prints [[Beer Street and Gin Lane]] and [[The Four Stages of Cruelty]]. He assisted in Hogarth in his [[The Analysis of Beauty]] and was depicted in [[Paul Sandby]]'s satirical prints – "Puggs Graces etched from his original daubing" and 'The Analyst Besh-n in his own Taste'.
+
+He had taken a keen interest in the theatre, and it has been asserted that many of [[David Garrick]]'s best productions and revivals owed much to his assistance. He was the author, although the fact was long concealed, of ''[[High Life Below Stairs]]'', a two-act farce presented at [[Drury Lane]] on 31 October 1759; also of ''False Concord'' ([[Covent Garden]], 20 March 1764) and ''The Tutor'' (Drury Lane, 4 February 1765).{{sfn|Chisholm|1911}}
+
+==Notes==
+{{reflist}}
+
+==References==
+* {{EB1911|wstitle=Townley, James|volume=27|page=111}}
+* {{DNB|wstitle=Townley, James (1714–1778)}}
+
+==External links==
+{{wikiquote}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Townley, James}}
+[[Category:English dramatists and playwrights]]
+[[Category:1714 births]]
+[[Category:1778 deaths]]
+[[Category:Writers from London]]
+[[Category:Alumni of St John's College, Oxford]]
+[[Category:English male dramatists and playwrights]]
+[[Category:Headmasters of Merchant Taylors' School, Northwood]]
+[[Category:Towneley family|James]
+
+====== en: Jenever – história ======
+==History==
+Jenever was originally produced by [[distilling]] [[malt]] wine (''moutwijn'' in Dutch) to 50% [[alcohol by volume]]. Because the resulting spirit was not palatable due to the lack of refined distilling techniques (with only the [[pot still]] available), herbs were added to mask the flavour.{{Citation needed|reason=Unsourced |date=August 2025}} The [[juniper berry]] (which comes from the Latin ''[[juniper]]us''), hence the name ''jenever'' (and the English name [[gin]]), was used for its alleged medicinal benefits.
+
+At least in some regions, such as around [[Ommen]] in [[Overijssel]], [[Netherlands]], jenever is distilled from [[spelt]], an old variety of wheat. 
+
+The first written references to genever (or jenever) appear in scientific papers by several Flemish authors. [[Jacob van Maerlant]] ([[Bruges]], 1235 – 1300) described how to add parts of the juniper tree to a spirit made by distilling wine in his book ''Der Naturen Bloeme'', published in 1266. It was the first Dutch writing on distilling and concerned the juniper tree. Later on, in 1522, the Antwerp-based doctor Phillipus Hermanni wrote the first recipe for genever. He described mixing crushed juniper berries with wine and then distilling it. The earliest versions of genever were made for medical purposes and were distilled from wine. Later, when cold periods drove out the vineyards in Flanders, it was replaced by distilling beer, called malt wine.
+
+There is a tradition that attributes the invention of jenever to the Dutch chemist and [[alchemist]] [[Franciscus Sylvius|Franciscus Sylvius de Bouve]] (1614–1672). However, the evidence suggests that jenever was already known and used as a medicine in the 1500s. Already by 1606 (several years before Sylvius's birth), the Dutch had levied taxes on jenever and similar liquors as alcoholic drinks, suggesting that jenever had by then stopped being considered a medicinal remedy. Furthermore, prior to Sylvius's tenth birthday, jenever appeared in [[Philip Massinger]]'s 1623 play, ''[[The Duke of Milan]]'', which referred to the drink as "geneva". ''Geneva'' was the Anglicized name for jenever (even though the drink has no relation to the [[Switzerland|Swiss]] city of [[Geneva]]), a name that English soldiers had brought back with them when returning from battle in the [[Low Countries]], first in 1587 (well before Sylvius's birth) and again during the early 1600s.
+
+Since the 1950s, Dutch [[flag carrier]] airline [[KLM]] has issued a series of [[List of KLM Delft Blue houses|Delft Blue houses]] modelled on buildings in the Netherlands filled with jenever, which are presented to passengers.
+
+==Old and young==
+There are two types of jenever: ''oude'' (old) and ''jonge'' (young). This is not a matter of aging, but of distilling techniques. Around 1900, it became possible to distill a high-grade alcohol that was almost neutral in taste, regardless of the spirit's origin. A worldwide tendency toward a lighter, less dominant taste, along with lower prices, led to the development of [[blended whisky]] in Scotland and, in the Netherlands, to ''Jonge Jenever''. During [[World War&nbsp;I]], the lack of imported cereals — and hence malt — forced the promotion of this blend. Alcohol derived from [[molasses]] from the [[sugar beet]] industry was used as an alternative to grain spirit. People started using the terms ''oude'' for the old-style jenever and ''jonge'' for the new style, which contains more grain instead of malt and can even contain plain sugar-based alcohol.<gallery>
+File:Alambiek en koeler voor Smeets, Hasselt - Smeets, Looienga, Lambert - Jenevermuseum - 1.jpg|''Alambiek en koeler voor Smeets, Hasselt.'' Smeets, Looienga, Lambert. Jenevermuseum.
+File:Alambiek en koeler, ca. 1920, Jenevermuseum, JM.85.0699.00.jpg|''Alambiek en koeler, ca. 1920.'' Jenevermuseum. 
+File:Alambiek voor stokerij Nolens, Hasselt - Nolens - Jenevermuseum - 2.jpg|''Alambiek voor stokerij Nolens, Hasselt.'' Nolens. Jenevermuseum.
+File:Advocaatklopper, gebruikt bij Fryns, Hasselt, ca. 1890-1910 - Fryns - Jenevermuseum - 1.jpg|''Advocaatklopper, gebruikt bij Fryns, Hasselt, ca. 1890-1910.'' Fryns. Jenevermuseum.
+</gallery>In modern times, jenever distilled from grain and malt only is labelled ''Graanjenever''. ''Jonge jenever'' can contain no more than 15% malt wine and 10 grams of sugar per litre. ''Oude jenever'' must contain at least 15% malt wine but no more than 20 g of sugar per litre. ''Korenwijn'' (grain wine) is a drink similar to 18th-century-style jenever and is often matured for a few years in an oak cask; it contains 51% to 70% malt wine and up to 20 g/L of sugar. Although the name ''oude jenever'' does not necessarily mean the jenever is actually old, some distilleries age their jenever in oak barrels.
+
+About 90% of all ''Jonge Jenever'' sold on the market is a blend of malt wine produced by [[Filliers]] in Belgium, sugar beet- or grain-based ethyl alcohol from factories in Germany, France, and (mostly) Russia, and water.{{citation needed|date=February 2020}} Most major brands contain no malt wine, so they resemble vodka. Distilleries in Belgium and the Netherlands actually distill jenever, which mostly produces limited volumes of specialty drinks.
+
+As of 2021, an estimated 98% of genever sold was ''jonge''.
+
+====== en: Gin – etymológia a história (POZOR: časť o Salerne a Compendium Salernitanum je pochybná, zdroje sú blogy a reklamné weby) ======
+==Etymology==
+
+Medicinal precursor (Salerno, Italy, ~11th–12th century). The first traces of wine distillates infused with herbs date back to the 12th century in Italy, referenced in the Compendium Salernitanum of the Schola Medica Salernitana — a medical school in Salerno founded in the 9th century, influenced by Arabic and Greek medical practice, and an important source of medical knowledge in Western Europe between the 10th and 13th centuries. A recipe compiled around 1055 under that name includes a juniper-infused tonic wine, made by Benedictine monks using distilling knowledge that had moved into Europe via the Moors' rule of Sicily. This was medicine, not a recreational spirit.
+
+''Genever'' is the direct ancestor (Low Countries, 13th–16th century). Belgium's National Jenever Museum in Hasselt credits Flanders with creating ''jenever'' in the 13th century. 
+
+The first recorded mention of ''genever'' as a distilled beverage flavoured with juniper appears in the 16th century, in Philippus Hermanni's Antwerp-published ''Een Constelijck Distileerboec''. By the mid-17th century, numerous small Dutch and Flemish distillers were popularizing the redistillation of malt wine with juniper and other botanicals to mask poor taste and treat ailments like kidney and stomach complaints.
+
+Anglicisation (England, late 17th century onward). Gin's popularity in England surged after William of Orange took the British throne in 1689, when taxes on domestically distilled spirits dropped, and heavy duties hit imports like French brandy—a political move against France, not a quality judgment. Some historians (Sipsmith's Jared Brown and Anistatia Miller) argue this displaces an earlier English gin tradition: a 1639 manuscript, The Distiller of London, contains a juniper/orange peel/lemon peel/orris root recipe — the template for London Dry Gin — predating Dutch ''genever's'' arrival in Britain by roughly fifty years.
+
+Thus, the name ''gin'' is a shortened form of the older English word ''[[Jenever|genever]]'', related to the [[French language|French]] word {{lang|fr|genièvre}} and the [[Dutch language|Dutch]] word {{lang|nl|[[jenever]]}}. All ultimately derive from {{lang|la|juniperus}}, the [[Latin]] for juniper.
+
+==History==
+===Origin: 12th-century mentions===
+Gin's origins predate its association with Britain and the Netherlands by several centuries. The earliest traces of wine distillates infused with herbs date to 12th-century Italy, documented in the Compendium Salernitanum of the Schola Medica Salernitana. The Schola Medica Salernitana, based in Salerno and founded in the 9th century, drew on Arabic and Greek medical traditions and was a leading centre of medical knowledge in Western Europe between the 10th and 13th centuries. Benedictine monks in Salerno are thought to have used distilling knowledge acquired via Arab sources, transmitted through the Moorish rule of Sicily, to produce alcohol used to dissolve and preserve medicinal plants, including juniper, which grew abundantly in the surrounding hills. A collection of remedies compiled around 1055, known as the Compendium Salernitanum, includes a recipe for a juniper-infused tonic wine. This predates the Dutch genever tradition, which only enters the written record later: the first recorded mention of genever as a distilled, juniper-flavoured beverage appears in the 16th century, in Philippus Hermanni's Antwerp-published Een Constelijck Distileerboec. The Salerno tonic and Dutch genever are distinct developments in the same lineage — the former a medicinal precursor, the latter the direct ancestor of the beverage now defined as gin — and crediting Holland alone as gin's "origin" omits roughly five centuries of documented prior history.
+
+Grapes & Grains ("The History of Gin," grapesandgrains.org); Diffords Guide ("History of Gin: 1100s–mid-1500s," diffordsguide.com); Grapes & Grains again for the genever/Hermanni reference.
+===17th century===
+The physician [[Franciscus Sylvius]] has been falsely credited with the invention of gin in the mid-17th century, as the existence of jenever is confirmed in [[Philip Massinger]]'s play ''[[The Duke of Milan]]'' (1623), when Sylvius would have been about nine years old. Also, the Dutch States' ordinance on brandy already levied taxes on distilled anise, gin, or fennel water sold as alcoholic drinks in 1606, eight years before Sylvius was born. It is further claimed that English soldiers who provided support in [[Antwerp]] against the Spanish in 1585, during the [[Eighty Years' War]], were already drinking jenever for its calming effects before battle, from which the term ''[[Dutch courage]]'' is believed to have originated.
+
+By the mid-17th century, numerous small Dutch and Flemish distillers had popularized the re-distillation of [[malt]]ed [[barley]] spirit or malt wine with juniper, as well as [[anise]], [[caraway]], [[coriander]], etc., which were sold in [[Pharmacy|pharmacies]] and used to treat such medical problems as [[kidney]] ailments, [[lumbago]], [[stomach]] ailments, [[gallstone]]s, and [[gout]]. Gin emerged in England in various forms by the early 17th century and, during the [[Stuart Restoration]], enjoyed a brief resurgence. Gin became vastly more popular as an alternative to brandy, when [[William III of England|William III]] and [[Mary II of England|Mary II]] became co-sovereigns of England, Scotland and Ireland after leading the [[Glorious Revolution]]. Particularly in crude, inferior forms, it was more likely to be flavoured with [[turpentine]]. Historian [[Angela McShane]] has described it as a "Protestant drink" as its rise was brought about by a Protestant king, fuelling his armies fighting the Catholic Irish and French.
+
+===18th century===
+[[Image:William Hogarth - Gin Lane.jpg|thumb|Hogarth's ''[[Gin Lane]]'' (created 1750–1751)]]
+
+Gin drinking in England rose significantly after the government allowed unlicensed gin production and imposed a heavy [[duty (economics)|duty]] on all imported spirits, such as French [[brandy]]. This created a larger market for poor-quality [[barley]] that was unfit for brewing [[beer]], and in 1695–1735 thousands of [[gin shop]]s sprang up throughout England, a period known as the [[Gin Craze]]. Because of the low price of gin compared with other drinks available at the time and in the same location, gin began to be consumed regularly by the poor. Of the 15,000 drinking establishments in London, not including coffee shops and drinking chocolate shops, over half were gin shops. Beer maintained a healthy reputation as it was often safer to drink the brewed ale than unclean plain water. Gin, though, was blamed for various social problems, and it may have been a factor in the higher death rates which stabilized London's previously growing population. The reputation of the two drinks was illustrated by [[William Hogarth]] in his engravings ''[[Beer Street and Gin Lane]]'' (1751), described by the [[BBC]] as "arguably the most potent anti-drug poster ever conceived". The negative reputation of gin survives in the English language in terms like ''gin mills'' or the American phrase ''gin joints'' to describe disreputable bars, or ''gin-soaked'' to refer to drunks. The epithet ''mother's ruin'' is a common British name for gin, though its origin is debated.
+
+The [[Gin Craze|Gin Act 1736]] imposed high taxes on retailers and led to riots in the streets. The prohibitive duty was gradually reduced and finally abolished in 1742. The [[Gin Act 1751]] was more successful, but it forced distillers to sell only to licensed retailers and brought gin shops under the jurisdiction of local magistrates. Gin in the 18th century was produced in [[pot still]]s, and thus had a maltier profile than modern London gin.
+
+In London in the early 18th century, much gin was distilled legally in residential houses (there were an estimated 1,500 residential stills in 1726) and was often flavoured with [[turpentine]] to produce resinous, woody notes in addition to juniper. As late as 1913, ''[[Webster's Dictionary]]'' states without further comment, "'common gin' is usually flavoured with turpentine".
+
+Another common variation was to distill in the presence of [[sulfuric acid|sulphuric acid]]. Although the acid itself does not distill, it imparts the additional aroma of [[diethyl ether]] to the resulting gin. Sulphuric acid removes one water molecule from two ethanol molecules to create [[diethyl ether]], which also forms an [[azeotrope]] with ethanol and therefore distills with it. The result is a sweeter spirit, and one that may have possessed additional analgesic or even intoxicating effects{{Crossreference|(&nbsp;– see [[Paracelsus]])}}.{{citation needed|date=July 2022}}
+
+Dutch or Belgian gin, also known as ''jenever'' or ''genever'', evolved from malt wine spirits and is distinctly different from later styles of gin. [[Schiedam]], a city in the province of [[South Holland]], is famous for its ''jenever''-producing history. The same is true for [[Hasselt]] in the Belgian province of Limburg. The ''oude'' (old) style of ''jenever'' remained popular throughout the 19th century, when it was referred to as ''Holland'' or ''Geneva'' gin in popular American pre-Prohibition bartender guides.
+
+The 18th century gave rise to a style of gin referred to as ''[[Old Tom gin]]'', a softer, sweeter style often containing sugar. Old Tom gin faded in popularity by the early 20th century.
+
+===19th–20th centuries===
+
+[[File:The Gin shop - Cruikshank, Scraps and sketches (1829), f.9 - BL.jpg|thumb|[[George Cruikshank]]'s engraving of ''The Gin Shop'' (1829)]]
+
+The invention and development of the [[column still]] (1826 and 1831) made the distillation of neutral spirits practical, thus enabling the creation of the "London dry" style that evolved later in the 19th century.
+
+{{anchor|Gin and tonic|Gin and Tonic}}
+In tropical British colonies, gin was used to mask the bitter flavour of [[quinine]], the only effective anti-malarial compound. Quinine was dissolved in carbonated water to form [[tonic water]]; the resulting cocktail is [[gin and tonic]], although modern tonic water contains only trace amounts of quinine for flavour. Gin is a common base spirit for many [[mixed drink]]s, including the [[martini cocktail|martini]]. Secretly produced "[[bathtub gin]]" was available in the [[speakeasy|speakeasies]] and "blind pigs" of [[Prohibition]]-era America because it was relatively simple to produce.
+
+[[Sloe gin]] is traditionally described as a liqueur made by infusing [[Blackthorn|sloes]] (the fruit of the blackthorn) in gin, although modern versions are almost always compounded from neutral spirits and flavourings. Similar infusions are possible with other fruits, such as [[damson]]s. Another popular gin-based liqueur with a long history is [[Pimm's|Pimm's No.1 Cup]] (25% [[alcohol by volume]] (ABV)), a [[fruit cup (cocktail)|fruit cup]] flavoured with citrus and spices.
+
+The National Jenever Museums are located in [[Hasselt]] in Belgium, and Schiedam in the Netherlands.
+
+====== en: Gin – právne definície EÚ a výroba ======
+=== European Union ===
+
+Although many different styles of gin have evolved, the European Union legally differentiates it into four categories, as follows.
+
+==== Juniper-flavoured spirit drink ====
+
+Juniper-flavoured spirit drinks include the earliest class of gin, produced by [[pot still|pot distilling]] a fermented grain mash to moderate strength (e.g., 68% ABV), then redistilling it with botanicals to extract aromatic compounds. It must be bottled at a minimum of 30% ABV. Juniper-flavoured spirit drinks may also be sold under the names [[Wacholder]] or Ginebra.
+
+==== Gin ====
+
+Gin is a juniper-flavoured spirit made not by redistilling botanicals, but by adding approved natural flavouring substances to a neutral spirit of agricultural origin. The predominant flavour must be juniper. Minimum bottled strength is 37.5% ABV.
+
+==== Distilled gin ====
+
+Distilled gin is produced exclusively by redistilling ethanol of agricultural origin with an initial strength of 96% ABV (the [[azeotrope]] of water and [[ethanol]]), in the presence of juniper berries and of other natural botanicals, provided that the juniper taste is predominant.
+
+==== London gin ====
+{{anchor| Dry | Dry gin | Dry Gin | London gin | London Gin | London dry gin | London Dry gin | London Dry Gin}}
+London gin is obtained exclusively from ethanol of agricultural origin with a maximum [[methanol]] content of {{cvt|5|g}} per hectolitre of 100% ABV equivalent, whose flavour is introduced exclusively through the re-distillation in traditional stills of ethanol in the presence of all the natural plant materials used, the resultant distillate of which is at least 70% ABV. London gin may not contain added sweetening exceeding {{cvt|0.1|g}} of sugars per litre of the final product, nor colourants, nor any added ingredients other than water. The predominant flavour must be juniper. The term ''London gin'' may be supplemented by the term ''dry''. Minimum bottled strength is 37.5% ABV.
+
+Although London gin is the strictest of distilled gin categories, it is not a geographical designation.
+
+====== en: Franciscus Sylvius – úvod ======
+'''Franciscus Sylvius''' ({{IPA|nl|frɑnˈsɪskʏs ˈsɪlvijʏs|lang}}, {{IPA|la-x-church|franˈtʃiskus ˈsilvi.us|lang}}; born '''Franz de le Boë''';{{IPA|nl|frɑns də lə bo.ə}} 15 March 1614 &ndash; 19 November 1672) was a [[Dutch people|Dutch]] [[physician]] and [[scientist]] ([[chemist]], [[physiologist]] and [[anatomist]]) who was an early champion of [[Descartes]]', [[Jan Baptist van Helmont|Van Helmont]]'s and [[William Harvey]]'s work and theories. He was one of the earliest defenders of [[Circulatory system|the theory of circulation of the blood]] in the Netherlands, and commonly falsely cited as the inventor of [[gin]] – others pinpoint the origin of gin to Italy.
+
+====== en: Lucas Bols – začiatky ======
+==History==
+===Beginnings===
+In 1575 the [[Bol (surname)|Bols]] family opened their distillery ''t Lootsje'' (''the little shed'') in [[Amsterdam]]. The distillery was located outside the [[city wall]]s on the [[post riders|post road]] to [[Haarlem]], situated next to a stream. By 1612 the city's walls had expanded to encompass the distillery, and the stream was dug out into a [[canal]] called the [[Rozengracht]] because of [[rose]] [[Nursery (horticulture)|nurseries]] in the area. Around the same time, a new stone building was constructed to house the distillery. The first official mention is in 1640 in Amsterdam town papers, where ''Pieter Jacobszoon Bols'' is documented as operator of ''t Lootsje'' on the ''Rozengracht''.
+
+The era of '''Lucas Bols''' (born 1652) corresponded with the [[Dutch Golden Age]], when the Netherlands were a [[Dutch colonialism|colonial power]], and led the world in international commerce. The [[Dutch East India Company]], of which Lucas was a major shareholder, brought exotic herbs, spices and fruits back to Amsterdam, and these were used to create new liqueurs and genevers.
+
+During the 18th century, the Bols family became a very prosperous dynasty, but found itself becoming more and more detached from the day-to-day operation of the [[distillery]]. This lack of family leadership, along with the [[Continental System|Continental Blockade]] of [[Napoleon I of France|Napoleon]], severely weakened the company, and when last male heir, Herman Bols, died in 1813, the company was offered for sale.
+
+===Van 't Wout era===
+Napoleon's defeat in 1815 sparked buying interest in the company, and Rotterdam financier Gabriël Theodorus van 't Wout acquired the firm with the condition that the company permanently retain the '''Bols''' name. New ownership revitalized the company. A price list from 1820 shows over 300 varieties of liqueurs, bitters, elixirs and gins; it is possible that some of these were never produced, and were merely [[disinformation]] aimed at competitors.
+
+Van 't Wout succeeded in bringing the distillery back to profitability, but by 1822 a falling out with partner Coenraad Adriaan Temminck caused him to abandon his efforts with the company. In 1842 Van 't Wout wrote a manuscript entitled ''Distillateurs- en Liqueurbereiders Handboek door een oude patroon van 't Lootsje'' (English: Distillers and Liqueur makers Handbook by an old patron of "The Little Shed"), which is now in the Bols archives.
+
+====== en: Schiedam – história ======
+Schiedam was founded around the year 1230. The river [[Schie]] was [[dam]]med by the [[House of Wassenaer|Lord of Wassenaer]] and the Amtlord Dirk Bokel of the [[Amt (country subdivision)|Amt]] [[Oud- en Nieuw-Mathenesse|Mathenesse]], this was to protect the existing [[polder]]land against the seawater from the [[North Sea]]. In 1247, Lady [[Adelaide of Holland]] married [[John I, Count of Hainaut]]. As a [[dowry]] she received from him the eastern part of the dam together with the adjacent polder. The dam attracted much trade activity as goods to and from the hinterland ([[Delft]], and further away [[Leiden]] and [[Haarlem]]) had to be [[Transshipment|transhipped]]. A small town developed swiftly around the dam and its activities. In 1275, Schiedam received [[town privileges|city privileges]] from Lady Adelaide, this in her capacity as sister of [[William II of Holland|William II]], the reigning [[Count of Holland]] and [[King of the Romans]]. She ordered the building of [[Te Riviere Castle]] near the Schie, which is known today as "Castle Mathenesse" ([[Dutch language|Dutch]]: "Huis te Riviere" or "Slot Mathenesse"). Remnants of a [[Keep|donjon]], which were once part of the castle, are still visible today in the center of Schiedam and near the city office.{{Citation needed|date=March 2022}}
+
+As a young settlement, Schiedam soon received competition from surrounding towns and cities: in 1340, Rotterdam and Delft also were allowed to establish a connection between the Schie and the [[Meuse (river)|Meuse]]. From the 15th century onwards, the city flourished as a place of pilgrimage due to the devotion afforded to [[Lidwina|Saint Lidwina]], one of the most famous Dutch saints who lived her life in Schiedam. The city subsequently gained significance by fishing for [[herring]]. In 1428 a great fire swept through Schiedam, destroying large parts of the then wooden city.{{Citation needed|date=March 2022}}
+
+In 1575 the world's first known commercial [[distillery]] started operations in Schiedam. The 18th century was Schiedam's Golden Age, when the gin industry flourished. The standstill in drink imports from France made the boom in Schiedam's distilleries possible. From dozens of distilleries Schiedam jenever was exported throughout the world. The gin industry gave the city its nickname "Black Nazareth". This industry is now largely gone. Five windmills in the city, called ''De Noord'', ''Walvisch'', ''Drie Koornbloemen'', ''Nieuwe Palmboom'' and ''Vrijheid'' − are the highest traditional-style windmills in the world because they had to stick out above the high warehouses, and many storehouses are relics of this past. In one of the former factories at the Lange Haven the National Jenever Museum operates.{{Citation needed|date=March 2022}}
+
+====== en: Aeneas Coffey ======
+'''Aeneas Coffey''' (c. 1780 – 26 November 1852) was an [[Irish people|Irish]] [[excise]] official, inventor and distiller. He is known for patenting the [[Coffey still]], which is named after him, and which remains widely used globally.
+
+== Biography ==
+Aeneas Coffey was born circa 1780, likely in Ireland—either [[County Dublin]] or [[County Wicklow]]—or possibly in [[Calais]], [[France]], to Irish parents. He was the son of Andrew Coffey, a distinguished Dublin city water engineer trained under James Dinwiddie, who installed much of Dublin's cast-iron water piping.
+
+Though details about Aeneas Coffey's early education are scarce, he is believed to have attended some classes at [[Trinity College Dublin]] before entering the excise service around 1800 as a gauger.
+
+In 1808, he married Susanna Logie and the two had four sons: Aeneas, Philip, William and Andrew.
+
+Coffey's excise career advanced steadily: from sub-commissioner of Inland Excise and Taxes at Drogheda (1813–1815), to surveyor of excise for Clonmel and Wicklow (1815–1816), then Cork (1816). By 1818, he was acting Inspector General of Excise for Ireland, a post officially confirmed in Dublin by 1820.
+
+His time in Donegal was marked by conflict, including a violent attack by illicit distillers in 1810, reflecting the tense relationship between excisemen and communities reliant on moonshining.
+
+Coffey resigned as Inspector General in March 1824 and soon invested in land, purchasing 800 acres in County Kildare in 1828.
+
+Post-resignation, he turned to the distilling business, managing Dublin distilleries and patenting his innovative continuous column still in 1830.
+
+By the mid-1830s, Coffey relocated to London, maintaining a Dublin office until 1856, while his still design gained international adoption, particularly in Scotland.
+
+Coffey died on 26 November 1852 in [[Bromley]], [[Middlesex]], England.
+
+== Customs and excise career ==
+Coffey served as sub-commissioner of Inland Excise and Taxes for [[Drogheda]] from 1813. He became Surveyor of Excise for [[Clonmel]] and [[Wicklow]] in 1815, then for [[Cork (city)|Cork]] in 1816. By 1818, he was Acting Inspector General of Excise for Ireland, eventually becoming Inspector General in [[Dublin]] by 1820.
+
+He advocated for action against illegal distillers and smugglers, particularly in [[County Donegal]] and western Ireland, where moonshining was prevalent. Between 1820 and 1824, he provided evidence to Parliamentary Commissions on distilling matters. His 1822 report gained support from Irish distillers.
+
+Coffey helped draft the 1823 Excise Act, which legalized distillation under license (£10 fee plus spirit duty). The Act established a unified [[Board of Excise]] for the UK and created assistant commissioner roles for Scotland and Ireland.
+
+== Inventions ==
+Coffey's education and excise work influenced his understanding of still design. In early 19th-century Ireland, which was then the global whiskey leader, he studied alternatives to traditional pot stills. Though [[County Cork]] distillers had patented a [[column still]] in 1822, it remained unsuccessful.
+
+Changing the design by enhancing vapor recirculation, creating a more efficient still that produced lighter, higher-alcohol spirits, Coffey patented his design in 1830.
+
+While Irish distillers largely rejected it, Scottish and English producers adopted it for [[Scotch whisky]] and [[gin]] production.{{Citation needed|date=April 2024}}
+
+== Distilling business ==
+After retiring, Coffey entered the distilling industry, managing Dublin's [[Dodderbank distillery|Dodder Bank Distillery]] and Dock Distillery before founding Aeneas Coffey Whiskey Company in 1830. His still design significantly improved production efficiency and reportedly revolutionized global distilling.
+
+====== en: Column still ======
+A '''column still''', also called a '''continuous still''', '''patent still''' or '''Coffey still''', is a variety of [[still]] consisting of two [[column]]s. Column stills can produce [[rectified spirit]] (95% [[alcohol by volume|ABV]]).
+
+==Description==
+A column still may be used to separate any two liquids with different boiling points, but it is described here in its most common application, separating a low-alcohol [[Wash (distilling)|wash]] (also called ''feed liquor'') into ''stripped'' water and high-purity [[Ethanol|alcohol]] distillate.
+
+The first column (called the analyzer) in a column still has [[steam]] rising and wash descending through several levels, separating the wash into liquid water and alcohol vapour.  The second column (called the rectifier) acts as a heat exchanger, condensing the alcohol vapour while preheating the wash.  It also performs a final distillation step, with the first condensate recycled back into the analyzer with the wash.
+
+A column still is an example of a [[fractional distillation]], in that it yields a narrow fraction of the distillable components. This technique is frequently employed in [[chemical synthesis]]; in this case, the component of the still responsible for the separation is a [[fractionating column]].
+
+A column still is also called a continuous still because it can sustain a constant process of distillation. This, along with the ability to produce a higher concentration of alcohol in the final distillate, is its main advantage over a pot still, which can only work in batches. Continuous stills are charged with preheated feed liquor at some point in the column. Heat (usually in the form of steam) is supplied to the base of the column. Stripped (approximately alcohol-free) liquid is drawn off at the base, while alcoholic spirits are condensed after migrating to the top of the column.
+
+Column stills are frequently used in the production of [[grain whisky]] and are the most commonly used type of still in the production of [[Bourbon whiskey|bourbon]] and other American whiskeys. Distillation by column still is the traditional method for production of [[Armagnac (drink)|Armagnac]], although distillation by pot still is allowed. The use of column stills for the distillation of [[Cognac (drink)|Cognac]] is forbidden, although they may be used for other types of [[brandy]], likewise malt [[Scotch Whisky|Scotch Whiskies]] must be distilled in a pot still.  Distillation by column stills is permitted for [[Calvados (brandy)|Calvados]] AOC and Calvados Domfrontais.  Calvados Pays d'Auge AOC is required to be distilled by pot still.
+
+===Difference between pot still and column still===
+Column stills behave like a series of single [[pot still]]s, formed in a long vertical tube. The tube is filled with either porous packing or bubble plates. The rising vapour, which is low in alcohol, starts to condense in the cooler, higher level of the column.  The temperature of each successively higher stage is slightly lower than the previous stage, so the vapour in equilibrium with the liquid at each stage is progressively more enriched with alcohol. Whereas a single pot still charged with wine might yield a vapour enriched to 40–50% alcohol, a column still can achieve a vapour alcohol content of 96%; an [[azeotropic]] mixture of alcohol and water. Further enrichment is only possible by absorbing the remaining water using other means, such as [[hydrophilic]] chemicals or [[azeotropic distillation]], or a column of 3A [[molecular sieve]]s, like 3A [[zeolite]].
+
+==History==
+
+In the early 1800s, a number of different scientists, engineers, and businessmen contributed to the development of a variety of different continuous distillation apparatuses. Several of these early developers were French, spurred on by a prize offered by [[Napoleon]] to improve [[sugar beet]] development and fermentation, in an effort to reduce reliance on British imports. These early French stills were suited to the production of wine but deficient in the processing of the residual solids found in whiskey mashes. These French designs were further developed and improved upon by a number of Irish, British, and German contributors to allow for use in the distillation of whiskey and other liquids. The column still is also called {{lang|fr|la Colonne Belge}}, "the Belgian Column", because it was first introduced and used for commercial purposes in Flanders, Belgium in 1828. Notable contributors included:
+
+===Jean‐Édouard Adam===
+In 1805, [[Jean‐Édouard Adam]] developed a discontinuous fractional distillation apparatus.
+
+===Isaac Bérard===
+In 1806, Bérard developed a device to allow for partial condensation
+
+===Jean‐Baptiste Cellier‐Blumenthal===
+The work of Adam and Bérard, focused on two key principles:
+
+# the enrichment of a low boiling component in the rising vapour 
+# the enrichment of the vapour by partial condensation and reflux into the still
+
+In 1813, Jean‐Baptiste Cellier‐Blumenthal (1768–1840), built upon and combined these ideas, and patented the first continuously operating distillation column. This still had a pot still type-kettle, but replaced the traditional lyne arm and cooling worm with a vertical column of perforated plates. Although many of the details of Cellier-Blumenthal's column were improved upon in later years, the general concept was to provide the basis for future column still designs. In 1820, he moved to Koekelberg in Brussels, Belgium where he did the first experiments with his column still. The Belgians began distilling with his design soon after as they wanted to innovate in their distilleries.
+
+=== Heinrich Pistorius ===
+In 1817, Heinrich Pistorius, a German, patented a still for the distillation of alcohol from potato mash. The Pistorius still produced spirit with an alcohol content of about 60-80%, and was widely used across Germany until the 1870s.
+
+===Sir Anthony Perrier===
+Sir Anthony Perrier (1770–1845) was operator of the Spring Lane distillery (Glen distillery) in Cork, Ireland from 1806.
+In 1822, he patented one of Europe's first continuous whiskey stills. The still included a labyrinth of partitions, which allowed the wash to flow gradually and continuously over the heat, with increased contact between the vapour and liquid phases of the distillate. In addition, the still contained "baffles", similar to modern bubble trays. This meant small portions of fermented "wash" received the greatest amount of heat, thereby increasing the amount of potable alcohol that was collected.
+
+=== Jean-Jacques St. Marc ===
+In 1823, Jean-Jacques St. Marc, a French veterinary surgeon attached to Napoleon's personal staff, moved to England where he sought investors in his "Patent Distillery Company", which was to distill potato brandy. The company erected a distillery at Vauxhall, called the Belmont Distillery, but it proved unsuccessful. During which time, St. Marc worked on developing a continuous distillation apparatus. In 1827 he was granted a patent, and moved back to France. The still was later used successfully in England, Ireland, and the West Indies.
+
+===Robert Stein===
+In 1828, Scotsman, Robert Stein, patented a continuous still that fed the "wash" through a series of interconnected pots. Piston strokes were used to vapourise the wash and feed it into a horizontal cylinder which was divided into a series of compartments using cloth. The Stein still offered improved [[fuel efficiency]] compared with the traditional pot still and was the first continuous still to be employed commercially in Scotland, finding use at the Kirkliston (1828), [[Cameron Bridge#The Cameronbridge Grain Distillery|Cameron Bridge]] (1830), Yoker (1845), and Glenochil (1845) distilleries. However, as the still did not allow for siphoning off of the pungent fusel oils, the spirit produced was not highly rectified, and still needed to be stopped frequently for cleaning.
+
+===Aeneas Coffey===
+In 1830, Irishman [[Aeneas Coffey]] patented the two-column, continuous distillation apparatus which bears his name, versions of which are now ubiquitous across the distilling industries. The still allowed for the production of alcoholic spirit with an ethanol content of greater than 90%, though modern versions can achieve about 95%.
+
+Educated at Dublin's [[Trinity College Dublin|Trinity College]], Coffey had ample opportunities to observe all manner of still designs having worked as a distillery excise tax collector for a quarter of a century.
+
+====== en: Pot still – princíp, frakcie ======
+A '''pot still''' is a type of distillation apparatus or [[still]] used to [[Distillation|distill]] liquors such as [[whisky]] and [[brandy]]. In modern (post-1850s) practice, they are not used to produce [[rectified spirit]], because they do not separate [[Congener (beverages)|congener]]s from [[ethanol]] as effectively as other distillation methods. Pot stills operate on a [[batch distillation]] basis (in contrast to [[column still]]s, which operate on a [[continuous distillation|continuous]] basis). Traditionally constructed from [[copper]], pot stills are made in a range of shapes and sizes depending on the quantity and style of spirit desired.
+
+Spirits distilled in pot stills top out between 60 and 80 percent [[alcohol by volume]] (ABV) after multiple distillations.{{citation needed|date=March 2022}} Because of this relatively low level of ABV concentration, spirits produced by a pot still retain more of the flavour from the wash than distillation practices that reach higher ethanol concentrations.
+
+Under European law and various trade agreements, [[cognac]] (a protected term for a variety of brandy produced in the region around [[Cognac, France]]) and any [[Irish whiskey|Irish]] or [[Scotch whisky|Scotch]] whisky labelled as "pot still whisky" or "[[malt whisky]]" must be distilled using a pot still.
+
+== Method of operation ==
+
+During the first distillation, the pot still (or "wash still") is filled to about two-thirds with a fermented liquid (or [[Wash (distilling)|wash]]) with an alcohol content of about 7–12%. In the case of whisky distillation, the liquid used is a beer, while in the case of brandy production, it is a [[base wine]]. The pot still is then heated so that the liquid boils. 
+
+The liquid being distilled is a mixture of mainly water and alcohol, along with smaller amounts of other fermentation by-products (called [[Congener (alcohol)|congeners]]), such as aldehydes and esters. At [[Standard atmosphere (unit)|sea level]], alcohol ([[ethanol]]) has a normal boiling point of {{convert|78.4|C}} while pure water boils at {{convert|100|C}}. As alcohol has a lower boiling point, it is more volatile and evaporates at a higher rate than water. Hence, the concentration of alcohol in the vapour phase above the liquid is higher than in the liquid itself.
+
+During distillation, this vapour travels up the ''swan neck'' at the top of the pot still and down the ''lyne arm'', after which it travels through ''the condenser'' (also known as the ''worm''), where it is cooled to yield a [[Distillation|distillate]] with a higher concentration of alcohol than the original liquid. After one such stage of distillation, the resulting liquid, called "low wines", has a concentration of about 25–35% alcohol by volume.
+
+These ''low wines'' can be distilled again in a pot still to yield a distillate with a higher alcohol concentration. In the case of many [[Irish whiskey|Irish whiskeys]], the spirit is distilled for a third time. However, cognac and most [[single malt Scotch|single malt Scotch whiskies]] are distilled only twice.
+
+A still used for the redistillation of already-distilled products (especially in the United States) is known as a ''doubler''{{snd}} named after its approximate effect on the level of the distillation purity. Distillers from the early 1800s with sufficient resources to operate both a primary still and a separate doubler would typically use a smaller still for the doubler (typically about half the capacity) than for the first distillation.<!-- Crowgey describes doubler practices for several operations circa 1800, focusing primarily on Kentucky frontier operation of the late 1700s and early 1800s, although he includes a quoted 1808 advertisement for a European-made equipment set consisting of two "singling stills" and a doubler. In that particular advertisement, the "singling stills" are each 165 gallons, and the doubler has a 75-gallon capacity. That is only one of several similar couplings of size ratios described, mostly showing about half-size capacity for doublers. -->
+
+An alternative way to reach an increased distillation purity without a full second stage of distillation is to put another pot (often a passive pot{{snd}} i.e., without an external heat source) between the pot still and the cooling worm. Such a pot is known as a ''thumper''{{snd}} named after the sound made by the vapour as it bubbles through a pool of liquid in the thumper. The distinction between a thumper and a doubler is that a thumper receives its input as a vapour prior to cooling, while the intake of a doubler is an already-condensed liquid.
+
+During distillation, the initial and final portions of spirit which condense (with the first portions termed the ''foreshots'' and ''heads'' and the final parts called the ''tails'' and ''feints'')
+
+====== en: Methanol toxicity – úvod a mechanizmus ======
+Methanol toxicity''', also known as '''methanol poisoning''', is [[poisoning]] from [[methanol]]. Symptoms may include an [[altered level of consciousness]], poor coordination, [[vomiting]], [[abdominal pain]], and a specific smell on the breath. [[Decreased vision]] may start as early as twelve hours after exposure. Long-term outcomes may include blindness and [[kidney failure]]. Death may occur even after drinking a small amount (as little as 3 grams).
+
+<!-- Cause and diagnosis -->
+Methanol poisoning most commonly occurs following the drinking of [[windshield washer fluid]]. This may be accidental or as part of an [[suicide|attempted suicide]]. [[Toxicity]] may also rarely occur through extensive skin exposure or breathing in fumes. When the body breaks down methanol it results in metabolite byproducts such as [[formaldehyde]], [[formic acid]], and [[formate]] which cause much of the toxicity. The diagnosis may be suspected when there is [[acidosis]] or an increased [[osmol gap]] and confirmed by directly measuring blood levels. Other conditions that can produce similar symptoms include [[infections]], exposure to other [[toxic alcohol]]s, [[serotonin syndrome]], and [[diabetic ketoacidosis]].
+
+<!-- Treatment -->
+Early treatment increases the chance of a good outcome. Treatment consists of stabilizing the person, and use of an [[antidote]]. The preferred antidote is [[fomepizole]], with [[ethanol]] used if this is not available. [[Hemodialysis]] may also be used in those where there is [[organ (anatomy)|organ]] damage or a high degree of [[acidosis]]. Other treatments may include [[sodium bicarbonate]], [[folate]], and [[thiamine]].
+
+<!-- Epidemiology, prognosis, and history -->
+[[Outbreak]]s have occurred due to contamination of [[drinking alcohol]]. This is more common in the [[developing world]]. In 2013 more than 1700 cases occurred in the United States. Those affected are usually adults and males. Toxicity to methanol has been described as early as 1856.
+
+====== en: Methanol toxicity – mechanizmus ======
+==Mechanism==
+Methanol is [[toxic]] by two mechanisms. First, methanol (whether it enters the body by [[ingestion]], [[inhalation]], or [[absorption (chemistry)|absorption]] through the skin) can be fatal due to its [[CNS depressant]] properties in the same manner as [[Alcohol intoxication#Acute alcohol poisoning|ethanol poisoning]]. Second, in a process of [[toxication]], it is [[metabolism|metabolized]] to [[formic acid]] (which is present as the formate ion) via [[formaldehyde]] in a process initiated by the [[enzyme]] [[alcohol dehydrogenase]] in the [[liver]]. Methanol is converted to formaldehyde via alcohol dehydrogenase and formaldehyde is converted to formic acid (formate) via [[aldehyde dehydrogenase]].  The conversion to formate via ALDH proceeds completely, with no detectable formaldehyde remaining. Formate is toxic because it inhibits mitochondrial [[cytochrome c oxidase]], causing [[hypoxia (medical)|hypoxia]] at the cellular level, and [[metabolic acidosis]], among a variety of other metabolic disturbances.
+
+====== en: Juniperus communis – opis, použitie ======
+'''''Juniperus communis''''', the '''common juniper''', is a [[species]] of small tree or shrub in the cypress family [[Cupressaceae]]. An evergreen [[conifer]], it has the largest geographical range of any [[woody plant]], with a [[Holarctic distribution]] throughout the cool temperate [[Northern Hemisphere]].
+
+==Description==
+[[File:Juniperus communis, Arctic Europe.jpg|thumb|Common juniper, Arctic Norway]]
+''Juniperus communis'' is highly variable in form, ranging from {{convert|10|m|abbr=off}}—rarely {{convert|16|m|abbr=on}}—tall to a low, often [[prostrate shrub|prostrate]] spreading [[shrub]] in exposed locations. It has needle-like [[leaves]] in whorls of three; the leaves are green, with a single white [[stoma]]tal band on the inner surface. It never attains the scale-like adult foliage of other members of the genus.{{rp|55}} It is [[dioecious]], with male and female cones on separate plants so requiring [[wind pollinated|wind pollination]] to transfer pollen from male to female cones. Male trees or shrubs naturally live longer than female trees or shrubs; a male tree or shrub can live more than 2000 years.
+
+The male cones are yellow, {{convert|2|-|3|mm|frac=32}} long, and fall soon after shedding their [[pollen]] in March–April. The fruit are [[Berry (botany)|berry]]-like [[conifer cone|cones]] known as [[juniper berries]]. They are initially green, ripening in 18 months to purple-black with a blue [[epicuticular wax|waxy]] coating; they are spherical, {{convert|4|-|12|mm|abbr=on|frac=32}} diameter, and usually have three (occasionally six) fleshy fused scales, each scale with a single seed. The seeds are dispersed when birds eat the cones, digesting the fleshy scales and passing the hard, unwinged seeds in their droppings.
+
+{{gallery|mode=packed
+|Juniperus communis MF.JPG|Young shoots, [[Malá Fatra]]
+|Juniperus communis pollen cones TK 2021-05-01 1.jpg|Male cones
+|Juniperus communis at Valjala on 2005-08-11.jpg|Ripe and unripe [[juniper berries]] in [[Saaremaa]], [[Estonia]]
+|Juniperus communis fruits - Keila.jpg|Close-up of foliage and cones
+|Lüneburger Heide 006.jpg|''J. communis'' subsp. ''communis'' on [[Lüneburg Heath]], Germany
+}}
+
+=== Longevity ===
+[[Dendrochronology|Dendrochronological]] studies made on shrubs from the [[tundra]] have found some particularly old specimens, which are among the oldest trees (or shrubs) ever recorded in Europe. They have found a 1647-year-old specimen in Finland ([[Lapland (Finland)|Lapland]]) within the [[Arctic Circle]].
+
+=== Chemistry ===
+The juniper berry oil is composed largely of [[monoterpene]] hydrocarbons such as [[α-pinene]], [[myrcene]], [[sabinene]], [[limonene]] and [[β-pinene]].
+
+====== en: Juniperus communis – kulinárske použitie ======
+===Culinary===
+{{further|Juniper berry}}
+Its [[astringent]] blue-black seed cones, commonly known as juniper berries, are too bitter to eat raw and are usually sold dried and used to flavour [[meat]]s, [[sauce]]s, and [[stuffing]]s. They are generally crushed before use to release their flavour. Since juniper berries have a strong taste, they should be used sparingly. They are generally used to enhance meat with a strong flavour, such as [[Game (food)|game]], including game birds, or [[Tongue#As food|tongue]].
+
+The cones are used to flavour certain beers and [[gin]] (the word "gin" derives from an Old French word meaning "juniper"). In [[Finland]], juniper is used as a key ingredient in making [[sahti]], a traditional Finnish ale. Also the Slovak alcoholic beverage [[Borovička]] and Dutch [[Jenever]] are flavoured with juniper berry or its extract.
+
+Archaeological evidence suggests that the use of juniper in brewing may date back to at least the early medieval period. Juniper remains have been found at migration period and early Merovingian sites in southwestern Germany, indicating it may have been used to flavor beverages like beer as early as the 3rd to 6th centuries AD.
+
+Juniper is used in the traditional farmhouse ales of Norway, Sweden, Finland, Estonia, and Latvia. In Norway, the beer is brewed with juniper infusion instead of water, while in the other countries the juniper twigs are mainly used as filters to prevent the crushed malts from clogging the outlet of the [[Lautering|lauter]] tun. The use of juniper in farmhouse brewing has been common in much of northern Europe, seemingly for a very long time.
+
+In Sweden its name is ''enbuske'' and it is used for making the traditional gin known as ''brännvin''.
+
+===Traditional medicine===
+Juniper berries have long been used as medicine by many cultures including the [[Navajo people]]. Western American tribes combined the berries of ''J.&nbsp;communis'' with ''[[Berberis]]'' root bark in a herbal tea. Native Americans also used juniper berries as a female [[contraceptive]].
+
+===Medicine===
+Juniper leaves were found to harbor fungi with potent anti-fungal compounds, including [[ibrexafungerp]], which is now FDA approved to treat fungal infections.
+
+==References==
+{{Reflist|25em}}
+
+==Further reading==
+* {{cite iucn |author=Farjon, A. |date=2013 |title=''Juniperus communis'' |volume=2013 |article-number=e.T42229A2963096 |doi=10.2305/IUCN.UK.2013-1.RLTS.T42229A2963096.en}} Database entry includes a brief justification of why this species is of least concern.
+
+==External links==
+
+{{sister project links|d=Q26325|species=y}} 
+
+*[https://plants.usda.gov/plant-profile/JUCO6 USDA: ''Juniperus communis'']
+*[https://ucjeps.berkeley.edu/cgi-bin/get_cpn?JUCO6 Jepson Manual Treatment – ''Juniperus communis'']
+*[http://calphotos.berkeley.edu/cgi/img_query?query_src=ucjeps&where-genre=Plant&where-taxon=Juniperus+communis&title_tag=Juniperus+communis ''Juniperus communis'' – Photo Gallery]
+* ''[https://www.euforgen.org/species/juniperus-communis/ Juniperus communis]'' – information, genetic conservation units and related resources. [[European Forest Genetic Resources Programme]] (EUFORGEN)
+
+{{Taxonbar|from=Q26325}}
+{{Authority control}}
+
+[[Category:Juniperus|communis]]
+[[Category:Alpine flora]]
+[[Category:Flora of Northern America]]
+[[Category:Flora of Europe]]
+[[Category:Flora of temperate Asia]]
+[[Category:Flora of Algeria]]
+[[Category:Flora of Morocco]]
+[[Category:Flora of Nepal]]
+[[Category:Flora of Pakistan]]
+[[Category:Flora of West Himalaya]]
+[[Category:Dioecious plants]]
+[[Category:Least concern flora of Africa]]
+[[Category:Least concern flora of Asia]]
+[[Category:Least concern flora of Canada]]
+[[Category:Least concern flora of Europe]]
+[[Category:Edible plants]]
+[[Category:Plants used in traditional Native American medicine]]
+[[Category:Plants described in 1753]]
+[[Category:Botanical taxa named by Carl Linnaeus]]
+[[Category:Garden plants of Asia]]
+[[Category:Garden plants of Europe]]
+[[Category:Garden plants of North America]]
+[[Category:Trees of Europe]]
+[[Category:Trees of temperate climates]
+
+====== nl: Jenever – Geschiedenis ======
+== Geschiedenis ==
+=== Middeleeuwen ===
+Al in de [[middeleeuwen]] was men in de [[Lage Landen]] bekend met sterke drank, en dan in het bijzonder met gedistilleerde wijn, oftewel [[brandewijn (drank)|brandewijn]]. Deze distillaten hadden een medicinale achtergrond en kregen hun eerste grote verspreiding tijdens de [[pest (ziekte)|pest]]epidemieën die Europa teisterden tijdens de middeleeuwen. Vanwege de vermeende geneeskundige werking werden [[kruid (keuken)|kruiden]] toegevoegd. [[Jacob van Maerlant]] beschreef als eerste wijn met jeneverbessen in ''[[Der naturen bloeme|Der Naturen Bloeme]]'' en [[Jan van Aalter]] bracht deze drank in verbinding met de bestrijding van de pest. De drank, waarbij [[jeneverbes]] met een [[Destillatie|destillaat]] ingelegd werd, verwierf later populariteit.
+
+=== Renaissance en de moderne tijd ===
+De Antwerpse arts Philippus Hermanni beschreef in 1552 in "''Een Constelijck Distileerboec''" een jeneverbesdestillaat en noemde het "''Aqua Juniperi''". Na [[Beleg van Antwerpen (1584-1585)|de val van Antwerpen]] in 1585 namen de [[Zuidelijke Nederlanden|Zuidelijke Nederlanders]] deze drank waarschijnlijk bij de vlucht naar de noordelijke Nederlanden mee. [[Caspar Coolhaes]], predikant te [[Leiden]], praktiserend brander van "''cruijden Spaanschen, Franschen ende diergelijcke wijnen''" noemt de jenever namelijk in het in 1608 opnieuw uitgegeven ''Van seeckere seer costelijcke wateren''. Een navolger, professor [[Franciscus de le Boë Sylvius]] stookte in 1650, in een poging om een vochtafdrijvend geneesmiddel (een [[Diuretica|diureticum]]) te vinden, een jeneverbesdrankje dat hij ''genièvre'' of ''genova'' noemde. Doorslaggevend voor de productie van sterkedrank en ook jenever in de Nederlanden werden overheidsmaatregelen in 1671 die de import van wijnbrandewijn verhinderden en de positie van lokale branderijen voor de daaropvolgende eeuwen versterkten.
+
+=== Het ontstaan van gin in Engeland ===
+Mede door toedoen van koning-stadhouder [[Willem III van Oranje|Willem III]], die tijdens zijn Engelse koningschap de handel uit de Nederlanden trachtte te bevorderen, werd ''gin'', een Londense afkorting van 'genever', ook in Engeland populair. Willem III hief direct na zijn kroning in 1688 een belasting op Franse brandewijn (''brandy''). De populariteit van de jenever werd zo groot, dat het Engelse parlement tegenmaatregelen nam en bij de ''Gin-Act'' van 1736 bepaalde dat jenever alleen mocht worden verkocht als Engelse apothekers of distillateurs de Hollandse jenever hadden bewerkt met eigen kruiden. Zo ontstond de zogeheten ''London Dry Gin'' - in tegenstelling tot de ''Dutch Gin''.
+
+=== Industriële revolutie ===
+Het hoogtepunt van de jeneverconsumptie kwam tot stand ten tijde van de [[industriële revolutie]], een tijdperk waarin nieuwe wetenschappelijke inzichten, en in tweede fase het werken met staal, elektriciteit en aardolie voor een aanzienlijke rendementsverhoging zorgden. Deze vooruitgang uitte zich eveneens in de productieprocessen van jenever in de 19de eeuw.
+
+De belangrijkste innovatie die het productieproces van jenever versnelde om aan de steeds toenemende vraag te kunnen voldoen, was in eerste plaats het gebruik van de continu werkende stookkolom. Daarnaast hadden ook het gebruik van aardappelen, [[suikerbiet]] en maïs als nieuwe grondstoffen en de nieuwe wetenschappelijke inzichten in productieprocessen van [[Ethanol|alcohol]] een bijzonder positieve invloed.
+
+=== De Eerste Wereldoorlog ===
+Tijdens de [[Eerste Wereldoorlog]] volgde een beslissende rol gespeeld in de jeneverproductie In België. De Duitse bezetter nam veel koperen destilleerketels in beslag om er munitie van te maken. Voor vele Belgische jeneverdestilleerderijen betekende dit een niet meer te herstellen schade die de stokerijen te gronde richtte.
+
+====== nl: Jenever – Moderne bereiding ======
+== Moderne bereiding ==
+Aan het einde van de 19e eeuw werd het mogelijk om door [[Rectificatie (natuurkunde)|kolomdistillatie]] zuivere ethylalcohol (ethanol) te verkrijgen - waarbij 'zuiver' staat voor het [[azeotroop]] mengsel van 96% [[ethanol]] en 4% water. Voor de productie van jenever werd vanaf dat moment steeds vaker deze neutrale alcohol gebruikt in plaats van moutwijn.
+
+De neutrale alcohol was om verschillende redenen goedkoper:
+* Kolomdistillatie geschiedt niet in tijdrovende stappen, maar is een continu proces.
+* Omdat de smaak van de grondstoffen niet in het eindproduct te proeven is, kan men zowel gebruikmaken van graan als van andere landbouwproducten (bijvoorbeeld [[melasse]], een restproduct van de suikerindustrie).
+* De zuivere, neutrale alcohol kan voor veel meer doeleinden worden gebruikt.
+
+De uitvinding van de kolomdistillatie betekende tussen 1890 en 1910 het vrijwel volledige einde van de branderijen. Niet alleen de distilleerderijen schakelden graag over op de goedkopere, neutrale alcohol. Ook het publiek apprecieerde de neutralere jenever boven de authentieke jenever die volgens de oude methode uit moutwijn werd gestookt. Toch bleef het de gewoonte om, omwille van de smaak, een zeker percentage moutwijn aan de moderne jenever toe te voegen.
+
+====== nl: Schiedam – 18. storočie ======
+De [[18e eeuw|achttiende eeuw]] was voor Schiedam een Gouden Eeuw, als gevolg van de stilgevallen drankimport uit het buitenland en de opkomst van de jeneverstokerij. Er ontstonden tientallen branderijen en [[Destilleerderij|destilleerderijen]] die over de hele wereld exporteerden. De jeneverindustrie gaf Schiedam de bijnaam '[[Zwart Nazareth]]'. De bedrijfstak is inmiddels grotendeels verdwenen, maar de ten behoeve van de industrie gebouwde zes [[Schiedamse molens|klassieke windmolens]] bepalen nog steeds het stadsbeeld. In 2005 is de [[Noletmolen]] gebouwd naar het beeld deze molens. Ook zijn er nog een aantal voormalige branderijen. In 1 daarvan, aan de historische [[Lange Haven]], is sinds 1996 het [[Jenevermuseum (Schiedam)|Jenevermuseum]] gevestigd.
+
+====== sk: Borievka obyčajná ======
+'''Borievka obyčajná''' (ľudovo/nárečovo '''[[borievka]], [[jalovec]], [[bor]], [[bôr]](a)'''; lat. ''Juniperus communis'') je [[ker]]ovitá až [[strom]]ovitá [[drevina]] z čeľade [[cyprusovité]] (''Cupressaceae'').
+
+Má často viac kmeňov. [[Borka]] je sivohnedá, šupinovitá. [[Ihlica|Ihlice]] sú pichľavé, majú biely pásik a sú v trojpočetných [[praslen]]och. Kvety sú [[dvojdomé]]. [[Bobuľa|Bobule]] modročiernej farby sú oinovatené a dozrievajú v treťom roku. Drevina so širokým ekologickým rozpätím, hojne sa vyskytuje na slnečných suchých stráňach i v subalpínskom stupni. Kvitne v apríli až júni.
+
+Plody sa používajú ako korenina do jedla, prísada na výrobu [[Borovička (destilát)|borovičky]].
+
+== Liečivé účinky ==
+Zberá sa zrelý plod (''fructus juniperi''). Hlavnú obsahovú látku tvorí silica, flavonoidy a prípadne cukry. Plody pôsobia silne močopudne priamym dráždením obličiek, majú dezinfekčné účinky a dráždia kožu. Jednorazová dávka na zápar je 0,5 g.
+
+====== sk: Borovička (destilát) ======
+'''Borovička''' (ľudové a nárečové názvy: '''borovec''', '''jadlovec''', '''jalovec''') je [[Destilát (nápoj)|destilát]] zo zrelých plodov [[borievka obyčajná|borievky obyčajnej]].
+
+Patrí do skupiny ovocných [[destilát (nápoj)|destilátov]]. Má typickú chuť a arómu [[Borievka obyčajná|borievok]]. Medzinárodný deň borovičky sa oslavuje každoročne 24. júna. 
+
+Historickí obchodníci s borovičkou (borovičkári) často pochádzali z [[Trenčianska župa|Trenčianskej župy]], z oblasti [[Biele Karpaty|Bielych Karpát]].
+
+V rámci Európskej únie sú v kategórii borievkové destiláty chránené značky:
+* Spišská borovička 
+* Slovenská borovička Juniperus
+* Slovenská borovička
+* Inovecká borovička 
+* Liptovská borovička
+
+Predávať pod týmto názvom je možné iba tie vyrobené na [[Slovensko|Slovensku]].
+
+== Chránené značky ==
+
+=== Spišská borovička ===
+Original Spišská Borovička KOSHER vyrába spoločnosť GAS Familia v meste [[Stará Ľubovňa]]. Týmto nápojom v roku 2007 spoločnosť historicky nadviazala na recept destilatérov siahajúci do roku 1797. Výnimočné vlastnosti tohto tradičného aperitívu ocenila aj [[Európska komisia]], ktorá rozhodla o pridelení chráneného zemepisného označenia pre Spišskú borovičku zo [[Stará Ľubovňa|Starej Ľubovne]].
+
+====== fr: Jean-Édouard Adam ======
+'''Jean-Édouard Adam''', né le {{date|11 octobre 1768}} à [[Rouen]]{{,}}, mort le {{date|11 novembre 1807}} à [[Montpellier]], est un [[chimiste]] et [[physicien]] [[France|français]].
+
+== Biographie ==
+[[Fichier:Édouard Adam's distillation device. 1877.jpg|thumb|left|Alambic Édouard Adam.]]
+Jean-Édouard Adam est l’inventeur d’une méthode [[Distillation |distillatoire]] retirant toutes les parties spiritueuses des [[vin]]s qui a révolutionné la production du vin dans le [[Midi de la France]], lui apportant pour un temps la prospérité économique avant d'être ruiné par la perte des nombreux procès qu'il eut à soutenir contre ses contrefacteurs. Ayant déposé un premier brevet en 1801  puis un autre en 1805, son frère Gaspard Zacharie apporte des améliorations par des brevets successifs après son décès.
+
+====== de: Johann Heinrich Leberecht Pistorius ======
+'''Johann Heinrich Leberecht Pistorius''' (* [[21. Februar]] [[1777]] in [[Loburg]]; † [[27. Oktober]] [[1858]] in [[Berlin-Weißensee|Weißensee]]) war [[Kaufmann]], [[Landwirt]] und Erfinder.
+
+== Leben ==
+Die Familie des Johann Pistorius stammte aus der Magdeburger Gegend. Johann war Schüler des [[Joachimsthalsches Gymnasium|Joachimsthalschen Gymnasiums]] in [[Berlin]]. Neben dem Besuch vieler Vorlesungen bildete er sich selbst wissenschaftlich weiter, wodurch er sich insbesondere Kenntnisse in [[Chemie]] aneignete. Sein Interesse galt der [[Brennerei]], insbesondere der Herstellung von [[Branntwein]] aus Kartoffeln. In diesem Zusammenhang erfand er 1817 den [[Pistoriusscher Brennapparat|Pistoriusschen Brennapparat]]. Durch diese Erfindung wurde die Produktion von Branntwein so einfach und billig, dass innerhalb kurzer Zeit die Landwirtschaft in Brandenburg umgestellt wurde.
+
+Im Jahre 1821 erwarb er das [[Berlin-Weißensee|Rittergut Weißensee]] und machte es zu einem Mustergut. Hier betrieb er extensiven [[Kartoffel]]anbau für die Branntweinproduktion und erweiterte den Viehbestand. Pistorius war über viele Jahre Mitglied des [[Kreistag]]es [[Landkreis Niederbarnim|Niederbarnim]].
+
+Nach seinem Tod im Jahre 1858 wurde er in dem von ihm zu Lebzeiten errichteten Mausoleum bei der [[Pfarrkirche Weißensee|Dorfkirche Weißensee]] beigesetzt.
+
+Die [[Pistoriusstraße (Berlin)|Pistoriusstraße]] sowie der [[Pistoriusplatz]] in Berlin-Weißensee tragen seinen Namen.
+
+====== de: Pistoriusscher Brennapparat – úvod a vznik ======
+Der '''Pistoriussche Brennapparat''', eine bedeutende Erfindung des frühen 19. Jahrhunderts, revolutionierte die [[Spirituose]]nherstellung in [[Preußen]] und darüber hinaus. Entwickelt von [[Johann Heinrich Leberecht Pistorius]] (1777–1858), ermöglichte dieser Apparat die effiziente Produktion von hochprozentigem [[Alkohole|Alkohol]], insbesondere aus [[Kartoffel]]n. Die Erfindung entstand im Kontext der sich wandelnden [[landwirtschaft]]lichen und [[industrie]]llen Verhältnisse Preußens nach den [[Koalitionskriege|Napoleonischen Kriegen]]. Der Pistoriussche Brennapparat zeichnete sich durch innovative Merkmale aus, die die Prozesse der [[Maischen|Maischevorwärmung]], [[Rektifikation (Verfahrenstechnik)|Rektifikation]] und [[Dephlegmator|Dephlegmation]] vereinten und somit die Herstellung von 60- bis 80-prozentigem Alkohol in einem einzigen [[Destillation]]svorgang ermöglichten.
+
+== Entstehungskontext ==
+Der Pistoriussche Brennapparat entstand im frühen 19. Jahrhundert im Kontext der sich wandelnden [[landwirtschaft]]lichen und [[industrie]]llen Verhältnisse in [[Preußen]]. [[Johann Heinrich Leberecht Pistorius]] entwickelte diesen revolutionären Apparat zur Herstellung von hochprozentigem [[Alkohole|Alkohol]] aus [[Kartoffel]]n.
+
+Der historische Hintergrund für diese Erfindung war geprägt von den Nachwirkungen der [[Koalitionskriege|Napoleonischen Kriege]] und den damit einhergehenden wirtschaftlichen und sozialen Umwälzungen. Die Niederlage Preußens gegen [[Napoleon Bonaparte|Napoleon]] 1806 hatte den Weg für tiefgreifende Reformen geebnet, die das überkommene absolutistische Staats- und Wirtschaftsgefüge aufbrachen und eine Entwicklung hin zu einer liberalkapitalistisch-bürgerlichen Gesellschaft einleiteten.
+
+In diesem Umfeld der wirtschaftlichen Neuorientierung spielte die Kartoffel eine zentrale Rolle. Ursprünglich im 18. Jahrhundert als Mittel gegen [[Hungersnot|Hungersnöte]] eingeführt, hatte sich die Kartoffel schnell als ertragreiche [[Nutzpflanze]] etabliert. Sie erbrachte einen zehnfach höheren Hektarertrag an [[Nährstoff]]en im Vergleich zu traditionellem [[Getreide]] und stellte geringere Ansprüche an die Bodenqualität.
+
+Pistorius, der zu dieser Zeit als [[Kaufmann]] und [[Brennerei|Branntweinbrenner]] in [[Berlin]] tätig war, erkannte das Potenzial der Kartoffel für die [[Spirituose]]nherstellung. Er wohnte in der Neuen Königstraße 30, in einem Gebiet, das noch von [[Weinberg]]en, Scheunen und Gärten geprägt war. In dieser Umgebung, die den Übergang von ländlichen zu städtischen Strukturen widerspiegelte, begann Pistorius mit seinen Experimenten zur Verbesserung des [[Brennen (Spirituosen)|Brennvorgangs]].
+
+Am 18. Oktober 1816 reichte Pistorius einen Antrag beim [[Liste der preußischen Finanzminister|preußischen Finanzministerium]] ein, in dem er um ein 15-jähriges [[Patent]] für seine Erfindung bat. Er beschrieb seine Maschine als von „größter Wichtigkeit“ für die Branntweinbrennerei und legte detaillierte Beschreibungen und Abbildungen bei. Ein zentrales Anliegen Pistorius’ war es, die Entstehung von [[Fuselöl]] zu verhindern, weshalb er in seinem Antrag von einer „Entfuselungs-Maschine“ sprach. Nach mehrmonatiger Prüfung erhielt Pistorius am 21. März 1817 schließlich das Patent für seinen Brennapparat. Das Patent gewährte ihm das „ausdrückliche Recht zur Anwendung und Fertigung eines eigenthümlichen Brenn-Apparats“. Diese Erfindung sollte sich als bahnbrechend für die Spirituosenherstellung erweisen.
+
+Der Pistoriussche Brennapparat zeichnete sich durch mehrere innovative Merkmale aus. Er bestand aus zwei [[Brennblase|Blasen]], einem [[Maischen|Maischevorwärmer]] (wobei die zweite Blase ebenfalls diese Funktion erfüllte), einem Beckenapparat und einer schlangenförmigen Kühlvorrichtung. Dieses System ermöglichte es, die bei einer bestimmten [[Temperatur]] [[Gärung|gegorene]] [[zucker]]haltige Maische aus zerkleinerten Kartoffelstücken weiter zu erhitzen, sodass bei 78&nbsp;°C der [[sieden]]de Alkohol mit [[Wasserdampf|Wasserdämpfen]] abging. Diese Dämpfe wurden dann abgekühlt und [[Verdichter|verdichtet]], wodurch eine wässrige Alkohollösung entstand, die nochmals [[Destillation|destilliert]] wurde.
+
+====== de: Kartoffelschnaps – Geschichte ======
+== Geschichte ==
+Seit 1647, so belegen es Gerichtsakten in [[Franken (Region)|Franken]], bauten Bauern in [[Pilgramsreuth (Rehau)|Pilgramsreuth]] bei [[Rehau]] Kartoffeln im Feldanbau zur Nahrungserzeugung an. Ab dem Jahr 1716 wurde die Kartoffel in [[Sachsen]] vermehrt angebaut und fand weitere Verbreitung, als 1745 der Preußenkönig [[Friedrich II. (Preußen)|Friedrich II.]] (Friedrich der Große) das Gesetz zum Anbau der Kartoffel erließ, wonach die Bauern zehn Prozent ihrer Ackerfläche mit Kartoffeln bepflanzen mussten. Danach entwickelte sich die Nutzung der [[Pflanzenknolle|Knollenpflanze]] recht schnell als Basisnahrungsmittel und als Ausgangsstoff für industrielle Anwendungen. Die Herstellung von Branntwein aus Kartoffeln wurde 1682 erstmals erwähnt. Die erste [[Kartoffelbrennerei]] in [[Deutschland]] wurde wohl um 1750 von [[David Möllinger]] in [[Monsheim]] in [[Rheinhessen]] in Betrieb genommen.
+
+[[Datei:1826 Franz Ernst Siemens Titelblatt Beschreibung eines neuen Betriebes des Kartoffelbrennens und einer neuen Dampfdestillation.jpg|mini|''Beschreibung eines neuen Betriebes des Kartoffelbrennens und einer neuen Dampfdestillation'';<br>
+<small>1826 in neuer und erweiterter, illustrierter Ausgabe von [[Franz Ernst Siemens]] bei Anton Straschiripka in Prag gedruckt</small>]]
+
+Verbreitet bei Kartoffelschnaps waren Ende des 18.&nbsp;Jahrhunderts zwei Herstellungsvarianten des Apothekers Johann Andreas Gabelmann (1754–1832) in [[Barby]], welcher mit einer Rezeptur mit getrockneten Kartoffeln eine von Jahreszeiten und Missernten unabhängige Produktion ermöglichte. Der Durchbruch gelang erst mit der Erfindung eines speziellen Destillationsgerätes durch [[Johann Heinrich Leberecht Pistorius]] (1777–1858), dem [[Pistoriusscher Brennapparat|Pistoriusschen Brennapparat]], den Pistorius am 21.&nbsp;März 1817 zum [[Patent]] anmeldete.  Mit diesem Gerät war es möglich, 60- bis 80-prozentigen [[Ethanol|Alkohol]] aus [[Maischen#Kartoffelmaische|Kartoffelmaische]] herzustellen. Die Erfindung brachte in kurzer Zeit tiefgreifende Veränderung der Landwirtschaft im preußischen Staat und machte Berlin zum Zentrum des Schnapshandels, mit der Folge, dass es 1831 in der Provinz [[Brandenburg]] bereits mehr als 1.400&nbsp;Kartoffelschnapsbrennereien gab. Dazu kam, dass Gutsherren das Kartoffelschnapsbrennen als eine gute zusätzliche Einnahmequelle ansahen und die [[Schlempe]] (Rückstände der [[Destillation]]) sich als erstklassiger [[Dünger]] und als Vieh[[futtermittel]] verwenden ließ.
+
+Ab den 1830er-Jahren entstanden [[Kneipe]]n, die [[Bier]], [[Wein]] und vor allem billigen [[Spirituose|Schnaps]] ausschenkten. Zuerst in der Landwirtschaft, dann aber zunehmend auch in den Fabriken, wurde ein Teil des Lohnes in Kartoffelschnaps ausgezahlt. Die Folgen für die Bevölkerung waren verheerend. [[Alkoholkrankheit|Alkoholismus]] machte sich breit, der mit zunehmender Armut und Arbeitslosigkeit im [[Elendsalkoholismus]] endete. Man bezeichnete die Entwicklung als eine [[Branntweinpest]] oder auch [[Kartoffelschnapspest]] ([[Schweiz]]). Um 1800 herum lag der Pro-Kopf-Konsum von Branntwein in [[Preußen]] beispielsweise noch bei zwei bis drei Litern pro Jahr (gemessen in reinem [[Alkohole|Alkohol]]). Ab den 1830ern stieg der Verbrauch auf über acht Liter, in Brandenburg sogar auf 13&nbsp;Liter. 1844 kam in Berlin ein Branntweinschank auf je 109&nbsp;Einwohner. Mit dem [[Branntweinsteuer#Geschichte der deutschen Branntweinsteuer|Reichsbranntweinsteuergesetz]] von 1887 wurden schließlich erstmals [[Agrarpolitik|agrarpolitische]], [[Sozialpolitik|sozialpolitische]] und gesundheitspolizeiliche Ziele verfolgt und der Kartoffelschnaps durch die [[Steuer|Steuererhebung]] erheblich verteuert. Mit diesem Instrument und durch die Auswirkungen des Ersten Weltkriegs wurde der Branntweinkonsum erheblich eingedämmt. Des Weiteren gründeten sich neue Vereinigungen für Nüchternheit („Nüchternheitsbewegungen“), die auch politische Stärke erreichten wie in [[Schweden]] die Volksbewegung gegen den [[Alkoholkonsum|Alkoholmissbrauch]], im [[Schwedische Sprache|Schwedischen]] ''{{lang|sv|nykterhetsrörelse}}'' genannt.
+
+1854 gründeten 127&nbsp;Vertreter nord- und ostdeutscher Brennereien den [[Preussische Spirituosen Manufaktur|Verein der Spiritusfabrikanten in Deutschland]] in Berlin. Um 1887/88 waren in Deutschland bereits 6268&nbsp;Brennereien im Betrieb, die zusammen knapp über zwei Millionen Tonnen Kartoffeln verarbeiteten. Der Boom, der über die Jahre anhielt, führt um 1912/13 in Deutschland bei einer Jahresproduktion von drei Millionen [[Hektoliter]] Kartoffelschnaps schließlich zu einer Überproduktion an Schnaps, weshalb man den Alkohol als Ersatz für [[Petroleum]] in Spirituslampen verwendete und nach dem [[Erster Weltkrieg|Ersten Weltkrieg]]  dem [[Kraftstoff|Automobilkraftstoff]] beimischte, in Spiritus-Leuchtlampen verwendete und als [[Industriealkohol]] einsetzte.
+
+====== de: Branntweinmonopolgesetz – úvod ======
+Das '''Branntweinmonopolgesetz''' oder '''Gesetz über das Branntweinmonopol''' setzte in [[Deutschland]] die rechtlichen Rahmenbedingungen für das staatlich geprägte Branntweinmonopol und war Rechtsgrundlage für die Erhebung der [[Branntweinsteuer]]. Es trat zum 31. Dezember 2017 mit dem ''Gesetz zur Abschaffung des Branntweinmonopols'' außer Kraft; die branntweinsteuerrechtlichen Regelungen (§§&nbsp;130 ff. BranntwMonG) wurden zum 1. Januar 2018 in das [[Alkoholsteuergesetz]] übernommen.
+
+== Rechtsgeschichte ==
+Das Branntweinmonopolgesetz war ursprünglich als Anlage 14 zum ''Gesetz über Änderungen im Finanzwesen'' vom 8. April 1922 verkündet worden. Ziel des Gesetzes war die Regulierung der [[Brennen (Spirituose)|Brennereien]] von [[Branntwein]]. Schon früh hatte auch der Handel mit Branntwein – insbesondere auf der [[Nordsee]] – zu gesetzgeberischem Handeln geführt: Der internationale Vertrag vom 16. November 1887/14. Februar 1893 zur Unterdrückung des Branntweinhandels unter den Nordseefischern auf hoher See war im Deutschen Reich mit Ausführungsgesetz vom 4. März 1894 in nationales Recht umgesetzt worden.
+
+Das Branntweinmonopol wurde seit 1951 durch die [[Bundesmonopolverwaltung für Branntwein]] (BfB) kontrolliert. Die Branntweinmonopolverwaltung selbst war allerdings nicht auf Grund des Branntweinmonopolgesetzes, sondern durch das ''Gesetz über die Errichtung der Bundesmonopolverwaltung für Branntwein'' errichtet worden. Mit dem ''[[Gesetz zur Auflösung der Bundesmonopolverwaltung für Branntwein und weiterer Gesetze]]'' vom 10. März 2017 wurde die Bundesmonopolverwaltung für Branntwein mit Ablauf des 31. Dezember 2018 aufgelöst.
+

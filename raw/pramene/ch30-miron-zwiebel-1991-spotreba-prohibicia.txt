@@ -1,0 +1,19 @@
+Autori: Jeffrey A. Miron (Boston University), Jeffrey Zwiebel (MIT)
+Názov: Alcohol Consumption During Prohibition. NBER Working Paper No. 3675, apríl 1991 (časopisecky: American Economic Review 81, 1991, č. 2, s. 242 – 247)
+URL: https://www.nber.org/system/files/working_papers/w3675/w3675.pdf (sken; prepísané ručne zo strán 1 – 8 pdf)
+Stiahnuté: 2026-12-12
+
+Abstrakt (s. [ii]):
+"We estimate the consumption of alcohol during Prohibition using mortality, mental health and crime statistics. We find that alcohol consumption fell sharply at the beginning of Prohibition, to approximately 30 percent of its pre-Prohibition level. During the next several years, however, alcohol consumption increased sharply, to about 60-70 percent of its pre-Prohibition level. The level of consumption was virtually the same immediately after Prohibition as during the latter part of Prohibition, although consumption increased to approximately its pre-Prohibition level during the subsequent decade."
+
+s. 1: "It should come as no surprise that accurate data on alcohol consumption during Prohibition do not exist."
+
+s. 2: "Money appropriated for enforcing Prohibition increased from $6.3 million in 1921 (the first year of large scale enforcement) to $9.2 million in 1925 and $13.4 million in 1930"
+s. 2, pozn. 1: "in 1915 popular magazine articles in favor of Prohibition outnumbered those opposed 20 to 1; by 1930 this ratio had reversed to 1 to 2 (Sinclair (1962), p. 332.)"
+
+s. 3: "The series that we use to estimate alcohol consumption are the death rate from cirrhosis of the liver, the death rate from alcoholism, the number of patients per capita admitted to hospitals for the first time with alcoholic psychosis, and the rate of drunkenness arrests."
+
+s. 5: "We suspect that the alcoholism series overstates true consumption during Prohibition due to decreased alcohol quality. In particular, the consumption of wood or denatured alcohol likely produced more alcoholism deaths for given consumption."
+s. 5: "All four estimates, however, show a similar steep initial decline in consumption followed by a steady increase. Consumption falls immediately after enactment of Prohibition to 20 to 40 percent of its pre-Prohibition level. ... In the later years of Prohibition, cirrhosis, drunkenness and psychosis estimate consumption to be 50 to 70 percent of its pre-Prohibition value"
+s. 5 – 6: Warburton (1932) "estimates that consumption per capita is around 65 percent of pre-Prohibition levels by 1925 and around 71 percent by 1929."
+s. 6: "The level of consumption in 1937-1940 is about the same as our average estimate for the last years of Prohibition." ... "This difference may result from demographic factors (e.g., a smaller percentage of immigrants, who drank more, or a different age composition of the population) or a continuation of the social trend toward less drinking that began well before Prohibition."

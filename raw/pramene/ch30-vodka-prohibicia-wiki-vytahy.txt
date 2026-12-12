@@ -1,0 +1,506 @@
+Výťahy z Wikipédie a katalógov (východisko, nie primárny prameň) – kap. 30, vodka a prohibície
+Wikitext stiahnutý cez https://<jazyk>.wikipedia.org/w/index.php?title=X&action=raw dňa 2026-12-12 (User-Agent kniha-jedlo-research/1.0). Odkazy <ref> väčšinou odstránené; pri sporných miestach ponechané.
+
+
+=== en: Vodka – History (Poland, Russia) ===
+
+==History==
+[[File:VodkaBelt.png|thumb|right|The "[[Alcohol belts of Europe#Vodka belt|vodka belt]]" countries of Northern, Central, and Eastern Europe are the historic home of vodka. These countries have the highest vodka consumption in the world.]]
+Scholars debate the beginnings of vodka.<ref name="smith_companion">{{Cite book |author=Smith, A. F. |title=The Oxford Companion to American Food and Drink |publisher=Oxford University Press |year=2007 |page=[https://archive.org/details/oxfordcompaniont0000unse_e9i9/page/693 693] |isbn=978-0-19-530796-2 |url=https://archive.org/details/oxfordcompaniont0000unse_e9i9/page/693 }}</ref> There is little historical material available,<ref name=Blocker>Blocker, Jack S; Fahey, David M, and Tyrrell, Ian R (2003). ''[https://books.google.com/books?id=BuzNzm-x0l8C&dq=Alcohol%20and%20temperance%20in%20modern%20history%3A%20an%20international%20encyclopedia&pg=PA636 Alcohol and Temperance in Modern History: An International Encyclopedia]'' Vol. 1 A – L, ABC-CLIO, pp. 389, 636 {{ISBN|1-57607-833-7}}.</ref><ref name=Ermochkin>Ermochkine, Nicholas, and Iglikowski, Peter (2003). ''40 degrees east : an anatomy of vodka'', Nova Publishers, p. 217, {{ISBN|1-59033-594-5}}.</ref> but it has been linked to the [[Slavic world]] for centuries, with Poles and Russians disputing its creation.{{sfn|Sawyer|2025|pp=321–322}}{{sfn|Schrad|2021|p=756}}
+
+For many centuries, beverages differed significantly compared to the vodka of today, as the spirit at that time had a different flavor, color, and smell, and was originally used as medicine. It contained little alcohol, an estimated maximum of about 14%. [[Distillation]] techniques were developed in [[Roman Egypt]] by the 3rd century, but the description of ''aqua ardens'' ("burning water", i.e., alcohol) made by distilling wine with salt appears in Latin works only by the 12th century. The process was well known among European medieval chemists by about 1300.<ref name=Multhauf>{{Cite book |last=Multhauf |first=Robert P. |title=The Origins of Chemistry |publisher=Oldbourne |year=1966 |isbn=9782881245947 |location=London |author-link=Robert P. Multhauf}} pp. 204-206.<!--[[Robert Briffault|Briffault, Robert]] (1919). ''The Making of Humanity'', [https://archive.org/details/makingofhumanity00brifrich/page/194/mode/2up p. 195].--></ref>
+
+===Poland===
+
+The world's first written mention of the word ''wódka'' was in 1405 from ''Akta Grodzkie'' [[recorder of deeds]],<ref name="KRPS">{{cite web|url=http://krps.pl/index.php?option=com_content&task=view&id=17&Itemid=27|title=History of vodka production, at the official page of Polish Spirit Industry Association (KRPS), 2007|language=pl|archive-url=https://web.archive.org/web/20070930131416/http://krps.pl/index.php?option=com_content&task=view&id=17&Itemid=27 |archive-date=30 September 2007}}</ref> in the court documents from the [[Sandomierz Voivodeship|Palatinate of Sandomierz]] in Poland.<ref name="KRPS" /> At the time, the word ''wódka'' referred to chemical compounds such as [[medicine]]s and [[cosmetics]]' cleansers. The production of [[liquor]] begins in the mid-15th century, with varied local traditions emerging throughout Europe, in Poland as vodka ({{langx|pl|wódka}} or {{lang|pl|gorzałka}}). In the 16th century, the Polish word for the beverage was ''gorzałka'' (from the [[Old Polish language|Old Polish]] verb ''gorzeć'' meaning "to burn"), which is also the source of Ukrainian {{Lang|uk|horilka}} ({{Lang|uk|горілка}}). The word written in [[Cyrillic script|Cyrillic]] appeared first in 1533, about a medicinal drink brought from Poland to Russia by the Russian merchants.<ref name="KRPS" />
+
+In these early days, the spirits were used mostly as medicines. [[Stefan Falimierz]] asserted in his 1534 works on [[herb]]s that vodka could serve "to increase fertility and awaken lust". ''Wodka lub gorzałka'' (1614), by Jerzy Potański, contains valuable information on the production of vodka. Jakub Kazimierz Haur, in his book ''Skład albo skarbiec znakomitych sekretów ekonomii ziemiańskiej'' (''A Treasury of Excellent Secrets about Landed Gentry's Economy'', Kraków, 1693), gave detailed recipes for making vodka from [[rye]].
+{| align="right"
+|-
+|[[File:Chopamerd.jpg|50px]]
+|[[File:Wódka Wyborowa.jpg|105px]]
+|[[File:ZBG-700 B.jpg|88px]]
+|[[File:Luksusowa Vodka 700ml.jpg|80px]]
+|- style="text-align: center;"
+|[[Chopin (vodka)|Chopin]]
+|[[Wyborowa]]
+|[[Żubrówka]]
+|[[Luksusowa]]
+|}
+
+Vodka production on a much larger scale began in Poland at the end of the 16th century, initially at [[Kraków]], whence spirits were exported to [[Silesia]] before 1550. Silesian cities also bought vodka from [[Poznań]], a city that in 1580 had 498 working spirits distilleries. However, [[Gdańsk]] soon surpassed both these cities. In the 17th and 18th centuries, Polish vodka was known in the Netherlands, Denmark, England, Russia, Germany, Austria, Hungary, [[Romania]], [[Ukraine]], [[Bulgaria]] and the [[Black Sea]] basin.
+
+Early production methods were rudimentary. The beverage was usually low-proof, and the distillation process had to be repeated several times (a three-stage distillation process was common). The first distillate was called ''brantówka'', the second was ''szumówka'', and the third was ''okowita'' (from ''aqua vitae''), which generally contained 70–80% ABV. Then the beverage was watered down, yielding a simple vodka (30–35% ABV), or a stronger one if the watering was done using an [[alembic]]. The exact production methods were described in 1768 by [[Jan Paweł Biretowski]] and in 1774 by [[Jan Chryzostom Pasek]]. The late 18th century inaugurated the production of vodka from various unusual substances including even the [[carrot]].<ref name="Wiwała">{{cite book | url=  | title=Od gorzałki do wódki – zarys historii polskiej wódki (History of Polish vodka) | publisher=Wydawnictwo Leon | author=Leszek Wiwała | year=2010 | isbn=978-83-928861-0-5}}{{page needed|date=February 2023}}</ref>
+
+Though there was a substantial vodka cottage industry in Poland back to the 16th century, the end of the 18th century marked the start of real industrial production of vodka in Poland ([[Kresy]], the eastern part of Poland, was part of the [[Russian Empire]] at that time). Vodkas produced by the nobility and clergy became a mass product. The first industrial distillery was opened in 1782 in [[Lwów]] by [[J. A. Baczewski]]. He was soon followed by Jakub Haberfeld, who in 1804 established a factory at [[Oświęcim]], and by Hartwig Kantorowicz, who started producing [[Wyborowa]] in 1823 at [[Poznań]]. The implementation of new technologies in the latter half of the 19th century, which allowed the production of clear vodkas, contributed to their success. The first rectification distillery was established in 1871. In 1925, the production of clear vodkas was made a [[Polish government]] monopoly.<ref name="Wiwała" />
+
+After [[World War II]], all vodka distilleries were taken over by Poland's [[PZPR|Marxist–Leninist government]]. During the martial law of the 1980s, the sale of vodka was rationed. Following the success of the [[Solidarity (Polish trade union)|Solidarity]] movement and the [[Revolutions of 1989|abolition of single-party rule in Poland]], many distilleries began struggling financially. Some filed for bankruptcy, but many were privatized, leading to the creation of various new brands.<ref name="Wiwała" />
+
+===Russia===
+[[File:Wodkaflaschen.JPG|thumb|left|Russian vodka in various bottles and cups]]
+
+==== Early history ====
+A type of distilled liquor designated by the Russian word ''vodka'' came to Russia in the late 14th century. In 1386, the [[Republic of Genoa|Genoese]] ambassadors brought the first ''aqua vitae'' ('water of life') to [[Moscow]] and presented it to Grand Prince [[Dmitry Donskoy]].{{sfn|Sawyer|2025|pp=321–322}} The liquid obtained by distillation of grape [[must]] was thought to be a concentrate and a ''spirit'' of wine ({{langx|la|spiritus vini}}), whence came to the name of this substance in many European languages (like English [[Distilled beverage|spirit]], or Russian {{lang|ru|спирт}}, {{lang|ru-Latn|spirt}}). As the Genoese passed through Moscow and brought with them ''aqua vitae'', Russian monks transformed the practice of distilling wine into vodka production.{{sfn|Schrad|2021|p=756}} Another theory is that the practice came to Russia through the trade routes of the [[Hanseatic League]], with the earliest mention of imported wines being in 1436.{{sfn|Schrad|2021|p=756}}
+
+Perhaps one of the earliest terms linked to vodka production was ''varenoe vino'' ('distilled wine') which appears in a 1399 document. Another term used was ''perevara'', a precursor to vodka, which last appears in official documents in 1495. The term ''korchma'' is one of the oldest official terms used for vodka, which was used alongside ''varenoe vino'', but later came to denote illegally produced vodka by the 16th century. Other terms that referred to vodka included ''goriachee vino'' ('burning wine'), ''zhzhenoe vino'' ('burnt wine'), and ''khlebnoe vino'' ('bread wine').{{sfn|Pokhlyobkin|1992|pp=100–107}}{{sfn|Goldstein|2022|pp=24–26}}{{sfn|Schrad|2014|pp=79–83}}
+
+This 'bread wine', as it was initially known, was for a long time produced exclusively in the [[Grand Principality of Moscow]] and nowhere else, a situation that persisted until the era of industrial production. As a result, the beverage was closely associated with Moscow. [[Ivan III of Russia|Ivan&nbsp;III]] established the first Russian state monopoly on vodka in 1474, and by 1505, distilled Russian vodka was being exported to Sweden.{{sfn|DeSalle|Tattersall|2022|pp=140–141}}
+
+By the 16th century, the consumption of vodka was widespread in Russia, with [[Sigismund von Herberstein]] stating that nobles at the Russian court "at the beginning of the meal always drank ''aqua vitae''", although Herberstein makes no further mention of the drink.{{sfn|Schrad|2021|p=757}} Around the same time, government-run taverns known as kabaks replaced privately-run korchmas.{{sfn|Schrad|2014|pp=79–83}} [[Giles Fletcher, the Elder|Giles Fletcher]], who was the English ambassador in Russia, wrote:
+{{Blockquote
+|text = In every great towne of his Realme he hath a ''Caback'' or drinking house, where is sold ''aquavitæ'' (which they call ''Russewine'') ''mead'', ''beere'', ''&c.'' Out of these hee receiveth rent that amounteth to a great summe of money.{{sfn|Schrad|2014|pp=79–83}}
+|source = ''Of the Russe Common Wealth'' (1591)
+}}
+
+====Russian Empire====
+
+[[File:Museum of vodka.jpg|thumb|A Vodka museum in Russia, located in Verkhniye Mandrogi, [[Leningrad Oblast]]]]
+The first written usage of the word ''vodka'' in an official Russian document in its modern meaning is dated by the decree of Empress [[Elizabeth of Russia|Elizabeth]] of 8 June 1751, which regulated the ownership of vodka distilleries. By the 1860s, a government policy of promoting the consumption of state-manufactured vodka made it the drink of choice for many Russians. In 1863, the government monopoly on vodka production was repealed, causing prices to plummet and making vodka available even to low-income citizens. The taxes on vodka became a key element of government finances in Tsarist Russia, providing at times up to 40% of state revenue.<ref>{{cite book|author=Bromley, Jonathan |title=Russia 1848–1917|url=https://books.google.com/books?id=vuFjmDQPG7kC&pg=PA40|year=2002|publisher=Heinemann|isbn=978-0-435-32718-7|pages=40–}}</ref>
+
+==== Post-Soviet Russia ====
+Vodka remains a major source of state revenue and therefore of power. According to Mark Lawrence Schrad, a professor of political science, seizing control of the state spirits monopoly Rosspirtprom and its [[Moscow Distillery Crystal|Kristall]] distillery was instrumental in [[Vladimir Putin]] consolidating his power as prime minister and president.<ref name=":0">{{Cite web |last=Schrad |first=Mark Lawrence |title=Russia Has a Vodka Addiction. So Does Vladimir Putin – But Not the Same Way. |url=https://www.politico.com/news/magazine/2023/05/05/vladimir-putin-vodka-empire-00095109 |access-date=2023-05-07 |website=POLITICO |date=5 May 2023 |language=en}}</ref> During his tenure, the [[Putinka]] ('little Putin') brand of vodka became a bestseller, partly to Putin's financial benefit.<ref name=":0" />
+
+
+
+
+=== ru: Водка – Происхождение названия (1405, 1534, Pochlebkin) ===
+
+=== Происхождение названия ===
+До распространения в обиходе слова «водка» принятыми названиями напитка были: «[[хлебное вино]]», «горячее вино», «куреное вино», «зелено-вино» и др.; но и после того как слово «водка» стало появляться в официальных документах, водка именовалась в торговых ведомостях и государственных актах в зависимости от [[Крепость напитков|крепости]] как «горячее, простое, столовое вино», «пенник», «[[Полугар (эталон)|полугар]]».
+
+В [[Польский язык|польском языке]] в 1405 и 1437 годах зафиксировано употребление форм ''wodko'', ''vodka'' в судебных актах [[Сандомирское воеводство (Королевство Польское)|Сандомирского воеводства]] (в значении «небольшой водоём»), в 1534 году слово ''wodki'' зафиксировано со значением «дистиллированные лекарственные продукты».
+
+Первоначальное значение польского ''wódka'' — «маленькая вода», «водичка» — сходно со значением слова «водка», «водичка» в русском языке [[Старорусский язык|старорусского]] периода и в других [[Славянские языки|славянских языках]].
+
+[[Похлёбкин, Вильям Васильевич|Похлёбкин]] считал, что польское ''wódka'' происходит из русского языка. В русском языке название «водка» зафиксировано в 1533 году в применении к лекарственной спиртовой настойке трав, а в значении спиртного напитка стало применяться в XVII веке, во второй половине XVII века войдя в употребления у иностранцев для обозначения русской водки (до того — «русское вино»), и в XVIII веке войдя в официальные документы.
+
+Одним из самых ранних официальных российских документов, в котором упомянуто слово «водка», является именной указ [[Иван V|Ивана V]] и [[Пётр I|Петра I]] «О взыскании пошлин с вывозимых из за моря разных вин и водок ефимками, а с сахару деньгами, по прежним указам» от {{сс3|4.8.1684}} года.
+
+Ещё в XVIII веке под «водкой», прежде всего, понимались водки, которым приданы дополнительные вкус, аромат (запах) или цвет с помощью трав, ягод или фруктов. В то же время, бесцветную и «чистую» водку ещё и в XIX веке продолжали именовать «вином».
+
+
+
+=== ru: Водка – mýtus o Mendelejevovi, 40 stupňov, mýtus o spore ZSSR – Poľsko ===
+
+=== Миф о работе Д. И. Менделеева над определением оптимальной крепости водки ===
+В России вокруг водки сложилась разнообразная [[мифология]]. Один из мифов связывает появление водки с именем [[Менделеев, Дмитрий Иванович|Д. И. Менделеева]] на том основании, что его докторская диссертация называлась «О соединении спирта с водой». Утверждается, будто бы:
+* работая над диссертацией, Менделеев обнаружил некие необычные по воздействию на живой организм свойства водно-спиртового раствора с концентрацией этанола 43 % по объёму;
+* водно-спиртовой раствор с подобной концентрацией можно получить, только смешивая весовые, а не объёмные части воды и спирта;
+* основываясь на этих данных, Менделеев разработал рецептуру водки под названием «Московская особенная» (впоследствии — «Московская особая»), которая в 1894 году была запатентована российским правительством как русская национальная водка.
+
+В действительности Менделеев не участвовал в создании или усовершенствовании водки. Лишь некоторые его работы могли быть впоследствии опосредованно использованы для производства водки:
+* докторская [[диссертация]] «Рассуждение о соединении спирта с водой», в которой изучалось взаимодействие [[Этиловый спирт|этилового спирта]] при его смешивании с водой и последствия этого взаимодействия;
+* Дополненный перевод немецкой книги «''Theorie und Praxis der Gewerbe. Нand- und Lehrbuch der Тechnologie v. Dr. Johannes-Rudolf Wagner''» (в русском переводе — «Технология по Вагнеру»), вышедшей в [[Лейпциг]]е в 1858 году, третий выпуск которой (1862 года) был посвящён производству виноградного вина, пива и спирта.
+
+Также в работах Д. И. Менделеева нет каких-либо данных о том, что им изучались биохимические свойства спиртоводных растворов различных концентраций и физиологическое действие данных растворов. По сути, работа Менделеева «О соединении спирта с водой» относится к [[Метрология|метрологии]].
+
+Установление же традиционного сорокапроцентного отношения спирта к воде стало результатом не исследований Менделеева, а работы чиновников, округливших значение ранее принятого эталона крепости [[Полугар (эталон)|полугар]] в 38 градусов.
+
+Выдача патента на водку «Московская особенная», согласно работе Бориса Родионова, была в принципе невозможна, так как в то время этот напиток именовался «казённым вином».
+
+=== Появление 40-градусной водки ===
+До появления в России [[Ареометр|спиртометров]] [[Крепость напитков|крепость]] водно-спиртовой смеси («хлебного вина») измерялась так называемым [[Отжиг хлебного вина|отжигом]]. Если из подожжённого вина выгорала ровно половина, то такое вино называлось «[[Полугар (эталон)|полугаром]]». Полугар, крепость которого составляла около 38 %, и служил базовой нормативной единицей крепости водки, с 1817 года — рекомендованной, с 1843 года — официально закреплённой.
+
+Впоследствии, когда крепость стала измеряться спиртометрами, министр финансов Российской империи [[Рейтерн, Михаил Христофорович|М. Х. Рейтерн]] предложил округлить это число до сорока. Причин было две: удобство подсчёта объёмов произведённого вина и поступающих [[акциз]]ов, и своего рода запас «на усушку и утечку» с тем, чтобы потребитель в любом случае гарантированно получал привычные 38 «полугарных» градусов. Предложение было принято, и норма в 40 объёмных процентов (градусов) была закреплена в Уставе о питейных сборах, утверждённом 6 декабря 1886 года. Следует заметить, что речь шла только о нижнем пределе крепости, а вовсе не о строгом соответствии этому показателю.
+Существует миф, поддержанный работой Похлёбкина, что якобы в 1978 году Польская Народная Республика обратилась в международный арбитражный суд с исковым требованием о признании за ней исключительного права на бренд «водка», а Похлёбкин помог СССР отстоять приоритет на водку. Как указывает Б. Родионов, [[Похлёбкин, Вильям Васильевич|В. В. Похлёбкин]] не обладал полной информацией о взаимоотношениях СССР с польскими экспортёрами водки и поэтому ошибочно ссылался на некое решение Международного арбитража от 1982 года, которого никогда не было, а была конференция в Варшаве в июле 1975 года. Руководитель юридической службы ВО «Союзплодоимпорт» Б. С. Сеглин заявил, что никакого исследования В. В. Похлёбкину «Союзплодоимпорт» не заказывал.
+
+
+=== ru: Похлёбкин – История водки a spor ===
+
+В 1991 году вышла монография «История водки», где Похлёбкин попытался установить, ''«когда началось производство водки в России и было ли оно начато раньше или позже, чем в других странах»''{{sfn|Похлёбкин|2005|с=1}}. Причиной написания монографии, по утверждению самого Похлёбкина, стал международный спор конца 1970-х годов о приоритете изготовления [[Водка|водки]], когда, по словам автора книги, ''«ряд марок советской водки был подвергнут на внешних рынках бойкоту»''{{sfn|Похлёбкин|2005|с=2}}. [[Западная Европа|Западноевропейские]] и [[США|американские]] фирмы на основании того, что производство водки у них началось раньше, чем в СССР (в 1918—1921 годах, тогда как в СССР — в 1924 году), подвергли сомнению право «[[Союзплодоимпорт]]а» продавать и рекламировать свой товар как водку. [[СССР|Советскому Союзу]] для своих водочных марок (таких как «[[Столичная]]», «Посольская», «Пшеничная», «Сибирская», «Кубанская», «Юбилейная») было предложено найти другое наименование, например «спиртовой напиток». Осенью 1977 (по другим данным — 1978) года правительство [[Польская Народная Республика|Польской Народной Республики]], по утверждению Похлёбкина, обратилось в [[Международный арбитражный суд]], указав, что, поскольку водка была впервые изготовлена <!-- [[дистилляция|дистиллирована]] — водку не дистиллируют!!! --> в Польше, только польские фирмы могут продавать на внешних рынках товар под наименованием «водка». Подлинные документы удостоверили факт производства польской водки в 1540 году; в свою очередь, Институт истории АН СССР и Всесоюзный научно-исследовательский институт продуктов брожения [[Главспирт]]а предоставили, соответственно, докторскую диссертацию [[Волков, Михаил Яковлевич (историк)|М. Я. Волкова]] (1924—1997) «Очерки истории промыслов России. Вторая половина XVII — первая половина XVIII века. Винокуренное производство» (1979) и справку по истории производства водки в России. Диссертация, однако, лишь вскользь и безапелляционно утверждала, что винокурение в России началось «примерно на рубеже XV—XVI веков», тогда как справка содержала основанное на опечатке сведение из отрывного календаря за 1894 год, согласно которому ''«русское винокурение возникло в XII веке в городе [[Киров (Кировская область)|Вятке]]»''{{sfn|Похлёбкин|2005|с=4}}.
+В этот период особым решением Похлёбкину был предоставлен доступ в [[Центральный государственный архив древних актов]]. Хотя в самой [[Киров|Вятке]], где гнали [[Кумышка|кумышку]], издавна бытовало мнение, что производство водки началось там, Похлёбкин отверг эти сведения как мифические{{sfn|Похлёбкин|2005|с=46}}. Согласно Похлёбкину, винокурение возникло в одном из монастырей [[Русское государство|Русского государства]] в 1440—1470-х годах, причём ''«1478 год следует считать как крайний срок, когда винокуренное производство уже существовало некоторое время»''{{sfn|Похлёбкин|2005|с=59}}. Основываясь на данных по экономике Московского государства XIV—XV веков, он заключил, что винокурение в России, вероятнее всего, началось, когда появились излишки хлеба вследствие применения повышающего урожайность [[трёхполье|трёхполья]]{{sfn|Похлёбкин|2005|с=54}}. При этом отсутствие соответствующих упоминаний в летописях и монастырских хозяйственных книгах объяснил двумя причинами: во-первых, ссылаясь на [[Шлёцер, Август Людвиг|А. Л. Шлёцера]], тем, что ''«[[русские летописи]] крайне скудно и неохотно сообщают даже очень крупные факты экономической истории»''{{sfn|Похлёбкин|2005|с=60}}, и во-вторых тем, что ''«средневековые историки-летописцы считали нужным более подробно освещать древние события, чему они не были свидетелями, чем события близкие к ним или современные им»''{{sfn|Похлёбкин|2005|с=60}}. В 1982 году Международный арбитражный суд в [[Гаага|Гааге]], как утверждает Похлёбкин, закрепил за СССР приоритет создания водки{{sfn|Похлёбкин|2005|с=5}}.
+Как утверждает писатель, [[кандидат технических наук]] [[Родионов, Борис Викторович|Б. В. Родионов]], на самом деле поляки не подавали в Международный арбитражный суд никакого иска для закрепления исключительного права на производство водки и вообще не пытались в судебном порядке решить вопрос первенства в её изобретении. Никакого исследования «Союзплодоимпорт» Похлёбкину также не заказывал. [[Политология|Политолог]] [[Мединский, Владимир Ростиславович|В. Р. Мединский]] утверждает, что международный спор был, но имел иной предмет, нежели представленный в книге Похлёбкиным. Мединский, упомянув поражение польской стороны, пишет: ''«никакой международный суд никогда не выяснял, кто изобрёл водку. Речь вообще никогда не шла о приоритетах в изобретательстве, если так можно выразиться. Предмет разборок был „чисто“ коммерческий. Поляки решили доказать своё право на БРЕНД. На торговую марку»''.
+
+
+=== pl: Wódka – 1405, Falimirz 1534, spor o prvenstvo ===
+
+Pierwszy zachowany zapis słowa ''wódka'' pochodzi z okresu [[Średniowiecze|średniowiecza]]. Odnotowany został w 1405 r. w kronikach sądu ziemskiego w [[Sandomierz]]u w dokumencie o zakupie ziemi spisanym w [[Łacina|języku łacińskim]] z użyciem [[język staropolski|języka staropolskiego]]{{odn|Urbańczyk|1988|s=305}}{{r|Simpson|Baron}}. [[Słownik staropolski]] cytuje zapis w formie ''(...) per aquam vlg. wodco, a po modzidlo (pro moczidlo)'' co oznacza ''mały zbiornik wodny, staw'', a więc termin pierwotnie używano w znaczeniu [[Hydrologia|hydrologicznym]]{{odn|Urbańczyk|1988|s=305}}{{r|Baron}}.
+Pierwszy raz w znaczeniu zbliżonym do współczesnego słowo to pojawiło się w 1534 r. w pracy ''[[O ziołach i o mocy ich]]'' autorstwa [[Stefan Falimirz|Stefana Falimirza]]{{r|Simpson|Baron}}. Termin ''wódka'' (w oryginale ''wodka'') oznaczał wszystkie medyczne destylaty, zarówno destylowany etanol, jak i [[olejek eteryczny|olejki eteryczne]]. Najprawdopodobniej nie został wymyślony przez autora, raczej zakładał on, że słowo to znane jest czytelnikom. W publikacji pojawił się także niemedyczny termin ''gorzałka'' z informacją, że znaczy on to samo co ''{{j|la|aqua vitae}}''. Pierwszy raz słowo ''gorzałka'' wystąpiło w [[słownik Murmeliusza|słowniku Murmeliusza]] opublikowanym zaledwie kilka lat wcześniej od pracy Falimirza, w 1528 r.{{r|Simpson}} Powstało ono w wyniku [[uniwerbizacja|uniwerbizacji]], zastępując wyrażenie ''gorzała woda'' → woda palna, zapalna, płonąca{{r|Bańkowski}}. W XVII w. ''wódka'' i ''gorzałka'' stały się synonimami, choć wcześniej ''wódka'' należała raczej do terminologii medycznej{{r|Simpson}}. Można przyjąć, że od czasu wydania utworu ''Wódka albo gorzałka'' przez [[Jurek Potański|Jurka Potańskiego]] w 1614 r. terminy te były używane wymiennie dla oznaczania destylowanych napojów alkoholowych przeznaczonych do rekreacyjnego picia. W obliczu utworzenia w Polsce (a także w Rosji) nowoczesnych przepisów prawnych w XX w. dotyczących produkcji alkoholu słowo ''gorzałka'' wypadło z użycia, stało się wkrótce określeniem potocznym i nieco przestarzałym, natomiast w powszechnym użyciu pozostała nazwa ''wódka''{{r|Simpson}}.
+We wczesnych polskich podręcznikach medycznych, jak ten pochodzący z Uniwersytetu Jagiellońskiego z 1368 r. czy w pracy Falimirza z 1534 r., mowa jest wprost o destylacie z wina. Dopiero na przełomie XVI i XVII w. pojawia się rozróżnienie na gorzałkę zbożową i owocową. Klonowic w utworze ''Roxolania'' ''{{j|la|vina cremata}}'' określa palonym [[Dionizos|Bachusem]] i [[Ceres (mitologia)|Ceres]], sugerując, że destylaty pozyskuje się również z przerobionych zbóż. W 1614 r. Potański już w języku polskim stwierdza, że gorzałka jest sporządzana z wina lub piwa. Od drugiej połowy XVI do połowy XIX w. zboża (żyto, pszenica) zdecydowanie dominowały jako surowiec do produkcji wódki w Polsce. Pewne polskie tradycyjne wódki owocowe przetrwały jednak do dziś, np. [[śliwowica]]{{r|Simpson}}.
+O miano ojczyzny wódki rywalizują dwa kraje – Polska i Rosja{{r|Graf}}. Nie można jednak wyznaczyć dokładnego momentu, w którym opracowano technikę produkcji wódki. Był to długi proces ewolucji destylowanego napoju. Nie można też uznać wódki za produkt przynależący bezsprzecznie do jednego narodu, jest ona owocem wymiany pomysłów i materiałów dokonywanej przez wielu sąsiadów i partnerów{{r|Simpson}}. Mimo tego anglojęzyczne publikacje na temat wódki najczęściej przedstawiają ją z rosyjskiego punktu widzenia, opisując wódkę rosyjską{{r|Simpson}}, a opinia publiczna, np. w USA, na ogół utożsamia wódkę z Rosją{{r|Schrad}}. W staraniach o ustalenie pierwszeństwa tradycji jednego kraju czasami podaje się wręcz absurdalne przedziały czasowe, w których miałaby zostać opracowana wódka (nawet VIII–XI w.){{r|Simpson}}, bądź wspomina o rzekomym werdykcie międzynarodowego sądu arbitrażowego{{r|Simpson}}{{odn|Родионов|2011|s=258–259}}.
+
+
+=== en: A History of Vodka (kniha Pochlebkina) – recepcia ===
+
+'''''A History of Vodka''''' ({{langx|ru|«История водки»}}, [[Romanization of Russian|Romanized]]: {{Transliteration|ru|Istoriya vodki}}) is a book by [[William Pokhlyobkin]]. Although the work had been finished in 1979, it wasn't published until 1991, just before the [[dissolution of the Soviet Union]]. The book is both an academic [[monograph]] and a nationalist polemic claiming that [[vodka]] originated in Russia.<ref name="Snow"/><ref>{{cite journal |last1=Jacobs |first1=Adrianne K. |title=V.V. Pokhlëbkin and the search for culinary roots in late soviet Russia |journal=Cahiers du monde russe |date=1 January 2013 |volume=54 |issue=1-2 |pages=165–186 |doi=10.4000/monderusse.7930}}</ref>
+
+The book was popular in Russia, and was the origin of the myth that Poland attempted to sue Russia in international court over the trade rights to the word "vodka". No evidence for such a lawsuit has been found.<ref name=Schrad /> In 1993 the book received the [[Langhe Ceretto Prize]].<ref>{{cite web|url=https://www.kommersant.ru/doc/2284205|title=Вкусные рассказы Вильяма Похлебкина|trans-title=Delicious Stories by William Pokhlyobkin|date=13 October 1996|website=[[Kommersant]]|language=ru|access-date=27 August 2025}}</ref>
+
+==The book==
+After years of what he claimed was painstaking research, Pokhlyobkin concluded that Russia's first grain-based vodka could have been [[distilled]] at the premises of the [[Chudov Monastery]] in the [[Moscow Kremlin]] by a monk called [[Isidore (inventor)|Isidore]] circa 1430. Apparently, the distillation technology spread to the city of [[Moscow]] itself in 1440s. Pokhlyobkin suggests that both [[prohibition]] and [[drunkenness]] are scourges which encourage one another. He suggests that irresponsible and uncultured ways of consuming vodka make people drunk, not vodka itself.<ref>{{cite web|url= https://www.latimes.com/archives/la-xpm-2006-apr-16-oe-tarta16-story.html |title= Vodka, elixir of the masses |work= Los Angeles Times |author= Joseph Tartakovsky| date= 2006-04-16 |accessdate= 2022-06-09 }}</ref>
+
+The later Russian editions include the 2005 softcover issue by [[Tsentrpoligraf]] ({{ISBN|5-9524-1895-3}}).
+
+===Reception===
+Three years after the publication the book was criticized by David Christian in ''[[Slavic Review]]''. He cast doubt on statistics presented in the book. In Christian's opinion, the definitions of such terms as distilling and state monopoly were so vague that it was hard to understand how Pokhlyobkin offered firm dates for their first appearance. The arguments about the first usage of the word "vodka" were marked as convoluted, messy, and repetitive, as well as sometimes self-contradictory and unconvincing.  Christian also pointed out at anti-capitalist polemics and [[Stalinist]] snobberies of the book.<ref>{{cite journal |last1=Christian |first1=David |title=Review: A History of Vodka. By William Pokhlebkin. Trans. Renfrey Clarke. New York: Verso, 1991. Dist. Routledge, Chapman and Hall, xvi, 222 pp. $29.95, hard bound. |journal=Slavic Review |date=1994 |volume=53 |issue=1 |pages=245–247 |doi=10.2307/2500349 |jstor=2500349}}</ref>
+
+George E. Snow, reviewing the book for the journal ''[[Russian History (Brill journal)|Russian History]]'' in 1993, describes the book as existing to support the position, for legal and political reasons, that vodka originated in Russia. Snow described the book as succeeding in this argument, despite some factual errors and other issues.<ref name="Snow">{{cite journal |last1=Snow |first1=George E. |title=Review of A History of Vodka |journal=Russian History |date=1993 |volume=20 |issue=1/4 |pages=265–266 |jstor=24657298 |issn=0094-288X}}</ref>
+
+Another criticism provided is that Pokhlyobkin improperly emphasized ''On the Combinations of Water with Alcohol'' by [[Dmitriy Mendeleyev]], as he used Mendeleyev's data in a speculative way to ascribe the eminent "biochemical and physiological properties" to solution of spirit and water.<ref>{{cite book | last =Дмитриев | first =И. С| script-title=ru:Национальная легенда: был ли Менделеев Д. И. создателем русской "монопольной" водки?|language=ru}}</ref>
+
+in 2014, Professor Mark Schrad demonstrated that much of the history contained in the book was likely fabricated by Pokhlyobkin. In particular, Pokhlyobkin claimed that he was commissioned to research the history of vodka as a result of an international trademark dispute filed by Poland against the Soviet Union for the exclusive right to use the term "vodka" in marketing, but in fact this trademark dispute never occurred. It is unclear why Pokhlyobkin fabricated this story. Additionally, Pokhlyobkin's sources for many of the other details in ''A History of Vodka'' could not be verified, leading Schrad to believe that these claimed sources likely never existed and casting doubt on the integrity and veracity of the entire work.<ref name=Schrad>{{Cite book |last=Schrad |first=Mark |title=Vodka Politics: Alcohol, Autocracy, and the Secret History of the Russian State |publisher=Oxford University Press |year=2014 |isbn=978-0-19-975559-2}}{{br}}Excerpt:{{br}} {{cite web |last1=Schrad |first1=Mark |title=Murder, intrigue, and the mysterious origins of vodka |url=https://www.salon.com/2013/08/24/murder_intrigue_and_the_mysterious_origins_of_vodka/ |website=[[Salon (website)|Salon]] |access-date=28 October 2025 |date=25 August 2013 |archive-url=https://web.archive.org/web/20261113025741/https://www.salon.com/2013/08/24/murder_intrigue_and_the_mysterious_origins_of_vodka/ |archive-date=13 November 2026 |url-status=live}}</ref>
+
+
+
+
+=== en: Prohibition in the Russian Empire and the Soviet Union ===
+
+'''Prohibition in the Russian Empire and the Soviet Union''' existed during 1914–1925. The Russian term is {{lang|ru|сухой закон}} ({{lang|ru|sukhoy zakon}}, {{literal translation|[[dry law]]}}).
+
+== Russian Empire ==
+The Tsars monopolized the sale of vodka in the 16th century. By the mid-17th century, one-third of the population's working men were indebted to the government's taverns, which generated substantial revenue. [[Peter the Great|Peter I]] used this debt to compel military service.<ref name="Fedun28092013">{{Cite web |last=Fedun |first=Stan |date=2013-09-28 |title=How Alcohol Conquered Russia - Stan Fedun - The Atlantic |website=[[The Atlantic]] |url=https://www.theatlantic.com/international/archive/2013/09/how-alcohol-conquered-russia/279965/ |archive-url=https://web.archive.org/web/20130928043353/https://www.theatlantic.com/international/archive/2013/09/how-alcohol-conquered-russia/279965/ |archive-date=2013-09-28 |access-date=2023-09-28 }}</ref>
+
+[[Prohibition]] was introduced under the rule of Tsar [[Nicholas II]] in 1914, at the outset of [[World War I]]. It banned the sale of [[hard liquor]]s, such as vodka, except in privileged establishments.
+
+This curtailment cost the government an estimated billion rubles annually. However, authorities believed the move was needed to improve wartime economic productivity, social orderliness, and military recruitment.<ref name=":0">{{Cite journal |date=February 1915 |title=How Prohibition Came to Russia: Interview with the Peasant-Born Millionaire Reformer, Tchelisheff |url=https://www.jstor.org/stable/i40239534 |journal=The New York Times Current History of the European War |issue=5 |pages=831–833 |issn=2641-0796 |via=JSTOR}}</ref><ref name="auto">{{Citation |last=Herlihy |first=Patricia |chapter=The Russian Vodka Prohibition of 1914 and Its Consequences |date=2017 |chapter-url=https://doi.org/10.1007/978-3-319-65361-7_12 |title=Dual Markets: Comparative Approaches to Regulation |pages=193–206 |editor-last=Savona |editor-first=Ernesto U. |access-date=2023-09-28 |place=Cham |publisher=Springer International Publishing |language=en |doi=10.1007/978-3-319-65361-7_12 |isbn=978-3-319-65361-7 |editor2-last=Kleiman |editor2-first=Mark A.R. |editor3-last=Calderoni |editor3-first=Francesco|chapter-url-access=subscription }}</ref> Michael Demitrovitch Tchelisheff, credited with leading the prohibition, opposed alcohol because he personally believed that drunkenness benefited autocratic rulers.<ref name=":0" /><ref>{{Cite web | title=1914 Nov 25 Michael Demetrovitch Tchelisheff by Dr Frank Crane - Newspapers.com™ | url=https://www.newspapers.com/article/the-buffalo-news-1914-nov-25-michael-dem/17353832/ | archive-url=https://web.archive.org/web/20250429233047/https://www.newspapers.com/article/the-buffalo-news-1914-nov-25-michael-dem/17353832/ | access-date=2026-08-10 | archive-date=2025-04-29}}</ref> He was also mayor of [[Samara]].<ref>{{Cite news |date=27 November 1914 |title=Prohibition That Prohibits |url=https://newspapers.swco.ttu.edu/bitstream/handle/20.500.12255/188241/Colorado_Record_1914_11_27.pdf |url-status=live |archive-url=https://web.archive.org/web/20250908084226/https://newspapers.swco.ttu.edu/bitstream/handle/20.500.12255/188241/Colorado_Record_1914_11_27.pdf |archive-date=8 September 2025 |access-date=8 September 2025 |work=Colorado Record |pages=8}}</ref>
+
+==Soviet Russia and the Soviet Union==
+[[File:1985 CPA 5686.jpg|thumb|Postage stamp of the USSR in 1985, "Sobriety is the norm of life"]]
+The Tsar abdicated following widespread protests regarding food shortages, which took place on Women's Day in March 1917. This precipitated the [[Russian Revolution of 1917]], during which time [[Vladimir Lenin]] rose to power.<ref name="auto"/>
+
+Lenin retained the prohibition, which remained in place through the [[Russian Civil War]] and into the period of [[Russian SFSR|Soviet Russia]] and the [[Soviet Union]]. However, following Lenin's death, [[Joseph Stalin]] repealed the prohibition in 1925 and brought back the state vodka monopoly system to increase government revenue.<ref name="Fedun28092013"/><ref>D. Christian, ''Prohibition in Russia 1914–1925.'' Australian Slavonic and East European Studies, vol. 9 (1995), pp. 89–108.</ref> On 4 October 1925 he signed into law the authorization of the sale of 40% grain alcohol. {{sfn|University of Minnesota|1932|p=229}}
+
+In the 1950s, there was a significant consumption of alcohol, particularly vodka, in the Soviet Union. Later, the government took various measures to shift the population's drinking habits toward wine and beer. Men typically drank dry or semi-dry wine, while women preferred sweet or semi-sweet varieties. The alcohol consumption in the Soviet Union never exceeded the normal levels seen in European countries, and at that time, alcohol consumption in Europe was even higher.<ref name = "aif">{{Cite news | date=May 4, 2025 |title=Меры по преодолению пьянства. Как антиалкогольная кампания подкосила страну |language=ru-ru |work=[[Argumenty i Fakty]] |url=https://aif.ru/money/market/mery-po-preodoleniyu-pyanstva-kak-antialkogolnaya-kampaniya-podkosila-stranu}}</ref>
+
+Following Stalin's death, the Soviet Union held three major anti-alcohol campaigns. The first was held during [[Nikita Khrushchev]]'s rule in 1958,<ref>{{cite web|url=http://www.ecsocman.edu.ru/images/pubs/2006/01/23/0000247470/011.ZAIGRAEV.pdf|archive-url=https://web.archive.org/web/20080229113140/http://www.ecsocman.edu.ru/images/pubs/2006/01/23/0000247470/011.ZAIGRAEV.pdf|url-status=dead|archive-date=February 29, 2008|title=Г.&nbsp;Г.&nbsp;Заиграев. Государственная политика как фактор алкоголизации населения (PDF)|access-date=30 March 2018}}</ref> the second during [[Leonid Brezhnev]]'s tenure in 1972,<ref>[http://www.inpravo.ru/data/base466/text466v514i147.htm Приказ Минздрава СССР ОТ 24.08.1972 №&nbsp;694 о мерах по дальнейшему усилению борьбы против пьянства и алкоглизма] {{Webarchive|url=https://web.archive.org/web/20090218001403/http://www.inpravo.ru/data/base466/text466v514i147.htm |date=2009-02-18 }} (там же приводится и постановление от 16 мая)</ref><ref>{{cite web|url=http://www.radiomayak.ru/doc.html?id=20813|title=Радио «Маяк»: Идейный компромисс для нетрезвеющего народа|access-date=30 March 2018|url-status=dead|archive-url=https://web.archive.org/web/20090525003342/http://www.radiomayak.ru/doc.html?id=20813|archive-date=25 May 2009}}</ref> and the third (and biggest) was held during [[Mikhail Gorbachev]]'s years from 1985 to 1988.<ref>Decree of the USSR Supreme Soviet Presidium "On the Increased Struggle against Hard Drinking and Alcoholism", May 16, 1985 (Указ Президиума Верховного Совета СССР «Об усилении борьбы с пьянством и алкоголизмом»)</ref>
+
+=== Prohibition from 1985 to 1988 ===
+On May 7, 1985, the Council of Ministers of the USSR adopted a resolution titled "On Measures to Overcome Drunkenness and Alcoholism, and to Eradicate Moonshine Brewing." The authorities were combating the rise in registered alcohol consumption—from 1960 to 1980, this figure (excluding [[moonshine]]) increased from 4.6 liters to 10.5 liters per person (actual consumption was estimated at 14 liters). Mortality rose from 6.9 per 1,000 people in 1964 to 10.8 in 1984.{{citation needed|date=July 2025}}
+
+On June 1, the sale of alcoholic beverages was restricted to between 2:00&nbsp;p.m. and 7:00 p.m on weekdays. These measures led to the closure of over 600 liquor production enterprises and prices for vodka, brandy, and wine were raised by 20 to 30 percent.<ref>{{cite report |url=https://www.cia.gov/readingroom/docs/CIA-RDP87T00787R000200200003-0.pdf |title=Gorbachev's Campaign Against Alcohol |author=<!-- not stated --> |date=April 1986 |publisher=CIA Directorate of Intelligence |location=United States |page= |access-date=8 September 2025 |archive-url=https://web.archive.org/web/20250409115642/https://www.cia.gov/readingroom/docs/CIA-RDP87T00787R000200200003-0.pdf |archive-date=9 April 2025 |url-status=live}}</ref> The campaign also dealt a serious blow to winemaking: vineyard areas decreased from 200,000 hectares to 168,000 hectares, and attempts were made to destroy the reserves of the famous Crimean winery [[Massandra Winery|Massandra]].{{citation needed|date=July 2025}}
+
+By 1984, the average per capita consumption of wine-based drinks, whether from grapes or other fruits, was 27 liters annually. However, following the anti-alcohol campaign, this figure dropped dramatically to just 3 liters per person.{{citation needed|date=July 2025}}
+
+As for strong alcoholic beverages like vodka and cognac, by the mid-1980s, the average consumption was around 10-11 liters per person per year. According to official data, following the anti-alcohol campaign, this dropped to 6 liters. In reality, however, there was no significant reduction in consumption.{{citation needed|date=July 2025}}
+
+Ironically, the primary challenges in obtaining alcohol were not faced by alcoholics but by ordinary citizens.{{citation needed|date=July 2025}}
+
+The results of the anti-alcohol campaign were similar to those seen in all societies where prohibition laws were enforced: the emergence of an illegal market, organized crime, counterfeit products, and the proliferation of dangerous substitutes. Some individuals even turned to narcotics. Moreover, the alcohol consumption model that had previously centered around wine and beer was disrupted.{{citation needed|date=July 2025}}
+
+The consequences of these changes were visible in economic and social data. Between 1985 and 1987, sugar sales rose by 18%, or 1.4 million tons, due to the increased demand for homemade alcohol. Additionally, there was an influx of [[ersatz good]]s, including windshield cleaner and laboratory-grade alcohol used for cleaning instruments, leading to cases of alcohol poisoning and even deaths.{{citation needed|date=July 2025}}
+
+In rural areas, home-distilled spirits ({{transliteration|ru|samogon}}) became widespread, with about 23% of the population engaging in its production.{{citation needed|date=July 2025}}
+
+Vodka in the USSR had always been expensive, as a significant portion of its price was due to [[excise taxes]], which were a major source of state revenue. By 1989, the Soviet government, according to the then-Minister of Finance [[Valentin Pavlov]], had lost out on 91.8 million rubles in revenue from alcohol (out of a total government income of 459 million rubles). The economic losses to the state were one of the key reasons behind the discontinuation of the anti-alcohol campaign in 1990.<ref name="aif" />
+
+As a result of the anti-alcohol campaign, life expectancy increased from 67.7 years in 1984 to 69.8 years in 1987, and mortality dropped from 10.8 per 1,000 people (1984) to 9.9 (1987). Alcohol sales revenue fell by 10.8 billion rubles (from 46.5 billion to 35.7 billion rubles). However, the restrictions sparked widespread public dissatisfaction, along with a recorded increase in drug addiction, substance abuse and bootleg moonshine production. In October 1988, under public pressure, the anti-alcohol campaign was effectively discontinued. Nevertheless, the restrictive laws formally remained in effect until 1990.<ref name = "kmr">{{Cite news |date=April 7, 2025 |title=Антиалкогольная кампания 1980-х годов в СССР |language=ru-ru |work=[[Kommersant]] |url=https://www.kommersant.ru/doc/7638965}}</ref>
+
+
+
+
+=== en: Prohibition – zoznam prohibícií 1. pol. 20. stor. ===
+
+The first half of the 20th century saw periods of prohibition of alcoholic beverages in several countries:
+* 1918 to 1920: [[Prohibition in Canada]] nationally, as well as in most provinces including:
+** 1901 to 1948 in [[Prince Edward Island]]<ref>{{cite book |url=https://books.google.com/books?id=k9lWztgWymgC&dq=prohibition+%22prince+edward+island%22%2C+alcohol&pg=PA21 |last=Heath |first=Dwight B. |date=1995 |title=International handbook on alcohol and culture |location=[[Westport, Connecticut]] |publisher=Greenwood Publishing Group |page=21 |isbn=978-0-313-25234-1 }}. There seems to be agreement in the literature for 1948 but various dates are given for the initiation of PEI's prohibition legislation; 1907 is the latest, while 1900, 1901 and 1902 are given by others.</ref>
+** 1919 to 1919 in [[Quebec]]
+* 1907 to 1992 in the [[Faroe Islands]]; limited private imports from Denmark were allowed from 1928
+* 1914 to 1925: [[Prohibition in the Russian Empire and the Soviet Union]]<ref>{{cite web |last1=Butov |first1=Mikhail |url=http://rbth.com/opinion/2014/08/15/sobering_effect_what_happened_when_russia_banned_booze_39045.html |title=Sobering effect: What happened when Russia banned booze |work=[[Russia Beyond]] |date=15 August 2014 }}</ref>
+* 1915 to 1935: [[Prohibition in Iceland]] (wine legal from 1922, but beer still prohibited until 1989)<ref>{{cite news |agency=[[Associated Press]] |url=https://www.nytimes.com/1988/05/11/world/beer-soon-for-icelanders.html |title=Beer (Soon) for Icelanders |work=[[The New York Times]] |date=May 11, 1988 }}</ref>
+* 1916 to 1927 in Norway (fortified wine and beer were also prohibited from 1917 to 1923) {{clarify|date=November 2020}}
+* 1919 in the [[Hungarian Soviet Republic]], March 21 to August 1; called {{lang|hu|szesztilalom}}
+* 1919 to 1932 in Finland (called {{lang|fi|kieltolaki}}, 'ban law')
+* 1920 to 1933: [[Prohibition in the United States]]
+
+After several years, prohibition failed in North America and elsewhere. [[Rum-running|Rum-running or bootlegging]] became widespread, and [[organized crime]] took control of the distribution of alcohol.  Distilleries and breweries in Canada, Mexico and the [[Caribbean]] flourished as their products were either consumed by visiting Americans or illegally exported to the United States.  [[Detroit]] and [[Chicago]] became notorious as havens for prohibition dodgers during the time known as the [[Roaring Twenties]] – 75% of all alcohol smuggled into the United States crossed the Detroit–[[Windsor, Ontario|Windsor]] border.<ref>{{cite web |url=https://www.clickondetroit.com/live-in-the-d/2020/01/28/prohibition-in-detroit-inside-the-citys-most-infamous-speakeasy/ |title=Prohibition in Detroit: Inside the city's most infamous speakeasy |publisher=[[WDIV-TV ]] |location=[[Detroit]] |date=28 January 2020 |access-date=23 February 2022 }}</ref> Prohibition generally came to an end in the late 1920s or early 1930s in most of North America and Europe, although a few locations continued prohibition for many more years.
+
+In [[list of countries with alcohol prohibition|some countries]] where the dominant religion forbids the use of alcohol, the production, sale, and consumption of alcoholic beverages is prohibited or restricted today.  For example, in [[Saudi Arabia]] and [[Libya]] alcohol is banned; in [[Pakistan]] and [[Iran]] it is illegal with exceptions.<ref>{{cite news |url=https://www.economist.com/international/2012/08/18/tipsy-taboo |title=Tipsy Taboo |newspaper=[[The Economist]] |date=18 August 2012 |access-date=11 July 2014 }}</ref>
+
+
+
+
+=== en: Prohibition in the United States – vybrané riadky (dátumy, denaturovaný lieh, účinky) ===
+
+The '''Prohibition era''' was the period from 1920 to 1933 when the United States prohibited the production, importation, transportation, and sale of [[alcoholic beverage]]s for non-medical usage. The alcohol industry was curtailed by a succession of [[State legislature (United States)|state legislatures]], and Prohibition was formally introduced nationwide under the [[Eighteenth Amendment to the United States Constitution]], ratified on January 16, 1919. Prohibition ended with the ratification of the [[Twenty-first Amendment to the United States Constitution|Twenty-first Amendment]], which repealed the Eighteenth Amendment on December 5, 1933.
+The Eighteenth Amendment passed in 1919 "with a 68 percent [[supermajority]] in the House of Representatives and 76 percent support in the Senate" and was [[ratified]] by 46 out of 48 states. Enabling legislation, known as the [[Volstead Act]], set down the rules for enforcing the federal ban and defined the types of alcoholic beverages that were prohibited. Not all alcohol was banned; for example, [[communion wine|religious use of wine]] was permitted. Private ownership and consumption of alcohol were not made illegal under federal law, but local laws were stricter in many areas, and some states banned possession outright.
+The [[United States Senate|U.S. Senate]] proposed the [[Eighteenth Amendment to the United States Constitution|Eighteenth Amendment]] on December 18, 1917. Upon being approved by a 36th state on January 16, 1919, the amendment was ratified as a part of the Constitution. By the terms of the amendment, the country went dry one year later, on January 17, 1920.
+On October 28, 1919, [[United States Congress|Congress]] passed the [[Volstead Act]], the popular name for the National Prohibition Act, over President [[Woodrow Wilson]]'s [[Veto power in the United States|veto]]. The act established the legal definition of intoxicating liquors as well as penalties for producing them. Although the [[Volstead Act]] prohibited the sale of alcohol, the federal government lacked resources to enforce it.
+Prohibition was successful in reducing the amount of liquor consumed, cirrhosis death rates, admissions to state mental hospitals for alcoholic psychosis, arrests for public drunkenness, and rates of absenteeism. While many state that Prohibition stimulated the proliferation of rampant underground, organized, and widespread [[The Mafia during Prohibition|criminal activity]], Kenneth D. Rose and Georges-Franck Pinard make the opposite claim that there was no increase in crime during the Prohibition era and that such claims are "rooted in the impressionistic rather than the factual". The highest homicide rate in the United States in the first half of the 20th century occurred during the years of prohibition, decreasing immediately after prohibition ended. By 1925, there were anywhere from 30,000 to 100,000 [[speakeasy]] clubs in New York City alone. Wet opposition talked of personal liberty, new tax revenues from legal beer and liquor, and the scourge of organized crime.
+On March 22, 1933, President [[Franklin Roosevelt]] signed into law the [[Cullen–Harrison Act]], legalizing beer with an alcohol content of 3.2% (by weight) and wine of a similarly low alcohol content. On December 5, ratification of the [[Twenty-first Amendment to the United States Constitution|Twenty-first Amendment]] repealed the Eighteenth Amendment. However, United States federal law still prohibits the manufacture of [[Distilled beverage|distilled spirits]] without meeting numerous licensing requirements that make it impractical to produce spirits for personal use.
+The dry crusade was revived by the national [[Prohibition Party]], founded in 1869, and the [[Woman's Christian Temperance Union]] (WCTU), founded in 1874. The WCTU advocated the prohibition of alcohol as a method for preventing, through education, abuse from alcoholic husbands. WCTU members believed that if their organization could reach children with its message, it could create a dry sentiment leading to prohibition. [[Frances Willard (suffragist)|Frances Willard]], the second president of the WCTU, held that the aims of the organization were to create a "union of women from all denominations, for the purpose of educating the young, forming a better public sentiment, reforming the drinking classes, transforming by the power of Divine grace those who are enslaved by alcohol, and removing the [[Dram shop|dram-shop]] from our streets by law". While still denied universal voting privileges, women in the WCTU followed Frances Willard's "Do Everything" doctrine and used temperance as a method of entering into politics and furthering other progressive issues such as prison reform and [[labor laws]].
+A particularly effective operator on the political front was [[Wayne Wheeler]] of the [[Anti-Saloon League]], who made Prohibition a [[wedge issue]] and succeeded in getting many pro-prohibition candidates elected. Coming from Ohio, his deep resentment for alcohol started at a young age. He was injured on a farm by a worker who had been drunk. This event transformed Wheeler. Starting low in the ranks, he quickly moved up due to his deep-rooted hatred of alcohol. He later realized to further the movement he would need more public approval, and fast. This was the start of his policy called 'Wheelerism' where he used the media to make it seem like the general public was "in on" on a specific issue. Wheeler became known as the "dry boss" because of his influence and power.
+Prohibition began on January 17, 1920, when the Volstead Act went into effect. In Indianapolis, Prohibition's arrival was marked by a jubilee service held by dry workers at the Central Christian Church under the auspices of the Prohibition Party, the Marion County W.C.T.U., the Indianapolis church federation, and the Anti-Saloon League; the first person arrested in the city for a Volstead Act violation was seized just five minutes after midnight for selling a glass of brandy. In New York City, an Associated Press report noted that at 12:05 a.m., four minutes after the amendment took effect, a Brooklyn café owner was arrested by an internal revenue inspector for selling brandy, with his bartender arrested a minute later; 100 revenue inspectors patrolled the white light district alongside the city's 15,000 policemen, causing saloonkeepers to close their doors "somewhat unceremoniously". A total of 1,520 Federal Prohibition agents (police) were tasked with enforcement.
+While the manufacture, importation, sale, and transport of alcohol was illegal in the United States, Section 29 of the Volstead Act allowed wine and cider to be made from fruit at home, but not beer. Up to 200 [[gallon]]s of wine and [[cider]] per year could be made, and some [[vineyard]]s grew grapes for home use. The Act did not prohibit the consumption of alcohol. Many people stockpiled wines and liquors for their personal use in the latter part of 1919 before sales of alcoholic beverages became illegal in January 1920.
+After the Eighteenth Amendment became law, [[rum-running|bootlegging]] became widespread. In the first six months of 1920, the federal government opened 7,291 cases for Volstead Act violations. In the first complete fiscal year (1921), the number of cases violating the Volstead Act jumped to 29,114 violations and would rise dramatically over the next thirteen years. By 1923 purveyors of moonshine in Chicago often smuggled alcohol inside hollowed-out loaves of [[rye bread]], leading the newspaper exposé to jocularly dub them "dough-runners".
+To prevent bootleggers from using industrial [[ethyl alcohol]] to produce illegal beverages, the federal government ordered the [[Denatured alcohol|denaturation of industrial alcohols]], meaning they must include additives to make them unpalatable or poisonous. In response, bootleggers hired chemists who successfully removed the additives from the alcohol to make it drinkable. As a response, the Treasury Department required manufacturers to add more deadly poisons, including the particularly deadly combination referred to (incorrectly) as "methyl alcohol": 4 parts [[methanol]], 2.25 parts [[pyridine]] base, and 0.5 parts [[benzene]] per 100 parts ethyl alcohol. 
+New York City medical examiners prominently opposed these policies because of the danger to human life. At least 10,000 people died from drinking denatured alcohol before Prohibition ended. New York City medical examiner [[Charles Norris (medical examiner)|Charles Norris]] believed the government took responsibility for murder when they knew the poison was not deterring consumption and they continued to poison industrial alcohol (which would be used in drinking alcohol) anyway. Norris remarked: "The government knows it is not stopping drinking by putting poison in alcohol ... [Y]et it continues its poisoning processes, heedless of the fact that people determined to drink are daily absorbing that poison. Knowing this to be true, the United States government must be charged with the moral responsibility for the deaths that poisoned liquor causes, although it cannot be held legally responsible."
+Prior to the 1920 implementation of the Volstead Act, approximately 14% of federal, state, and local tax revenues were derived from alcohol commerce. When the Great Depression hit and tax revenues plunged, the governments needed this revenue stream.{{sfn|Davis|2012|p=191}} Millions could be made by taxing beer. There was controversy on whether the repeal should be a state or nationwide decision. 
+On March 22, 1933, President [[Franklin Roosevelt]] signed an amendment to the Volstead Act, known as the [[Cullen–Harrison Act]], allowing the manufacture and sale of 3.2% beer (3.2% alcohol by weight, approximately 4% alcohol by volume) and light wines. The Volstead Act previously defined an intoxicating beverage as one with greater than 0.5% alcohol. Upon signing the Cullen–Harrison Act, Roosevelt remarked: "I think this would be a good time for a beer." According to a 2017 study in the journal ''[[Public Choice (journal)|Public Choice]]'', representatives from traditional beer-producing states, as well as Democratic politicians, were most in favor of the bill, but politicians from many Southern states were most strongly opposed to the legislation.
+The Eighteenth Amendment was repealed on December 5, 1933, with the ratification of the [[Twenty-first Amendment to the United States Constitution|Twenty-first Amendment to the U.S. Constitution]]. Despite the efforts of [[Heber J. Grant]], president of [[the Church of Jesus Christ of Latter-day Saints]], the 21 [[Utah]] members of the constitutional convention voted unanimously on that day to ratify the Twenty-first Amendment, making Utah the 36th state to do so, and putting the repeal of the Eighteenth Amendment over the top in needed voting.
+Factories were obligated by law to denature their alcohol with chemicals that made it difficult to drink safely. In turn, bootleggers paid off the federal chemists and hired their own to neutralize the toxins in the alcohol. Eventually, the lack of obedience to the laws of Prohibition frustrated the government. The government invested more in their scientific processes, creating new blends to increase the toxicity of the chemicals in the industrial alcohol. 
+The federal government eventually found a denaturing formula that bootleggers were unable to work around, through adding a large amount of methyl alcohol; at the time, there was no reliable method to completely detoxify it. Soon after, the Treasury Department, under the direction of President [[Calvin Coolidge]] and Congress, mandated that industrial alcohol contain their newly discovered blend. Illicit beverages became very lethal, even with the efforts of bootlegger chemists to remove threats. A very small amount of undiluted methyl alcohol could kill a human being, and the effects were quickly realized. In 1926 New York City, 585 people died from this government action. Over 5,000 fatalities from this poisoning, at least a 600% increase from the previous deaths from alcohol, were said to have resulted in the entire country. 
+According to a 2010 review of the academic research on Prohibition, "[o]n balance, Prohibition probably reduced per capita alcohol use and alcohol-related harm, but these benefits eroded over time as an organized black market developed and public support for [Prohibition] declined." One study reviewing city-level drunkenness arrests concluded that prohibition had an immediate effect, but no long-term effect. 
+Another study examining "mortality, mental health and crime statistics" found that alcohol consumption fell, at first, to approximately 30 percent of its pre-Prohibition level, but over the next several years, increased to about 60–70 percent of its previous level. The Eighteenth Amendment prohibited the manufacture, sale and transportation of intoxicating beverages, however, it did not outlaw the possession or consumption of alcohol in the United States, which would allow legal loopholes for consumers possessing alcohol.
+Research indicates that rates of cirrhosis of the liver declined significantly during Prohibition and increased after Prohibition's repeal. According to the historian Jack S. Blocker Jr., "death rates from cirrhosis and alcoholism, alcoholic psychosis hospital admissions, and drunkenness arrests all declined steeply during the latter years of the 1910s, when both the cultural and the legal climate were increasingly inhospitable to drink, and in the early years after National Prohibition went into effect." Studies examining the rates of [[cirrhosis]] deaths as a proxy for alcohol consumption estimated a decrease in consumption of 10–20%. 
+In one study of more than 30 major U.S. cities during the Prohibition years of 1920 and 1921, the number of crimes increased by 24%. Additionally, theft and burglaries increased by 9%, homicides by 13%, assaults and battery rose by 13%, drug addiction by 45%, and police department costs rose by 11.4%. This was largely the result of "black-market violence" and the diversion of law enforcement resources elsewhere. Despite the Prohibition movement's hope that outlawing alcohol would reduce crime, the reality was that the [[Volstead Act]] led to higher crime rates than were experienced prior to Prohibition and the establishment of a black market dominated by criminal organizations.
+A 2016 NBER paper showed that South Carolina counties that enacted and enforced prohibition had homicide rates increase by about 30 to 60 percent relative to counties that did not enforce prohibition. A 2009 study found an increase in homicides in Chicago during Prohibition. However, some scholars have attributed the crime during the Prohibition era to increased [[urbanization]], rather than to the criminalization of alcohol use. In some cities, such as [[New York City]], crime rates decreased during the Prohibition era. Crime rates overall declined from the period of 1849 to 1951, making this decrease in crime during the Prohibition period less likely to be attributed to the criminalization of alcohol alone.
+In 1930 the Prohibition Commissioner estimated that in 1919, the year before the Volstead Act became law, the average drinking American spent $17 per year on alcoholic beverages. By 1930, because enforcement diminished the supply, spending had increased to $35 per year. There was no inflation in this period. The result was an illegal alcohol beverage industry that made an average of $3 billion per year in illegal untaxed income.
+
+
+=== en: Eighteenth Amendment – text ===
+
+{{quote box|'''Section 1.''' After one year from the ratification of this article the manufacture, sale, or transportation of intoxicating liquors within, the importation thereof into, or the exportation thereof from the United States and all territory subject to the jurisdiction thereof for beverage purposes is hereby prohibited.
+'''Section 2.''' The Congress and the several States shall have concurrent power to enforce this article by appropriate legislation.
+'''Section 3.''' This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of the several States, as provided in the Constitution, within seven years from the date of the submission hereof to the States by the Congress.
+
+
+=== en: Twenty-first Amendment – text ===
+
+{{quote box|'''Section 1.''' The eighteenth article of amendment to the Constitution of the United States is hereby repealed.
+'''Section 2.''' The transportation or importation into any State, Territory, or possession of the United States for delivery or use therein of intoxicating liquors, in violation of the laws thereof, is hereby prohibited.
+
+
+=== en: Anti-Saloon League ===
+
+The '''Anti-Saloon League''', now known as the '''American Council on Addiction and Alcohol Problems''', is an organization of the [[temperance movement in the United States]]. Established initially as an [[Ohio]] state society, its influence spread rapidly. In 1895, it became a national organization and quickly rose to become the most powerful prohibition lobby in America, overshadowing the older [[Woman's Christian Temperance Union]] and the [[Prohibition Party]]. Its triumph was nationwide prohibition locked into the Constitution with passage of the [[Eighteenth Amendment to the United States Constitution|18th Amendment]] in 1919. It was decisively defeated when [[Prohibition in the United States|Prohibition]] was repealed in 1933.
+Founded in 1893 in [[Oberlin, Ohio]], it was a key component of the [[Progressive Era]] and was strongest in the [[Southern United States|South]] and rural [[Northern United States|North]], drawing support from [[Protestantism|Protestant]] ministers and their congregations, especially [[Methodism|Methodists]], [[Baptists]], [[Christian Church (Disciples of Christ)|Disciples]] and [[Congregationalism|Congregationalists]]. It concentrated on legislation, and cared about how legislators had voted, not whether they drank or not. 
+The league was the first modern pressure group in the United States organized around one issue. Unlike earlier [[Social movement|popular movements]], it utilized bureaucratic methods learned from business to build a strong organization. The league's founder and first leader, [[Howard Hyde Russell]], believed that the best leadership was selected, not elected. Russell built from the bottom up, shaping local leagues and raising the most promising young men to leadership at the local and state levels. This organizational strategy reinvigorated the [[Temperance movement in the United States|temperance movement]]. Publicity was handled by [[Edward Young Clarke]] and [[Mary Elizabeth Tyler]] of the [[Southern Publicity Association]].
+The most prominent leader was [[Wayne Wheeler]], although both Cherrington and [[William E. Johnson (prohibitionist)|William E. "Pussyfoot" Johnson]] were also highly influential and powerful. The league used [[pressure politics]] in legislative politics, which it is credited with developing. Howard Ball has written that the [[Ku Klux Klan]] and the Anti-Saloon League were both powerful pressure groups in [[Birmingham, Alabama]], during the Post-[[World War I]] period. A local newspaper editor at the time writes "In Alabama, it is hard to tell where the Anti-Saloon League ends and the Klan begins". During the May 1928 primary in Alabama, the League joined with Klansmen and members of the [[Woman's Christian Temperance Union]]. When an Alabama state senator proposed an anti-masking statute "to emasculate the order's ability to terrorize people", lobbying led by J. Bib Mills, the superintendent of the Alabama Anti-Saloon League, ensured that the bill failed.
+
+
+=== en: Wayne Wheeler ===
+
+'''Wayne Bidwell Wheeler''' (November 10, 1869 &ndash; September 5, 1927) was an American [[Lawyer|attorney]] and longtime leader of the [[Anti-Saloon League]]. The leading advocate of the [[Prohibition in the United States|prohibitionist]] movement in the late 1800s and early 1900s, he played a major role in the passage of the [[Eighteenth Amendment to the United States Constitution]], which outlawed the manufacture, distribution, and sale of alcoholic beverages.
+
+Wheeler was a native of [[Brookfield Township, Trumbull County, Ohio|Brookfield Township]] in [[Trumbull County, Ohio]], where he was raised on his family's farm. A childhood accident caused by an intoxicated hired hand gave Wheeler a lifelong aversion to alcohol. He used the story later to recruit converts to the prohibition movement and to promote a prohibition amendment to the U.S. Constitution. Wheeler graduated from high school in Sharon, Pennsylvania, received his teaching qualification, and taught for two years before becoming a student at [[Oberlin College]]. After graduating in 1894, Wheeler became an organizer for the [[Anti-Saloon League]]. He earned his [[bachelor of laws|LL.B.]] degree from [[Western Reserve University]] in 1898. In 1902, Wheeler became a leader of the Anti-Saloon League, and perfected a system of single-issue [[pressure politics]], including media campaigns and public demonstrations, to win enactment of laws limiting or banning the sale and consumption of alcohol.
+
+Wheeler's career hit its high point with the passage of the Eighteenth Amendment and the [[Volstead Act]] in 1920. As enforcement of Prohibition became increasingly difficult, federal agencies resorted to draconian measures including poisoning alcohol to try to dissuade people from consuming it. Wheeler's refusal to compromise, for example by amending Prohibition measures to allow for consumption of beer, made him appear increasingly unreasonable. His influence began to wane, and he retired in 1927.
+
+Soon after his retirement, Wheeler was beset by several tragedies. His wife was killed in an accidental kitchen fire, and his father-in-law had a fatal heart attack after trying unsuccessfully to aid her. Wheeler suffered from kidney disease, and died at a [[Sanitarium (healthcare)|sanitarium]] in [[Battle Creek, Michigan]], on September 5, 1927.
+
+==Early life and education==
+Wheeler was born on November 10, 1869, in [[Brookfield Township, Trumbull County, Ohio]], to Mary Ursula Hutchinson Wheeler and Joseph Wheeler. His nondrinking stance started while working on the farm, when an intoxicated hired hand accidentally stabbed Wheeler with a hayfork. As an adult, Wheeler turn
+
+
+=== en: Woman's Christian Temperance Union ===
+
+'''Woman's Christian Temperance Union''' ('''WCTU''') is an international [[Temperance movement|temperance]] organization. It was among the first organizations of women devoted to social reform with a program that "linked the religious and the secular through concerted and far-reaching reform strategies based on applied [[Christianity]]." It plays an influential role in the [[Temperance movement in the United States|temperance movement]]. Originating among [[women in the United States Prohibition movement]], the organization supported the [[Eighteenth Amendment to the United States Constitution|Eighteenth Amendment]] and was also influential in social reform issues that came to prominence in the [[Progressive Era]].
+
+The WCTU was originally organized on December 23, 1873, in [[Hillsboro, Ohio]], and, starting on December 26, [[Matilda Gilruth Carpenter]] led a successful campaign to close saloons in [[Washington Court House, Ohio]]. WCTU was officially declared at a national convention in [[Cleveland]], Ohio, November 18–20, 1874.
+
+It operated at an international level and in the context of religion and reform, including missionary work and [[women's suffrage]]. Two years after its founding, the American WCTU sponsored an international conference at which the International Women's Christian Temperance Union was formed. The World's Woman's Christian Temperance Union was founded in 1883 and became the international arm of the organization, which now has affiliates in [[Australi
+
+
+=== en: Al Capone ===
+
+'''Alphonse Gabriel Capone''' ({{IPAc-en|k|ə|.|ˈ|p|oʊ|n}}, {{respell|kə|POHN}}; {{IPA|it|kaˈpoːne|lang}}; January 17, 1899&nbsp;– January 25, 1947), sometimes known by the nickname "'''Scarface'''", was an American [[organized crime|gangster]] and [[businessman]] who attained notoriety during the [[Prohibition era]] as the co-founder and boss of the [[Chicago Outfit]] from 1925 to 1931. His seven-year reign as a [[crime boss]] ended when he was imprisoned at the age of 33.
+
+Capone was born in New York City in 1899 to [[Italian Americans|Italian immigrants]]. He joined the [[Five Points Gang]] as a teenager and became a [[bouncer]] in organized crime premises such as brothels. In his early twenties, Capone moved to Chicago and became a bodyguard of [[Johnny Torrio]], head of a criminal syndicate that [[rum-running|illegally supplied alcohol]]—the forerunner of the Outfit—and was politically protected through the [[Unione Siciliana]]. A conflict with the [[North Side Gang]] was instrumental in Capone's rise and fall. Torrio went into retirement after North Side gunmen almost killed him, handing control to Capone. Although Capone expanded the bootlegging business through increasingly violent means, his mutually profitable relationships with Mayor [[William Hale Thompson]] and the [[Chicago Police Department]] meant he seemed safe from law enforcement.
+
+Capone apparently reveled in attention, such as the cheers from spectators when he appeared at baseball games. He made donations to various charities and was viewed by many as a "modern-day [[Robin Hood]]". The [[Saint Valentine's Day Massacre]], in which seven people from rival gangs were murdered in broad daylight, damaged the public image of Chicago and Capone, leading influential citizens to demand government action and newspapers to dub Capone "[[Public enemy|Public Enemy]] No. 1".
+
+Federal authorities became intent on jailing Capone and charged him with twenty-two counts of [[tax evasion]]. He was convicted of five counts in 1931. During a highly publicized case, the judge admitted as evidence Capone's admissions of his income and unpaid taxes, made during prior and ultimately abortive negotiations to pay the government taxes he owed. He was convicted and sentenced to eleven years in [[Federal Bureau of Prisons|federal prison]]. After conviction, he replaced his [[Defense (legal)|defense]] team with experts in [[tax law]], and his grounds for appeal were strengthened by a [[U.S. Supreme Court]] ruling, al
+
+...4736139/capone_convicted/ |archive-date= October 29, 2017 |url-status= live |access-date= October 28, 2017}}</ref> and was sentenced a week later to 11 years in federal prison, fined $50,000 plus $7,692 for court costs, and was held liable for $215,000 plus interest due on his back taxes.<ref name="csenelv">{{cite news |url= https://news.google.com/newspapers?id=kTdWAAAA
+
+
+=== en: Prohibition in Iceland ===
+
+'''Prohibition in Iceland''' went into effect in 1915 and lasted, to some extent, until 1 March 1989 (since celebrated as "Beer Day"). The ban had originally [[prohibition of alcohol|prohibited all alcohol]], but from 1922 legalized wine and in 1935 legalized all alcoholic beverages except beer with more than 2.25% alcohol content. As in many other states with prohibition, "illegal brewing and smuggling of alcoholic beverages were widespread during the ban."
+
+According to one study, "Opposition to beer in Iceland was found to be strongest among [[Alþingi]] members from rural areas and traditional socialist parties. The most influential argument against beer alone was that adolescents are particularly susceptible to the temptation to drink beer. Opponents of the beer ban in Alþingi pointed out the peculiar nature of the law allowing hard liquor but prohibiting the weaker beverage. More liberal alcohol policies have increased the total amount of alcohol consumed in Iceland in recent years."
+
+==History==
+In a [[1908 Icelandic prohibition referendum|1908 referendum]], Icelanders voted in favour of a ban on all alcoholic drinks, going into effect 1 January 1915. In 1921, the ban was partially lifted after [[Spain]] refused to buy Iceland's [[Economy of Iceland#Imports and exports|main export]], fish, unless Iceland bought Spanish wines. The ban was then modified after a [[1933 Icelandic prohibition referendum|national referendum in 1933]] came out in favour of legalising [[Distilled beverage|spirits]]. Strong beer (with an [[Alcohol by volume|alcohol content]] of more than 2.25% ), however, was not included in the 1935 vote in order to please the [[Temperance movement|temperance lobby]]—which argued that beer would lead to more depravity, because it was cheaper than spirits.
+
+As [[Tourism|international travel]] brought Icelanders back in touch with beer, bills to legalise it were regularly moved in the Icelandic [[Althing|parliament]], but were shot down on technical grounds. Prohibition lost more support in 1985, when the [[Ministry of Justice and Ecclesiastical Affairs (Iceland)|Minister of Justice and Ecclesiastical Affairs]] (himself a [[teetotaler]]) prohibited pubs from adding legal spirits to legal non-alcoholic beer (called "pilsner" by Icelanders{{Citation needed|date=March 2013}}) to make a potent imitation of strong beer. Soon after, beer approached legalisation in parliament—a full turnout of the upper house of Iceland's parliament voted 13 to 8 to permit the sales, ending prohibition in the country.
+
+==Beer Day==
+Following the end of prohibition, some Icelanders have celebrated [[Beer Day (Iceland)|Beer Day]] on 1 March. Some people may take part in a "rúntur" ([[bar crawl]]), with a few bars staying open until 4:00&nbsp;a.m. the next day. The legalisation of beer remains a significant cultural event in Iceland as beer has become the most popular alcoholic beverage.
+
+==See also==
+{{portal|Iceland}}
+*[[Prohibition of alcohol]]
+*[[Beer Day (Iceland)]]
+*[[Brennivín]]
+*[[Beer in Iceland]]
+*[[Vínbúð]]
+
+
+
+
+=== fi: Kieltolaki (Suomi) – úvod, legislatíva, pašovanie ===
+
+'''Kieltolaki''' (aluksi nimeltään '''asetus alkoholipitoisten aineiden valmistuksesta, maahantuonnista, myynnistä, kuljetuksesta ja varastossapidosta''') oli Suomessa vuosina 1919–1932 voimassa ollut [[kieltolaki|alkoholijuomia koskenut kieltolaki]]. Tänä aikana Suomessa ei saanut myydä tai itse valmistaa [[Alkoholijuoma|alkoholijuomia]]. Viinan kotipoltto oli kielletty jo aiemmin, vuonna 1866.
+
+Kieltolain suora seuraus oli, että alkoholia alettiin [[Salakuljetus|salakuljettaa]] ulkomailta. Kieltolain voimaantulo liittyi [[yleinen äänioikeus|yleiseen äänioikeuteen]], sillä erityisesti naisäänestäjät kannattivat kieltolakia. Kieltolaki on usein nähty ”naisten lakina”. Alkoholin kielto oli myös yksi [[Suomen Sosialidemokraattinen Puolue|SDP:n]] [[Forssan ohjelma]]n sisältämistä vaatimuksista. Alkoholin saannin rajoittamisen kannalla ollut [[Santeri Alkio]] esitteli kieltolain vuonna 1919 ollessaan [[Kaarlo Castrénin hallitus|Castrénin hallituksen]] sosiaaliministerinä.
+
+Suomalaiset keräsivät adressin kieltolain kumoamiseksi keväällä 1931. Kieltolaki päätettiin lopulta kumota: [[Suomen kansanäänestys kieltolaista|29.–30. joulukuuta 1931 pidetyssä kansanäänestyksessä]] yli 70 prosenttia äänestäneistä äänesti lain kumoamisen puolesta. Kieltolaki päättyi 5. huhtikuuta 1932 klo 10, jolloin ensimmäiset [[Oy Alkoholiliike Ab|Oy Alkoholiliike Ab:n]] eli nykyisen Alkon myymälät avattiin.
+
+
+== Säätämishistoria ==
+{| class="wikitable"
+! Vuosi !! Tapahtuma
+|-
+| 1907 || Ensimmäinen yksikamarinen eduskunta hyväksyi kieltolain 31. lokakuuta 1907 yksimielisesti. Keisari ei vahvistanut lakia.
+|-
+| 1909 || Eduskunta hyväksyi uuden kieltolakiesityksen 15. maaliskuuta 1909. Vahvistus jäi jälleen saamatta.
+|-
+| 1911 ja 1914 || Kieltolakia yritettiin saada voimaan uudelleen, tuloksetta.
+|-
+| 1917 || Venäjän väliaikainen hallitus vahvisti kieltolain 29. toukokuuta 1917 Oskari Tokoin senaatin aikana.
+|-
+| 1919 || Laki astui voimaan 1. kesäkuuta 1919.
+|}
+
+[[Vuoden 1906 valtiopäiväjärjestys|vuoden 1906 eduskuntauudistuksen]] jälkeen Suomen ensimmäinen yksikamarinen eduskunta hyväksyi yleisen kieltolain yksimielisesti 31. lokakuuta 1907, mutta keisari ja suuriruhtinas [[Nikolai II]] ei sitä vahvistanut.
+Lain voimaantuloon mennessä Suomi oli itsenäistynyt ja käynyt sisällissodan. Lain hyväksymisestä oli kulunut lähes kaksitoista vuotta, ja sen kannatus oli ehtinyt heiketä.
+
+
+
+
+
+Uusi kieltolakiehdotus annettiin 15. maaliskuuta 1909, ja sen vahvisti vasta 29. toukokuuta 
+
+...keelle. Myös kirkkoviini oli sallittu, ja sen maahantuonnista vastasi Valtion Alkoholiliike.
+
+== Seuraukset ==
+[[File:Salakuljettajilta kieltolain aikana takavarikoitua alkoholia (musketti.M012-HK7968-1).jpg|thumb|Salakuljettajilta takavarikoitua alkoholia]]
+Raittiusväen suurin toivein odottama laki osoittautui välittömästi epäonnistuneeksi. Kun laillisia alkoholijuomia ei ollut saatavilla, kansalaiset ostivat alkoholinsa laittomilta markkinoilta, useimmiten väkevinä alkoholijuomina. Kieltolaki saikin Suomessa aikaan ennennäkemättömän viinan salakuljetuksen aikakauden, jota on kutsuttu myös [[pirtu]]<nowiki/>ajaksi. Alkoholia salakuljetettiin Suomeen alkuvuosina etupäässä [[Viro]]sta, myöhemmin myös [[Saksa]]sta ja [[Danzig]]ista. Takavarikoidun alkoholin määrä kasvoi vuosi vuodelta ja ylitti vuonna 1930 jo miljoonan litran rajan. Yksi ainoa laiva saattoi tuoda maahan kerralla yhtä paljon [[Väkiviina|väkiviinaa]] kuin poliisi sai koko vuoden aikana takavarikoiduksi. Tunnettuja salakuljettajia olivat muun muassa [[Algoth Niska]] ja [[Hjalmar Mäkelä]]. Maaseudulla kieltolain noudattami
+
+
+=== no: Brennevinsforbudet ===
+
+'''Brennevinsforbudet''' ble innført i [[Norge]] ved et [[Stortinget|stortingsvedtak]] i [[desember]] [[1916]], og var først et midlertidig [[forbud]] i forbindelse med jule- og nyttårshøytiden. Før Stortinget rakk å oppheve forbudet i begynnelsen av [[1917]], kom en felles henvendelse fra [[Politimester|politimestrene]] i de tre største byene ([[Oslo|Kristiania (Oslo)]], [[Trondheim]] og [[Bergen]]), som ba om at forbudet skulle fortsette. Stortinget forlenget forbudet mot [[brennevin]]somsetning,  og fulgte opp med forbud mot [[øl]] i klasse 3 (25. mai 1917 – okt. 1920) og 2 (28. juni 1917 – jun. 1919), samt forbud mot [[hetvin]] (fra 28. juni 1917). Hetvinsforbudet ble opphevet i [[1923]]. Brennevinsforbudet ble opphevet i 1927 etter en [[Folkeavstemning om fortsatt brennevinsforbud|folkeavstemning]] i [[1926]].
+
+==Folkeavstemningen i 1919==
+{{Utdypende artikkel| Folkeavstemning om brennevinsforbud}}
+Søndag den 5. og mandag den 6. oktober [[1919]] ble det avholdt en folkeavstemning om fortsatt forbud – («lovfestet varig forbud mot tilvirkning, innførsel og omsetning av brennevin og sterk vin»). Det ble avgitt 794&nbsp;000 stemmer (66,2&nbsp;% fremmøte). Ved avstemningen ble det et klart flertall ''for'' fortsatt forbud mot omsetning av brennevin og hetvin. 
+*489&nbsp;000 stemmer eller 62 prosent var for forbud
+*305&nbsp;000 stemmer eller 38 prosent var mot.
+
+Forbudet fikk størst tilslutning på [[Vestlandet]], [[Sørlandet]] og i [[Nord-Norge]]. Aller størst var tilslutningen i [[Møre og Romsdal]] (88,0%) og i [[Rogaland]]. Lavest var tilslutningen på det sentrale [[Østlandet]] ([[Oslo]] 21,0&nbsp;%).
+
+==Problemer med handelspartnere==
+Norge fikk etter hvert handelspolitiske problemer med «vinlandene» i [[Europa]]. Vin- og brennevinsprodusentene i [[Frankrike]], [[Spania]] og [[Portugal]] mistet markedsmuligheter. Disse landene, som også solgte hetvin og brennevin til Norge, var også Norges beste [[fisk]]ekunder. Responsen fra dem var å legge høye [[toll]]satser på norsk fisk, slik at eksporten etter hvert nærmest stoppet opp. Dette var en hovedårsak til at inntektsmulighetene ble mye dårligere for fiskere og fisketilvirkere etter 1920. Norske myndigheter forsto etterhvert at noe måtte gjøres for å redusere de utilsiktede bivirkningene med forbudet.
+
+==Opprettelse av Vinmonopolet==
+Da forbudet ble innført, foregikk omsetningen av brennevin - som på den tiden utgjorde 80&nbsp;% av alkoholomsetningen - i såkalte [[samlag]]. Dette var utsalgssteder med kommunal bevilling. Da forbudet mot brennevin ble innført, ble det straks et spørsmål om hvor omsetningen av de lovlige varene skulle skje. [[Avholdsbevegelsen]] ønsket å legge denne omsetningen inn under kommunale samlag, som gjennom lokale avstemninger så skulle forsøkes lagt ned.
+
+Motstanderne av forbudet ønsket imidlertid å sikre at det også i fremtiden skulle bli omsetning av øl og vin over hele landet. De norske handelspartnerne var også bekymret for at omsetningen av vanlig vin skulle hindres av kommunale bestemmelser. Som et slags kompromiss, delvis etter mønster fra [[Systembolaget|Sverige]], ble det vedtatt å opprette et monopolutsalg med private aksjonærer, men under statlig kontroll. [[Vinmonopolet]] ble etablert i [[1922]], med utsalgssteder i større byer.
+
+==Opphevelse av hetvin- og ølforbudet==
+Opprettelsen av vinmonopolet var ikke tilstrekkelig til å hindre handelsproblemene for fiskeindustrien.  Forbudet mot øl i klasse 2 og 3 skapte også problemer for [[bryggeri]]næringen. Sammen med andre negative følger av forbudene førte dette til opphevelse av forbudene mot hetvin og øl i [[1923]].
+
+==Utilsiktede konsekvenser av forbudene==
+[[Fil:I forbudets dage i Norge 1925 - no-nb digifoto 20140611 00089 blds 03806.jpg|thumb|«I forbudets dage i Norge [[1925]]», humoristisk [[postkort]] med blant annet kanner for [[hjemmebrent]]. 1916-1927 var det i Norge [[forbud]] mot produksjon, import, transport, omsetning og skjenking av [[brennevin]]. {{byline| utgiver: Wexahl, Horten / [[Nasjonalbiblioteket]]}}]]
+
+I tillegg til handels- og bryggeriproblemene førte forbudene til mange [[utilsiktede konsekvenser|utilsiktede bivirkninger]].
+
+===Smugling===
+Forbudene førte til svært omfattende [[smugling]] av brennevin. Særlig langs kysten i sør (med kort avstand til [[Danmark]] eller [[Sverige]]), ble det etablert smuglerhavner som også sørget for videre distribusjon. Så omfattende var denne trafikken at det i den senere tid er fremmet seriøse forslag om opprettelse av et nasjonalt smuglermuseum i [[Son]]. 
+I vittighetsbladet ''[[Hvepsen]]'' ble det i [[1924]] trykket et lite dikt om Son:
+
+::''Soon er Norges fagreste idyl, san.''
+::''Der er roser, sladder, fisk og fyld, san.''
+::''Der saa let man finder''
+::''søte smaa veninder, &ndash;''
+::''det er vort berømte forbuds skyld, san.''
+::''Politi, san, er man fri, san,''
+::''hovednæringsvei er smugleri, san.''
+Forfatteren [[Arthur Omre]] (1887–1967), som bodde i Son en tid, deltok i smuglertrafikken. Han var stadig på flukt fra [[politi]]et og [[Toller (yrke)|toller]]e, og ble omsider tatt, dømt og [[Fengsel|fengslet]] i [[1933]]. Det er dette miljøet han skildrer i sin gjennombruddsroman «Smuglere», som ble utgitt i [[1935]]. [[Film]]en «Smuglere» ([[1968]]) baserer seg på denne romanen.
+
+Det var også flere drukningsulykker i forbindelse med smuglertrafikken til sjøs.
+
+===Hjemmebrenning og vinlegging===
+Forbudene førte til en kraftig oppblomstring av [[Hjemmebrent|hjemmebrenning]] rundt om i landet{{tr}}. I tillegg ble det svært populært å legge vin til hjemmebruk{{tr}} ''(noe som var lovlig)''.
+
+
+
+
+=== en: Prohibition in Canada – úvod a tabuľka provincií ===
+
+'''Prohibition in Canada''' was a ban on [[alcoholic beverage]]s that arose in various stages, from local municipal bans in the late 19th century (extending to the present in some cases), to provincial bans in the early 20th century, and national prohibition (a temporary wartime measure) from 1918 to 1920. The relatively large and powerful beer and alcohol manufacturing sector, and the huge working class that purchased their products, failed to convince any of the governments to reverse their stance on prohibition. Most provinces repealed their bans in the 1920s, though alcohol was illegal in [[Prince Edward Island]] from 1901 to 1948. By comparison, the ''[[Ontario Temperance Act]]'' was in effect from 1916 to 1927.
+
+As legislation prohibiting the consumption of alcohol was repealed, it was typically replaced with regulation imposing restrictions on the sale of alcohol to minors, and with [[excise]] taxes on alcoholic products.
+
+
+{| class="wikitable sortable"
+|-
+! Province/territory
+! Provincial prohibition enacted
+! Repealed
+|-
+| [[Northwest Territories]]
+|1874
+|1891
+|-
+| rowspan="2" |[[New Brunswick]]
+| 1856
+|1856
+|-
+|1917
+|1927
+|-
+| [[District of Keewatin]]
+| 1876
+| 1905
+|-
+| [[Prince Edward Island]]
+| 1901
+| 1948
+|-
+| [[Saskatchewan]]
+| 1915
+| 1924
+|-
+| [[Alberta]]
+| 1916
+| 1923
+|-
+| [[Manitoba]]
+| 1916
+| 1921
+|-
+| [[Ontario]]
+| 1916
+| 1927
+|-
+| [[British Columbia]]
+| 1917
+| 1921
+|-
+| [[Dominion of Newfoundland|Newfoundland]] (not part of Canada until 1949)
+| 1917
+| 1924
+|-
+| [[Yukon]]
+| 1918
+| 1920
+|-
+| [[Quebec]]
+| None{{efn|Prohibition was proposed in a law adopted in 1918, and was supposed to come into effect on May 1st, 1919, but was never fully implemented owing to [[1919 Quebec prohibition referendum|a referendum]] legalizing the sale of light beers and wines before the ban came into effect. Only the sale of spirits would be criminalized, between 1919 and 1921.}}
+|
+|-
+| [[Nova Scotia]]
+| 1916 (full province)
+| 1930
+|}
+
+{{notelist}}
+
+After the First World War, opponents of prohibition claimed that too many people were ignoring the law and drinking illegally, and that prohibition contributed to the expansion of organized crime and violence. The new slogans were 'Moderation' and 'Government Regulation.' Moreover, the denominations of Presbyterianism, Methodism, and Congregationalism voted to merge as the [[United Church of Canada]], to create a stronger liberal voice. The possibility of new revenue led several provinces to introduce government control on the sale of alcohol and by the mid-1920s prohibition was fighting a losing battle.
+
+Quebec adopted a prohibition law in 1918, that was supposed to come into effect in May 1919, but, following a [[1919 Quebec prohibition referendum|referendum in April 1919]], allowed nonetheless the sale of light beer, cider, and wine in hotels, taverns, cafés, clubs, and corner stores. Quebec had a more liberal system than most places in North America at the time. As such, prohibition never fully came into effect in Quebec. Two years later, faced with extensive smuggling of hard liquors, the province legalized the sale of spirits in government run stores. A convenient train ride from the [[East Coast of the United States|eastern seaboard of the United States]], Quebec became a mecca for thirsty Americans, even inspiring the song "Hello Montreal."
+
+Nova Scotia had adopted a form of prohibition in the Nova Scotia Temperance act of 1910, which applied to the entire province except Halifax. Halifax was added in 1916 making the full province dry, at least legally. Its seaport culture lessened support for the ban and also made its enforcement difficult. It was dropped in 1930 after a 31 October 1929 referendum.
+
+From 1921 to 1925, five provinces repealed prohibition, usually after conducting a [[Referendums in Canada|referendum]] on dropping prohibition. New Brunswick and Ontario dropped it in 1927. Nova Scotia dropped it in 1930.
+
+British Columbia's new law initially allowed only sale of liquor in [[BC Liquor Stores|special liquor stores]]. Public drinking remained illegal until 1925, when "beer by the glass" legislation permitted beer parlours to open in hotels.
+
+A [[1923 Alberta prohibition plebiscite|prohibition plebiscite]] was conducted in Alberta on 3 November 1923, and a majority voted in favour of replacing prohibition. In 1924 Alberta replaced prohibition with government-store sales of beer, wine and hard liquor, and licensed beer "parlours" selling beer under strict conditions.
+
+Saskatchewan held a referendum on 16 July 1923 and repealed prohibition in 1924, replacing it with government sale of liquor.
+
+Prince Edward Island was the last province to repeal prohibition in 1948.
+
+Despite the lifting of provincial prohibition laws, it still remained illegal for most types of liquor to be shipped across provincial borders, under the Importation of Intoxicating Liquors Act, into the 21st century. 
+
+=== Library of Congress – záznam fotografie (https://www.loc.gov/item/99405169/, JSON stiahnutý 2026-12-12) ===
+title : [New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the height of prohibition]
+date : 1921 (created_published: [1921?])
+rights_advisory : No known restrictions on publication.
+reproduction_number : LC-USZ62-123257 (b&w film copy neg.); digitálne ID cph.3c23257
+notes : Forms part of: New York World-Telegram and the Sun Newspaper Photograph Collection (Library of Congress). Title devised by Library staff using information from photo slug.
+Commons: File:New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the height of prohibition LCCN99405169.jpg (aj .tif); kópia File:5 Prohibition Disposal(9).jpg (5120 × 4070 px, „Public domain“, autor neznámy).
