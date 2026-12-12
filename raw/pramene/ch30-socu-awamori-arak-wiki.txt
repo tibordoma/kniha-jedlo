@@ -1,0 +1,92 @@
+Šóču, awamori, arak – výťahy z Wikipédie (ku kap. 30). Stiahnuté 2026-12-12.
+(a) Wikipedia (en): Shōchū. (b) Wikipedia (en): Awamori. (c) Wikipedia (ja): 泡盛 (cituje 『李朝実録』 1981, s. 574, 580, 588; 萩尾 2016, s. 25; 佐久本 1976, s. 25; 徳川実紀 1904, s. 335 a 647). (d) Wikipedia (en): Arrack.
+
+-- (a) Shōchū – History
+Shōchū production has been historically attested to since the 16th century. When the missionary [[Francis Xavier]] visited [[Kagoshima Prefecture]] in 1549, he recorded that "the Japanese drink arak is made from rice [...] but I have not seen a single drunkard. That is because once inebriated they immediately lie down and go to sleep."
+
+The oldest existing direct reference to shōchū in Japan can be found at [[Kōriyama Hachiman shrine]] in [[Isa, Kagoshima]]. There, two carpenters working on the shrine in 1559 inscribed the following graffiti on a wooden plank in the roof: "The high priest was so stingy he never once gave us shōchū to drink. What a nuisance!"
+
+From these early times through to the [[Edo period]] shōchū was produced throughout Japan in the traditional [[#Kasutori shōchū|kasutori]] way, using single pot distillation. During the [[Meiji period]], the [[column still]] was introduced to Japan from Great Britain, making affordable mass production of high-purity multiply distilled shōchū possible during a time of chronic rice shortages. Shōchū made the traditional way was called "old-style shōchū" and that produced using the new multiple-distillation machinery "new-style shōchū."
+
+In the early 20th century, Hajime Katahira (1884–1936), Minosuke Kurose (1882–1967), and Tsunekichi Kurose (1885–1925) in Kasasa Village in Kagoshima Prefecture established the Kurose Toji Guild. Through their experience in both Okinawan Awamori and sake production, these men revolutionized traditional shochu production through the introduction of black koji (''A. awamori'') and multi-stage fermentation. Prior to this multistage fermentation process, shochu was made in the donburi style with both koji inoculated grains and the main ingredients added to a single fermentation.
+
+-- (b) Awamori – History a Production
+==History==
+[[File:Awamori at Miyakojima01s3s4500.jpg|thumb|Bottled ''awamori'' displayed in a shop]]
+''Awamori'' owes its existence to Okinawa's trading history. It originates from the Thai drink ''[[lao khao]]''. The technique of distilling reached [[Ryukyu Kingdom]], today's Okinawa, from the [[Ayutthaya Kingdom]] (roughly present-day [[Thailand]]) in the 15th century, a time when Okinawa served as a major trading intermediary between Southeast Asia, China, and Japan. The Okinawans refined the distillation process, incorporating techniques from nearby countries, making it more suitable for the subtropical climate and incorporating the unique local black [[Aspergillus oryzae|koji]] mold. From the 15th to 19th century, ''awamori'' was sent as a tribute to Okinawa's powerful neighbors, to the [[shogun]] during the [[Edo period]], and was served to show hospitality to envoys from China. Strict control for the production and sale of ''awamori'' was implemented by the Ryukyu government, which only allowed the upper classes consumption and serving overseas dignitaries, including Commodore [[Matthew C. Perry]].
+
+Since Okinawa's return to Japan in 1972, ''awamori'' had been labelled as "second class ''shochu'' (焼酎乙類)," but from April 1983, awamori was allowed to be labelled as "authentic ''awamori'' (本場泡盛)." Furthermore, in June 1995, "Ryukyu" was registered as a [[Geographical indication|geographical indication (GI)]] for distilled spirits by the [[National Tax Agency]] of Japan, and since 2004, awamori produced in Okinawa has been labeled "Ryukyu Awamori."
+
+In 2017, facing declining sales in the home market, three of Okinawa's prominent ''awamori'' distilleries combined their efforts to introduce ''awamori''} to overseas markets, specifically to the US and Europe. The product, branded Ryukyu 1429, made its UK debut in June 2019.
+
+==Production==
+Although ''awamori'' is a distilled rice spirit, it differs from Japanese ''[[Shōchū|shochu]]'' in several ways. ''Awamori'' is made in a single fermentation of ''koji'' while ''shochu'' is usually made by two-step fermentation of ''koji'' and main ingredients such as sweet potatoes, barley and rice. Furthermore, ''awamori'' uses Thai-style, long-grained [[Indica rice|indica]] rice rather than the short-grained [[Japanese rice|japonica]] usually used in ''shochu'' production. Finally, ''awamori'' exclusively uses black ''koji'' mold (''[[Aspergillus luchuensis]]'') indigenous to Okinawa, while Japanese ''shochu'' uses white (''A. luchuensis'' var. ''kawachii''), black (''[[Aspergillus awamori]]''), and yellow (''[[Aspergillus oryzae]]'') ''koji'' molds.
+
+-- (c) ja 泡盛 – 歴史 (doslovne)
+=== 歴史 ===
+酒の蒸留技術は[[14世紀]]後半から[[15世紀]]頃に[[タイ王国|シャム国]]（現在の[[タイ王国|タイ]]）から[[琉球諸島|琉球]]に伝えられた。それとともに蒸留器、[[タイ米]]、貯蔵用の[[甕]]などがもたらされた。琉球の気候に最適な[[アワモリコウジカビ|黒麹菌]]の導入などの改良によって、新たな蒸留酒、つまり泡盛が誕生したと考えられている。
+
+[[1460年]]、[[第一尚氏王統]]の[[尚泰久王]]が[[李氏朝鮮]]に使者を派遣した時、朝鮮国王・[[世祖 (朝鮮王)|世祖]]に[[天竺]]酒を贈っている{{sfn|『李朝実録』|1981|p=574}}。天竺酒の製法について、「桄榔樹の漿、焼きて酒を成す」{{sfn|『李朝実録』|1981|p=580}}と記されているので、[[サトウヤシ]]（桄榔）を原料としたヤシ酒（蒸留酒）、おそらく[[アラック]]のようなものだったのであろうと考えられる。
+
+また、1478年、朝鮮漂着民が[[沖縄本島]]の[[那覇市|那覇]]での見聞として、清酒、濁酒、さらに南蛮酒があり、この南蛮酒の味は、朝鮮の焼酒のようであるとの記述がある{{sfn|『李朝実録』|1981|p=588}}。
+
+[[1534年]]、明からの[[冊封使]]・陳侃が琉球に赴いた時の記録『陳侃使録』に、「南蛮（南番）酒」のことが記されている。この南蛮酒は[[タイ王国|暹羅]]（シャム、タイ）からもたらされたものであり、醸法は[[中国]]の露酒であると記されている。
+
+米を原料とした蒸留酒が沖縄でいつ造られるようになったのかは定かではない。[[東恩納寛惇]]が1941年の『泡盛雑考』等の論考で、タイには類似の蒸留器が見られたことから、「[[ラオロン]]」が起源ではないかと推測して以来、この説が有力である{{sfn|萩尾|2016|p=25}}{{sfn|佐久本|1976|p=25}}。
+
+泡盛は、15世紀から[[19世紀]]まで、奉納品として中国と日本の権力者に献上されていた。日本へは、[[1609年]]の[[琉球侵攻]]により琉球を実質的に支配していた[[薩摩藩]][[島津氏]]を通して[[江戸幕府]]に献上された。最も早い例としては、『[[徳川実紀]]』の[[慶長]]17年（1612年）[[12月26日 (旧暦)|12月26日]]の条及び慶長19年（1614年）[[7月19日 (旧暦)|7月19日]]の条にそれぞれ[[島津家久]]が琉球酒二壺を献じたとの記録がある
+
+-- (c) ja 泡盛 – po vojne (doslovne)
+沖縄戦では多くの酒造場が被害を受け、終戦後には原料の米も食料用すら不足する状態で泡盛の製造ができなくなり、燃料用アルコールを飲む者までいたという。
+
+米軍統治下では酒造りは禁止されていたが、実際はイモや糖蜜、[[ソテツ]]などを原料とする密造酒が作られていた。[[琉球列島米国軍政府|米国軍政府]]は後任の酒造所の必要性を認めて1946年に官営の酒造工場（酒造廠）5か所を設置した。問題は沖縄戦の影響で各酒蔵で黒麹が消失していたことにあった。しかし、本島南部の咲元酒造（当時の名は佐久本酒造場）が焼け残っていた筵から黒麹の培養に成功し、これを各酒造場に供給したため泡盛造りも徐々に復興した。このため、咲元酒造の当時の2代目の佐久本政良は「泡盛復興の父」と呼ばれる
+
+-- (d) Arrack – úvod, etymológia, história
+'''Arrack''' is a [[Distillation|distilled]] [[alcoholic drink]] typically produced in [[India]], [[Sri Lanka]], and [[Southeast Asia]], made from the [[Fermentation (food)|fermented]] sap of coconut flowers or [[sugarcane]], and also with grain (e.g., [[red rice]]) or [[fruit]] depending upon the country of origin. It is sometimes spelled '''arak''',{{sfn|Dobbin|1996|p=54}} or simply referred to as 'rack or 'rak. In [[Keralam]], coconut blossom arrack is called "chaaraayam" in [[Malayalam]]. In some Northern parts of India, sugarcane arrack is colloquially called "[[desi daru]]" in [[Hindi]].
+
+There are two primary styles of arrack that are very different from one another: ''Batavia arrack'' is often clear in color but has a flavor profile more similar to dark rum, with a distinctive "funk" or "hogo" imparted to it from fermented red rice. Sri Lankan (Ceylon) arrack, by contrast, is a more refined and subtle spirit. It has hints of cognac and rum character and a wealth of delicate floral notes. Both styles are also made "in-house" by local citizenry and can be more akin to [[moonshine]] in their presentation.
+
+==Etymology==
+The word derived from the [[Arabic language|Arabic]] word ''[[Arak (drink)|arak]]'' ([[wikt:عرق|عرق]], ''ʿaraq''), meaning 'distillate'. In the [[Eastern Mediterranean]], the term ''arak'' is usually used for liquor distilled from [[grape]]s and flavored with [[anise]].
+
+The word "arrack" has been considered by some experts to be derived from ''[[areca nut]]'', a palm seed originating in India from the [[Areca|areca tree]] and used as the basis for many varieties of arrack. In 1838, Samuel Morewood's work on the histories of liquors was published. On the topic of arrack, he wrote that "The word arrack is decided by philologers to be of Indian origin; and should the conjecture be correct, that it is derived from the areca-nut, or the arrack-tree, as [[Engelbert Kaempfer|Kaempfer]] calls it, it is clear, that as a spirit was extracted from that fruit, the name was given to all liquors having similar intoxicating effects." He goes on to explain that the word ''areca'' comes from the Telinga dialect of [[Sanskrit]], which means that "the term areca, or arrack," used throughout the region, "may be fairly traced" back to India. He notes several examples of the word and its derivatives among other ethnic groups: the [[Tungusic peoples|Tungusians]], [[Kalmyks|Calmucks]], and [[Kyrgyz people|Kirghizes]] use the terms "arrack" or "rak", and the [[Ossetians]] "applied the word 'Arak' to denote all distilled liquors".
+
+==History==
+[[Strabo]] reports Indians made a beverage from rice known as arak. Arrack predates all "[[New World]]" spirits, as it is a parent to [[cachaça]] (which was, in turn, the parent of [[rum]], rhum agricole, and ron). Genoese merchants made the spirit as a byproduct of their sugar cane production in the [[Canary Islands]]. In addition to making sugar, they produced arrack instead of importing it for their growing list of customers. Other early arrack was distilled from molasses and water, using dried cakes of red rice and botanicals that contained yeast and other fungi to trigger the fermentation process (this technique can be traced back thousands of years to China and even predates the birth of distillation). It is also claimed to have been distilled in India in 800 BCE, but while [[palm wine]] and fermented sugarcane drinks were being made around this time, not all believe that formal distillation was taking place.
+
+Outside Asia, the spirit was a common ingredient in the proliferation of Indian alcoholic [[Punch (drink)|punch]], and was particularly popular in Holland and Sweden. It was the first distilled spirit consumed in colonial America, in the colonies of [[New Sweden]] and [[New Netherland]], but is now mostly confused with the more common and similar spelled anise-flavored spirit [[Arak (drink)|arak]].
+
+{{anchor|polysemy}}Regardless of the exact origin, arrack has come to symbolize a multitude of largely unrelated, distilled alcohols produced throughout [[Asia]] and the eastern Mediterranean. This is largely due to the proliferation of distillation knowledge throughout the Middle East during the 14th century. Each country named its own alcohol by using various [[Latin alphabet]] forms of the same word that was synonymous with distillation at the time
+
+-- (d) Arrack – Batávia a Srí Lanka
+===Indonesia (Batavia) arrack===
+Within Indonesia itself, the term ''arak'' is still widely used to describe arrack. Arak (or rice wine) was a popular alcoholic beverage during the colonial era.{{sfn|Merrillees|2015|p=82}} It is considered the "rum" of Indonesia because, like rum, it is distilled from sugarcane. It uses [[pot still]] distillation. To start the fermentation, local fermented [[red rice]] is combined with local [[yeast]] to give a unique flavor and smell of the distillate. It is distilled to approximately 70% [[Alcohol by volume|ABV]]. Like rum, Batavia-arrack is often a blend of different original parcels.
+
+One of the longest established arrack companies in Indonesia is the Batavia Arak Company (Dutch {{Lang|nl|Batavia-Arak Maatschappij}}), which was already in business by 1872, became a [[limited liability company]] in 1901, and was still operating in the early 1950s. The Batavia Arak Company also exported arrack to the Netherlands and had an office in Amsterdam. Some of the arrack brands produced by Batavia Arak Company were KWT (produced in the Bandengan [Kampung Baru] area of [[Kota Tua Jakarta|old Jakarta]]) and OGL.{{sfn|Merrillees|2015|p=82}} Still commonly available in Northern Europe and Southern Asia, Batavia-arrack can be difficult to find in the United States. {{Lang|nl|Batavia-Arrack van Oosten}} is a more recently available brand.
+
+Batavia-arrack is said to enhance flavor when used as a component in other products, such as [[pastry|pastries]] (like the [[Finland|Finnish]] [[Runeberg torte]] or the [[Stollen|Dresdner Stollen]]), or in the [[confectionery]] and flavor industries. It is used in herbal and bitter liqueurs, and as a component in alcoholic punches (such as [[punsch]], regent punch, royal punch, and black tea-port milk punch).
+
+Its use in punch was noted by early American bartender Jerry Thomas: "Most of the arrack imported into this country is distilled from rice, and comes from Batavia. It is but little used in America, except to flavor punch; the taste of it is very agreeable in this mixture. Arrack improves very much with age. It is much used in some parts of India, where it is distilled from toddy, the juice of the coconut tree".
+
+In Indonesia, arrack is often created as a form of [[moonshine]].
+
+==== Methanol poisoning ====
+Indonesian arrack containing [[methanol]] has caused both local and tourist deaths from [[methanol toxicity]]. Arrack plays a socially and culturally important role in [[Bali|Balinese]] society, where it is often diluted with water, shared with friends, or drunk in small quantities during religious ceremonies. However, with the growth of tourism, the need for cheap alcohol, and increases in alcohol import taxes and regulations, arrack became the spirit of choice for many mixed drinks in bars. With the growth in arrack production and popularity, more deaths from methanol poisoning were reported. Arrack is usually sold on the black market, without regulation, where methanol is sometimes added for economic reasons, or out of the assumption that it will be more potent.
+
+===Philippines===
+{{Main|Tuba (wine)|Lambanog|Laksoy|Bahalina|Basi|Tapuy}}
+[[File:Lambanog_Liliw_Laguna_Mang_Larry4.jpg|thumb|''[[Lambanog]]'', a [[palm wine|palm]] [[liquor]]]]
+A [[Filipino language|Filipino]] term for distilled and undistilled alcoholic drinks in general is ''alak'', derived from the [[Arabic language|Arabic]] word ''ʿaraq''. The term ''arak'', though, is specifically used in [[Ilocano language|Ilocano]]. It can be derived from palm sap (notably [[coconut]], [[nipa palm]], or [[kaong palm]]), sugarcane, or rice. Traditionally distilled native alcohols include [[lambanóg]] and [[laksoy]], which are made from the sap of palm flowers. The sap is harvested into bamboo receptacles similar to [[rubber tapping]], then cooked or fermented to produce a mildly-alcoholic [[Palm wine|coconut toddy]] called ''[[Tuba (wine)|tubâ]]''. The ''tubâ'', which by itself is also a popular beverage, is further distilled to produce [[lambanóg]] (or [[laksoy]], if made from nipa palm sap).
+
+The Italian explorer [[Antonio Pigafetta]] stated that the arrack that he drank in [[Palawan]] and nearby islands in 1521 was made from distilled rice wine. However, he was likely referring to ''[[pangasi]]'', an undistilled rice wine.
+
+===Sri Lanka (Ceylon) arrack===
+[[File:RCA bottle shot.jpeg|thumb|upright=0.7|left|"Ceylon Arrack"]]
+[[Sri Lanka]] is the largest producer of coconut arrack and, until 1992, the government played a significant role in its production.
+
+Other than water, the entire manufacturing process revolves around the fermentation and distillation of a single ingredient, the sap of unopened flowers from a coconut palm ([[coconut|''Cocos nucifera'']]). Each morning at dawn, men known as [[palm wine|toddy tappers]] move among the tops of coconut trees using connecting ropes not unlike tightropes.A single tree may contribute up to two litres per day.
+
+Due to its concentrated sugar and [[yeast]] content, the captured liquid naturally and immediately ferments into a mildly alcoholic drink called "[[Palm toddy|toddy]]", ''tuak'', or occasionally "[[palm wine]]". Within a few hours after collection, the toddy is poured into large wooden vats, called "washbacks", made from the wood of [[teak]] or [[Berrya cordifolia]]. The natural fermentation process is allowed to continue in the washbacks until the alcohol content reaches 5–7% and deemed ready for distillation.
+
+Distillation is generally a two-step process involving either [[pot still]]s, [[column still|continuous stills]], or a combination of both. The first step results in "low wine", a liquid with an alcohol content between 20 and 40%. The second step results in the final distillate with an alcohol content of 60 to 90%. It is generally diluted to between 33% and 50% alcohol by volume (ABV) or 66 to 100 [[Alcoholic proof|proof]]. The entire distillation process is completed within 24 hours.
+

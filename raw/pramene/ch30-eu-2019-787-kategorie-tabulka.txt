@@ -1,0 +1,135 @@
+Nariadenie Európskeho parlamentu a Rady (EÚ) 2019/787 zo 17. apríla 2019 o definícii, opise, obchodnej úprave a označovaní liehovín … (Ú. v. EÚ L 130, 17. 5. 2019, s. 1), príloha I „Kategórie liehovín“ – anglické znenie „as adopted by EU“ z https://www.legislation.gov.uk/eur/2019/787/annex/I/adopted (EUR-Lex sa nedal stiahnuť – ochranná stránka). Stiahnuté 2026-12-12.
+Doplnok k súboru ch30-eu-2019-787-gin-metanol.txt (článok 5 a gin – iný rešeršista); tu sú kategórie pre tabuľku „Z čoho sa páli“. Čísla kategórií namiesto strán.
+
+-- Kat. 1 Rum
+1. Rum
+(a) Rum is a spirit drink produced exclusively by the distillation of the product obtained by the alcoholic fermentation of molasses or syrup produced in the manufacture of cane sugar or of sugar-cane juice itself, distilled at less than 96 % vol., so that the distillate has the discernible specific organoleptic characteristics of rum.
+(b) The minimum alcoholic strength by volume of rum shall be 37,5 %.
+(c) No addition of alcohol, diluted or not, shall take place.
+(d) Rum shall not be flavoured.
+(e) Rum may only contain added caramel as a means of adjusting the colour.
+(f) Rum may be sweetened in order to round off the final taste. However, the final product may not contain more than 20 grams of sweetening products per litre, expressed as invert sugar.
+(g) In the case of geographical indications registered under this Regulation, the legal name of rum may be supplemented by:
+(i) the term ‘ traditionnel ’ or ‘ tradicional ’, provided that the rum in question: has been produced by distillation at less than 90 % vol., after alcoholic fermentation of alcohol-producing materials originating exclusively from the place of production considered, and has a volatile substances content equal to or exceeding 225 grams per hectolitre of 100 % vol. alcohol, and is not sweetened;
+(ii) the term ‘agricultural’, provided that the rum in question complies with the requirements under point (i) and has been produced exclusively by distillation after alcoholic fermentation of sugar-cane juice. The term ‘agricultural’ may only be used in the case of a geographical indication of a French Overseas Department or the Autonomous Region of Madeira. This point shall be without prejudice to the use of the term ‘agricultural’, ‘ traditionnel ’ or ‘ tradicional ’ in connection with any product not covered by this category, in accordance with their own specific criteria.
+
+-- Kat. 2 Whisky
+2. Whisky  or  whiskey
+(a) Whisky  or  whiskey  is a spirit drink produced exclusively by carrying out all of the following production operations:
+(i) distillation of a mash made from malted cereals, with or without whole grains of unmalted cereals, which has been: saccharified by the diastase of the malt contained therein, with or without other natural enzymes, fermented by the action of yeast;
+(ii) each and every distillation is carried out at less than 94,8 % vol., so that the distillate has an aroma and taste derived from the raw materials used;
+(iii) maturation of the final distillate for at least three years in wooden casks not exceeding 700 litres capacity. The final distillate, to which only water and plain caramel (for colouring) may be added, shall retain the colour, aroma and taste it derived from the production process referred to in points (i), (ii) and (iii).
+(b) The minimum alcoholic strength by volume of  whisky  or  whiskey  shall be 40 %.
+(c) No addition of alcohol, diluted or not, shall take place.
+(d) Whisky  or  whiskey  shall not be sweetened, even for rounding off the taste, or flavoured, or contain any additives other than plain caramel (E 150a) used for adjusting the colour.
+(e) The legal name of ‘ whisky ’ or ‘ whiskey ’ may be supplemented by the term ‘single malt’ only if it has been distilled exclusively from malted barley at a single distillery.
+
+-- Kat. 3 Grain spirit
+3. Grain spirit
+(a) Grain spirit is a spirit drink produced exclusively by the distillation of a fermented mash of whole grain cereals and having organoleptic characteristics derived from the raw materials used.
+(b) With the exception of  Korn , the minimum alcoholic strength by volume of grain spirit shall be 35 %.
+(c) No addition of alcohol, diluted or not, shall take place.
+(d) Grain spirit shall not be flavoured.
+(e) Grain spirit may only contain added caramel as a means of adjusting the colour.
+(f) Grain spirit may be sweetened in order to round off the final taste. However, the final product may not contain more than 10 grams of sweetening products per litre, expressed as invert sugar.
+(g) A grain spirit may bear the legal name ‘grain brandy’ if it has been produced by distillation at less than 95 % vol. from a fermented mash of whole grain cereals, presenting organoleptic features deriving from the raw materials used.
+(h) In the legal name ‘grain spirit’ or ‘grain brandy’, the word ‘grain’ may be replaced with the name of the cereal used exclusively in the production of the spirit drink.
+
+-- Kat. 4 Wine spirit
+4. Wine spirit
+(a) Wine spirit is a spirit drink which meets the following requirements:
+(i) it is produced exclusively by the distillation at less than 86 % vol. of wine, wine fortified for distillation or wine distillate distilled at less than 86 % vol.;
+(ii) it has a volatile substances content equal to or exceeding 125 grams per hectolitre of 100 % vol. alcohol;
+(iii) it has a maximum methanol content of 200 grams per hectolitre of 100 % vol. alcohol.
+(b) The minimum alcoholic strength by volume of wine spirit shall be 37,5 %.
+(c) No addition of alcohol, diluted or not, shall take place.
+(d) Wine spirit shall not be flavoured. This shall not preclude traditional production methods.
+(e) Wine spirit may only contain added caramel as a means of adjusting the colour.
+(f) Wine spirit may be sweetened in order to round off the final taste. However, the final product may not contain more than 20 grams of sweetening products per litre, expressed as invert sugar.
+(g) Where wine spirit has been matured, it may continue to be placed on the market as ‘wine spirit’ provided that it has been matured for as long as, or longer than, the maturation period provided for in respect of the spirit drink defined under category 5.
+(h) This Regulation shall be without prejudice to the use of the term ‘ Branntwein ’ in combination with the term ‘ essig ’ in the presentation and labelling of vinegar.
+
+-- Kat. 5 Brandy
+5. Brandy  or  Weinbrand
+(a) Brandy  or  Weinbrand  is a spirit drink which meets the following requirements:
+(i) it is produced from wine spirit to which wine distillate may be added, provided that that wine distillate has been distilled at less than 94,8 % vol. and does not exceed a maximum of 50 % of the alcoholic content of the finished product;
+(ii) it has matured for at least: one year in oak receptacles with a capacity of at least 1 000 litres each; or six months in oak casks with a capacity of less than 1 000 litres each;
+(iii) it has a volatile substances content equal to or exceeding 125 grams per hectolitre of 100 % vol. alcohol, and derived exclusively from the distillation of the raw materials used;
+(iv) it has a maximum methanol content of 200 grams per hectolitre of 100 % vol. alcohol.
+(b) The minimum alcoholic strength by volume of  brandy  or  Weinbrand  shall be 36 %.
+(c) No addition of alcohol, diluted or not, shall take place.
+(d) Brandy  or  Weinbrand  shall not be flavoured. This shall not preclude traditional production methods.
+(e) Brandy  or  Weinbrand  may only contain added caramel as a means of adjusting the colour.
+(f) Brandy  or  Weinbrand  may be sweetened in order to round off the final taste. However, the final product may not contain more than 35 grams of sweetening products per litre, expressed as invert sugar.
+
+-- Kat. 6 Grape marc
+6. Grape marc spirit or grape marc
+(a) Grape marc spirit or grape marc is a spirit drink which meets the following requirements:
+(i) it is produced exclusively from grape marc fermented and distilled either directly by water vapour or after water has been added and both of the following conditions are fulfilled: each and every distillation is carried out at less than 86 % vol.; the first distillation is carried out in the presence of the marc itself;
+(ii) a quantity of lees may be added to the grape marc that does not exceed 25 kg of lees per 100 kg of grape marc used;
+(iii) the quantity of alcohol derived from the lees shall not exceed 35 % of the total quantity of alcohol in the finished product;
+(iv) it has a volatile substances content equal to or exceeding 140 grams per hectolitre of 100 % vol. alcohol and has a maximum methanol content of 1 000 grams per hectolitre of 100 % vol. alcohol.
+(b) The minimum alcoholic strength by volume of grape marc spirit or grape marc shall be 37,5 %.
+(c) No addition of alcohol, diluted or not, shall take place.
+(d) Grape marc spirit or grape marc shall not be flavoured. This shall not preclude traditional production methods.
+(e) Grape marc spirit or grape marc may only contain added caramel as a means of adjusting the colour.
+(f) Grape marc spirit or grape marc may be sweetened in order to round off the final taste. However, the final product may not contain more than 20 grams of sweetening products per litre, expressed as invert sugar.
+
+-- Kat. 9 Fruit spirit (celá)
+9. Fruit spirit
+(a) Fruit spirit is a spirit drink which meets the following requirements:
+(i) it is produced exclusively by the alcoholic fermentation and distillation, with or without stones, of fresh and fleshy fruit, including bananas, or the must of such fruit, berries or vegetables;
+(ii) each and every distillation shall be carried out at less than 86 % vol. so that the distillate has an aroma and taste derived from the raw materials distilled;
+(iii) it has a volatile substances content equal to or exceeding 200 grams per hectolitre of 100 % vol. alcohol;
+(iv) in the case of stone-fruit spirits, it has a hydrocyanic acid content not exceeding 7 grams per hectolitre of 100 % vol. alcohol.
+(b) The maximum methanol content of fruit spirit shall be 1 000 grams per hectolitre of 100 % vol. alcohol, except:
+(i) in the case of fruit spirits produced from the following fruits or berries, and in respect of which the maximum methanol content shall be 1 200 grams per hectolitre of 100 % vol. alcohol: apple ( Malus domestica  Borkh.), apricots ( Prunus armeniaca  L.), plum ( Prunus domestica  L.), quetsch ( Prunus domestica  L.), mirabelle ( Prunus domestica  L. subsp.  syriaca  (Borkh.) Janch. ex Mansf.), peach ( Prunus persica  (L.) Batsch), pear ( Pyrus communis  L.), except for Williams pears ( Pyrus communis  L. cv ‘Williams’), blackberry ( Rubus  sect.  Rubus ), raspberry ( Rubus idaeus  L.).
+(ii) in the case of fruit spirits produced from the following fruits or berries, and in respect of which the maximum methanol content shall be 1 350 grams per hectolitre of 100 % vol. alcohol: quince ( Cydonia oblonga  Mill.), juniper berry ( Juniperus communis  L. or  Juniperus oxicedrus  L.), Williams pear ( Pyrus communis  L. cv ‘Williams’), blackcurrant ( Ribes nigrum  L.), redcurrant ( Ribes rubrum  L.), rosehip ( Rosa canina  L.), elderberry ( Sambucus nigra  L.), rowanberry ( Sorbus aucuparia  L.), sorb apple ( Sorbus domestica  L.), wild service tree ( Sorbus torminalis  (L.) Crantz).
+(c) The minimum alcoholic strength by volume of fruit spirit shall be 37,5 %.
+(d) Fruit spirit shall not be coloured.
+(e) Notwithstanding point (d) of this category and by way of derogation from food category 14.2.6 of Part E of Annex II to Regulation (EC) No 1333/2008, caramel may be used to adjust the colour of fruit spirits that have been aged at least one year in contact with wood.
+(f) No addition of alcohol, diluted or not, shall take place.
+(g) Fruit spirit shall not be flavoured.
+(h) Fruit spirit may be sweetened in order to round off the final taste. However, the final product may not contain more than 18 grams of sweetening products per litre, expressed as invert sugar.
+(i) The legal name of fruit spirit shall be ‘spirit’ supplemented by the name of the fruit, berry or vegetable. In the Bulgarian, Czech, Greek, Croatian, Polish, Romanian, Slovak and Slovenian languages, the legal name may be expressed by the name of the fruit, berry or vegetable, supplemented by a suffix. Alternatively:
+(i) the legal name referred to in the first subparagraph may be ‘ wasser ’, used together with the name of the fruit; or
+(ii) the following legal names may be used in the following cases: ‘ kirsch ’ for cherry spirit ( Prunus avium  (L.) L.); ‘plum’, ‘quetsch’ or ‘slivovitz’ for plum spirit ( Prunus domestica  L.); ‘mirabelle’ for mirabelle spirit ( Prunus domestica  L. subsp.  syriaca  (Borkh.) Janch. ex Mansf.); ‘fruit of arbutus’ for fruit of arbutus spirit ( Arbutus unedo  L.); ‘Golden Delicious’ for apple spirit ( Malus domestica  var. ‘Golden Delicious’); ‘ Obstler ’ for a fruit spirit produced from fruits, with or without berries, provided that at least 85 % of the mash is derived from different varieties of apples, pears or both. The name ‘ Williams ’ or ‘williams’ may be used only to place on the market pear spirit produced solely from pears of the ‘Williams’ variety. If there is a risk that the final consumer does not easily understand one of the legal names not containing the word ‘spirit’ referred to in this point, the description, presentation and labelling shall include the word ‘spirit’, which may be supplemented by an explanation.
+(j) Whenever two or more fruits, berries or vegetables are distilled together, the product shall be placed on the market under the legal name: ‘fruit spirit’ for spirit drinks exclusively produced by distillation of fruits or berries or both; or ‘vegetable spirit’ for spirit drinks exclusively produced by distillation of vegetables; or ‘fruit and vegetable spirit’ for spirit drinks produced by distillation of a combination of fruits, berries and vegetables. The legal name may be supplemented by that of each fruit, berry or vegetable, in decreasing order of the quantity used.
+
+-- Kat. 10 Cider spirit
+10. Cider spirit, perry spirit and cider and perry spirit
+(a) Cider spirit, perry spirit and cider and perry spirit are spirit drinks which meet the following requirements:
+(i) they are produced exclusively by the distillation at less than 86 % vol. of cider or perry so that the distillate has an aroma and taste derived from the fruits;
+(ii) they have a volatile substances content equal to or exceeding 200 grams per hectolitre of 100 % vol. alcohol;
+(iii) they have a maximum methanol content of 1 000 grams per hectolitre of 100 % vol. alcohol.
+(b) The minimum alcoholic strength by volume of cider spirit, perry spirit and cider and perry spirit shall be 37,5 %.
+(c) No addition of alcohol, diluted or not, shall take place.
+(d) Cider spirit, perry spirit and cider and perry spirit shall not be flavoured. This shall not preclude traditional production methods.
+(e) Cider spirit, perry spirit and cider and perry spirit may only contain added caramel as a means of adjusting the colour.
+(f) Cider spirit, perry spirit and cider and perry spirit may be sweetened in order to round off the final taste. However, the final product may not contain more than 15 grams of sweetening products per litre, expressed as invert sugar.
+(g) The legal name shall be: ‘cider spirit’ for spirit drinks exclusively produced by the distillation of cider; ‘perry spirit’ for spirit drinks exclusively produced by the distillation of perry; or ‘cider and perry spirit’ for spirit drinks produced by the distillation of cider and perry.
+
+-- Kat. 15 Vodka
+15. Vodka
+(a) Vodka is a spirit drink produced from ethyl alcohol of agricultural origin obtained following fermentation with yeast of either: potatoes or cereals or both, other agricultural raw materials, distilled so that the organoleptic characteristics of the raw materials used and by-products formed in fermentation are selectively reduced. This may be followed by additional distillation or treatment with appropriate processing aids or both, including treatment with activated charcoal, to give it special organoleptic characteristics. Maximum levels of residue for the ethyl alcohol of agricultural origin used to produce vodka shall meet those levels set out in point (d) of Article 5, except that the methanol content shall not exceed 10 grams per hectolitre of 100 % vol. alcohol.
+(b) The minimum alcoholic strength by volume of vodka shall be 37,5 %.
+(c) The only flavourings which may be added are natural flavouring substances or flavouring preparations that are present in distillate obtained from the fermented raw materials. In addition, the product may be given special organoleptic characteristics, other than a predominant flavour.
+(d) Vodka shall not be coloured.
+(e) Vodka may be sweetened in order to round off the final taste. However, the final product may not contain more than 8 grams of sweetening products per litre, expressed as invert sugar.
+(f) The description, presentation or labelling of vodka not produced exclusively from potatoes or cereals or both shall prominently bear the indication ‘produced from …’, supplemented by the name of the raw materials used to produce the ethyl alcohol of agricultural origin. This indication shall appear in the same visual field as the legal name.
+(g) The legal name may be ‘ vodka ’ in any Member State.
+
+-- Kat. 19 Juniper-flavoured spirit drink
+19. Juniper-flavoured spirit drink
+(a) A juniper-flavoured spirit drink is a spirit drink produced by flavouring ethyl alcohol of agricultural origin or grain spirit or grain distillate or a combination thereof with juniper ( Juniperus communis  L. or  Juniperus oxicedrus  L.) berries.
+(b) The minimum alcoholic strength by volume of a juniper-flavoured spirit drink shall be 30 %.
+(c) Flavouring substances, flavouring preparations, plants with flavouring properties or parts of plants with flavouring properties or a combination thereof may be used in addition to juniper berries, but the organoleptic characteristics of juniper shall be discernible, even if they are sometimes attenuated.
+(d) A juniper-flavoured spirit drink may bear the legal name ‘ Wacholder ’ or ‘ genebra ’.
+
+-- Kat. 24 Akvavit
+24. Akvavit  or  aquavit
+(a) Akvavit  or  aquavit  is a spirit drink flavoured with caraway or dill seeds or both, produced by using ethyl alcohol of agricultural origin flavoured with a distillate of plants or spices.
+(b) The minimum alcoholic strength by volume of  akvavit  or  aquavit  shall be 37,5 %.
+(c) Natural flavouring substances or flavouring preparations or both may additionally be used, but the flavour of these drinks shall be largely attributable to distillates of caraway ( Carum carvi  L.) or dill ( Anethum graveolens  L.) seeds or both, the use of essential oils being prohibited.
+(d) The bitter substances shall not obviously dominate the taste; the dry extract content shall not exceed 1,5 grams per 100 millilitres.
+
