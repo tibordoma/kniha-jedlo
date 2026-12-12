@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Kadidlová cesta
+= Kadidlová cesta: vôňa na chrbtoch tiav
 
 #uvodna-scena[
   Päť lodí s veľkými plachtami kotvilo pri brehu, kde medzi palmami stáli okrúhle chatrče na vysokých koloch. Egyptskí námorníci vynášali na palubu náklad, aký ešte nikto nevidel: živé stromčeky, ktorým koreňové baly zabalili do pletených košov a koše zavesili na žrde, aby ich mohli niesť dvaja muži naraz. Za nimi nosili vrecia voňavej živice, polená tmavého ebenu, kly slonov, zlato a kože leopardov a po palube pobehovali paviány. Miestni ľudia, ktorí ten tovar priniesli, dostávali na oplátku egyptské korálky, nože a sekery. Lode patrili Hatšepsut, kráľovnej, ktorá vládla Egyptu ako faraón a ktorá v deviatom roku svojej vlády, okolo roku 1470 pred~n.~l., poslala výpravu do krajiny Punt. Keď sa výprava vrátila do Téb, dala Hatšepsut celú plavbu vytesať na steny svojho chrámu, aby ju videli bohovia aj ľudia.

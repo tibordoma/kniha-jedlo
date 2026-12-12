@@ -8,22 +8,22 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 1. **Oheň: prečo človek varí** – varenie ako biologický zlom; spory o to, kedy ľudia ovládli oheň.
 2. **Pšenica a jačmeň: klas, ktorý sa nerozpadne** – Úrodný polmesiac, Göbekli Tepe (výklad sa po nových vykopávkach mení), domestikácia ako nechcený výsledok.
 3. **Ryža a proso: dve Číny** – mokrá ryža na juhu, proso na Žltej rieke, najstaršie rezance.
-4. **Sorgo, jam a africká ryža** – Afrika ako samostatné centrum domestikácie, nie len príjemca.
+4. **Sorgo, jam a africká ryža: Afrika ako kolíska polí** – Afrika ako samostatné centrum domestikácie, nie len príjemca.
 5. **Kukurica a fazuľa: teosinte a nixtamalizácia** – zázrak šľachtenia, vápno v kukuričnom ceste; pointa: pelagra v Európe. Zemiak a Andy.
 6. **Stádo a mlieko: laktáza, kumys a bryndza** – domestikácia zvierat, genetika trávenia mlieka, stepní nomádi, syr; most na Slovensko. *(nadpis zmenený autorom 2026-12-04)*
 
 ## II. Chlieb, pivo a víno
-7. **Pivo a chlieb Mezopotámie a Egypta** – pivo ako potravina a mzda, Ninkasi, robotníci pyramíd.
+7. **Pivo a chlieb: mzda robotníkov Mezopotámie a Egypta** – pivo ako potravina a mzda, Ninkasi, robotníci pyramíd.
 8. **Víno: od Kaukazu po symposion** – najstaršie víno, kvevri, grécke hostiny.
 9. **Čisté a nečisté: bravčové a prvé tabu** – prečo niektoré jedlo zakazujú; archeológia prasačích kostí a spor o vysvetlenia.
-10. **Olivy, garum a rímske amfory** – rímska kuchyňa, Apicius, obchod v amforách, Monte Testaccio.
+10. **Olivy, garum a amfory: ako sa najedol Rím** – rímska kuchyňa, Apicius, obchod v amforách, Monte Testaccio.
 
 ## III. Cesty vône
 11. **Soľ: od Hallstattu po Solivar** – soľ ako konzervant a moc; vlastný uhol cez strednú Európu (mýtus o *salarium*).
-12. **Kadidlová cesta** – Arábia, ťavy, Petra, Saba; vôňa ako tovar.
-13. **Korenie Indického oceánu a monzúny** – čierne korenie, Muziris, rímske mince v Indii, vietor ako motor obchodu.
+12. **Kadidlová cesta: vôňa na chrbtoch tiav** – Arábia, ťavy, Petra, Saba; vôňa ako tovar.
+13. **Korenie Indického oceánu: obchod na krídlach monzúnu** – čierne korenie, Muziris, rímske mince v Indii, vietor ako motor obchodu.
 14. **Indický stôl: ghí, posvätná krava a kryštál cukru** – vegetariánstvo, posvätnosť kravy, India ako miesto, kde vznikol kryštálový cukor.
-15. **Bagdad, cukor a alembik** – arabská kuchyňa, šírenie cukrovej trstiny, zrod destilácie.
+15. **Bagdad, cukor a alembik: kuchyňa kalifov** – arabská kuchyňa, šírenie cukrovej trstiny, zrod destilácie.
 
 ## IV. Stoly starého sveta
 16. **Chlieb, chmeľ a pôst: stredná Európa** – raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pôstna náhrada kravského), námeľ. „U nás“ v celej kapitole.
@@ -39,9 +39,9 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 24. **Muškátový oriešok: Banda a VOC** – ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 25. **Kolumbovská výmena: čo sa plavilo cez Atlantik** – čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
 26. **Čili dobýva svet: Sečuán, kimči, kari, paprika** – ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili – overiť datovanie).
-27. **Cukor a rum** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
-28. **Kakao a čokoláda** – od mayského nápoja po tabuľku.
-29. **Ópium a ukradnutý čaj** – ópiové vojny, Robert Fortune, čaj v Assame.
+27. **Cukor a rum: sladkosť z plantáží otrokov** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
+28. **Kakao a čokoláda: od nápoja Mayov k tabuľke** – od mayského nápoja po tabuľku.
+29. **Ópium a ukradnutý čaj: ako Británia platila za čaj** – ópiové vojny, Robert Fortune, čaj v Assame.
 
 ## VI. Priemyselný tanier
 30. **Pálenka: gin, vodka, slivovica a prohibícia** – destiláty ako priemyselný tovar, gin v Londýne, prohibícia.

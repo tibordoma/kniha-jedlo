@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Bagdad, cukor a alembik
+= Bagdad, cukor a alembik: kuchyňa kalifov
 
 #uvodna-scena[
   Kalif al-Mustakfí žil v Bagdade v neustálom strachu. Na trón ho dosadili vojenskí velitelia a on vedel, že ho môžu kedykoľvek zvrhnúť. Jedného dňa, okolo roku 945, pozval svojich starých priateľov a navrhol im, aby sa rozprávali o rôznych jedlách a recitovali verše, v ktorých básnici jedlá opísali. V dohodnutý deň prišli a prvý z hostí predniesol verše básnika Ibn al-Mutazza o podnose s pikantnými predjedlami: s estragónom, kaparami, majoránom, škoricou, cesnakom a olivami, s tenkými plátkami marinovanej ryby a s reďkvou v octe, ktorej biele a červené plátky sa podobajú na kôpky strieborných mincí pomiešané so zlatými. Kalif dal hneď priniesť presne také predjedlá, aké báseň opisovala, a vyhlásil, že v ten deň chce mať na stole len tie jedlá, ktoré mu niekto opíše vo veršoch. Hostia teda pokračovali a kuchári behali.

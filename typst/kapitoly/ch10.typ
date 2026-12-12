@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Olivy, garum a rímske amfory
+= Olivy, garum a amfory: ako sa najedol Rím
 
 #uvodna-scena[
   Na dvore dielne Aula Umbricia Scaura v Pompejách sa pracovalo od rána. Rybári priniesli košíky makrel a drobných rýb a robotníci, väčšinou otroci, ich ukladali do murovaných kadí vrstvu po vrstve: vrstva rýb, hrsť hrubej soli, ďalšia vrstva rýb. V kadiach, ktoré naplnili pred týždňami, už ryby stratili tvar a premieňali sa na hustú hnedastú kašu, ktorú jeden z robotníkov každý deň premiešaval dlhou palicou. Nad dvorom visel ťažký slaný pach. Na policiach pri stene čakali štíhle džbány, na ktoré pisár štetcom písal červenou farbou, čo v nich je a odkiaľ to pochádza: najlepšia omáčka z makrel, zo Scaurovej dielne.

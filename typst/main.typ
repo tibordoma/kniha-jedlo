@@ -127,22 +127,22 @@
 #include "kapitoly/ch01.typ"  // 1. Oheň: prečo človek varí
 #include "kapitoly/ch02.typ"  // 2. Pšenica a jačmeň: klas, ktorý sa nerozpadne
 #include "kapitoly/ch03.typ"  // 3. Ryža a proso: dve Číny
-#include "kapitoly/ch04.typ"  // 4. Sorgo, jam a africká ryža
+#include "kapitoly/ch04.typ"  // 4. Sorgo, jam a africká ryža: Afrika ako kolíska polí
 #include "kapitoly/ch05.typ"  // 5. Kukurica a fazuľa: teosinte a nixtamalizácia
 #include "kapitoly/ch06.typ"  // 6. Stádo a mlieko: laktáza, kumys a bryndza
 
 #part[Chlieb, pivo a víno]
-#include "kapitoly/ch07.typ"  // 7. Pivo a chlieb Mezopotámie a Egypta
+#include "kapitoly/ch07.typ"  // 7. Pivo a chlieb: mzda robotníkov Mezopotámie a Egypta
 #include "kapitoly/ch08.typ"  // 8. Víno: od Kaukazu po symposion
 #include "kapitoly/ch09.typ"  // 9. Čisté a nečisté: bravčové a prvé tabu
-#include "kapitoly/ch10.typ"  // 10. Olivy, garum a rímske amfory
+#include "kapitoly/ch10.typ"  // 10. Olivy, garum a amfory: ako sa najedol Rím
 
 #part[Cesty vône]
 #include "kapitoly/ch11.typ"  // 11. Soľ: od Hallstattu po Solivar
-#include "kapitoly/ch12.typ"  // 12. Kadidlová cesta
-#include "kapitoly/ch13.typ"  // 13. Korenie Indického oceánu a monzúny
+#include "kapitoly/ch12.typ"  // 12. Kadidlová cesta: vôňa na chrbtoch tiav
+#include "kapitoly/ch13.typ"  // 13. Korenie Indického oceánu: obchod na krídlach monzúnu
 #include "kapitoly/ch14.typ"  // 14. Indický stôl: ghí, posvätná krava a kryštál cukru
-#include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik
+#include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik: kuchyňa kalifov
 
 #part[Stoly starého sveta]
 #include "kapitoly/ch16.typ"
@@ -158,9 +158,9 @@
 #include "kapitoly/ch24.typ"  // 24. Muškátový oriešok: Banda a VOC
 #include "kapitoly/ch25.typ"  // 25. Kolumbovská výmena
 #include "kapitoly/ch26.typ"  // 26. Čili dobýva svet: Sečuán, kimči, kari, paprika
-#include "kapitoly/ch27.typ"  // 27. Cukor a rum
-#include "kapitoly/ch28.typ"  // 28. Kakao a čokoláda
-#include "kapitoly/ch29.typ"  // 29. Ópium a ukradnutý čaj
+#include "kapitoly/ch27.typ"  // 27. Cukor a rum: sladkosť z plantáží otrokov
+#include "kapitoly/ch28.typ"  // 28. Kakao a čokoláda: od nápoja Mayov k tabuľke
+#include "kapitoly/ch29.typ"  // 29. Ópium a ukradnutý čaj: ako Británia platila za čaj
 
 // #part[Priemyselný tanier]
 // #include "kapitoly/ch30.typ"  // 30. Pálenka: gin, vodka, slivovica a prohibícia

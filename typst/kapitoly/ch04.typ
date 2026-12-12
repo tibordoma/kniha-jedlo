@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Sorgo, jam a africká ryža
+= Sorgo, jam a africká ryža: Afrika ako kolíska polí
 
 #uvodna-scena[
   Záplava začala opadávať. Celé mesiace sa rieka Niger rozlievala do šírky, až sa krajina okolo mesta zmenila na plytké vnútrozemské more, z ktorého vytŕčali len hlinené násypy s okrúhlymi domami. Teraz voda klesala a nad hladinou sa ukázali metliny ryže, ktorá počas záplavy rástla spolu s vodou. Ženy sa vydali na polia v úzkych člnoch vydlabaných z kmeňov. Jedna stála na zádi a odrážala sa tyčou, druhá sa nakláňala cez okraj a železným kosákom odrezávala metliny, ktoré ťažko viseli od zrna, a kládla ich do košíka. Medzi stonkami sa brodili biele volavky. Keď sa ženy s plným člnom vracali k násypu, uvideli pri brehu cudzí čln, väčší ako ich. Muži z neho vynášali na breh kusy medi a kamenné korálky, aké sa v delte nedajú nájsť, lebo v bahne nie je ani kameň, ani ruda. Prišli zo severu, z okraja púšte, a za svoj tovar chceli ryžu.

@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Korenie Indického oceánu a monzúny
+= Korenie Indického oceánu: obchod na krídlach monzúnu
 
 #uvodna-scena[
   V lete 1999 kopali archeológovia v Berenike, rímskom prístave na egyptskom pobreží Červeného mora, ktorý dnes leží uprostred púšte. Na dvore pri malom chráme narazili na hrdlo veľkého zásobného džbánu, ktorý niekto kedysi zapustil do podlahy. Bol to cudzí kus. Hrnčiar ho nevyrobil v Egypte ani v Itálii, ale v Indii. Keď z neho opatrne vybrali zeminu, uvideli, že je plný drobných, scvrknutých čiernych guľôčok. Bolo ich vyše sedem kilogramov. Vedúci výskumu Steven Sidebotham a Willeke Wendrichová nemuseli dlho hádať, čo našli. Bolo to čierne korenie, vypestované na druhom konci oceánu a zabudnuté v džbáne takmer dvetisíc rokov.

@@ -59,6 +59,10 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-11 – Po porovnaní štýlu (kontroly/styl-1): do drift.md doplnená protiváha (miesto, kde rozprávač premýšľa, váži, prizná nevedomosť – funkcia ostáva, mení sa len opakovaný tvar). Jemná redakcia hlasu sprievodcu: pilot jedna kapitola, potom kap. 16 – 23 po jednej, potom kap. 10 – 15; nové kapitoly v pláne uvedú, čo kapitola nevie, kde je spor a stanovisko rozprávača a kto je „detektív“. Etalóny sa nemenia. – Autor.
 - 2026-12-12 – Kap. 25 má názov „Kolumbovská výmena: čo sa plavilo cez Atlantik“. – Autor.
 - 2026-12-12 – drift.md, oddiel 0: spresnený záznam o rámčekoch – tikom bol rámček bez látky a Mýtus bez omylu, nie rovnaká sada rámčekov s látkou. – Autor.
+- 2026-12-12 – Kontrola časti V (cast-5): Na zamyslenie sa vráti do 3 – 4 kapitol časti V (každé iného tvaru); časť V uzavrie navrhnutý záverečný odsek; kap. 25 bez hádankového mosta, kap. 28 končí dneškom; nadpisy podkapitol podľa návrhov A4. Do drift.md sa nič nepridáva. – Autor (A1 – A4, C).
+- 2026-12-12 – Každá kapitola knihy má názov tvaru „Názov: pútavý podtitul“. Doplnené: kap. 4, 7, 10, 12, 13, 15, 27, 28, 29 (osnova). – Autor (A4).
+- 2026-12-12 – Pchin-jin v zátvorke pri prvej zmienke: kurzívou a bez tónov (rozhodnutie Clauda na pokyn autora „ako v kvalitnej literatúre“). Kórejské „gočudžang“ ostáva, pri prvej zmienke v zátvorke medzinárodný zápis (_gochujang_). Nancy Qian sa neprechyľuje. – Autor (A5).
+- 2026-12-12 – Kontrola časti V, kapitoly: doplniť alebo rozpovedať podľa A6 – A33 (káva na Jáve samostatná podkapitola; VOC rozpovedať, údaje prípadne do tabuľky; kap. 25 rozpovedať krátke podkapitoly; spory priznať; nedokončený koncept „not for citation“ nahradiť publikovanými prameňmi; Mýtus nerušiť, skôr rozšíriť; Haiti a cukor bez zahltenia; Brookes pripísať podľa pravdy). Scéna kap. 26 sa neprepisuje. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)

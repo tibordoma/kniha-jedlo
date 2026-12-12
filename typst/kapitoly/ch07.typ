@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Pivo a chlieb Mezopotámie a Egypta
+= Pivo a chlieb: mzda robotníkov Mezopotámie a Egypta
 
 #uvodna-scena[
   Desiateho dňa druhého zimného mesiaca, v dvadsiatom deviatom roku vlády faraóna Ramesseho~III., odložili muži z osady na západnom brehu Nílu náradie. Boli to kamenári, maliari a sochári, ktorí po celé generácie tesali a zdobili hrobky kráľov v skalnom údolí za vrchmi, a ich osada stála v suchej doline, kam sa voda a jedlo museli nosiť z diaľky. Tentoraz však do práce nešli. Prešli popri piatich strážnych stanovištiach, ktoré chránili cestu do údolia, a kričali, aby ich počuli všetci: „Sme hladní!“ Potom došli k zadnému múru chrámu, ktorý dal asi pred tromi storočiami postaviť faraón Thutmose~III., sadli si do jeho tieňa a čakali. Pisár ich partie, Amennacht, si zobral trstinové pero a všetko zapísal.
