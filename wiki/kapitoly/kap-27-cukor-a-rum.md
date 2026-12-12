@@ -36,6 +36,7 @@ plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v 
 
 ## Pojmy, osoby, plodiny, miesta
 - [[pramene/cukor-rum]], [[plodiny/cukrova-trstina]], [[plodiny/cukrova-repa]]. Spätne: kap. 4 (Eltis), kap. 14 (kryštalizácia), kap. 15 (Arabi, alembik, ružová voda), kap. 25 (La Isabela).
+- Ďalšie stránky (lint wiki 2): [[plodiny/rum]], [[pojmy/obchod-s-otrokmi]], [[miesta/svaty-tomas]], [[miesta/hispaniola-la-isabela]], [[osoby/napoleon]].
 
 ## Obrázky
 - 27-05 Cukrová repa, foto USDA (voľné dielo), od autora 2026-12-12.

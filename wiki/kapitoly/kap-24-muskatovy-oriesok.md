@@ -26,6 +26,7 @@ ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 - [[plodiny/muskatovy-oriesok]], [[osoby/jan-pieterszoon-coen]], [[pramene/banda-voc]]. Vysvetlené tu: VOC (akcie, burza), orang kaya, perken/perkenier, uti possidetis, myristicín, punč (arak). Spätne: kap. 13 (korenie z ruky do ruky), predhovor (Breda), kap. 23 (sadenice kávovníka).
 - Hlas sprievodcu: otázka „Bolo sprisahanie… skutočné?“ (detektív: Van der Chijs, chýbajúce spisy), stanovisko ku genocíde (súčasníci 1622; od kola 2 spor genocída – vyľudnenie), „Kam sa všetok ten muškát podel?“.
 - Od kola 2 aj: Nathaniel Courthope, Multatuli (Eduard Douwes Dekker), hongi, systém nútených kultúr (_cultuurstelsel_, _tanam paksa_), Priangan; pramene ku káve na Jáve sú v [[pramene/banda-voc]].
+- Ďalšie stránky (lint wiki 2): [[pojmy/vychodoindicke-spolocnosti]], [[miesta/batavia]], [[plodiny/arak-a-punc]], [[osoby/napoleon]], [[pojmy/obchod-s-otrokmi]].
 
 ## Obrázky
 - 24-01 AI scéna (autor). 24-02 Köhler 1887 (PD). 24-03 mapa Bandy z cestopisu 2. holandskej výpravy, Amsterdam 1600, Rijksmuseum (PD). 24-04 mapa (Natural Earth, výrez Banda schematicky; skript mapa24.py). 24-05 schéma plodu (plod24.py). 24-06 Fort Belgica, David Stanley, CC BY 2.0 (dodal autor).

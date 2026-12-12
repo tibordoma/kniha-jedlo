@@ -4,3 +4,4 @@
 - Obchod: Skåne a Lübeck (sleď, soľ z Lüneburgu), Bergen (treska za obilie), Holanďania (buizen, 15. stor.), Newfoundland (Cabot 1497, 16. stor.) [[pramene/sled-treska]].
 - U nás: slanečky, zavináče, treska nátierka. Súvisí: [[plodiny/sol]], [[pojmy/vodna-aktivita]].
 - Kap. 17 (hlavná); predzvesť v kap. 16 (Štedrý deň).
+- Kap. 23, uzavretie časti IV: ryba zo severných morí bola najmä pôstnym jedlom. Pôst: [[pojmy/post]].

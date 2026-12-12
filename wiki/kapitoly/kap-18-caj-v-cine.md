@@ -26,6 +26,7 @@ Lu Jü, čaj za dynastie Sung, čajovo-konská cesta.
 
 ## Pojmy, osoby, plodiny, miesta
 [[osoby/wang-pao]], [[osoby/lu-ju]], [[osoby/chuej-cung]], [[plodiny/caj]], [[pramene/caj-cina]].
+- Ďalšie stránky (lint wiki 2): [[pojmy/kofein]].
 
 ## Rámčeky
 Mýtus (Šen-nung 2737), karta (čajovník), Recept z prameňa (Lu Jü, tri vary), U nás (čaj/tea, Komárno – Komárom, herbata, bylinkové „čaje“), Na cestách, Na zamyslenie (bez otázky – výzva), Zhrnutie. Ako to funguje zámerne nie je: chémia zeleného a čierneho čaju je v texte 18.2 (kap. 16 a 17 mali rámček).

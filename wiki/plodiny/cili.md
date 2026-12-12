@@ -9,3 +9,4 @@
 - Mená v Európe: piper Hispanum, piper Indianum, piper ex Chalicut (Fuchs 1542, s. 731); nem. Calecutischer / Indianischer Pfeffer; čes. „pepř indyánský, kterémuž obecně turecký říkají“ (Mattioli 1562 podľa Krondlovho konceptu „not for citation“ – v texte od kontroly časti V nie je, čeština tých čias _pepř indiánský_ a _pepř turecký_ podľa Preusza a kol. 2015); maď. törökbors, vörös törökbors; angl. Ginnie pepper.
 - Sečuánsky pieprik (_Zanthoxylum_, chua-ťiao 花椒) nie je príbuzný; hydroxy-α-sanšól; mravčenie na perách vnímané okolo 50 Hz (Hagura, Barber, Haggard 2013, Proc. R. Soc. B 280: 20131680). S čili spolu = ma-la 麻辣.
 - Vitamín C: Szent-Györgyi v Segedíne na jeseň 1932 z papriky (NLM).
+- Kap. 28, Recept z prameňa (Colmenero 1631): čokoláda s čili (spätne kap. 26). Súvisí: [[osoby/carolus-clusius]], [[plodiny/kari]], [[osoby/napoleon]].

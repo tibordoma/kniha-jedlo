@@ -6,3 +6,6 @@
 
 ## Kap. 29 (Assam, Fortune)
 - Assamská odroda _C. sinensis_ var. _assamica_ – Bruce 1823, Singphovia; prvý assamský čaj v Londýne 1839. Fortune 1848 – 1851 čínske rastliny do Himalájí; v Dárdžilingu sa ujala čínska odroda. Pozri [[pramene/opium-caj]].
+
+## Kap. 23, 27 a 28 (len zmienky)
+- Kap. 23, podkapitola Káva namiesto piva: zákaz kaviarní Karola II. sa týkal aj čaju; kap. 27: koncom 18. stor. sypali britskí robotníci cukor do čaju každý deň, „čaj s cukrom sa stal nápojom robotníkov“; kap. 28: čokoláda prišla do Anglicka okolo 1657, „zhruba v tom istom čase ako čaj a káva“. Kofeín a teanín: [[pojmy/kofein]].

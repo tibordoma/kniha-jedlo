@@ -23,6 +23,7 @@ Mokka, súfiji, osmanské a európske kaviarne.
 ## Pojmy, osoby, plodiny, miesta
 - [[osoby/dzaziri]], [[osoby/pasqua-rosee]], [[plodiny/kava]], [[pramene/kava]]; Evliya [[osoby/evliya-celebi]].
 - Vysvetlené tu: kofeín a adenozín, praženie (prasknutia), kišr/bunniyya, zikr, penny universities.
+- Ďalšie stránky (lint wiki 2): [[pojmy/kofein]], [[osoby/murad-iv]], [[plodiny/serbet]], [[pojmy/vychodoindicke-spolocnosti]].
 
 ## Štruktúra
 - Scéna: Mekka, štvrtok 19. 6. 1511 večer (prepočet 23. rabí I 917 = piatok 20. 6. 1511 jul.), podľa zápisnice u al-Džazírího (de Sacy 1826).

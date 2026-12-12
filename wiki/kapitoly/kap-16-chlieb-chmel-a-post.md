@@ -25,6 +25,7 @@ raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pô
 ## Pojmy, osoby, plodiny, miesta
 - [[osoby/hildegarda-z-bingenu]], [[plodiny/raz]], [[plodiny/chmel]], [[plodiny/pivo]], [[pramene/chlieb-chmel-post]].
 - Kvások vysvetlený v kap. 7 – tu len spätne (prečo ho raž potrebuje). Splnený sľub z kap. 2 (otočné mlynské kamene pri chlebe v strednej Európe).
+- Ďalšie stránky (lint wiki 2): [[pojmy/post]], [[plodiny/mandlove-mlieko]], [[osoby/nikolaj-vavilov]], [[pojmy/pravo-vycapu]] (várečné právo len všeobecne).
 
 ## Obrázky
 - 16-07 Raž siata, Masclef 1891 (voľné dielo), od autora 2026-12-12, 50 % šírky.

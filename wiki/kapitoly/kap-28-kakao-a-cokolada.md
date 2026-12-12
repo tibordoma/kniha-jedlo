@@ -34,6 +34,7 @@ od mayského nápoja po tabuľku.
 
 ## Pojmy, osoby, plodiny, miesta
 - [[plodiny/kakao]], [[pramene/kakao-cokolada]].
+- Ďalšie stránky (lint wiki 2): [[miesta/svaty-tomas]], [[pojmy/kofein]], [[pojmy/post]], [[pojmy/obchod-s-otrokmi]].
 
 ## Obrázky
 - 28-05 Kakaovník pravý, Köhler 1887 (voľné dielo, 960 px), doplnené 2026-12-12; na tabuli sú len kvety, nie plody.

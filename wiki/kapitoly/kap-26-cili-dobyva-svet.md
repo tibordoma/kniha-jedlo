@@ -40,6 +40,7 @@ ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až p
 
 ## Pojmy, osoby, plodiny, miesta
 - [[plodiny/cili]], [[pramene/cili-sirenie]]. Spätne: kap. 5 (čili v Mezoamerike), kap. 11 (soľný monopol v Číne), kap. 13 (receptory, slovo paprika), kap. 14 (sľub o kari), kap. 19 (medžu), kap. 25 (Clusius, zemiak).
+- Ďalšie stránky (lint wiki 2): [[osoby/carolus-clusius]], [[plodiny/kari]], [[osoby/napoleon]], [[miesta/svaty-tomas]], [[miesta/hispaniola-la-isabela]].
 
 ## Obrázky
 - 26-02 Fuchs, „Langer Indianischer Pfeffer“, New Kreüterbuch 1543 (voľné dielo; raw/licencie/Langer_Indianischer_Pfeffer_Leonhart_Fuchs_1543.txt), 960 px.

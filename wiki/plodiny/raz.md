@@ -3,4 +3,5 @@
 - Znesie mráz, kyslé a piesočnaté pôdy, ozimná. Cudzoopelivá, otvorené kvietky → náchylná na námeľ.
 - Ražný chlieb potrebuje kvások: málo lepku, veľa slizovitých látok (pentozány) a amyláz; kyslé pH tlmí amylázy.
 - Hildegarda, Physica I, 2 (siligo) – teplá, studenšia ako pšenica, chlieb dáva silu [[pramene/chlieb-chmel-post]].
-- Kap. 16 (hlavná, karta plodiny). Vráti sa: kap. 30 (pálenka – vodka, ražná).
+- Kap. 16 (hlavná, karta plodiny). Vavilov: [[osoby/nikolaj-vavilov]].
+- Kap. 30: v kvase na jenever (jačmenný slad, raž, neskôr kukurica); tabuľka 30.1 (raž a pšenica – vodka, obilná pálenka) [[plodiny/borievka-a-gin]].

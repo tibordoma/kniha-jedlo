@@ -21,6 +21,7 @@ budhistické zákazy, suši ako konzerva, objav umami.
 
 ## Pojmy, osoby, plodiny, miesta
 [[osoby/ikeda-kikunae]], [[pojmy/umami]], [[pojmy/kodzi]] (spätne), [[plodiny/kombu]], [[pramene/japonsky-stol]].
+- Ďalšie stránky (lint wiki 2): [[plodiny/sake]] (ocot z kalu saké), [[plodiny/paradajka]] (glutaman v Mýte).
 
 ## Napísané
 - Podkapitoly (poradie od kontroly IV): Tisíc rokov bez mäsa; Koku: ryža ako mena; Dáši: riasa a ryba v hrnci; Od kvasenej ryby k suši; Piata chuť (bez dvojbodiek).

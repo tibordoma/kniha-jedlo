@@ -25,6 +25,7 @@
 ## Pojmy, osoby, plodiny, miesta
 - [[pramene/kolumbovska-vymena]], [[plodiny/zemiak]]. Vysvetlené tu: kolumbovská výmena (Crosby), návrat koňa, kyanid v manioku, tomatín/solanín, trojpoľné spoločné polia, Kartoffelbefehl. Spätne: kap. 4 (Afrika mala vlastné plodiny), kap. 5 (vznik amerických plodín), kap. 22 (Latini), kap. 27 (trstina – dopredu).
 - Hlas sprievodcu: „Bola to choroba?“ (Reséndez – nútená práca), rozpätie odhadov obyvateľstva a ich ideológia, otvorené polia ako vysvetlenie nedôvery, Earle – dejiny zhora, Nunn – Qian ako odhad.
+- Ďalšie stránky (lint wiki 2): [[pojmy/kolumbovska-vymena]], [[miesta/hispaniola-la-isabela]], [[osoby/kolumbus]], [[plodiny/paradajka]], [[plodiny/maniok-a-bataty]], [[osoby/carolus-clusius]], [[osoby/antonio-latini]].
 
 ## Obrázky
 - 25-01 AI (autor). 25-04 mapa (mapa25.py). 25-05 schéma kalórie (kalorie25.py). 25-02 Clusius 1601 „Papas Peruanorum“ (foto Samuel Austin, CC BY-SA 3.0; od autora, licencia raw/licencie/Patate_clusius_1601.txt). 25-06 Warthmüller 1886 „Der König überall“ (voľné dielo; od autora, raw/licencie/Der_Koenig_ueberall2.txt).

@@ -23,6 +23,7 @@ palácové kuchyne Topkapı, šerbet s ľadom z hôr, perzská ryža.
 ## Pojmy, osoby, plodiny, miesta
 - [[osoby/evliya-celebi]], [[osoby/jean-chardin]], [[osoby/hans-dernschwam]], [[plodiny/ryza]], [[pramene/osmani-perzia]].
 - Vysvetlené tu: jachčál, čelou/polou, tahdig, zerde, orta/çorbacı/ocak, latentné teplo topenia (ľad a soľ).
+- Ďalšie stránky (lint wiki 2): [[osoby/murad-iv]], [[plodiny/serbet]], [[osoby/antonio-latini]], [[osoby/marco-polo]], [[plodiny/mandlove-mlieko]].
 
 ## Štruktúra
 - Scéna: sprievod cechov 1638 (Evliya). Odsek za scénou: Bagdad, mier zo Zuhábu, dve ríše a spoločné jedlo – bez otázky, koniec slovami pilav/polou; Evliya v samostatnom krátkom odseku.

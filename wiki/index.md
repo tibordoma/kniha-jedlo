@@ -20,6 +20,8 @@
 - [[kontroly/cast-5]] – nezávislá kontrola časti V (7 rolí), 2026-12-12; rozhodnutia autora A1 – A33 zapracované (kolo 2), kontrola faktov nového textu; správy a protokoly opráv v kontroly/cast-5/.
 - [[kontroly/styl-1]] – porovnanie štýlu hlavného textu kap. 1 – 4, 5 – 7, 16 – 18, 21 – 23 (slovakistka, redaktor, štylometrista), 2026-12-11; len analýza.
 - [[kontroly/lint-1]] – prvý lint wiki (2026-12-10).
+- [[kontroly/lint-2]] – lint wiki č. 2 (kap. 16 – 30) a upratanie literatúry, 2026-12-12; protokoly v kontroly/lint-2/.
+- [[kontroly/kap-30-pisanie]] – protokol pisateľa kap. 30 (2026-12-12).
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná, po kontrole časti I)
@@ -93,6 +95,14 @@
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
 - [[osoby/lin-ce-su]] – komisár proti ópiu, Chu-men 1839, list Viktórii (kap. 29).
 - [[osoby/robert-fortune]] – zberateľ rastlín, čajovníky z Číny do Indie 1848 – 1851 (kap. 29).
+- [[osoby/jan-pieterszoon-coen]] – generálny guvernér VOC, Batávia 1619, dobytie Bandy 1621 (kap. 24).
+- [[osoby/li-s-cen]] – lekár, kniha o liečivách 1578: tofu (kap. 19), pálenka (kap. 30).
+- [[osoby/nikolaj-vavilov]] – raž ako druhotná plodina (kap. 16), ďalej kap. 36.
+- [[osoby/carolus-clusius]] – zemiak 1601 (kap. 25), čili v Kastílii a pri Brne (kap. 26).
+- [[osoby/antonio-latini]] – sorbetti (kap. 22), paradajková omáčka 1692 (kap. 25).
+- [[osoby/murad-iv]] – sultán, sprievod cechov 1638, zákazy (kap. 22, 23).
+- [[osoby/marco-polo]] – mýty o cestovinách (kap. 3) a zmrzline (kap. 22).
+- [[osoby/napoleon]] – napoleonské vojny a blokády (kap. 24 – 27).
 
 ## Miesta
 - [[miesta/gesher-benot-jaakov]] – oheň a pečené ryby pred 780 000 rokmi (kap. 1).
@@ -105,6 +115,9 @@
 - [[miesta/amerika-domestikacia]] – Balsas, Guilá Naquitz, Andy (kap. 5).
 - [[miesta/mlieko-naleziska]] – Anatólia, Kujávia, Botai, step, salaše (kap. 6).
 - [[miesta/cina-ryza-proso]] – La-ťia, Cch’-šan, Kchua-chu-čchiao, Che-mu-tu, Ťia-chu, Liang-ču, terasy Cha-ni (kap. 3).
+- [[miesta/batavia]] – sídlo VOC, káva, batávsky arak (kap. 24, 30).
+- [[miesta/hispaniola-la-isabela]] – La Isabela 1494, Saint-Domingue a Haiti (kap. 25 – 27).
+- [[miesta/svaty-tomas]] – ostrov cukru a kakaa, otroctvo a nútená práca (kap. 26 – 28).
 
 ## Pojmy
 - [[pojmy/maillardova-reakcia]], [[pojmy/mazovatenie-skrobu]], [[pojmy/denaturacia]], [[pojmy/hypoteza-drahych-tkaniv]] – zavedené v kap. 1.
@@ -114,12 +127,19 @@
 - [[pojmy/laktaza]] – kap. 6 (v texte, bez rámčeka).
 - [[pojmy/slad]] – zavedený v kap. 7.
 - [[pojmy/monzun]] – vysvetlený v kap. 13 (použitý v kap. 4).
-- [[pojmy/destilacia]] – alembik, kap. 15 (ďalej 27, 30 len spätne).
-- [[pojmy/kvasenie]] – alkoholové kvasenie (kap. 3, 7, 8, 11, 15; ďalej 16, 19, 30).
+- [[pojmy/destilacia]] – alembik, kap. 15; kotol a kolóna, kap. 30 (kap. 27 len spätne).
+- [[pojmy/kvasenie]] – alkoholové kvasenie (kap. 3, 7, 8, 11, 15, 19, 27, 28, 30).
 - [[pojmy/ahinsa]] – nenásilie (kap. 14, ďalej 20, 35).
 - [[pojmy/umami]] – piata chuť (kap. 20; glutamát už v kap. 19).
 - [[pojmy/kodzi]] – domestikovaná pleseň Aspergillus oryzae (kap. 19).
 - [[pojmy/vodna-aktivita]] – prečo sušené a solené jedlo nehnije (kap. 11, Ako to funguje v kap. 17).
+- [[pojmy/post]] – kresťanský pôstny kalendár (kap. 16; aj 17, 22, 23, 28; ďalej 35).
+- [[pojmy/kofein]] – kofeín, teanín, teobromín (kap. 18, 23 – vysvetlený, 28).
+- [[pojmy/cchu]] – kvasné tehly s plesňami (kap. 19, 30).
+- [[pojmy/obchod-s-otrokmi]] – atlantický obchod s otrokmi a plantáže (kap. 4, 24, 25, 27, 28).
+- [[pojmy/kolumbovska-vymena]] – Crosby 1972 (kap. 25, spätne 30).
+- [[pojmy/vychodoindicke-spolocnosti]] – holandská VOC (kap. 24) a anglická (kap. 29); aj kap. 19, 23.
+- [[pojmy/pravo-vycapu]] – právo výčapu, propinácia, zákony 1888 (kap. 30; várečné právo kap. 16).
 
 ## Plodiny
 - [[plodiny/psenica]] – jednozrnka, dvojzrnka, chlebová pšenica (kap. 1, 2, ďalej 7, 16, 32, 36).
@@ -129,7 +149,7 @@
 - [[plodiny/africka-ryza]] – Oryza glaberrima, delta Nigeru (kap. 4).
 - [[plodiny/jam]] – lesný jam z povodia Nigeru (kap. 4).
 - [[plodiny/kukurica]] – teosinte, nixtamalizácia, pelagra (kap. 5, ďalej 25, 36).
-- [[plodiny/zemiak]] – Andy, čuňo (kap. 5, ďalej 25, 32).
+- [[plodiny/zemiak]] – Andy, čuňo (kap. 5, 25, 26, 30; ďalej 32).
 - [[plodiny/proso]] – proso siate a bér taliansky, pšeno (kap. 3, ďalej 4, 16).
 - [[plodiny/vinic-a-vino]] – vinič, víno (kap. 8; aj 3, 10, 15, ďalej 16, 30).
 - [[plodiny/olivovnik]] – olivovník, olej (kap. 10).
@@ -137,7 +157,7 @@
 - [[plodiny/korenie-cierne]] – čierne a dlhé korenie (kap. 13, 14, ďalej 24, 26).
 - [[plodiny/kadidlo-a-myrha]] – kadidlo a myrha (kap. 12).
 - [[plodiny/sol]] – soľ (kap. 11; aj 10, 15, ďalej 17).
-- [[plodiny/pivo]] – pivo (kap. 3, 7, 11, ďalej 16).
+- [[plodiny/pivo]] – pivo (kap. 3, 7, 11, 16; aj 17, 23, 27, 30).
 - [[plodiny/garum]] – rímska rybacia omáčka (kap. 10, 13, ďalej 19).
 - [[plodiny/raz]] – raž, ražný chlieb, námeľ (kap. 16).
 - [[plodiny/chmel]] – chmeľ, gruit, Reinheitsgebot (kap. 16).
@@ -145,13 +165,22 @@
 - [[plodiny/caj]] – čajovník, zelený a čierny čaj, čaj za kone, čaj/tea (kap. 18).
 - [[plodiny/soja]] – sója, pasty, omáčka, tofu (kap. 19).
 - [[plodiny/kombu]] – riasa, cesta kombu, dáši (kap. 20).
-- [[plodiny/kava]] – kávovník arabský, kofeín (kap. 23).
+- [[plodiny/kava]] – kávovník arabský, kofeín (kap. 22, 23, 24).
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
 - [[plodiny/muskatovy-oriesok]] – muškátovník, muškátový oriešok a kvet (kap. 24).
 - [[plodiny/cukrova-repa]] – Marggraf, Achard, cukrovary na Slovensku (kap. 27).
 - [[plodiny/kakao]] – kakaovník, kvasenie, teobromín, výroba (kap. 28).
 - [[plodiny/cili]] – paprika ročná, kapsaicín, Scoville, sečuánske korenie (kap. 26).
 - [[plodiny/mak]] – mak siaty, ópium, morfín, mak na Slovensku (kap. 29).
+- [[plodiny/sake]] – ryžové víno a saké (kap. 19; aj 20, 30).
+- [[plodiny/rum]] – kill-devil, grog (kap. 27; aj 24, 30).
+- [[plodiny/arak-a-punc]] – batávsky a cejlónsky arak, Osbeckov punč (kap. 24, 30).
+- [[plodiny/borievka-a-gin]] – borievka, jenever, gin, borovička (kap. 30).
+- [[plodiny/paradajka]] – Mattioli, Latini (kap. 25; aj 14, 20, 26, 28; ďalej 33).
+- [[plodiny/maniok-a-bataty]] – Afrika a Ázia (kap. 25; aj 1, 4, 26, 30).
+- [[plodiny/mandlove-mlieko]] – pôstna náhrada mlieka (kap. 16; ďalej 35).
+- [[plodiny/kari]] – čili v Indii (kap. 14, 26; ďalej 33).
+- [[plodiny/serbet]] – nápoj bez alkoholu, sorbet (kap. 15, 22, 23).
 
 ## Pramene
 - [[pramene/india-stol]] – India: Ašoka, ghí, krava, Pew 2021, šesť chutí, cukor
@@ -180,6 +209,8 @@
 - Kap. 27: [[pramene/cukor-rum]].
 - Kap. 28: [[pramene/kakao-cokolada]].
 - Kap. 29: [[pramene/opium-caj]].
+- Kap. 30: [[pramene/palenka-gin]], [[pramene/palenka-vodka-prohibicia]], [[pramene/palenka-azia-uhorsko]].
+- Kap. 15: [[pramene/bagdad-cukor-alembik]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 

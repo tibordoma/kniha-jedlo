@@ -6,3 +6,4 @@
 - Semená: olejnaté (asi 40 % tuku), v strednej Európe do koláčov (makovník, bobáľky); svetová produkcia 2018 asi 76 000 t – Turecko, Česko, Španielsko.
 - Slovensko: povolenie nad 100 m² (noviny.sk 2012).
 - Obrázok: Köhler 1887, tabuľa 102 (29-05).
+- Kap. 16, podkapitola Pôstny kalendár: na pôstnej štedrej večeri opekance s makom, inde bobáľky [[pramene/chlieb-chmel-post]].

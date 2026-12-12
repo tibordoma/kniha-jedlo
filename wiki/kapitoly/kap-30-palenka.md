@@ -23,7 +23,10 @@ destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- Pramene: [[pramene/palenka-gin]] (gin, jenever, kolóna, metanol, borievka), [[pramene/palenka-vodka-prohibicia]] (vodka, ruský štát, Mendelejev, súd o vodku, prohibície), [[pramene/palenka-azia-uhorsko]] (paj-ťiou, sodžu, šóču, arak, právo výčapu, spolky miernosti, slivovica a borovička, tabuľka 30.1).
+- Plodiny a nápoje: [[plodiny/borievka-a-gin]] (karta), [[plodiny/arak-a-punc]], [[plodiny/rum]], [[plodiny/sake]], [[plodiny/zemiak]], [[plodiny/sorgo]], [[plodiny/maniok-a-bataty]], [[plodiny/cukrova-trstina]].
+- Pojmy: [[pojmy/destilacia]] (kotol, kolóna, hlava – srdce – chvost; alembik len spätne na kap. 15), [[pojmy/kvasenie]], [[pojmy/cchu]] (spätne kap. 19), [[pojmy/kodzi]], [[pojmy/slad]], [[pojmy/pravo-vycapu]] (vysvetlené tu), [[pojmy/kolumbovska-vymena]] (spätne).
+- Osoby a miesta: [[osoby/li-s-cen]] (spätne kap. 19), [[miesta/batavia]] (spätne kap. 24). Judith Defourová, Hogarth, Coffey, Mendelejev, Witte, Pochlebkin, Závodník, Hurban, Wheeler a ďalší vystupujú len v tejto kapitole a vlastné stránky nemajú.
 
 ## Obrázky
 - 30-01 AI (autor 2026-12-12): ginový výčap a obchodník so šatstvom, St Giles 1734. Drobnosti: číre fľaše (vtedy skôr tmavé sklo), gotická veža v pozadí (St Giles prestavaný 1731 – 1734 klasicisticky). Popis „ako to mohlo vyzerať“.
@@ -39,4 +42,4 @@ destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
 - Obrázky: 30-01 AI (St Giles 1734; šaty na nej kupuje muž, popis je preto všeobecný), 30-02 Hogarth Gin Lane, 30-03 SVG kotol a kolóna, 30-04 SVG časová os prohibícií, 30-06 foto LoC (Leach, asi 1921). 30-05 Köhler vynechaný (len 468 × 592 px).
 - Most dnu: zákon 1690 a obilie; spätne alembik (kap. 15), čchü (kap. 19), zemiaky (kap. 25), arak a punč (kap. 24), Li Š'-čen (kap. 19).
 - Most von: kapitola sa končí Dňom piva na Islande (1. 3. 1989), bez prezradenia kap. 31.
-- Protokol pisateľa: `wiki/kontroly/kap-30-pisanie.md`.
+- Protokol pisateľa: [[kontroly/kap-30-pisanie]].

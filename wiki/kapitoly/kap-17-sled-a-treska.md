@@ -25,6 +25,7 @@ Hanza, Holandsko, nasolené ryby.
 
 ## Pojmy, osoby, plodiny, miesta
 [[osoby/pietro-querini]], [[plodiny/treska-a-sled]], [[plodiny/sol]], [[pojmy/vodna-aktivita]], [[pramene/sled-treska]].
+- Ďalšie stránky (lint wiki 2): [[pojmy/post]].
 
 ## Rámčeky
 Z prameňa (Soncino 1497), Ako to funguje (prečo sušená a solená ryba nehnije), karta (treska a sleď), Mýtus (Beukelszoon), U nás, Na cestách, Na zamyslenie (jedna otázka), Zhrnutie. Recept z prameňa nie je.

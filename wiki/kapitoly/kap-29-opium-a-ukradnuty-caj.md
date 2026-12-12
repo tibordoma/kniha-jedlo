@@ -25,6 +25,7 @@
 ## Pojmy, osoby, plodiny, miesta
 - [[plodiny/mak]], [[plodiny/caj]] (doplnené), [[osoby/lin-ce-su]], [[osoby/robert-fortune]], [[pramene/opium-caj]].
 - Prepisy: Lin Ce-sü (od kontroly časti V v texte _Lin Zexu_ kurzívou bez tónov; tiež Sü Naj-ťi _Xu Naiji_, Tao-kuang _Daoguang_), Tao-kuang, Jung-čeng, Sü Naj-ťi, Chu-men, Čchuan-pi, Lin-tin, Sia-men, Fu-čou, Ning-po, Chuej-čou, Wu-i-šan, Ili; Nanking a Kanton ako ustálené exonymá. Indické: Ásam (prídavné meno ásamský), Dárdžiling, Kalkata, Bombaj, Váránasí, Patna, Málva, Saháranpur.
+- Ďalšie stránky (lint wiki 2): [[pojmy/vychodoindicke-spolocnosti]].
 
 ## Kontrola časti V (2026-12-12)
 - Podkapitola „Čajovník z Ásamu: čaj, ktorý nik nepoznal“ premenovaná na „Čajovník z Ásamu: čaj Singphov“ (A4). Rámček U nás o maku presunutý do podkapitoly o ópiu za Ako to funguje (A29). Nový rámček Na zamyslenie (dvojaká miera: laudánum doma, ópium v Číne) (A1). Záverečný odsek časti V (A2).

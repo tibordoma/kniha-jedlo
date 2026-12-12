@@ -22,6 +22,7 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 
 ## Pojmy, osoby, plodiny, miesta
 [[plodiny/soja]], [[pojmy/kodzi]], [[pojmy/kvasenie]], [[pojmy/maillardova-reakcia]] (spätne kap. 1), [[pramene/soja-kvasenie]].
+- Ďalšie stránky (lint wiki 2): [[plodiny/sake]], [[pojmy/cchu]], [[osoby/li-s-cen]], [[pojmy/vychodoindicke-spolocnosti]] (šóju 1647).
 
 ## Doplnené na pokyn autora (2026-12-10)
 - Legenda o Kakušinovi a Juase (japonská Wikipédia: 心地覚心, 金山寺味噌, 湯浅町): Kakušin 1207 – 1298, v Číne 1249 – 1254, kláštor Ťing-šan pri Chang-čou, kinzandži miso (tradícia), opát v Jure 1258; Juasa – tekutina z kadí s misom (言い伝え), vplyv na japonskú šóju „確実視“ (醸造の事典 2021); Japan Heritage „Prvá kvapka“; dielňa Kadočó od 1841.
