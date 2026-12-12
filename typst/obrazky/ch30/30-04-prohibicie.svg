@@ -17,8 +17,9 @@
 <rect x="124.4" y="33" width="300.8" height="12" rx="1.5" fill="#8C2F39"/>
 <text x="274.8" y="41.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">1901 – 1948</text>
 <text x="112.0" y="60.0" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Faerské ostrovy</text>
-<rect x="162.8" y="52" width="275.2" height="12" rx="1.5" fill="#D9A9A0"/>
-<text x="167.8" y="60.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">od 1907</text>
+<rect x="162.8" y="52" width="134.4" height="12" rx="1.5" fill="#8C2F39"/>
+<rect x="297.2" y="52" width="140.8" height="12" rx="1.5" fill="#D9A9A0"/>
+<text x="230.0" y="60.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">1907 – 1928</text>
 <text x="438.0" y="60.0" font-family="Lato" font-size="7.2" text-anchor="end" font-weight="normal" font-style="italic" fill="#2B2B2B">až do 1992 →</text>
 <text x="112.0" y="79.0" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Island</text>
 <rect x="214.0" y="71" width="128.0" height="12" rx="1.5" fill="#8C2F39"/>
@@ -44,5 +45,5 @@
 <text x="134.0" y="206.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">zákaz liehovín (často aj vína a piva)</text>
 <rect x="288" y="199" width="12" height="8" fill="#D9A9A0"/>
 <text x="304.0" y="206.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">čiastočný zákaz alebo obmedzenie</text>
-<text x="8.0" y="219.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">Údaje: Johnson 1915, Blocker 2006, Schrad 2014; v Kanade platil v rokoch 1918 – 1920 aj federálny vojnový zákaz.</text>
+<text x="8.0" y="219.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">V Kanade platil v rokoch 1918 – 1920 aj federálny vojnový zákaz.</text>
 </svg>

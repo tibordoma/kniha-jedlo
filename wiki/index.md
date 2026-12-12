@@ -51,7 +51,7 @@
 - [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum: sladkosť z plantáží otrokov (napísaná)
 - [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda: od nápoja Mayov k tabuľke (napísaná)
 - [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj: ako Británia platila za čaj (napísaná)
-- [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (osnova)
+- [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (napísaná)
 - [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (osnova)
 - [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (osnova)
 - [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (osnova)

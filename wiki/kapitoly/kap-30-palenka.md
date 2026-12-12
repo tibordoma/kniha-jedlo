@@ -1,7 +1,7 @@
 # Kapitola 30: Pálenka: gin, vodka, slivovica a prohibícia
 
 - Časť: VI. Priemyselný tanier
-- Stav: plán schválený (2026-12-12), rešerš
+- Stav: napísaná (2026-12-12), odoslaná autorovi
 - Súbor: `typst/kapitoly/ch30.typ`
 - Predchádzajúca: [[kapitoly/kap-29-opium-a-ukradnuty-caj]] · Nasledujúca: [[kapitoly/kap-31-chlad]]
 
@@ -30,3 +30,13 @@ destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
 
 ## Otvorené otázky
 —
+
+## Stav po napísaní (2026-12-12)
+- Rozsah: asi 6000 slov bežného textu, s rámčekmi, scénou a tabuľkou asi 8300; v knihe 18 strán.
+- Podkapitoly: Jenever: borievka z holandskej lekárne · Madam Geneva: ginové šialenstvo v Londýne · Kotol a kolóna: lieh, ktorý nemá chuť · Vodka a štát: krčma, ktorá živila cárov · Paj-ťiou, sodžu a šóču: pálenky východnej Ázie · Panská krčma: pálenka a spolky miernosti v Uhorsku · Suchý zákon: Amerika bez alkoholu.
+- Rámčeky: karta borievky; Ako to funguje (hlava, srdce, chvost; metanol z pektínu, limity EÚ); Z prameňa (Fletcher 1591 o kabakoch); Mýtus (súd o vodku 1982, Pochlebkin/Schrad); U nás (slivovica, borovička ako borievková liehovina, pestovateľské pálenie 43 l, domáce 25 l); Na cestách (Schiedam, Hasselt, Londýn, Old Bailey online, Vizovice, Bošácka dolina, Pružina); Na zamyslenie (úloha: kto zákon žiadal, kto zarobil, kto prerobil); Zhrnutie.
+- Tabuľka 30.1 `<tab:palenky>`: 18 riadkov, plodina – čo kvasí – destilát – zvláštnosť prípravy.
+- Obrázky: 30-01 AI (St Giles 1734; šaty na nej kupuje muž, popis je preto všeobecný), 30-02 Hogarth Gin Lane, 30-03 SVG kotol a kolóna, 30-04 SVG časová os prohibícií, 30-06 foto LoC (Leach, asi 1921). 30-05 Köhler vynechaný (len 468 × 592 px).
+- Most dnu: zákon 1690 a obilie; spätne alembik (kap. 15), čchü (kap. 19), zemiaky (kap. 25), arak a punč (kap. 24), Li Š'-čen (kap. 19).
+- Most von: kapitola sa končí Dňom piva na Islande (1. 3. 1989), bez prezradenia kap. 31.
+- Protokol pisateľa: `wiki/kontroly/kap-30-pisanie.md`.
