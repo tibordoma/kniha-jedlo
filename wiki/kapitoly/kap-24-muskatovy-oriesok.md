@@ -1,7 +1,7 @@
 # Kapitola 24: Muškátový oriešok: Banda a VOC
 
 - Časť: V. Výmena svetov
-- Stav: napísaná (2026-12-11), obrázky kompletné
+- Stav: napísaná (2026-12-11), obrázky kompletné; kontrola časti V prebehla 2026-12-12 ([[kontroly/cast-5]], protokoly `kontroly/cast-5/opravy-ch24.md`, `kolo2-ch24.md`, `fakty-ch24.md`), rozhodnutia autora zapracované v kole 2 (2026-12-12), opravy z kontroly faktov nového textu 2026-12-12
 - Súbor: `typst/kapitoly/ch24.typ`
 - Predchádzajúca: [[kapitoly/kap-23-kava]] · Nasledujúca: [[kapitoly/kap-25-kolumbovska-vymena]]
 
@@ -24,11 +24,18 @@ ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 
 ## Pojmy, osoby, plodiny, miesta
 - [[plodiny/muskatovy-oriesok]], [[osoby/jan-pieterszoon-coen]], [[pramene/banda-voc]]. Vysvetlené tu: VOC (akcie, burza), orang kaya, perken/perkenier, uti possidetis, myristicín, punč (arak). Spätne: kap. 13 (korenie z ruky do ruky), predhovor (Breda), kap. 23 (sadenice kávovníka).
-- Hlas sprievodcu: otázka „Bolo sprisahanie… skutočné?“ (detektív: Van der Chijs, chýbajúce spisy), stanovisko ku genocíde (súčasníci 1622), „Kam sa všetok ten muškát podel?“.
+- Hlas sprievodcu: otázka „Bolo sprisahanie… skutočné?“ (detektív: Van der Chijs, chýbajúce spisy), stanovisko ku genocíde (súčasníci 1622; od kola 2 spor genocída – vyľudnenie), „Kam sa všetok ten muškát podel?“.
+- Od kola 2 aj: Nathaniel Courthope, Multatuli (Eduard Douwes Dekker), hongi, systém nútených kultúr (_cultuurstelsel_, _tanam paksa_), Priangan; pramene ku káve na Jáve sú v [[pramene/banda-voc]].
 
 ## Obrázky
 - 24-01 AI scéna (autor). 24-02 Köhler 1887 (PD). 24-03 mapa Bandy z cestopisu 2. holandskej výpravy, Amsterdam 1600, Rijksmuseum (PD). 24-04 mapa (Natural Earth, výrez Banda schematicky; skript mapa24.py). 24-05 schéma plodu (plod24.py). 24-06 Fort Belgica, David Stanley, CC BY 2.0 (dodal autor).
 - Licencie: raw/licencie/Fort_Belgica_48250814991.txt, Kaart_van_de_Banda-eilanden_1599.txt, Myristica_fragrans_Kohler.txt.
 
+## Kontrola časti V (2026-12-12)
+- Podkapitoly po kole 2: Orech a kvet z jedného plodu; Akcie, delá a Angličan na Rune (predtým „Ostrovy, ktoré predávali najvyššej ponuke“; VOC ako nový druh firmy, tabuľka `<tab:voc>` „VOC v číslach“, Coenov list z 27. 12. 1614, Courthope na Rune podľa Purchasa); Spoločnosť, ktorá viedla vojnu; Breda a koniec monopolu (predtým „Ostrov za ostrov“); Káva na Jáve: od povinných dodávok po Maxa Havelaara (nová); Muškát v pohári. Nový rámček Na zamyslenie (ako súdiť sprisahanie z vynútených výpovedí); druhý Z prameňa (Multatuli).
+- Opravené fakty: Coenov výrok „nebojte sa svojich nepriateľov“ (Colenbrander 1919, s. 399; nie „nešetrite“); muškát sa „nikde inde nepestoval“ do 70. rokov 18. stor. (nie do polovice 19. stor.); Poivrove výpravy 1770 – 1772 vyviezli klinčekovník aj muškátovník (Brixius 2018), dosť muškátovníkov na pokusy mali Francúzi až v roku 1772; Run Holanďania obsadili po Courthopovej smrti (1620), v Brede sa ho Anglicko vzdalo len na papieri; počet popravených sporný (dobová správa 44, niektorí historici 24) – v scéne „niekoľko desiatok mužov“; do ohrady nesmel nikto okrem „duchovného a ranlekára“ (paeter ende maeter); flotila 1621 „podľa rôznych prameňov pätnásť až devätnásť lodí“; Sedemnásti páni rozhodli o dobytí „okolo rokov 1614 a 1615“; dediny sa vypaľovali až po popravách; Verhoeff chcel stavbu pevnosti vynútiť s flotilou; genocída a vyľudnenie ako spor o úmysel (Mostert ako autor slova vyľudnenie, no o Serame „dnes by sa to možno nazvalo genocídou“); utečenci na Serame (najmenej 1 500, 1624) a Kei (600 mužov, 1630), potomkovia v Banda Eli a Banda Elat (Kaartinen 2009); hongi a vyrubovanie klinčekovníkov (Mostert 2023); Dekker v Lebaku – odvolanie 23. 3. 1856, rezident vyšetroval až potom (Van der Meulen 2002); prianganský systém do 1870, posledná povinná káva v Priangane 1917.
+- Otázka z kontroly časti IV (A9, povinné dodávky kávy na Jáve už v 18. stor.) je vyriešená v novej podkapitole (Breman 2015).
+- Etalón pred kolom 2: E3 celý, E2 prvé dve podkapitoly.
+
 ## Otvorené otázky
-- Kontrola časti IV (A9, autor 2026-12-11): kap. 23 končí tým, že Holanďania odniesli sadenice kávovníka do kolónií. Kap. 24 má povedať, kto kávu na Jáve pestoval: od začiatku 18. stor. ju miestni roľníci museli odvádzať Holanďanom v povinných dodávkach (overiť v prameni; neskôr kultúrny systém 19. stor.).
+- Collins – Kaartinen 1998 a Milton 1999 sa nepodarilo získať; „paeter ende maeter“ neoverené vo WNT (protokol kolo2-ch24).

@@ -1,7 +1,7 @@
 # Kapitola 18: Čaj v Číne: od lieku po čaj za kone
 
 - Časť: IV. Stoly starého sveta
-- Stav: napísaná (2026-12-10), čaká na pripomienky autora
+- Stav: napísaná (2026-12-10); kontrola časti IV prebehla 2026-12-11 ([[kontroly/cast-4]]), rozhodnutia autora zapracované; jemná redakcia hlasu 2026-12-11 ([[kontroly/hlas-redakcia]])
 - Súbor: `typst/kapitoly/ch18.typ`
 - Predchádzajúca: [[kapitoly/kap-17-sled-a-treska]] · Nasledujúca: [[kapitoly/kap-19-soja-sake-a-umami]]
 
@@ -36,6 +36,11 @@ Mýtus (Šen-nung 2737), karta (čajovník), Recept z prameňa (Lu Jü, tri vary
 - 18-02 Literárne stretnutie, pripisované Chuej-cungovi (NPM Tchaj-pej), voľné dielo, dodal autor; nosiči čaju (Wilson) na Commons nenájdení.
 - 18-03 miska z Ťien-jangu, Met 79.2.1358 (CC0), raw/licencie/met-48117-jian-tea-bowl.json.
 - 18-04 mapa (mapa18.py), 18-05 čaj/tea – body jazykov z WALS 138 (cajte.py, raw/pramene/wals-138-caj.tab).
+
+## Kontrola časti IV (2026-12-11)
+- Opravené v texte: čaj sa pil „najmä v horách juhozápadnej Číny“; cisár Ťing si čaj vzal do hrobu „vyše osemdesiat rokov“ pred Wang Paovou zmluvou; Sun Chao je cisár štátu Wu podľa Dejín Wu; Chuej-cung – konfuciánski dejepisci, Džürčeni a ríša Ťin; kone „naliehavo“ a tvrdenie úradníkov, že čaj potrebujú, so stanoviskom rozprávača; nosiči bez palíc; Chung-wu „podľa kroník s odôvodnením“; Zhrnutie: Wang Pao čaj „takmer isto pije“, Úrad pre čaj a kone 1074; karta: U nás „nepestuje sa“.
+- Rozhodnutia autora: za scénou veta, že smiech zmluvy padá na kúpeného človeka bez výberu (A9); vrátené zvraty (A2) – Ujguri ako začiatok obchodu s koňmi a „Ďalej ich už neviezli čínske karavány, ale európske lode“.
+- Schéma 18-05 (čcha/te): „väčšinou po súši“, „po mori“; mapa 18-04: popisy Kchaj-feng a Jang-c'-ťiang.
 
 ## Otvorené otázky
 - Variant 武陽/武都 a 荼/茶 vo Wang Paovej zmluve – v texte miesto nemenované.

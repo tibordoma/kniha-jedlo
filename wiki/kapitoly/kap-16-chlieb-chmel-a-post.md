@@ -1,7 +1,7 @@
 # Kapitola 16: Chlieb, chmeľ a pôst: stredná Európa
 
 - Časť: IV. Stoly starého sveta
-- Stav: napísaná (2026-12-10)
+- Stav: napísaná (2026-12-10); kontrola časti IV prebehla 2026-12-11 ([[kontroly/cast-4]]), rozhodnutia autora zapracované; jemná redakcia hlasu 2026-12-11 ([[kontroly/hlas-redakcia]])
 - Súbor: `typst/kapitoly/ch16.typ`
 - Predchádzajúca: [[kapitoly/kap-15-bagdad-cukor-a-alembik]] · Nasledujúca: [[kapitoly/kap-17-sled-a-treska]]
 
@@ -32,6 +32,10 @@ raž, kláštorné pivo s chmeľom, pôstny kalendár (mandľové mlieko ako pô
 - 16-04 mapa (SVG, Natural Earth); 16-05 schéma kolobehu námeľa (SVG).
 - 16-02 Isenheimský oltár (Grünewald, Pokušenie sv. Antona, WGA10765) – voľné dielo; wikitext licencie sa nestiahol (posúdené samostatne).
 - 16-03 plán zo Sankt Gallenu (Cod. Sang. 1092, PD-Art, PD-old-100) a 16-06 Köhlerova tabuľa chmeľu (PD-old; wikitext sa nestiahol) – poslal autor.
+
+## Kontrola časti IV (2026-12-11)
+- Opravené v texte: Hildegarda mala „rozpísanú knihu videní, z ktorej predčítali aj pápežovi“; Eibingen je opátstvo (druhý kláštor); „studený žalúdok“; Kniha posledného súdu (1086) presnejšie (5624 mlynov); letopisy k roku 857 písal zrejme kňaz v Lorschi (Xanten vypadol z textu aj z mapy 16-04); antoniti vznikli v Dauphiné, epidémie ergotizmu až do 20. stor.; antoniti pomohli „zrejme“ iným chlebom; Inocent III. a bernikly „podľa neskoršieho podania“; štedrá večera – katolíci sa postili do 60. rokov 20. stor., evanjelici „spravidla… v mnohých krajoch“ inak; pivovar vo Vyhniach sa len „hlási k najstaršej tradícii“ od roku 1473 (veta „varí dodnes“ vypadla).
+- Rozhodnutie autora (A2): vypustené zvraty sa preformulovali – LSD (Hofmann) ako koniec cesty od ohňa svätého Antona je späť v texte.
 
 ## Otvorené otázky
 - Adalhard z Corbie (822) a chmeľ – neoverené, v texte nie je.

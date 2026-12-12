@@ -1,0 +1,10 @@
+# Pôst (kresťanský pôstny kalendár)
+- Kapitoly: [[kapitoly/kap-16-chlieb-chmel-a-post]] (hlavná), [[kapitoly/kap-17-sled-a-treska]], [[kapitoly/kap-22-pilaf-a-serbet]], [[kapitoly/kap-23-kava]], [[kapitoly/kap-28-kakao-a-cokolada]]. Pramene: [[pramene/chlieb-chmel-post]].
+- Zdržanlivosť podľa kalendára, nie hlad: Veľký pôst (štyridsať dní pred Veľkou nocou), advent, piatky, v mnohých krajoch aj stredy a soboty, štyri suché dni, predvečery veľkých sviatkov – v strednej Európe vyše sto dní do roka, v pravoslávnych krajinách ešte viac. Nesmelo sa mäso teplokrvných zvierat, v najprísnejšom pôste ani mlieko, maslo, syr a vajcia; povolené boli chlieb, kaše, strukoviny, zelenina, ovocie, olej a ryby.
+- **Vysvetlený:** kap. 16, podkapitola Pôstny kalendár: mandľové mlieko ([[plodiny/mandlove-mlieko]]); povolenie na maslo a Maslová veža v Rouene (základný kameň 1485, príbeh „vraj“); bernikly ako „nie mäso“ (Gerald z Walesu asi 1188, zákaz Inocenta III. podľa neskoršieho podania); fašiangy a Popolcová streda; pôst na Štedrý deň u nás (katolíci do 60. rokov 20. stor.; vyprážaný kapor až po druhej svetovej vojne); most na rybu zo severných morí; zhrnutie.
+- Kap. 17 (podtitul „more ako pôstna špajza“): pôstny kalendár „o ktorom sme rozprávali pri chlebe a chmeli“ (odsek za scénou); treska a sleď ako dve najdôležitejšie ryby stredovekého pôstu; soľ z Lüneburgu a sleď zo Skåne ovládali „pôstny stôl celej strednej Európy“; bacalhau pre katolícku Európu; slanečky a zavináče u nás [[pramene/sled-treska]], [[plodiny/treska-a-sled]].
+- Kap. 22, podkapitola Šafranová ryža medzi dvoma ríšami: grécki kuchári rýb v Istanbule varili v pôstne dni pilaf bez masla [[pramene/osmani-perzia]].
+- Kap. 23, uzavretie časti IV: ryba zo severných morí bola najmä pôstnym jedlom [[pramene/kava]].
+- Kap. 28, podkapitola Čokoláda pre Európu: spor, či čokoláda ruší pôst (jedlo áno, nápoj nie), od konca 16. do začiatku 18. stor.; viacerí pápeži: neruší [[pramene/kakao-cokolada]].
+- Inde: kap. 14 – Ašokov edikt chráni ryby v tri veľké sviatky a v dni pôstu (budhistický, nie kresťanský pôst).
+- Vráti sa: kap. 35 (mandľové mlieko ako pôstna náhrada) len spätne na kap. 16.

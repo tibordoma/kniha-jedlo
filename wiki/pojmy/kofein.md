@@ -1,0 +1,7 @@
+# Kofeín (a teanín, teobromín)
+- Kapitoly: [[kapitoly/kap-23-kava]] (vysvetlený), [[kapitoly/kap-18-caj-v-cine]], [[kapitoly/kap-28-kakao-a-cokolada]]. Pramene: [[pramene/kava]], [[pramene/caj-cina]], [[pramene/kakao-cokolada]].
+- Látka čaju, kávy, kakaa a maté. V rastline ochrana pred hmyzom (prírodný pesticíd), z pôdy brzdí klíčenie iných semien. V mozgu sa tvarom podobá adenozínu, ktorý sa hromadí počas bdenia a vyvoláva únavu: sadne na jeho receptory, obsadí ich a nič nespustí. Káva zaženie spánok na niekoľko hodín, zhruba tak dlho, ako sa kofeín v tele odbúrava.
+- Kap. 18: karta čajovníka (kofeín, teanín, katechíny); podkapitola Horký lístok z hôr juhozápadu – Lu Chou-jüan a kol. rozpoznali čaj v hrobke cisára Ťinga podľa kofeínu a teanínu (aminokyselina, ktorá sa doteraz našla len v čajovníku); podkapitola Lu Jü a Kniha o čaji – chémia lístka (kofeín zrejme ochrana pred hmyzom; v zelenom čaji 3 – 6 % rozpustenej sušiny); zhrnutie [[plodiny/caj]].
+- **Vysvetlený:** kap. 23 – podkapitola Plod z etiópskych hôr (ochrana rastliny, mladé semenáčiky, brzdenie klíčenia; v surovom zrne kofeín je, chuť kávy vzniká až pražením), podkapitola Noci súfijov (adenozín a receptory, schéma 23-05), podkapitola Káva namiesto piva (spánok) [[plodiny/kava]].
+- Kap. 28: karta kakaovníka (teobromín, príbuzný kofeínu, a trochu kofeínu); teobromín ako stopa v črepoch zo Santa Ana-La Florida (Zarrillová) a v nádobe z Río Azul (Hurst: teobromín a kofeín); kakao povzbudzuje podobne ako káva; zhrnutie [[plodiny/kakao]].
+- Inde len spätne na kap. 23.

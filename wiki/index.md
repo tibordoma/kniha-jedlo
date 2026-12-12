@@ -16,8 +16,8 @@
 - [[kontroly/cast-1]] – nezávislá kontrola časti I (7 rolí); nálezy schválené a opravené 2026-12-04.
 - [[kontroly/cast-2]] – nezávislá kontrola časti II (7 rolí), 2026-12-06.
 - [[kontroly/cast-3]] – nezávislá kontrola časti III (7 rolí), 2026-12-09 – 10; rozhodnutia autora zapracované.
-- [[kontroly/cast-4]] – nezávislá kontrola časti IV (7 rolí), 2026-12-11; oddiel A čaká na autora.
-- [[kontroly/cast-5]] – nezávislá kontrola časti V (7 rolí), 2026-12-12; oddiel A (33 bodov) čaká na autora; správy a protokoly opráv v kontroly/cast-5/.
+- [[kontroly/cast-4]] – nezávislá kontrola časti IV (7 rolí), 2026-12-11; rozhodnutia autora zapracované (kolo 2).
+- [[kontroly/cast-5]] – nezávislá kontrola časti V (7 rolí), 2026-12-12; rozhodnutia autora A1 – A33 zapracované (kolo 2), kontrola faktov nového textu; správy a protokoly opráv v kontroly/cast-5/.
 - [[kontroly/styl-1]] – porovnanie štýlu hlavného textu kap. 1 – 4, 5 – 7, 16 – 18, 21 – 23 (slovakistka, redaktor, štylometrista), 2026-12-11; len analýza.
 - [[kontroly/lint-1]] – prvý lint wiki (2026-12-10).
 
@@ -37,20 +37,20 @@
 - [[kapitoly/kap-13-korenie-indickeho-oceanu-a-monzuny]] – kap. 13: Korenie Indického oceánu: obchod na krídlach monzúnu (napísaná, po kontrole časti III)
 - [[kapitoly/kap-14-indicky-stol]] – kap. 14: Indický stôl: ghí, posvätná krava a kryštál cukru (napísaná, po kontrole časti III)
 - [[kapitoly/kap-15-bagdad-cukor-a-alembik]] – kap. 15: Bagdad, cukor a alembik: kuchyňa kalifov (napísaná, po kontrole časti III)
-- [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (napísaná)
-- [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (napísaná)
-- [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (napísaná)
-- [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, pleseň a saké: kvasená Ázia (napísaná)
-- [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: zákaz mäsa, dáši a umami (napísaná)
-- [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (napísaná)
-- [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (napísaná)
-- [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (napísaná)
-- [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (napísaná)
-- [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena: čo sa plavilo cez Atlantik (napísaná)
-- [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (napísaná)
-- [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum: sladkosť z plantáží otrokov (napísaná)
-- [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda: od nápoja Mayov k tabuľke (napísaná)
-- [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj: ako Británia platila za čaj (napísaná)
+- [[kapitoly/kap-16-chlieb-chmel-a-post]] – kap. 16: Chlieb, chmeľ a pôst: stredná Európa (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-17-sled-a-treska]] – kap. 17: Sleď a treska: more ako pôstna špajza (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-18-caj-v-cine]] – kap. 18: Čaj v Číne: od lieku po čaj za kone (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-19-soja-sake-a-umami]] – kap. 19: Sója, pleseň a saké: kvasená Ázia (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-20-japonsky-stol]] – kap. 20: Japonský stôl: zákaz mäsa, dáši a umami (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-21-prsty-palicky-a-vidlicka]] – kap. 21: Prsty, paličky a vidlička: ako sa jedlo dostane do úst (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (napísaná, po kontrole časti IV)
+- [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (napísaná, po kontrole časti V)
+- [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena: čo sa plavilo cez Atlantik (napísaná, po kontrole časti V)
+- [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (napísaná, po kontrole časti V)
+- [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum: sladkosť z plantáží otrokov (napísaná, po kontrole časti V)
+- [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda: od nápoja Mayov k tabuľke (napísaná, po kontrole časti V)
+- [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj: ako Británia platila za čaj (napísaná, po kontrole časti V)
 - [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (napísaná)
 - [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (osnova)
 - [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (osnova)

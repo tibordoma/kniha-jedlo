@@ -1,7 +1,7 @@
 # Kapitola 19: Sója, pleseň a saké: kvasená Ázia
 
 - Časť: IV. Stoly starého sveta
-- Stav: napísaná (2026-12-10), čaká na pripomienky autora
+- Stav: napísaná (2026-12-10); kontrola časti IV prebehla 2026-12-11 ([[kontroly/cast-4]]), rozhodnutia autora zapracované (A5: názov kapitoly vymenený s kap. 20); pilot jemnej redakcie hlasu 2026-12-11 ([[kontroly/hlas-redakcia]])
 - Súbor: `typst/kapitoly/ch19.typ`
 - Predchádzajúca: [[kapitoly/kap-18-caj-v-cine]] · Nasledujúca: [[kapitoly/kap-20-japonsky-stol]]
 
@@ -28,9 +28,9 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 
 ## Napísané
 - Podkapitoly: Prečo sa sója nedá jesť surová; Kódži: domestikovaná pleseň; Pasta v džbánoch a omáčka; Syr z bôbov; Ryžové víno a saké (bez dvojbodiek).
-- Splnený sľub z kap. 3 (plesne namiesto sladu, Ťia-chu). Umami: glutaman vysvetlený, objaviteľ len naznačený („jeden japonský chemik … v ďalšej kapitole“) – kap. 20 musí Ikedu priniesť.
-- Rámčeky: Recept z prameňa (Čchi-min jao-šu, domáce kvasené bôby), karta (sója), Mýtus (Liou An – zapísal ho Li Š'-čen 1578; Wikipedia o Liu An sa mýli), U nás (niva, sója na juhu, sójová omáčka), Na cestách, Na zamyslenie (jedna otázka bez úvodu), Zhrnutie. Sada Mýtus + karta + Recept je rovnaká ako v kap. 18; každý má látku, a to stačí (autor 2026-12-10: rámčeky áno, keď je látka, len nie nasilu).
-- Koniec: Pasteur a mnísi z Kófukudži (fakt, nie návrat k scéne, nie dnešok).
+- Splnený sľub z kap. 3 (plesne namiesto sladu, Ťia-chu). Umami: glutaman vysvetlený; od kontroly časti IV text Ikedu menuje („prvý tvrdil až začiatkom 20. storočia japonský chemik Ikeda Kikunae, hrdina nasledujúcej kapitoly“) – kap. 20 ho prináša.
+- Rámčeky: Recept z prameňa (Čchi-min jao-šu, domáce kvasené bôby), karta (sója), Mýtus (Liou An – od kontroly časti IV: vynález mu pripisuje tradícia, ktorú zapísal už Ču Si v 12. stor., Li Š'-čen ju v roku 1578 len zopakoval; prvá istá zmienka o tofu 965), U nás (niva, sója na juhu, sójová omáčka), Na cestách, Na zamyslenie (jedna otázka bez úvodu), Zhrnutie. Sada Mýtus + karta + Recept je rovnaká ako v kap. 18; každý má látku, a to stačí (autor 2026-12-10: rámčeky áno, keď je látka, len nie nasilu).
+- Koniec: pôvodne Pasteur a mnísi z Kófukudži; od kontroly časti IV je Pasteur pri zahrievaní saké („pasterizovali saké dávno predtým, ako pasterizácia dostala meno“) a kapitola sa končí pivovarmi v Nade a knihou z roku 1799 so saké z Itami (obrázok 19-03).
 
 ## Obrázky
 - 19-06 Sója, Seikei zusecu 1804, Leiden University Library (CC BY 4.0), od autora 2026-12-12, 50 % šírky.
@@ -38,6 +38,11 @@ sójové pasty, sójová omáčka, sójové mlieko a vznik tofu, ryžové víno 
 - 19-02 medžu na slame (mspphoto, Pixabay → Commons, CC0).
 - 19-04 mapa (mapa19.py), 19-05 schéma kódži (kodzi.py).
 - 19-03 Nihon sankai meisan zue (1799), zv. 1, „Varenie kódži“ v Itami – Internet Archive nihonsankaimeisv1shit (Smithsonian Libraries, public domain), raw/licencie/nihonsankaimeisv1shit-archive-metadata.json.
+
+## Kontrola časti IV (2026-12-11)
+- Opravené v texte: scéna – pre nevestu prišli štyria hodnostári s manželkami; kroniku zostavil Kim Pu-sik „takmer o päť storočí“ neskôr; domestikácia sóje podaná ako spor archeológov (Lee a kol. 2011) a genetikov (soybean-wiki) v texte, karte aj Zhrnutí; pestovatelia Brazília, USA, Argentína; glutaman so spätným odkazom na garum; Ikeda „prvý tvrdil“; Kogurjo s výhradou; ťiang „popri kvasených bôboch“; tofu – Ču Si (12. stor., cu-si-tofu) namiesto Li Š'-čena ako prvého zapisovateľa legendy; Kakušin putoval po kláštoroch; mäsa sa vzdali čínski budhistickí mnísi, nie ich indickí predchodcovia; Okinawa – obrady „miestneho náboženstva“, chrámy a svätyne varili saké „asi päťsto rokov“.
+- Pointa „nikto to nevymyslel“ stiahnutá z piatich výskytov na dva; po rozhodnutí autora (A2) sa vrátilo „Vynálezcu nemá“ pri sójovej omáčke. Nadpisy podkapitol podľa A2 („Prečo sa sója nedá jesť surová“, „Kódži: domestikovaná pleseň“).
+- Z karty vypadol riadok U nás; mapa 19-04: Ma-wang-tuej, Anak; schéma 19-05: spóry kódži. „Glutamát“ → „glutaman“ (A6).
 
 ## Otvorené otázky
 —

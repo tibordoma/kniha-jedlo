@@ -1,7 +1,7 @@
 # Kapitola 28: Kakao a čokoláda: od nápoja Mayov k tabuľke
 
 - Časť: V. Výmena svetov
-- Stav: napísaná (2026-12-12), obrázky kompletné
+- Stav: napísaná (2026-12-12), obrázky kompletné; kontrola časti V prebehla 2026-12-12 ([[kontroly/cast-5]], protokoly `kontroly/cast-5/opravy-ch28.md`, `kolo2-ch28.md`, `fakty-ch28.md`), rozhodnutia autora zapracované v kole 2 a doplnok autora (vanilka v dnešnej verzii receptu) 2026-12-12
 - Súbor: `typst/kapitoly/ch28.typ`
 - Predchádzajúca: [[kapitoly/kap-27-cukor-a-rum]] · Nasledujúca: [[kapitoly/kap-29-opium-a-ukradnuty-caj]]
 
@@ -19,14 +19,18 @@ od mayského nápoja po tabuľku.
 
 ## Most
 - Dnu: bez nadväzovania (kap. 27 bez mosta); spätne cukor (kap. 27), Svätý Tomáš (kap. 27), čili (kap. 26), ružová voda (kap. 15), kaviarne (kap. 23), alkohol z dužiny (kap. 7, 19).
-- Von: bez mosta. Záver: návrat k scéne – mayskí šľachtici by tabuľku nespoznali, nápoj z mexického obchodíka s mlynčekmi áno (kap. 25 tiež končila návratom k scéne, kap. 26 a 27 nie).
+- Von: bez mosta. Záver pôvodne návratom k scéne (mayskí šľachtici by tabuľku nespoznali, nápoj z mexického obchodíka áno); od kontroly časti V (A3) sa kapitola končí dneškom bez návratu k scéne – obchodíky s mlynčekmi v Oaxace, kde si ľudia dávajú mlieť bôby a doma z hmoty robia tabuľky na raňajkový nápoj (Prinz 2009).
 
 ## Ako sa písalo
 - Etalón E3, E2, hlas.md, jazyk.md (v relácii). 5 podkapitol, asi 3150 slov aj s rámčekmi.
 - Rámčeky: karta kakaovníka, Mýtus (Moctezuma a afrodiziakum – Díaz: „hovorili… a vtedy sme si to nevšímali“, Lockhart 1844 zmiernil), Recept z prameňa (Colmenero 1631 s čili a alexandrijskými ružami, dnešná verzia), Ako to funguje (kryštály kakaového masla, forma V, temperovanie), U nás (Stollwerck Bratislava 1896, „tuhý ako štolverk“, Figaro 1958). Z prameňa (Nevinson) a Na cestách (Guatemala, Kolín nad Rýnom, Bournville) – pôvodne som ich vynechal pre rovnakú sadu rámčekov ako v kap. 25 – 27, autor 2026-12-12 pripomenul rozhodnutie z 2026-12-10 (rovnaké rámčeky nie sú chyba, ak majú látku), vrátené.
-- Hlas sprievodcu: nevieme – ako kakao prešlo z Amazónie na sever; spor a stanovisko – COSMOS (flavanoly): „kto chce cievam pomôcť, lepšie urobí, keď sa prejde, a čokoládu nech je preto, že je dobrá“; detektív – Zarrillová (tri stopy v črepoch), Stuart a Hurst (Río Azul: nápis a chémia).
-- Scéna 1544 opatrne: dary bez počtov (perie quetzala, čili, liečivé korene, bôby, nápoj), bez mesta; podľa en.wiki (Coe a Coe) a sekundárnych zdrojov. Kukurica na AI obrázku nie je v prameňoch.
-- Licencia LACMA obrazu potvrdená autorom (Unidentified Spanish artist, Public domain). Chýba tabuľa kakaovníka (Köhler) – Wikimedia odmietala, autor môže poslať.
+- Hlas sprievodcu: nevieme – ako kakao prešlo z Amazónie na sever; spor a stanovisko – COSMOS (flavanoly): pôvodne rada „kto chce cievam pomôcť, lepšie urobí, keď sa prejde…“, pri kontrole časti V vypustená (rada čitateľovi); odsek sa končí tým, že kapsuly neboli čokoláda a tabuľka má flavanolov málo; detektív – Zarrillová (tri stopy v črepoch), Stuart a Hurst (Río Azul: nápis a chémia).
+- Scéna 1544 opatrne: dary bez počtov (perie quetzala, čili, liečivé korene, bôby, nápoj), bez mesta; podľa en.wiki (Coe a Coe) a sekundárnych zdrojov. Od kontroly časti V (A28) podľa Maxwella 1996 (recenzia knihy Coeovcov): dvetisíc pier vtáka quetzal, čili rôznych druhov, fazuľa, kukurica, korene sarsaparily, živica ambrovníka a nádoby so spenenou čokoládou – kakaové bôby v zozname nie sú; za scénou veta, že Filipa viac ako dary znepokojovalo, ako naľahko sú hostia oblečení. Kukurica na AI obrázku nie je v prameňoch.
+- Licencia LACMA obrazu potvrdená autorom (Unidentified Spanish artist, Public domain). Tabuľa kakaovníka (Köhler) chýbala – doplnená 2026-12-12 ako 28-05.
+
+## Kontrola časti V (2026-12-12)
+- Opravené fakty: Daniel Peter (sviečkar, svokrovci Caillerovci, sused Henri Nestlé) vyrobil mliečnu čokoládu v roku 1875 s kondenzovaným, nie sušeným mliekom (Swissinfo 2017), ujala sa až okolo 1900; Menier uviedol tabuľku v roku 1836; „takmer tristo rokov“ od 1544; kakaovník nerástol v Mexickom údolí, bôby sa dovážali z teplých nížin; Colmenero vyšiel do roku 1644 aj v angličtine, francúzštine a latinčine, _mechasuchil_; kakaová hmota je asi z polovice tuk; temperovanie; spor o pôst trval vyše storočia; Díaz spísal spomienky o vyše 40 rokov neskôr; Sévigné písala dcére; Cadbury vedel o nútenej práci na Svätom Tomáši od roku 1901, nákupy zastavil až v marci 1909 (Barrow Cadbury Trust 2024); Nevinsonove výňatky v správnom poradí; Pobrežie Slonoviny a Ghana dnes „zhruba polovicu“ kakaa (nie „takmer šesť z desiatich“); Zhrnutie s COSMOS.
+- Doplnené v kole 2: detská práca s kontextom – NORC 2020 (sezóna 2018/19 asi 1,56 mil. detí, väčšinou na rodinných farmách) a Tulane – Walk Free 2018 (asi 16 000 detí nútených k práci 2013 – 2017); „kampeškové drevo“ v recepte je omyl anglického prekladu Colmenerovej „vanilky z Campeche“ (Cruz-Cabanillas 2022); v dnešnej verzii receptu jeden struk vanilky na sto bôbov (doplnok autora); koniec dneškom (Oaxaca).
 
 ## Pojmy, osoby, plodiny, miesta
 - [[plodiny/kakao]], [[pramene/kakao-cokolada]].

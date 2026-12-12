@@ -1,7 +1,7 @@
 # Kapitola 30: Pálenka: gin, vodka, slivovica a prohibícia
 
 - Časť: VI. Priemyselný tanier
-- Stav: napísaná (2026-12-12), odoslaná autorovi
+- Stav: napísaná (2026-12-12), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch30.typ`
 - Predchádzajúca: [[kapitoly/kap-29-opium-a-ukradnuty-caj]] · Nasledujúca: [[kapitoly/kap-31-chlad]]
 
@@ -19,7 +19,7 @@ destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
 - Rozsah: asi 4500 – 5500 slov. Etalón E3, E2.
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
+- Dnu (posledná veta predchádzajúcej kapitoly): kap. 29 sa končí záverečným odsekom časti V bez mosta – „…boli na jej konci aj na stole londýnskeho robotníka.“ Kap. 30 sa začína scénou bez nadviazania (podrobne v oddiele Stav po napísaní).
 - Von (prvá veta nasledujúcej kapitoly): —
 
 ## Pojmy, osoby, plodiny, miesta

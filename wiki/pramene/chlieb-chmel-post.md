@@ -13,7 +13,7 @@
 - Claviceps purpurea: askospóra infikuje kvitnúci klások, namiesto zrna vyrastie sklerócium (námeľ), zimuje v pôde, na jar vyklíči a uvoľní spóry (Wikipedia; Tulasne 1853).
 - Annales Xantenses k roku 857: „Plaga magna vesicarum turgentium grassatur in populo et detestabili eos putredine consumpsit, ita ut membra dissoluta ante mortem deciderent“ – Fuchs (1834) ju označil za najstarší záznam ergotizmu (citácia na Wikipedii bez zdroja – opatrne „pokladá sa za“).
 - Antoniti: rád založený asi 1095 (Gaston a syn Guérin), Saint-Antoine-l'Abbaye (Isère); koncom 15. stor. okolo 370 nemocníc. Isenheimský oltár (Grünewald, 1512 – 1516) pre antonitský špitál v Isenheime – postava s vredmi v Pokušení sv. Antona.
-- Formy: gangrenózna (odumierajú končatiny) a kŕčová. Mokré roky, raž mletá aj so sklerócami do 19. stor. Ergotamín izoloval Arthur Stoll (Sandoz) 1918 – overiť; Albert Hofmann 1938 LSD (len zmienka, alebo vynechať).
+- Formy: gangrenózna (odumierajú končatiny) a kŕčová. Mokré roky, raž mletá aj so sklerócami do 19. stor. Ergotamín izoloval Arthur Stoll (Sandoz) 1918 – overiť; Albert Hofmann 1938 LSD (len zmienka, alebo vynechať). V texte oboje je: Stoll 1918 a LSD „o dve desaťročia neskôr“ (LSD po kontrole časti IV vrátené rozhodnutím autora A2).
 
 ## Kláštorné pivo a chmeľ
 - Plán zo Sankt Gallenu (asi 820 – 830), poslaný opátovi Gozbertovi, ideálny kláštor; tri pivovary (pre mníchov, hostí, pútnikov a chudobných) – ideálny plán, nepostavený tak (Zythophile, mýtus 6).
@@ -22,7 +22,7 @@
 - Hildegarda (vyššie) – horkosť chmeľu chráni nápoje.
 - Chmeľ ako konzervant: izo-α-kyseliny pôsobia proti grampozitívnym baktériám (mliečne baktérie, ktoré pivo kazia), ako protónové ionofory – rozbijú gradient na membráne; gramnegatívne odolávajú (LfL Bayern; Simpson 1991; PubMed 19714985).
 - Reinheitsgebot: 23. apríla 1516 Ingolstadt, vojvoda Viliam IV.; jačmeň, chmeľ, voda; ceny piva podľa ročného obdobia, tresty; pšenica a raž pre pekárov (výklad); meno „Reinheitsgebot“ až 1918 (Historisches Lexikon Bayerns; Wikipedia; OSU Origins).
-- Slovensko: pivovar vo Vyhniach pri Banskej Štiavnici sa hlási k roku 1473, najstarší dodnes fungujúci (Wikipedia Beer in Slovakia; legenda o templároch je nezmysel – rád zanikol 1312). Várečné právo v mestách (Morava: Hodonín 1228 – kvasnyprumysl.eu); pre slovenské mestá bez overeného prameňa – v texte len všeobecne.
+- Slovensko: pivovar vo Vyhniach pri Banskej Štiavnici sa hlási k roku 1473 (v texte od kontroly časti IV len, že sa „hlási k najstaršej tradícii“; veta, že „varí dodnes“, vypadla), najstarší dodnes fungujúci (Wikipedia Beer in Slovakia; legenda o templároch je nezmysel – rád zanikol 1312). Várečné právo v mestách (Morava: Hodonín 1228 – kvasnyprumysl.eu); pre slovenské mestá bez overeného prameňa – v texte len všeobecne.
 
 ## Pôst
 - Pôstne dni: Veľký pôst (40 dní, so nedeľami 46), piatky, často stredy a soboty, advent, suché dni, vigílie – spolu vyše 100, v pravoslávnej cirkvi až okolo 180 (Wikipedia; Church Life Journal). Zakázané mäso, často aj mlieko, maslo, vajcia.
@@ -33,4 +33,6 @@
 
 ## Kontrola časti IV (2026-12-11)
 - Xantenské letopisy (Annales Xantenses): podľa en Wikipédie ich písali zrejme v Lorschi (neskôr Kolín), nie v Xantene – meno majú od miesta, kde sa našiel rukopis. V texte „letopisy písané zrejme v Lorschi“; Xanten vypadol z mapy 16-04.
-- Inocent III. a pivo/kvas – len „podľa neskoršieho podania“; antoniti a ergotizmus „zrejme“ (objektivita).
+- Inocent III. a bernikly – len „podľa neskoršieho podania“; antoniti pomohli „zrejme“ iným chlebom (objektivita).
+- Evanjelici pôst pred Vianocami „spravidla nedržali a v mnohých krajoch jedli bohatšie“ (nie bez výnimky); katolíci sa na Štedrý deň prísne postili do 60. rokov 20. stor.
+- Hildegarda: v roku 1150 mala „rozpísanú knihu videní, z ktorej predčítali aj pápežovi“ (Scivias, synoda v Trevíri 1147/48); Eibingen je opátstvo, druhý kláštor. Rád antonitov vznikol okolo 1095 v Dauphiné; veľké epidémie ergotizmu ustúpili v 19. stor., posledné vypukli ešte v 20. stor.
