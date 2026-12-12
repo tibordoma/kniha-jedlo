@@ -30,4 +30,4 @@
 - 25-01 AI (autor). 25-04 mapa (mapa25.py). 25-05 schéma kalórie (kalorie25.py). 25-02 Clusius 1601 „Papas Peruanorum“ (foto Samuel Austin, CC BY-SA 3.0; od autora, licencia raw/licencie/Patate_clusius_1601.txt). 25-06 Warthmüller 1886 „Der König überall“ (voľné dielo; od autora, raw/licencie/Der_Koenig_ueberall2.txt).
 
 ## Otvorené otázky
-—
+- Názov „Kolumbovská výmena: čo sa plavilo cez Atlantik“ autor schválil (2026-12-12).

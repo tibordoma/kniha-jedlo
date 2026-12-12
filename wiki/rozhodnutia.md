@@ -57,6 +57,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-11 – Rámček Mýtus ostáva; iný tvar mýtu je vítaný, keď sa nájde, no nedá sa to žiadať vždy. Pútavé zvraty a ohlasovacie vety sa pri opravách nevypúšťajú, ale preformulúvajú; opakované „dodnes“ sa prerieďuje synonymami a inými obratmi. Podkapitoly v kap. 21 sa nespájajú. – Autor (cast-4 A1, A2).
 - 2026-12-11 – Ženské mená z východnej Ázie sa neprechyľujú; mená vedcov v texte ostávajú. Slovenské názvoslovie solí: glutaman sodný, inozinan (jazyk.md). – Autor (cast-4 A7, A11).
 - 2026-12-11 – Po porovnaní štýlu (kontroly/styl-1): do drift.md doplnená protiváha (miesto, kde rozprávač premýšľa, váži, prizná nevedomosť – funkcia ostáva, mení sa len opakovaný tvar). Jemná redakcia hlasu sprievodcu: pilot jedna kapitola, potom kap. 16 – 23 po jednej, potom kap. 10 – 15; nové kapitoly v pláne uvedú, čo kapitola nevie, kde je spor a stanovisko rozprávača a kto je „detektív“. Etalóny sa nemenia. – Autor.
+- 2026-12-12 – Kap. 25 má názov „Kolumbovská výmena: čo sa plavilo cez Atlantik“. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
