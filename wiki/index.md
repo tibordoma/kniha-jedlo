@@ -45,8 +45,8 @@
 - [[kapitoly/kap-22-pilaf-a-serbet]] – kap. 22: Pilaf a šerbet: Istanbul a Isfahán (napísaná)
 - [[kapitoly/kap-23-kava]] – kap. 23: Káva: z Etiópie a Jemenu do kaviarní (napísaná)
 - [[kapitoly/kap-24-muskatovy-oriesok]] – kap. 24: Muškátový oriešok: Banda a VOC (napísaná)
-- [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena (osnova)
-- [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (osnova)
+- [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena: čo sa plavilo cez Atlantik (napísaná)
+- [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (napísaná)
 - [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum (osnova)
 - [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda (osnova)
 - [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj (osnova)
@@ -144,6 +144,8 @@
 - [[plodiny/kombu]] – riasa, cesta kombu, dáši (kap. 20).
 - [[plodiny/kava]] – kávovník arabský, kofeín (kap. 23).
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
+- [[plodiny/muskatovy-oriesok]] – muškátovník, muškátový oriešok a kvet (kap. 24).
+- [[plodiny/cili]] – paprika ročná, kapsaicín, Scoville, sečuánske korenie (kap. 26).
 
 ## Pramene
 - [[pramene/india-stol]] – India: Ašoka, ghí, krava, Pew 2021, šesť chutí, cukor
@@ -166,6 +168,9 @@
 - Kap. 21: [[pramene/pribor]].
 - Kap. 22: [[pramene/osmani-perzia]].
 - Kap. 23: [[pramene/kava]].
+- Kap. 24: [[pramene/banda-voc]].
+- Kap. 25: [[pramene/kolumbovska-vymena]].
+- Kap. 26: [[pramene/cili-sirenie]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
