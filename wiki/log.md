@@ -268,3 +268,4 @@
 - Etalón: E3 (celý v relácii), E2 (časť o dobytí a chorobách – neopakovať), hlas.md. 6 podkapitol, ~3200 slov.
 - Hlas sprievodcu: otázka „Bola to choroba?“ so stanoviskom (Reséndez), rozpätie odhadov, otvorené polia, Earle, Nunn – Qian; otázky zredukované z 5 na 3 (aby sa neopakovalo „Prečo…?“). Krok 6: scéna obrazom, dátum v 2. vete; koniec návratom k La Isabele a hádankovým mostom k čili (kap. 24 mala obyčajný most).
 - Obrázky: 25-01 AI, 25-04 mapa, 25-05 schéma; Clusius a Warthmüller čakajú na autora (Wikimedia 429). Kniha 299 strán, nič pod 7 pt.
+- 2026-12-12 · kap. 25: doplnené obrázky od autora – 25-02 Clusius 1601 (Samuel Austin, CC BY-SA 3.0) a 25-06 Warthmüller 1886 (voľné dielo); licencie v raw/licencie/. Kniha 301 strán, nič pod 7 pt, sadzba skontrolovaná.

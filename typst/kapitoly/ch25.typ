@@ -65,7 +65,7 @@ V Španielsku jedli paradajky skôr. Básnik Lope de Vega v roku 1618 napísal o
 
 == Zemiak, ktorému Európa neverila
 
-Kedy sa zemiak dostal do Európy, prezrádza obyčajný obchodný doklad. Je datovaný 28.~novembra 1567 a potvrdzuje, že z Las Palmas na Gran Canarii odišla do Antverp zásielka, v ktorej boli aj zemiaky @potato-history-wiki. Kanárske ostrovy ležali na ceste lodí z Ameriky a zemiaky z nich putovali ďalej na sever. V Španielsku sa pestovali okolo roku 1570 a na Britských ostrovoch na konci 16.~storočia. Španieli v Peru však o zemiakoch písali skôr ako o jedle pre domorodcov, ktorí robia najťažšiu prácu, než o jedle pre seba @potato-history-wiki.
+Kedy sa zemiak dostal do Európy, prezrádza obyčajný obchodný doklad. Je datovaný 28.~novembra 1567 a potvrdzuje, že z Las Palmas na Gran Canarii odišla do Antverp zásielka, v ktorej boli aj zemiaky @potato-history-wiki. Kanárske ostrovy ležali na ceste lodí z Ameriky a zemiaky z nich putovali ďalej na sever. V Španielsku sa pestovali okolo roku 1570 a na Britských ostrovoch na konci 16.~storočia. Flámsky botanik Carolus Clusius ich v roku 1601 nakreslil pod menom _Papas Peruanorum_, zemiaky Peruáncov (obrázok~@fig:clusius). Španieli v Peru však o zemiakoch písali skôr ako o jedle pre domorodcov, ktorí robia najťažšiu prácu, než o jedle pre seba @potato-history-wiki.
 
 Zemiak dáva z jedného poľa zhruba trikrát toľko jedla ako obilie (obrázok~@fig:kalorie). Netreba ho mlátiť ani mlieť, rastie aj v chladnejších krajoch a na chudobnejšej pôde a obsahuje vitamín C, ktorý obilie nemá @potato-history-wiki @potato-wiki. Prečo mu potom Európa dve storočia nedôverovala? Prvá odpoveď je tá istá ako pri paradajke. Zemiak patrí medzi ľuľkovité, jeho zelené časti a klíčky sú naozaj jedovaté a hľuza, ktorá rastie pod zemou, ľudí znepokojovala. Druhá odpoveď je menej známa a možno dôležitejšia. Na veľkej časti európskych polí sa hospodárilo spoločne, podľa pevného poradia, kedy sa orie, seje, žne a kedy sa na strnisko pustí dobytok, a na tieto polia sa smelo siať len obilie. Zemiak mohol rásť len v záhradkách pri domoch @potato-history-wiki. Nedôvera teda nemusela byť len vecou poverčivých roľníkov. Zemiak sa nezmestil do poriadku, ktorým sa celá dedina riadila stáročia.
 
@@ -75,7 +75,19 @@ Zemiak dáva z jedného poľa zhruba trikrát toľko jedla ako obilie (obrázok~
   caption: [Koľko jedla dá zemiak v porovnaní s obilím z rovnakého kusa poľa. Podľa kraja a úrody je to dvakrát až štyrikrát viac],
 ) <fig:kalorie>
 
-Zemiaku pomohli vojny a hlad. Armády, ktoré prechádzali krajinou, vyplienili sýpky a odviezli zrno, no zemiaky, ktoré ostali v zemi, sa vyrabovať nedali tak ľahko @potato-history-wiki. A panovníci 18.~storočia, ktorí potrebovali viac poddaných a vojakov, v zemiakoch videli spôsob, ako ich nasýtiť. Najznámejším z nich bol pruský kráľ Fridrich~II. Prvé nariadenie o zemiakoch vydal v roku 1746 v Pomoransku, kde vládol hlad, a celkovo ich bolo pätnásť @potato-edict-wiki.
+#figure(
+  image("../obrazky/ch25/25-02-clusius.jpg", width: 85%),
+  placement: auto,
+  caption: [Zemiaky Peruáncov, _Papas Peruanorum_, v knihe Carola Clusia _Rariorum plantarum historia_ (Antverpy 1601). Vľavo hľuzy, vpravo stonka s koreňmi a hľuzami. Foto: Samuel Austin (CC~BY-SA~3.0), Wikimedia Commons],
+) <fig:clusius>
+
+Zemiaku pomohli vojny a hlad. Armády, ktoré prechádzali krajinou, vyplienili sýpky a odviezli zrno, no zemiaky, ktoré ostali v zemi, sa vyrabovať nedali tak ľahko @potato-history-wiki. A panovníci 18.~storočia, ktorí potrebovali viac poddaných a vojakov, v zemiakoch videli spôsob, ako ich nasýtiť. Najznámejším z nich bol pruský kráľ Fridrich~II (obrázok~@fig:warthmuller). Prvé nariadenie o zemiakoch vydal v roku 1746 v Pomoransku, kde vládol hlad, a celkovo ich bolo pätnásť @potato-edict-wiki.
+
+#figure(
+  image("../obrazky/ch25/25-06-warthmuller.jpg", width: 100%),
+  placement: auto,
+  caption: [Robert Warthmüller: _Kráľ je všade_ (1886). Fridrich~II. si prezerá úrodu zemiakov a sedliaci sa prizerajú. Obraz vznikol vyše storočie po kráľovej smrti a ukazuje práve tú predstavu osvieteného panovníka a nedôverčivých sedliakov, ktorú dnešní historici spochybňujú. Voľné dielo, Wikimedia Commons],
+) <fig:warthmuller>
 
 #z-pramena[Fridrich~II., obežník všetkým krajinským radcom a úradníkom v Sliezsku o pestovaní zemiakov, 24.~marca 1756, vlastný preklad z nemčiny podľa @kartoffelbefehl-wiki][
   V našich ostatných provinciách sme z najvyššej moci vážne nariadili pestovať takzvané tartoffle, zemskú rastlinu veľmi užitočnú a ľuďom aj dobytku prospešnú na mnohé spôsoby. Keďže sme spozorovali, že v Sliezsku sa o pestovanie tejto rastliny veľmi nestarajú, máte panstvám aj poddaným vysvetliť jej úžitok a poradiť im, aby ešte tejto jari začali tartoffle sadiť ako veľmi výživné jedlo. Najmä chudobní roľníci a poddaní tak budú môcť predať o niekoľko korcov obilia viac, ktoré by inak museli zjesť ako chlieb, lebo táto plodina sa, ako je známe, veľmi rozmnožuje a z rovnakej zeme sa z nijakej rastliny nezíska viac ako zo zemiakov.
