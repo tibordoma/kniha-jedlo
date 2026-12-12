@@ -32,7 +32,7 @@
 - Rámčeky: karta maku siateho + Köhlerova tabuľa, Ako to funguje (morfín, μ-receptory, tolerancia), Z prameňa (Linov list – svedomie, „predpokladajme, že by cudzinci…“), Mýtus (indický čaj z Fortunových rastlín), U nás (mak, povolenie nad 100 m², 750 ha v roku 2012), Na cestách (Chu-men, Hongkong, Chatham Square, Dárdžiling, Brompton), Zhrnutie.
 - Hlas sprievodcu: nevieme – počet závislých (4 – 12 mil., „taký rozptyl napovedá, že ich nik nespočítal“); spor a stanovisko – vojna o ópium vs. voľný obchod („Nebola to výhovorka… Lenže tovar, kvôli ktorému sa začalo strieľať, bolo ópium“), Fortune ako zlodej („podľa čínskych zákazov kradol, podľa zvyklostí doby robil to, čo zberatelia všade“); detektív – Fortune a Thea viridis/bohea, Wallichov omyl (kamélia, nie čajovník).
 - Linova chyba v liste: ópium v Británii zakázané nebolo (Pharmacy Act 1868).
-- Pri overovaní vypustené nedoložené tvrdenia: zmenky EIC za striebro, medené mince a dane, eunuchovia, „staré delá“, Nemesis „za jediné popoludnie“, Veľký kanál, laudánum pre deti, väčšie listy ásamského čajovníka, rýchla strata klíčivosti semien.
+- Pri overovaní vypustené nedoložené tvrdenia: zmenky EIC za striebro, medené mince a dane, eunuchovia, „staré delá“, Veľký kanál, väčšie listy ásamského čajovníka, rýchla strata klíčivosti semien.
 
 ## Obrázky
 - 29-02 Nemesis ničí džonky pri Čchuan-pi 7. 1. 1841, E. Duncan 1843 (Wikimedia, voľné dielo, licencia v raw/licencie).
@@ -43,3 +43,4 @@
 
 ## Otvorené otázky
 —
+- Doplnené na pokyn autora po hlbšej rešerši: laudánum pre deti (Engels 1845, Godfreyho kordiál) a bitka pri Čchuan-pi 7. 1. 1841 (Bernard 1844: prvá raketa, 11 džoniek, „diabolská loď“; namiesto „za jediné popoludnie“ – bolo to dopoludnie). Do popisu obrázka vrátené: prvá železná loď okolo mysu Dobrej nádeje (en.wiki).
