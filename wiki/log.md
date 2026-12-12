@@ -293,3 +293,4 @@
 - 2026-12-12 · Kap. 32 Hladomor a hnojivá napísaná (scéna Cummins v South Reen 1846, 6 podkapitol, tabuľka pleseň v Európe, mapa grófstiev a Pacifiku, graf ľudia a dusík, schéma Haber – Bosch dokreslená podľa rozhodnutia z 2026-12-04, foto Oppau z Rijksmusea); z literatúry vyradených 22 nepoužitých záznamov.
 - 2026-12-12 · Kap. 32: doplnený Recept z prameňa „polievka núdze“ (SNN č. 156, 29. 1. 1847, Banská Bystrica) s dnešnou verziou (autor).
 - 2026-12-12 · Kap. 33: plán schválený (5 podkapitol), AI obrázok 33-01 uložený, rešerš.
+- 2026-12-12 · Kap. 33: autor doplnil podkapitolu o bibimbape (päť farieb, jin a jang) – 6 podkapitol; rešerš bibimbapu.
