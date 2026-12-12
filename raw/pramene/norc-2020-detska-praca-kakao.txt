@@ -1,60 +1,37 @@
 Santadarshan Sadhu, Kareem Kysia, Letitia Onyango, Clifford Zinnes, Sarah Lord, Alexandre Monnard, Ingrid Rojas Arellano: NORC Final Report: Assessing Progress in Reducing Child Labor in Cocoa Production in Cocoa Growing Areas of Côte d'Ivoire and Ghana. Chicago: NORC at the University of Chicago, október 2020 (financované US Department of Labor, Cooperative Agreement IL-28104-15-75-K-17). https://norc.org/content/dam/norc-org/pdfs/NORC%202020%20Cocoa%20Report_English.pdf (stiahnuté 2026-12-12). Doslovné výňatky (pdftotext -layout), čísla strán podľa pätičky „FINAL REPORT | N“.
 
 == s. 2 (Important Considerations) ==
-https://www.dol.gov/agencies/ilab/about-us/mission
-
-
-
-                                                                                                       FINAL REPORT | 1
-
-NORC | Assessing Progress in Reducing Child Labor in Cocoa Production in Cocoa Growing Areas of Côte d’Ivoire and Ghana
-
-
-policymakers with information on the efficacy of programming during that period. The final
-objective of this project is to provide accurate point estimates of child labor and hazardous child
-labor in the cocoa producing areas of Côte d’Ivoire and Ghana for 2018/19.
-
-NORC spent the last five years working closely and collaboratively with ILAB, the governments
-of Côte d’Ivoire and Ghana, Industry (represented by the World Cocoa Foundation (WCF)),
-Civil Society Organizations (CSOs), and multiple international organizations with an interest in
-child labor (including UNICEF, the International Cocoa Initiative (ICI), and the International
-Labour Organization (ILO)). This report is the outcome of that collaborative effort to accurately
-measure and report on the issue of child labor and hazardous child labor in the cocoa growing
-areas of Ghana and Côte d’Ivoire.
 
             Important Considerations
 There are several important considerations readers of this report should be aware of. First is the
 difference between child labor in general and
 forced labor (or forced child labor/child slavery).         Focus: Child Labor
+Child Labor is defined by ILO Conventions 138           This study focuses on child labor and
+on the Minimum Age for Admission to                     hazardous child labor as defined by ILO
+                                                        conventions and does not cover forced child
+Employment and 182 on the Worst Forms of                labor, child slavery, or child trafficking.
+              2
+Child Labor. These key international
+conventions prohibit the employment of children below a minimum age (as established by
+national legislation), define the worst forms of child labor, prohibit older children who are
+permitted to work from engaging in hazardous work which is likely to harm the health and safety
+of children, protect all children under 18 from WFCL, and forbid hazardous unpaid household
+services. Forced Labor is defined by ILO Convention 29 as “all work or service exacted from
+any person under the menace of any penalty and for which the said person has not offered
+himself voluntarily” (for children under menace of penalty the idea of “voluntariness” becomes
+moot and is not applicable).
+
+This research focuses on child labor and hazardous child labor, not forced child labor/child
+slavery and other forms of the WFCL. Although the issue of forced child labor in cocoa
+production is important and deserves attention, the research methodology required to accurately
+measure forced child labor is very different from the methodology 3 adopted for the current scope
+of our research which was determined at the onset of this research in 2008/09. To remain
+
+
 
 == s. 8 – 9 (definícia, demografia vzorky) ==
- Department of Labor (USDOL) to combat child labor               construction and rehabilitation of schools and
- in the cocoa sectors of Ghana and Côte d’Ivoire                 provision of school supplies and other
- under the Declaration and accompanying Framework                education support services in hundreds of
- of Action include funding the Towards Child Labor               communities in Côte d’Ivoire and Ghana. In
- Free Cocoa Growing Communities in Côte d’Ivoire                 addition to implementing child labor
- and Ghana project (Cocoa Communities Project or                 awareness-raising activities, Industry supported
- CCP) implemented by the International Labor                     child labor data collection and monitoring
- Organization (ILO), the Eliminating Child Labor in              through community and supply chain-based
- Cocoa (ECLIC) project in Côte d’Ivoire implemented              child labor monitoring and remediation
- by the International Cocoa Initiative (ICI), and the            systems, including an ILO-IPEC project that
- Mobilizing Community Action and Promoting                       developed and expanded community-based
- Opportunities for Youth in Ghana’s Cocoa Growing                child labor monitoring systems. Industry
- Communities (MOCA) projects implemented by                      supported activities to increase the incomes of
- Winrock International. These projects had a specific            households with at-risk children and provided
- focus on community mobilization through community               supplementary funding to the International
- action plans and committees, the provision of                   Cocoa Initiative to expand its work to
- relevant, quality education for children engaged in or          implement community action plans, train
- at risk of child labor and enhanced sustainable                 community child protection committees and
- livelihoods for their households. USDOL also funded             build classrooms.
- all three survey rounds described in this report.
-
-
-
-
-                                                                                                       FINAL REPORT | 7
-
-[...]
+on the “common ground” between the Ghanaian and the Ivorian legal definitions within a
+broader ILO framework. 13 According to the common definition, a child is categorized as
 participating in child labor if they have exceeded the maximum allowable working hours for
 their age group and/or are exposed to hazardous work activities. Children are categorized as
 participating in hazardous work if they are exposed to at least one subcategory of the common
@@ -66,38 +43,57 @@ definition as described below:
 4. Using sharp tools,
 5. Engaging in long working hours, or
 
-
-13
-  The common definition was developed by Tulane University. For more details, please consult the study report:
-Survey Research on Child Labor in West African Cocoa Growing Areas, Final Report, 2013-14, Tulane University:
-https://www.dol.gov/sites/dolgov/files/ILAB/research_file_attachment/Tulane%20University%20-
-%20Survey%20Research%20Cocoa%20Sector%20-%2030%20July%202015.pdf
+[...]
+NORC | Assessing Progress in Reducing Child Labor in Cocoa Production in Cocoa Growing Areas of Côte d’Ivoire and Ghana
 
 
+6. Engaging in night work.
+Before moving to the main findings, it is important to present some key demographic
+information from our 2018/19 sample as well as cocoa production and price dynamics to aid in
+understanding the main findings of the study:
 
-                                                                                                       FINAL REPORT | 8
+■      61 percent of child respondents (59 percent in Ghana and 64 percent in Côte d’Ivoire) were
+       in the 5-11 year old age group with 17 percent in the 5-6 year old age group (overall age
+       ranges followed a distribution reflective of the population of children).
+■      The majority (99 percent) of children aged 5-17 were living with their parents or another
+       relative at the time of the interview.
+■      Among the children who were economically active, 78 percent (82 percent in Ghana and 74
+       percent in Côte d’Ivoire) were working for their own family’s farm.
+■      Among the children who were working in cocoa farming, 81 percent (83 percent in Ghana
+       and 78 percent in Côte d’Ivoire) were working for their parents (father/mother) and 94
+       percent (97 percent in Ghana and 90 percent in Côte d’Ivoire) reported working for either
+       their parents or other relatives.
+■      The median farm size of households was 12.5 acres (approximately 5 hectares) in Côte
+       d’Ivoire and 7 acres (approximately 3 hectares) in Ghana.
+
+Overall, these demographics indicate that most                        Quantitative Insight
+children in this study were from families of                      Cocoa is a key part of agriculture in the cocoa
+smallholder farmers 14 conducting farming                         growing areas of both countries as
+                                                                  demonstrated by the fact that a predominant
+activities as part of their household’s normal                    majority of agricultural households grow cocoa.
+economic activity.
 
 
 == s. 10 (hlavné zistenia) ==
-may explain this study’s finding that the proportion of agricultural households involved in any
-type of cocoa production (with or without child labor) increased from 55 percent in 2008/09 to
-84 percent in 2018/19 in cocoa growing areas of Côte d’Ivoire and Ghana.
+the cocoa growing areas of Côte d’Ivoire and Ghana indicate that approximately:
+
+■     1.56 million children were engaged in child labor in cocoa production (including
+      approximately 790,000 children in Côte d’Ivoire and 770,000 in Ghana).
+■     1.48 million children were exposed to at least one component of hazardous child labor in
+      cocoa production (including approximately 770,000 children in Côte d’Ivoire and 710,000 in
+      Ghana) under the common definition.
 
 
+== s. 19 (kvalitatívne zistenia) ==
+improvement facilitated an increase in school attendance in Côte d’Ivoire and Ghana. In many
+communities, parents reported taking their children to the farm because they could not afford to
+enroll them in school or pay for costs of school materials. Parents residing in communities where
+the nearest school is self-reported to be far from home also report having no choice but to take
+their children with them to the farm. The improved accessibility and affordability of schools
+allowed children who would otherwise be working during school hours to enroll and spend less
+time working.
 
-14
-  Smallholder farmers are defined to be owning land up to 5 hectare in Côte d’Ivoire:
-
-== s. 18 (kvalitatívne zistenia) ==
-            Qualitative Assessment
-Our qualitative assessment analyzed data collected from FGDs with beneficiaries and from KIIs
-with a variety of stakeholders in Côte d’Ivoire and Ghana. The qualitative aspect offers
-complementary insights on the effectiveness of interventions and efforts related to the reduction
-of child labor and hazardous child labor in the two
-countries.                                                  Qualitative Insight
-                                                                     The improved accessibility and affordability
-In both countries, school-based interventions were                   of schools allowed children who would
-                                                                     otherwise be working during school hours
-reported to be very successful in addressing child                   to enroll and spend less time working.
-labor, especially when coupled with community
-mobilization and deep engagement with caregivers, teachers, and community leaders. School-
+Community leaders, implementers, donors, and government officials report that in most cases,
+factors related to poverty and truancy contribute to high child labor rates. Notably, respondents
+thought that some of the most effective interventions were those addressing the root causes of
+child labor but not necessarily designed to support child labor prevention only. These include
