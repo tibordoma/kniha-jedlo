@@ -49,7 +49,7 @@
 - [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (napísaná)
 - [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum (napísaná)
 - [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda (napísaná)
-- [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj (osnova)
+- [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj (napísaná)
 - [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (osnova)
 - [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (osnova)
 - [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (osnova)
@@ -90,6 +90,8 @@
 - [[osoby/dzaziri]] – kniha na obranu kávy, zápisnica z Mekky 1511 (kap. 23).
 - [[osoby/pasqua-rosee]] – prvá londýnska kaviareň 1652 (kap. 23).
 - [[osoby/kolumbus]] – zatiaľ len časová hranica (kap. 5, 14; ďalej 25 – 27).
+- [[osoby/lin-ce-su]] – komisár proti ópiu, Chu-men 1839, list Viktórii (kap. 29).
+- [[osoby/robert-fortune]] – zberateľ rastlín, čajovníky z Číny do Indie 1848 – 1851 (kap. 29).
 
 ## Miesta
 - [[miesta/gesher-benot-jaakov]] – oheň a pečené ryby pred 780 000 rokmi (kap. 1).
@@ -148,6 +150,7 @@
 - [[plodiny/cukrova-repa]] – Marggraf, Achard, cukrovary na Slovensku (kap. 27).
 - [[plodiny/kakao]] – kakaovník, kvasenie, teobromín, výroba (kap. 28).
 - [[plodiny/cili]] – paprika ročná, kapsaicín, Scoville, sečuánske korenie (kap. 26).
+- [[plodiny/mak]] – mak siaty, ópium, morfín, mak na Slovensku (kap. 29).
 
 ## Pramene
 - [[pramene/india-stol]] – India: Ašoka, ghí, krava, Pew 2021, šesť chutí, cukor
@@ -175,6 +178,7 @@
 - Kap. 26: [[pramene/cili-sirenie]].
 - Kap. 27: [[pramene/cukor-rum]].
 - Kap. 28: [[pramene/kakao-cokolada]].
+- Kap. 29: [[pramene/opium-caj]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 
