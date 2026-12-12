@@ -1,0 +1,89 @@
+Panamská choroba (fuzáriové vädnutie banánovníka), Gros Michel → Cavendish, TR4
+Stiahnuté: 2026-12-12
+
+A) Malcolm J. Ryley, André Drenth: Joseph Bancroft’s discovery of Fusarium Wilt of banana. Historical Records of Australian Science 35 (2), 2024, s. 158–169. DOI 10.1071/HR23012 (open access, CC BY-NC-ND)
+URL: https://era.daf.qld.gov.au/id/eprint/13858/1/HR23012.pdf
+Doslovné výťahy:
+ABSTRACT: In the early decades of British settlement at Sydney Cove in 1788, the 
+struggling colonials tried their hand at growing edible bananas but invariably failed. However, they grew extremely well in the Moreton Bay colony (Brisbane) and over 
+time banana growing became an important agricultural industry there, particularly after the introduction of the Cavendish variety. All was progressing well until a new 
+disease appeared in plantations around Brisbane in the early 1870s. The medical practitioner and naturalist Joseph Bancroft investigated the problem and concluded that a 
+fungus was implicated as the causal agent. In the early 1900s, following serious outbreaks of a disease with similar symptoms in Caribbean countries (where it was called 
+Panama Disease), the American bacteriologist Erwin Frink Smith studied the same disease in Cuba, and named the pathogen Fusarium cubense. Another American scientist, 
+Elmer Walker Brandes, conclusively proved that Fusarium cubense (now called Fusarium oxysporum f.sp. cubense) was the cause of the banana disease. Bancroft’s discovery 
+of the disease now called Fusarium Wilt not only 
+cultivated as the fruit contains hard seeds and little pulp. Planting materials of edible banana varieties were transported on the First Fleet (1788), and although 
+plants were grown around Sydney in the first few decades of colonisation, it was not until the Moreton Bay colony (later Brisbane, in sub-tropical southern Queensland) 
+was estab lished in 1825 that bananas were grown on a semi-commercial scale. The industry thrived for almost five decades until a disease began to appear in some of the 
+plantations around Brisbane. In 1876, the physician and naturalist Joseph Bancroft was the first 
+vascular tissue of the pseudostems of affected plants. Subsequently, outbreaks of a similar disease decimated banana plantations in central America in the early 1890s 
+and was named Panama Disease by the scientific commu nity, despite its discovery having been made in Australia a decade and a half earlier. In this paper we outline the 
+early 
+that was devastating banana plantations in Costa Rica, Panama, Nicaragua, Honduras, and Guatemala had been first noticed in a few isolated locations in Panama in 1890.66 
+The description of its symptoms was identical to that of Bancroft’s, fourteen years earlier. It is widely accepted that the rapid spread of the disease, particularly 
+in the Caribbean and central American countries was most likely to have occurred by the trade of infected planting 
+Neither McKenney nor Smith used the name 'Panama Disease' for the banana disease found in central America or the Caribbean, nor did they acknowledge Bancroft’s dis 
+covery of the disease in Australia. 
+detailed his studies on the disease that he preferred to call 'Banana Wilt' rather than some of its other names, including Panama Disease, ‘banana droop’, and 
+‘tired bananas’.74 He doubted that the name Panama Disease was first used in the Panama because ‘it would not there be particularly descrip tive’, rather it was 
+probably first used in Suranam (now known as Suriname, Central America), where a disease identical to that in Panama was first observed in 1906.75 
+(Úvod článku: svetová produkcia „almost 124 million t“, India „approx. 33 million t“, Čína 11,7, Indonézia 8,7 mil. t – podľa FAO.)
+
+B) ProMusa (Bioversity/CGIAR), stránky „Fusarium wilt“ (https://www.promusa.org/Fusarium+wilt), „Tropical race 4 - TR4“ (https://www.promusa.org/Tropical+race+4+-+TR4), „Gros Michel subgroup“ (https://www.promusa.org/Gros+Michel+subgroup)
+Doslovné výťahy:
+Fusarium wilt of banana, popularly known as Panama disease, is a lethal fungal disease caused by the soil-borne fungus Fusarium oxysporum f. sp. cubense  (Foc). It is the first disease of bananas to have spread globally in the first half of the 20th century. The epidemic strated in Central America on the susceptible 'Gros Michel' banana, which at the time dominated the global export trade. In the 1950s, 'Gros Michel' was replaced by Cavendish cultivars. At the end of the 1980s, the so-called TR4 strain, to which Cavendish cultivars are susceptible, was isolated from samples from Taiwan1
+Although the disease probably originated in southeast Asia, the first recording of the disease was made in 1874 in Australia, where it was observed at Eagle Farm near Brisbane3
+. It was then reported from Panama in 1890. Within a decade the disease had spread to Costa Rica and subsequent outbreaks occurred in Surinam (1906), Cuba (1908), Trinidad (1909), Jamaica (1911), Honduras (1916) and Guatemala (1919). The disease has since been reported from most banana-producing countries.
+Fusarium wilt is responsible for the demise of the export trade based on Gros Michel. By the turn of the 20th century Gros Michel was exported from the Caribbean and Central America, where large-scale plantations were carved out of virgin rainforest. The first losses followed soon after Fusarium wilt was reported in Panama and Costa Rica in the 1890s (the strains that cause disease on Gros Michel would later become known as race 1). Only the availability of vast areas of virgin land prevented an early collapse of the industry. The opening of new land to make up for the abandoned plantations (estimated at more than 40,000 ha13
+) allowed production to keep ahead of the disease. But as uninfected and accessible land became increasingly rare in the the mid-1950s, production costs in Central America soared.
+Even though resistant cultivars had been identified as early as 1910, the export industry did not begin to replace the susceptible Gros Michel banana until the late 1950s13
+. The change was motivated by the entry of Ecuador as a major banana exporter in the 1950s14
+. To compete with the cheap Gros Michel from Ecuador, the infested soils of Central America were planted with resistant Cavendish cultivars. Gros Michel has not completely disappeared, however. It is still grown by smallholder farmers, in backyard gardens and mixed crop systems.
+Race 1 also had an impact on the cultivation of Silk, Pome and Pisang Awak cultivars, while race 2 reduced the cultivation of Bluggoe, especially in Latin America. African banana farmers have been less affected by Fusarium wilt given how African Plantains and East African highland bananas are largely resistant to race 1 strains.
+Meanwhile, the emergence of TR4 started affecting commercial plantations of Cavendish cultivars. In the 1960s, Taiwan had about 50,000 hectares of banana plantations and was the major banana exporter to Japan. By the early 2000s, it had about 6,000 ha left in cultivation15
+In 1950, United Fruit (nowadays Chiquita) hired  Robert H. Stover to devise management strategies for Fusarium wilt, which by then was threatening the very existence of the export trade based on Gros Michel. Stover added new insights into the taxonomy, variation, and physiology of the fungus, helped describe its interaction with banana, characterized resistance and susceptibility in banana, studied the influence of edaphic factors on the pathogen, and introduced flood fallowing as a means for cleansing contaminated soil (a practice that was later shown to contribute to the spread of the fungus). Stover’s research culminated in 1962 with the publication of "Fusarial Wilt (Panama Disease) of Bananas and other Musa species".
+The publication of Stover’s monograph coincided with the substitution of the susceptible Gros Michel with resistant Cavendish cultivars. With this transition came a dramatic reduction in research on the disease as the banana export industry turned its attention to more pressing problems, such as black leaf streak22
+
+Tropical race 4 (TR4) is the name of the fungal strain that causes Fusarium wilt (aka Panama disease) in Cavendish cultivars and a wide range of other cultivars. The race concept is an informal rank below the forma specialis (special form), Fusarium oxysporum f. sp. cubense (Foc), in the case of banana. Special forms had been introduced to distinguish strains on the basis of the plant host they infect. The concept of race was later introduced to distinguish the strains that are pathogenic to specific cultivars. In 2019, a taxonomic revision included TR4 as part of a new species, Fusarium odoratissimum.1
+.
+TR4 has spread to most banana-producing countries in Asia. In 2013, it was reported in Mozambique4
+ and in 2019 in Colombia5
+.
+TR4 has a wider host range than just Cavendish cultivars. In addition to hitherto unaffected cultivars, such as 'Lakatan' and 'Pisang mas', it also causes disease in groups of cultivars susceptible to races 1 and 2, such as Gros Michel, Silk, Pome and Bluggoe.
+Like all other soil-dwelling Foc strains, TR4 cannot be controlled using fungicides and cannot be eradicated from soil using fumigants. The capacity of TR4 to survive indefinitely in the soil, along with its lethal impact and wide host range, are among the main reasons it was ranked as the greatest threat to banana production6
+, Indonesia (Java, Sumatra, Sulawesi, Halmahera, Kalimantan14
+ on the island of Borneo, and Papua Province15
+ on the island of New Guinea), mainland China (Guangdong16
+, Hainan17
+, Guangxi18
+, Fujian19
+20
+ and Yunnan21
+In August 2019, the Instituto Colombiano Agropecuario (ICA) confirmed the presence of TR4 in an area of 175 ha in Colombia's La Guajira department.5
+In 2021, TR4 was reported to be present in northern Peru48
+
+Cultivars
+
+C) en.wikipedia „Panama disease“ (rev. 1391004206, 11. 12. 2026) – výťahy:
+Panama disease is one of the most destructive plant diseases of modern times. It is believed to have originated in Southeast Asia and was first reported in Australia in 1876. The disease did not attract widespread attention until the early 20th century when it began heavily affecting banana cultivations in Panama and Costa Rica. By 1950 it had spread to all the banana-producing regions of the world with the exception of some islands in the South Pacific, the Mediterranean, Melanesia and Somalia.
+Panama disease affects a wide range of banana cultivars; however, it is best known for the damage it caused to a single cultivar in the early export plantations. Before 1960, a total reliance was put on the cultivar 'Gros Michel', and it supplied almost all the export trade. It proved susceptible to the disease, and the use of infected rhizomes to establish new plantations caused widespread and severe losses. Some indication of the scale of the losses is demonstrated by the eradication of production on 30,000 hectares (74,000 acres) of plantation in the Ulua Valley of Honduras between 1940 and 1960. In Suriname, an operation of 4,000 hectares (9,900 acres) was out of business within eight years, and in the Quepos area of Costa Rica, 6,000 hectares (15,000 acres) were destroyed in 12 years. Overall fungal diseases—including most prominently Foc—are disproportionately important to small island developing states.
+A variant cultivar called Formosana (GCTCV-218), a type of Taiwanese Cavendish, has been reported in the popular press as having some resistance to TR4, as well as by Molina et al 2009, although in 2015 Ploetz was of the opinion that it has been evaluated as having no resistance at all. 'GCTCV-119' is another Taiwanese Cavendish used commercially for its TR4 resistance.
+In August 2019, authorities in Colombia declared a national emergency after confirming that Panama disease had reached Latin America. "Once you see it, it is too late, and it has likely already spread outside that zone without recognition," said one expert quoted by National Geographic.
+In April the first detection in Peru occurred, in the Department of Piura, and on the 11th the National Service for Agricultural Health declared a phytosanitary emergency for the whole country. Ecuador had already been inspecting imports at the border due to Colombia's detection, and then increased inspections further in April. The appearance of TR4 in Peru threatens its 170,000 hectares (420,000 acres) of plantations.
+„Banana Sol“ (Jamajka 1932): falošný liek na panamskú chorobu od Zenona Ioannona Solomidesa, rastliny v máji 1932 aj tak zahynuli (en.wiki, podľa Daily Gleaner) – kuriozita, neoverené inde.
+
+D) EPPO Reporting Service no. 01 – 2026, článok 2026/015: „Fusarium oxysporum f. sp. cubense Tropical race 4 is officially confirmed in Ecuador“
+URL: https://gd.eppo.int/reporting/article-8311
+Doslovne:
+ Toggle navigation 
+ EPPO Reporting Service no. 01 - 2026 Num. article: 2026/015 
+Druhý prípad: Agrocalidad 14. 7. 2026, susedný pozemok v El Oro (FreshFruitPortal 21. 7. 2026, https://www.freshfruitportal.com/news/2026/07/21/ec-tr4-26/ – podľa vyhľadávania).
+Zdroj EPPO: IPPC Official Pest Report ECU-06/1 z 19. 12. 2025.
+
+PREHĽAD DÁTUMOV (z A – D):
+- 1874 Eagle Farm pri Brisbane – prvé pozorovanie (ProMusa); 1876 Bancroft opísal a pripísal hube (Ryley & Drenth).
+- 1890 Panama (McKenney 1904 podľa Ryley & Drenth; ProMusa); do 10 rokov Kostarika; Surinam 1906, Kuba 1908, Trinidad 1909, Jamajka 1911, Honduras 1916, Guatemala 1919 (ProMusa).
+- 1910 E. F. Smith pomenoval Fusarium cubense (podľa vzoriek z Kuby – odtiaľ „cubense“); 1919 Brandes dokázal pôvodcu.
+- Straty: opustené plantáže > 40 000 ha (ProMusa podľa Stovera); údolie Ulúa (Honduras) 30 000 ha 1940 – 1960; Surinam 4 000 ha za 8 rokov; Quepos (Kostarika) 6 000 ha za 12 rokov (en.wiki).
+- Prechod na Cavendish: koniec 50. rokov (ProMusa), konkurencia lacného Gros Michel z Ekvádoru; v 60. rokoch dokončený (en.wiki Gros Michel: „By the 1960s“). United Fruit najal R. H. Stovera v r. 1950; monografia 1962.
+- TR4: Taiwan – symptómy na Cavendishi 1967, VCG 01213 opísaná 1989; Taiwan 50 000 ha v 60. rokoch → asi 6 000 ha začiatkom 2000-tých; Indonézia a Malajzia začiatkom 90. rokov; Jordánsko 2013; Mozambik (farma Matanuska) koniec 2013; Queensland 2015; Kolumbia (La Guajira, 175 ha) august 2019; Peru (Piura) apríl 2021; Ekvádor (El Oro) december 2025; Venezuela 2023 (podľa médií – v tomto prameni neoverené).

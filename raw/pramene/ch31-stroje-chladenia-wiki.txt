@@ -1,0 +1,43 @@
+Stroje na chlad: Perkins, Harrison, Linde, Tellier, Carré, Swift a Chicago – výťahy.
+Stiahnuté 2026-12-12 (action=raw): en.wikipedia „Jacob Perkins“, „James Harrison (engineer)“, „Carl von Linde“, „Charles Tellier“, „Ferdinand Carré“, „Gustavus Franklin Swift“, „Union Stock Yards“, „Refrigerator car“, „Reefer ship“; de.wikipedia „Carl von Linde“; fr.wikipedia „Charles Tellier“. Plus WebSearch k plavbe Le Frigorifique (pramene nižšie).
+
+== Jacob Perkins (9. 7. 1766 Newburyport – 30. 7. 1849 Londýn) ==
+- Americký vynálezca v Anglicku (bankovky, Penny Black cez Perkins Bacon). „Perkins is credited with the first patent for the vapor-compression refrigeration cycle, assigned on August 14, 1834 and titled, ‚Apparatus and means for producing ice, and in cooling fluids‘. The idea had come from another American inventor, Oliver Evans, who conceived of the idea in 1805 but never built a refrigerator.“ Zoznam patentov na tej istej stránke: „GB 6662/1835 … August 14, 1835 (steamindex incorrectly states 1834)“ – **rozpor 1834/1835**; v literatúre prevláda 1834. Chladivo: éter (etyléter) v uzavretom okruhu.
+
+== James Harrison (1816 – 3. 9. 1893), Geelong, Austrália ==
+- Škótsky tlačiar, majiteľ Geelong Advertiser. „Whilst cleaning movable type with ether, he noticed that the evaporating fluid would leave the metal type cold to the touch.“ [cn]
+- „Harrison's first mechanical ice-making machine began operation in 1851 on the banks of the Barwon River at Rocky Point in Geelong.“ Prvý komerčný stroj 1854, patent na éterový systém 1855.
+- „Also in 1856, James Harrison was commissioned by a brewery to build a machine that could cool beer. His system was almost immediately taken up by the brewing industry and was also widely used by meatpacking factories.“ (pivovar nemenovaný; ADB uvádza pivovar v Bendigu – neoverené)
+- 1873 zlatá medaila na výstave v Melbourne – mäso zmrazené mesiace jedlé; 1873 loď Norfolk s ľadom (nie strojom) – zlyhala, ľad sa minul.
+
+== Carl (von) Linde (11. 6. 1842 Berndorf – 16. 11. 1934 Mníchov) ==
+- de.wiki: 1871 článok o chladiacich strojoch v Bayerisches Industrie- und Gewerbeblatt. „Im Sommer 1871 trat daraufhin August Deiglmayr, der Direktor der größten österreichischen Brauerei Dreher, an Linde mit der Frage heran, ob es möglich wäre, eine Kühlanlage für einen Gärkeller in deren Brauerei in Triest zu bauen. Mit dem Onkel von Deiglmayr, Gabriel Sedlmayr von der Münchener Spaten-Brauerei fanden die beiden einen weiteren Interessenten“.
+- Bavorský patent prihlásený 17. 1. 1873; stroj postavila Maschinenfabrik Augsburg (dnes MAN); Sedlmayr 20. 1. 1874 doložil uvedenie do prevádzky; ortuťové tesnenie pre dimetyléter „funktionierte nur mangelhaft“ (en.wiki: „first refrigeration system used dimethyl ether … built by Maschinenfabrik Augsburg … for the Spaten Brewery in 1873“).
+- Nový stroj s amoniakom (s Friedrichom Schipperom): bavorský patent 25. 3. 1876, ríšsky patent č. 1250 (1877). „Der erste neue Kompressor wurde 1876 an die Dreher-Brauerei in Triest verkauft und lief dort von 1877 bis 1908. Weitere Maschinen folgten an die Mainzer Actien-Bierbrauerei, Spaten in München, 1877 Heineken in den Niederlanden und 1878 Carlsberg in Dänemark.“
+  → Odpoveď na otázku zo zadania: prvý (éterový) stroj pre Spaten v Mníchove (1873/74), prvý amoniakový pre pivovar Dreher v Terste (predaný 1876, v prevádzke 1877 – 1908). Anton Dreher mal pivovary v Schwechate pri Viedni, v Terste a v Kőbánye (Budapešť) – „U nás“ možná zmienka, Kőbánya je blízko.
+- 21. 6. 1879 Gesellschaft für Linde's Eismaschinen AG, Wiesbaden (so Sedlmayrom, Krausom, Buzom a ď.); 1890: 747 predaných strojov (en.wiki) / 625 v prevádzke (de.wiki).
+- 1895 skvapalnenie vzduchu (Lindeho postup).
+
+== Charles Tellier (29. 6. 1828 Amiens – 19. 10. 1913 Paríž) ==
+- fr.wiki: 1869 v Auteuil „la première usine frigorifique dans le monde pour la conservation de la viande“ (tvrdenie wiki). 1876 metyléter.
+- en.wiki: 1876 kúpil loď Eboe (690 t, Elder-Dempster), stroj na metyléter, premenovaná na Le Frigorifique; „successfully imported a cargo of refrigerated meat from Argentina and Uruguay for the first time“ – **sporné**.
+- fr.wiki: „En 1876, le navire Frigorifique parti de Rouen rapporte de la viande à Buenos Aires en bon état de conservation après 105 jours de mer.“
+- Webové zdroje (WebSearch 2026-12-12; universalis.fr „Charles Tellier et la chaîne du froid“, La Nación 22. 2. 2025, canal26.com 29. 11. 2026): Rouen 19./20. 9. 1876 → Buenos Aires 25. 12. 1876, mäso chladené (nie mrazené) na 0 °C, „asi 25 % vysušené“, hostina v Buenos Aires; spiatočná cesta 1877 s mäsom z Argentíny – podľa La Nación porucha chladenia, mäso prišlo pokazené; podľa iných len časť predajná.
+  → Pre knihu bezpečne: Le Frigorifique doviezol v decembri 1876 do Buenos Aires mäso chladené vo Francúzsku po vyše trojmesačnej plavbe; ako obchod to nevyšlo.
+- Zomrel v chudobe, rue d'Auteuil 75: „Le convoi des pauvres m'attend, mais ce sort final des travailleurs ne m'effraie pas...“ (fr.wiki, bez prameňa). Kniha Histoire d'une invention moderne, le frigorifique (1910).
+
+== Ferdinand Carré (1824 – 1900) ==
+- Absorpčný stroj voda – amoniak 1858, patent Francúzsko 1859, USA 1860; Londýnska výstava 1862: 200 kg ľadu za hodinu.
+- „In 1876 he equipped the ship Paraguay with an absorption refrigeration system“ (en.wiki Carré); Reefer ship: Paraguay 1877 – 1878 doviezla 5 500 mrazených oviec z Argentíny do Francúzska (Le Havre) „in excellent condition despite a collision that delayed the delivery for several months“. Teplota mrazenia (–30 °C v niektorých zdrojoch) neoverená.
+
+== Gustavus Franklin Swift (1839 – 1903) a Chicago ==
+- 1875 do Chicaga (Union Stock Yards); 1878 Swift Bros. and Company; 1885 Swift & Co.
+- Refrigerator car (en.wiki): „In 1878, Swift hired engineer Andrew Chase to design a ventilated, well-insulated car and positioned the ice in a compartment at the top of the car, allowing the chilled air to flow naturally downward.“ Železnice jeho návrh odmietli (báli sa o investície do dobytčích vozňov a ohrád), Swift financoval vozne sám a vozil cez Grand Trunk Railway (Kanada); 1880 prvé vozne od Peninsular Car Company, Swift Refrigerator Line; „Within a year, the line's roster had risen to nearly 200 units“.
+- Predchodcovia: 1857 prvé hovädzie z Chicaga v obyčajných vozňoch s ľadom; William Davis (Detroit), 1868 George H. Hammond – vozne s ľadom a soľou, vykoľajenia; Joel Tiffany patent 1877.
+- „Swift once bragged that his slaughterhouses had become so sophisticated that they used ‚everything but the squeal‘“ (en.wiki; inde sa výrok pripisuje Armourovi – **sporné**).
+- Henry Ford v My Life and Work: inšpirácia „disassembly line“ chicagských bitúnkov (en.wiki, citation needed).
+
+== Union Stock Yards ==
+- Otvorené na Vianoce 25. 12. 1865, zatvorené 30. 7. 1971; 375 akrov, 2 300 ohrád (75 000 ošípaných, 21 000 kusov dobytka, 22 000 oviec naraz); 1870 dva milióny zvierat ročne, 1890 deväť miliónov; 1865 – 1900 asi 400 miliónov zvierat; okolo 1900 25 000 zamestnancov, „82 percent of the domestic meat consumed nationally“ (číslo bez dobrého zdroja); Bubbly Creek.
+- **U nás:** „By 1900 newly arrived Poles, Slovaks, and Lithuanians were replacing English, German, and Bohemian workers“ (štvrť Back of the Yards) – Slováci na chicagských bitúnkoch; Upton Sinclair, The Jungle (1906) – hrdinovia Litovci.
+- Philip Danforth Armour: prvý veľký bitúnok 1867.

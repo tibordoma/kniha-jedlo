@@ -1,0 +1,74 @@
+Spor o najstaršie banány v Afrike (Nkang, Kamerun; Munsa, Uganda)
+Stiahnuté: 2026-12-12
+
+A) Katharina Neumann, Elisabeth Hildebrand: Early Bananas in Africa: The state of the art. Ethnobotany Research & Applications 7, 2009, s. 353–362.
+URL: https://ethnobotanyjournal.org/index.php/era/article/download/361/237/1786 (open access PDF)
+Doslovné výťahy:
+
+Because the genus Musa is not indigenous to Africa, remains of bananas in African archaeological or geological
+contexts indicate cultivation of domesticated forms. During the past 10 years, at least two claims have been made
+for discovery of banana phytoliths in middle to late Holocene African contexts (Lejju et al. 2005, 2006, Mbida et
+al. 2000, 2001, 2006). These finds have not met with universal acceptance (cf. Mbida et al. 2005, Vansina 2003),
+in part because application of phytolith studies to African
+archaeology is just beginning. In this paper, we examine
+current evidence for bananas in Africa, and discuss its implications for African prehistory.
+We first consider how various scenario
+
+for banana introduction to Africa, or substantiate Blench’s
+model for introduction via the western African coast. The
+Munsa finds could establish bananas as the first domestic
+plants in Africa outside of the Nile Valley, force drastic revisions in timetables for contact with Asia, and imply thousands of years of banana cultivation in eastern or central
+Africa before local domestication or adoption of other African crops.
+
+morphology of the crater rim and basal portion. Given that
+the shape of the cone can no longer be regarded as reliable (Vrydaghs et al. 2009), the identification of the Nkang
+phytoliths as Musa must be regarded as preliminary. The
+validity of Mbida et al.’s other identification characteristics
+cannot be assessed at present, as they are not considered within Vrydaghs et al.’s new study. However, figures
+3-6 in Mbida et al. (2001) and figures 6.6-6.8 in Mbida et
+al. (2006) clearly show phytoliths identified as Musaceae. Their identification to the genus Musa should be rechecked using the new comparative criteria advanced by
+Vrydaghs et al. (2009).
+
+We now turn to Harlan & De Wet’s fifth criterion, ‘integration with other data sets.’ The Nkang finds’ adherence to
+this standard merits serious consideration on two grounds.
+First, recent phytolith studies on first millennium B.C. sites
+from southern Cameroon, archaeologically comparable
+with Nkang, have as yet not yielded any banana phytoliths (Eggert et al. 2006, Höhn et al. 2007, Kahlheber et
+al. in press a). Second, the presence of banana phytoliths
+at Nkang might be inconsistent with local paleoenvironmental sequences. A climatic crisis between 400 and 200
+cal B.C. caused pronounced seasonal variation in rainfall
+(Ngomanda et al. 2009). The resulting partial breakdown
+of the central African rainforest enabled cultivation of the
+savanna crop Pennisetum glaucum (L.) R. Br., notable for
+its growth under dry conditions (Eggert et al. 2006, Kahlheber et al. in press a, b). The precision of the dating of
+Nkang is compromised by the large plateau of the calibration curve. With a range of 850 cal B.C. - 1 cal A.D. (Mbida
+et al. 2000), Nkang might either be older or contemporaneous with the sites Abang Minko’o and Bwambé Sommet
+where Pennisetum was found. If Nkang should turn out to
+be older than Bwambé Sommet and Abang Minko’o and
+fall into the period before 500 cal B.C. with stable climatic conditions (Ngomanda et al. 2009), plantain cultivation
+could be conceivable. If the three sites are contemporaneous, however, the distinct dry seasons allowing cultivation
+of P. glaucum would have prevented local cultivation of
+plantains, which require constant humidity.
+
+Summarizing the data review, the identification of the
+finds from Nkang as belonging to Musa must be regarded
+as preliminary. The Munsa M2C3C phytoliths, as documented in the two publications of Lejju et al. (2005, 2006),
+do not seem to be from Musa, and even their status as
+Musaceae is doubtful. Both sites urgently need further botanical re-assessment.
+
+Poznámka: Nkang – jamy s keramikou, datovanie 850 cal B.C. – 1 cal A.D. (Mbida et al. 2000) = plató kalibračnej krivky; fytolity nie sú datované priamo.
+
+B) Dorian Q Fuller (blog The Archaeobotanist): Debating early African bananas, 19. 1. 2012.
+URL: https://archaeobotanist.blogspot.com/2012/01/debating-early-african-bananas.html
+Doslovné výťahy (cituje Neumann et al. 2012, Quaternary International, „First farmers in the Central African rainforest: A view from southern Cameroon“):
+
+Neumann et al. in a new Quaternary International article "First farmers in the Central African rainforest: A view from southern Cameroon", report a combination of archaeobotanical, apynological and historical linguistic evidence for the nature of early Bantu economies on the northwestern rainforest along margins of central Africa in the First Millennium BC. This includes updated and important discussions of pearl millet, tree nut use (like Canarium and oil palm). These societies brought savanna millet agriculture with them and took advantage of drier conditions to cultivate millet in marginal forest environments, while utilizing (and managing?) forest tree resources as well. Of relevance to those who have argued that bananas were fundamental to early Bantu economies in the rainforest zone (e.g. Blench 2009), however, is the lack of evidence for bananas in these newer excavations. The article includes a short paragraph on bananas, with some quite  critical comments on the issue of early African banans ("act two" in the history summarized below on this blog). They note that study in their samples "several thousand phytoliths already counted, no evidence for Musa could be detected. This sheds further doubt on the banana phytoliths from the contemporary third millennium BP site Nkang" and also they argue that, "There are also ecological arguments against cultivation of banana during this period. As is shown in the following, the climate was much more seasonal in the second half of the third millennium BP and thus unfavourable for plantains which require a humid climate without any major oscillations"
+
+So the debate is out in the open. I don't think there is question of whether the reported phytoliths of Nkang are from Musa, but the worry is surely whether these phytoliths are actually of Iron Age date. They are not directly dated, and the possibility of intrusive or contaminating material from later, when bananas are such a prominent part of the present landscape, contamination is what we need to worry about. On the other hand Nkang is not in exactly the same area as the site studied by Neumann et al, so supporters of the early banana hypothesis might point to diverse and varied economies in the Iron Age. All the more reason to chase more archaeobotanical sampling in the region: we are still reliant on a just a few sites.
+
+C) Opačné stanovisko – Perrier et al. 2011 (PNAS), pozri ch31-perrier-2011-domestikacia-banana.txt: kritériá na rozlíšenie Musa a Ensete revidované, fytolity z Nkangu „confirm … to be Musa“; jama 9 datovaná 2 790 – 2 300 cal BP, črep z jamy 7 2 750 – 2 100 cal BP. Lingvistika: protobantuské *kondo pre plantajn → banán v Afrike pred bantuskou expanziou (od asi 3 000 cal BP).
+
+D) Pôvodné práce (len bibliografia, texty nestiahnuté – ULB repozitár nereagoval):
+- Mbida, C. M., Van Neer, W., Doutrelepont, H., Vrydaghs, L. (2000): Evidence for banana cultivation and animal husbandry during the first millennium BC in the forest of southern Cameroon. Journal of Archaeological Science 27 (2), 151–162. DOI 10.1006/jasc.1999.0447
+- Vansina, J. (2003): Bananas in Cameroon c. 500 BCE? Not proven. Azania 38, 174–176. (názov podľa citácií; text neoverený)
+- Mbida, C. M. et al. (2005/2006): The initial history of bananas in Africa. A reply to Jan Vansina, Azania 2003. Azania 40 (2005), 128–135 (podľa citácií; neoverené).

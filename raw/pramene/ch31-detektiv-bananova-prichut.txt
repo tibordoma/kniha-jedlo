@@ -1,0 +1,63 @@
+Detektív: chutí umelá banánová príchuť (izoamylacetát) ako Gros Michel?
+Stiahnuté: 2026-12-12
+
+A) Chris Baraniuk: The secrets of fake flavours. BBC Future, 29. 8. 2014
+URL: https://www.bbc.com/future/article/20140829-the-secrets-of-fake-flavours
+Doslovné výťahy:
+So, why doesn’t banana flavour taste like banana? The answer is complicated – and it begins with a legend. There’s a story that the archetypal banana flavouring has very authentic origins; that artificial banana flavourings were developed from an old variety of banana called the Gros Michel. The Gros Michel, or “Big Mike” as it was affectionately known, was once prevalent in Western supermarkets.
+That was until a ruthless fungus called Fusarium oxysporum, or “Panama disease”, all but wiped out the Gros Michel during the 20th Century. To keep consumers’ love of bananas satiated, producers cultivated a banana strain known as the Cavendish, which was resistant to Panama disease but which had a somewhat different flavour. The story goes that more pungent Gros Michel-derived flavourings persisted, which accounts for the dichotomy between banana flavourings and the commonly eaten fruit.
+However, if you dig in to this tale a little it soon becomes clear that there is little or no verifiable source that artificial banana is based on Gros Michel. “It sounds very, very unlikely to me,” says synthetic organic chemist Derek Lowe. “The thing is, banana can be mimicked most of the way with a simple compound called isoamyl acetate. Many chemists know it as ‘banana ester’ and anyone who smells it immediately goes, ‘banana!’ ”
+Isoamyl acetate, which is indeed found in bananas, is a very simple compound that is both cheap to produce and highly versatile. Diluted, it smells more like pears than bananas and logical combinations of this ester have proved popular. Pear drops, for example, a well-known classic British sweet, contain both isoamyl acetate (banana flavour) and ethyl acetate (pear flavour).
+Where, then, did the Gros Michel myth come from? Rob Guzman, a Hawaiian banana farmer, has a suggestion. He produces 35 different varieties – including the Gros Michel. It’s one of his top three favourite bananas and he says it has a very distinctive flavour.
+“It’s almost like what a Cavendish would taste like but sort of amplified, sweeter and, yeah, somehow artificial. Like how grape flavoured bubble-gum differs from an actual grape,” he explains. “When I first tasted it, it made me think of banana flavourings.”
+So while it doesn’t necessarily make sense to argue that banana flavourings “came from” the Gros Michel, the Gros Michel does appear to taste quite artificial. This ties in with analysis of its biochemical properties. Back in the 1960s, for example, the Gros Michel was compared to the Valery, a cultivar of the Cavendish subgroup. “A fuller and more interesting flavour was associated with the Valery fruit,” notes one text on the matter. “Confirmation by gas chromatographic studies showed fewer compounds and less volatile components for the Gros Michel compared to the Valery fruit.”
+Pozn.: „one text on the matter“ – BBC nemenuje; 60. roky, porovnanie Gros Michel a Valery (Cavendish) plynovou chromatografiou – PRIMÁRNY ZDROJ NEZISTENÝ.
+
+B) PBS / American Chemical Society, Reactions, Season 7, Episode 2: Why Doesn’t Banana Candy Taste Like Banana? 3. 2. 2021 (video, prepis titulkov)
+URL: https://www.pbs.org/video/why-doesnt-banana-candy-taste-like-banana-1h0lxe
+Doslovné výťahy (titulky):
+So I asked a food historian, if that was true.
+Banana flavor, artificial banana flavor, actually I found came before Gros Michel or even before bananas were common in American marketplaces.
+So it's quite possible that a lot of Americans tasted a banana flavored thing, a synthetic chemical version of banana before they tasted Gros Michel.
+Isoamyl acetate came from scientists in the 1800s playing around with carbon based molecules in the lab.
+You make isoamyl acetate by mixing isoamyl alcohol with acetic acid, adding a catalyst, heating it up and voila!
+Dr. Curtis Pulliam is a chemistry professor at Utica college in New York.
+He's going to be using gas0 chromatography, mass spectrometry, or GCMS to figure out what's in our sample.
+Dr. Pulliam analyzed about 30 samples for us.
+And he compared the isoamyl acetate peak in all of the samples that tells you roughly how much isoamyl acetate was in each.
+The two types of bananas that had the most isoamyl acetate were the Gros Michel and the cavendish.
+So the Gros Michel does not seem to have more isoamyl acetate than the cavendish.
+To me, that's surprising because when I tasted the Gros Michel, I felt like it had more of a banana Laffy Taffy aftertaste, but most of the team thought that the Gros Michel tasted identical to the cavendish banana.
+And I have to admit that these results, at least in the case of isoamyl acetate would back them up.
+Pozn.: neformálny pokus (asi 30 vzoriek, rôzne odrody, jeden chemik naslepo) – nie recenzovaná štúdia; historička, ktorú host cituje, je Nadia Berenstein (podľa Inverse, C).
+
+C) Inverse: What is artificial banana flavor made of? (bez autora a dátumu v stiahnutom texte)
+URL: https://www.inverse.com/science/artificial-banana-flavor-real-science
+Doslovne:
+Isoamyl acetate naturally occurs at varying levels in most banana types, as well as other ripening fruits. It’s highest in the Gros Michel and Cavendish.
+Flavor historian Nadia Berenstein spoke to PBS in a video on artificial banana taste: “Artificial banana flavor actually came before Gros Michel — or even bananas — were common in American marketplaces, so it’s quite possible that a lot of Americans tasted a banana flavored thing, a synthetic chemical version of banana before they tasted Gros Michel.” Bananas didn’t make it to the U.S. until the 1800s when sailors in the Caribbean brought shoots over. They were first peddled for 10 cents at the Centennial Exposition in Philadelphia (the first World’s Fair in the U.S.) in 1876. 
+
+D) Nadia Berenstein: The Inexorable Rise Of Synthetic Flavor: A Pictorial History. Popular Science, 24. 11. 2015
+URL: https://www.popsci.com/history-flavors-us-pictorial/
+Doslovne:
+Artificial flavors first enter the historical record in 1851, at the Crystal Palace exhibition in London, that great Victorian anthology of the world’s technologies, treasures, and bric-a-brac. Visitors tarrying at the stalls of perfumers from Paris, Leipzig, or London might have sampled pear, apple, grape, or pineapple candies, flavored for the first time not with the products of agriculture, but with compounds synthesized in chemical laboratories.
+The nineteenth century saw the beginnings of organic chemistry and the growth of the chemical industry, as industrialization provided ample carbon-rich material for chemists’ new experiments with synthesis. Some of these chemicals were strongly aromatic. August Hofmann, the distinguished chemist and member of the Royal Society, analyzed the chemicals behind these imitation flavors in his report to the Crystal Palace exhibition jury. “The striking similarity of the smell of these ethers to that of fruit had not escaped the observation of chemistry,” he wrote. Who hadn’t noticed the rotten-apple stink that filled the lab when working with amyl valerianate? However, he said, it was “reserved to practical men” to realize the commercial possibilities in these resemblances, tinkering with formulas and devising compounds that could pass for the real thing.
+Dobový opis (podľa vyhľadávania, Popular Science Monthly, citované sekundárne – NEOVERENÉ priamo): „There was there exhibited a pear-oil, diffusing a pleasant smell like that of a jargonel, and employed to give an aroma to bonbons. This product is nothing else than a solution of amylacetic ether in alcohol.“ → „hruškový olej“ z Crystal Palace 1851 = izoamylacetát (amylacetát) v liehu, vyrobený z prisady (fusel oil) – tá istá látka, ktorá sa neskôr volá „banánový olej“/„banana ester“.
+
+E) en.wikipedia „Gros Michel“ (rev. 1386421670): „The Gros Michel has a higher concentration of isoamyl acetate, the ester commonly used for "banana" food flavoring, than the Cavendish, with some describing its taste as an amplified and artificial-seeming version of the Cavendish. A food history myth is that artificial banana flavor was specifically developed from the Gros Michel, but isoamyl acetate is a simple compound and was not based on any specific cultivar.“ (tvrdenie o „vyššej koncentrácii“ je v rozpore s pokusom PBS – NEOVERENÉ).
+„"Yes! We Have No Bananas", a novelty song … (1922/1923) … is said to have been inspired by a shortage of Gros Michel bananas“ – „is said“, NEOVERENÉ.
+
+F) CulinaryLore (populárny blog, bez odkazov – len pre orientáciu): mýtus „almost entirely a myth“; človek zacíti izoamylacetát „as low as 2 parts per million“ (bez zdroja); amyl/izoamylacetát z prisady a kyseliny octovej; používa sa na test tesnosti plynových masiek (to je známe aj z bezpečnostnej praxe – overiť).
+
+G) en.wikipedia „Isoamyl acetate“ (rev. 1386823198, 20. 11. 2026), doslovne:
+„Isoamyl acetate has a strong odor which is described as similar to both banana and pear. Pure isoamyl acetate, or mixtures of isoamyl acetate, amyl acetate, and other flavors in ethanol may be referred to as banana oil or pear oil.“
+„Isoamyl acetate occurs naturally in many plants, including apple, banana, coffee, grape, guava, lychee, papaya, peach, pomegranate, and tomato. It is also released by fermentation processes, including those used for making beer, sake, cognac, and whisky.“
+„Isoamyl acetate is released by a honey bee's sting apparatus where it serves as a pheromone beacon to attract other bees and provoke them to sting.“
+„It was first commercialized in pear drops introduced at the 1851 Crystal Palace exhibition in London, which were marketed as tasting like Jargonelle pears. By the 1860s, it had been introduced in the United States as banana flavoring, since Jargonelle pears were uncommon there. This occurred approximately a decade before real bananas became commercially available in the country in 1876.“ (1876 = výstava v Philadelphii, kde sa banány predávali po 10 centov – podľa Inverse; „1860s“ NEOVERENÉ v primárnom prameni)
+→ Pre knihu: rovnaká molekula voňala Angličanom ako hruška, Američanom ako banán; banánová príchuť je o desaťročie staršia ako banán na americkom trhu a o pol storočia staršia ako masový Gros Michel. Izoamylacetát vzniká aj pri kvasení piva a saké (spätne kap. 19, 30) a je to poplachový feromón včiel.
+
+VERDIKT DETEKTÍVA:
+- Doložené: izoamylacetát („banánový ester“) je v banánoch prirodzene; syntetický vyrábali chemici v 19. storočí z prisady (vedľajší produkt pálenia!) a octovej kyseliny; ovocné „esencie“ (hruška, jablko, ananás) sa predvádzali už na výstave v Crystal Palace 1851 – pred masovým predajom banánov v USA (od 70. – 80. rokov 19. stor.).
+- Nedoložené (legenda): že umelú príchuť niekto „odvodil“ z Gros Michel. Žiadny prameň to nedokladá (BBC 2014, Lowe: „very, very unlikely“; Berenstein: príchuť bola skôr ako bežné banány).
+- Sporné: či má Gros Michel viac izoamylacetátu (en.wiki áno; PBS pokus nie – Gros Michel aj Cavendish najviac z testovaných). Staršia štúdia z 60. rokov (cit. BBC): Gros Michel má menej prchavých látok → „jednoduchšia“ vôňa, preto môže pripomínať cukrík. Ochutnávači sa nezhodnú (Guzman áno; tím PBS väčšinou nie).
+→ Pekný „Mýtus“ s jemnou pointou: príchuť nevznikla z Gros Michel, ale jednoduchší Gros Michel jej možno naozaj bol trochu bližšie. Most k chémii z kap. 30 (prisada, fuzelové oleje).

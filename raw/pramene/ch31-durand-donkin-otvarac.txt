@@ -1,0 +1,23 @@
+Plechovka: Durand, Donkin a Hall, otvárač konzerv.
+Pramene (stiahnuté 2026-12-12, action=raw): en.wikipedia „Peter Durand“, „Bryan Donkin“, „Can opener“; fr.wikipedia „Nicolas Appert“ (pozn. o plechovkách). Primárne pramene (patent č. 3372, archív Admirality) som nevidel – údaje z wiki a z literatúry, ktorú wiki cituje (Robertson 2006, Food packaging, s. 123; Greenland & Day 2016, Bryan Donkin: The Very Civil Engineer).
+
+== Peter Durand (21. 10. 1766 – 23. 7. 1822) ==
+- „The patent (No 3372) was granted on August 25, 1810 by George III.“ Obchodník z Hoxton Square (Middlesex). Patent na uchovávanie potravín v nádobách „of glass, pottery, tin or other suitable metals“; zohriatie „most conveniently by immersing in water and boiling it“.
+- „In his patent, Durand clearly mentions that the idea of the invention was communicated to him more than a year ago by a friend abroad. Extensive research in 19th century archives has revealed that the friend was French inventor Philippe de Girard.“ (zdroj na wiki neuvedený presne – brať opatrne; Barbier 2009 hovorí o Francúzovi, ktorý Appertovu knihu priniesol do Anglicka tajne)
+- Durand dal plechovky na 4 – 6 mesiacov na lode Royal Navy; členovia Royal Society a Royal Institution jedlo po návrate skúmali a našli „perfectly preserved“.
+- „He sold his patent in 1812 to two other Englishmen, Bryan Donkin and John Hall, for £1,000.“ „by 1813 were producing their first canned goods for the British army“.
+
+== Bryan Donkin (22. 3. 1768 – 27. 2. 1855) ==
+- Inžinier (papierenský stroj Fourdrinier, Thames Tunnel, Babbage). „John Hall acquired Peter Durand's patent in 1812 for the sum of £1000 and after various experiments, and in association with Hall and Gamble, Donkin set up a canning factory in Bermondsey, the first cannery to use tinned iron containers. By late spring 1813 they were appointing agents on the south coast to sell preserved food to outbound ships. Soon the British Admiralty were placing sizeable orders with the firm of Donkin, Hall and Gamble for meat preserved in tinned iron canisters.“ Firma neskôr pohltená Crosse & Blackwell. Skorú Donkinovu plechovku má Science Museum v Londýne.
+
+== Otvárač ==
+- „the first can openers were not patented until 1855 in England and 1858 in the United States“ (en.wiki Can opener).
+- „The first cans were robust containers, which weighed more than the food they contained and required ingenuity to open, using whatever tools available. The instruction on those cans read ‚Cut round the top near the outer edge with a chisel and hammer.‘“ – **neoverené**, wiki neuvádza prameň; citát kolujúci v populárnej literatúre, pôvod neznámy. V knihe len opatrne („vraj“) alebo vôbec.
+- 1855 Robert Yeates (Londýn, výrobca nožov a chirurgických nástrojov) – pákový otvárač „claw-ended“.
+- 1858 Ezra Warner (Waterbury, Connecticut) – US patent na pákový otvárač so „sickle“; armáda Únie v občianskej vojne; „too dangerous for domestic use“.
+- 1866 J. Osterhoudt – plechovka s kľúčikom (sardinky).
+- 1870 William Lyman (Meriden, Connecticut) – prvý patent na otvárač s otočným kolieskom; 1925 Star Can Opener Co. (San Francisco) – druhé ozubené koliesko; tento typ sa používa dodnes.
+- Pre knihu: od plechovky (1810 – 1813) po prvý patentovaný otvárač (1855/1858) prešlo vyše 40 rokov; dovtedy dláto, kladivo, nôž, bajonet.
+
+== Holandský losos (en.wiki Can opener) ==
+- „Food preserved in tin cans was in use by the Dutch Navy from at least 1772“ – údaj bez dobrého prameňa na wiki, **neoverené**; nepoužívať bez ďalšej rešerše.

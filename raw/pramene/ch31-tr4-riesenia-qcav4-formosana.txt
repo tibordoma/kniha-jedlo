@@ -1,0 +1,24 @@
+Odpovede na TR4: odolné klony (GCTCV/Formosana) a GM banán QCAV-4
+Stiahnuté: 2026-12-12
+
+A) Food Standards Australia New Zealand (FSANZ): A1274 – Food derived from disease-resistant banana line QCAV-4
+URL: https://www.foodstandards.gov.au/food-standards-code/applications/a1274-food-derived-from-disease-resistant-banana-line-qcav-4
+Doslovne:
+ Sorry, you need to enable JavaScript to visit this website.
+ Skip to main content
+## A1274 - Food derived from disease-resistant banana line QCAV-4
+ Published
+ 29 April 2024
+ Food Standards Australia New Zealand (FSANZ) has approved an application from the Queensland University of Technology (QUT) to permit food derived from a banana line genetically modified (GM) for resistance to Panama disease.
+Banana line QCAV-4 is the first whole GM fruit assessed and approved by FSANZ and the first GM banana approved in the world.
+Dátum: FSANZ Approval report A1274 a rozhodnutie OGTR o licencii DIR 199 (komerčné pestovanie, žiadateľ QUT) – obe 16. 2. 2024 (podľa vyhľadávania: https://www.foodstandards.gov.au/sites/default/files/2024-02/A1274%20Approval%20report.pdf ; https://www.ogtr.gov.au/sites/default/files/2024-02/dir199_notification_of_licence_decision.pdf – PDF OGTR sa nepodarilo stiahnuť).
+OGTR (podľa vyhľadávania): licencia určená na komerčné pestovanie pre prípad, že austrálske pestovanie banánov ťažko zasiahne panamská choroba – NEOVERENÉ doslovne.
+Gén: RGA2 z divého M. acuminata ssp. malaccensis vložený do Cavendisha (Dale et al. 2017, Nature Communications 8: 1496 – podľa ProMusa a en.wiki); poľný pokus 3 roky.
+
+B) ProMusa, Tropical race 4 – TR4 (https://www.promusa.org/Tropical+race+4+-+TR4), doslovne:
+„The FHIA improvement programme has produced hybrids that are resistant to races 1 and 4, while the Taiwan Banana Research Institute (TBRI) has released Giant Cavendish tissue-culture variants (GCTCV) that have been selected for their increased resistance to TR4“
+„In a separate field trial conducted in the Philippines, only 1% of the GCTCV-219 plants exhibited symptoms of Fusarium wilt in the second crop cycle“
+Mozambik (farma Matanuska/Jacaranda): „That same year, Formosana was planted on 200 ha. In 2018, only these 200 hectares were still in production and the number of workers had been reduced from 2,500 in 2014 to 750 in 2018“
+
+C) en.wikipedia „Panama disease“: „A variant cultivar called Formosana (GCTCV-218), a type of Taiwanese Cavendish, has been reported in the popular press as having some resistance to TR4 … although in 2015 Ploetz was of the opinion that it has been evaluated as having no resistance at all. 'GCTCV-119' is another Taiwanese Cavendish used commercially for its TR4 resistance.“
+→ Formosana: odolnosť len čiastočná a sporná.

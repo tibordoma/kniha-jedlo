@@ -1,0 +1,27 @@
+Princípy uchovávania jedla – podklad k tabuľke „Ako sa jedlo chránilo pred skazou“.
+Pramene (stiahnuté 2026-12-12): en.wikipedia „Food preservation“, „Smoking (cooking)“, „Pickling“, „Curing (food preservation)“, „Fruit preserves“, „Clostridium botulinum“ (action=raw); FDA „Water Activity (aw) in Foods“ (pozri ch31-botulizmus-konzervy.txt); WHO Botulism (2023); NCHFP; Leistner 2000 (len bibliografický údaj z Crossrefu, text nečítaný).
+
+== Spoločný rámec ==
+Mikróby (baktérie, kvasinky, plesne) a vlastné enzýmy potraviny ju rozkladajú. Každý spôsob uchovania im berie aspoň jednu podmienku: voľnú vodu (sušenie, soľ, cukor), vhodnú kyslosť (kvasenie, ocot), teplotu (chlad, mráz), alebo ich zabije teplom a zabráni novému prístupu (konzerva). Často sa kombinujú („hurdle technology“, Leistner: Basic aspects of food preservation by hurdle technology, International Journal of Food Microbiology 55, 2000, s. 181 – 186, doi:10.1016/S0168-1605(00)00161-6).
+
+== Výťahy ==
+- Food preservation – Cooling: „Cooling preserves food by slowing down the growth and reproduction of microorganisms and the action of enzymes that causes the food to rot.“
+- Food preservation – Curing: soľ „drawing moisture out of the food by the process of osmosis. Because curing increases the solute concentration in the food and hence decreases its water potential, the food becomes inhospitable for the microbial growth … Smoking and salting techniques improve on the drying process and add antimicrobial agents“.
+- Food preservation – Sugaring: „Sugar tends to draw water from the microbes (plasmolysis). This process leaves the microbial cells dehydrated, thus killing them.“ Džem = varenie (zníži vodu, zabije mikróby) + cukor (zabráni novému rastu) + uzavretý pohár.
+- Smoking (cooking): „these methods of imparting smoke only affect the food surface, and are unable to preserve food, thus, smoking is paired with other microbial hurdles, such as chilling and packaging“; historicky „combined with pre-curing the food in salt or salty brine, resulting in a remarkably effective preservation process“. (Dym: fenoly, formaldehyd, kyseliny – antimikrobiálne a antioxidačné na povrchu; plus vysušenie povrchu teplom. Konkrétne zlúčeniny podľa všeobecnej literatúry, tu neoverené citátom.)
+- Pickling: „preserving … by immersion in acidic environment either with lactic acid from anaerobic fermentation in brine or with vinegar“; „Pickling solutions are typically highly acidic, with a pH of 4.6 or lower, and high in salt, preventing enzymes from working and micro-organisms from multiplying.“ Mliečne kvasenie: Leuconostoc mesenteroides, potom Lactobacillus plantarum.
+- FDA aw: väčšina potravín aw > 0,95; C. botulinum potrebuje aspoň 0,93; príklady: pečeňová saláma 0,96, saláma 0,82, sójová omáčka 0,80, arašidové maslo 0,70, sušené mlieko 0,70.
+- WHO: pH < 4,6 zastaví C. botulinum; kombinácia chladu, soli a kyslosti bráni tvorbe toxínu.
+- Chlad nezabíja: väčšina mikróbov pri chladení a mrazení prežije a po rozmrazení sa znova množí (všeobecne známe; pre tabuľku – chlad spomaľuje, mráz zastaví, konzerva zabije).
+
+== Kde sa daný spôsob už objavil v knihe (grep typst/kapitoly, 2026-12-12) ==
+- Soľ: kap. 11 (soľ ako konzervant; Hallstatt – „Soľ všetko, čo do nej padne, vysuší a zakonzervuje“), kap. 17 (rámček „Prečo sa sušená a solená ryba nekazí“ – voľná voda, schéma 17-05 konzervácia), kap. 9 (zabíjačka v mraze), kap. 26 (kimči), kap. 20 (nare-zuši: soľ + ryža).
+- Sušenie: kap. 17 (treska sušená vetrom, vody ostane okolo pätiny), kap. 24 (sušenie muškátového kvetu), kap. 20 (kacuobuši – varenie, údenie, sušenie a pleseň), kap. 14 (ghí – odparenie vody z masla).
+- Údenie: kap. 17 (sleď údený), kap. 20 (kacuobuši údený mesiac); inde len okrajovo.
+- Cukor: kap. 14 (kryštálový cukor sa nepokazí, gur), kap. 22 (šerbet), kap. 24 (dužina muškátu na džem a cukrovinky), kap. 27 (cukor). Vysvetlenie, prečo cukor konzervuje, v knihe zrejme ešte nie je – overiť pri písaní.
+- Kvasenie (kyselina mliečna): kap. 6 (kyslé mlieko, syr – mliečne baktérie, laktóza → kyselina mliečna), kap. 7 a 16 (kvások), kap. 19 (sója, saké), kap. 20 (nare-zuši, funazuši: „baktérie, ktoré menia cukry na kyselinu mliečnu, rovnako ako v kyslej kapuste“), kap. 26 (kimči), kap. 22 (Turci nakladajú kapustu „do kyslého“).
+- Ocot: kap. 15 (sikbádž – „Ocot jedlo nielen ochutil, ale ho aj uchoval“, escabeche), kap. 17 (nakladaný sleď), kap. 8 a 10 (ocot okrajovo).
+- Alkohol a chmeľ: kap. 16 (rámček „Prečo chmeľ chráni pivo“ – izo-alfa-kyseliny), kap. 30 (pálenka).
+- Teplo (pasterizácia): kap. 19 (saké zohrievané mníchmi, Pasteur 60. roky 19. stor.).
+- Chlad (prírodný): kap. 22 (snežné jamy, jachčál, ľad a soľ, výklad skupenského tepla), kap. 9 (zabíjačka v mrazivých dňoch).
+- Termín „vodná aktivita“ sa v texte knihy nepoužíva ([[pojmy/vodna-aktivita]]).

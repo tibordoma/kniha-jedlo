@@ -1,0 +1,11 @@
+Straty potravín a chladiaci reťazec – čísla.
+
+1) FAO 2019: The State of Food and Agriculture 2019. Moving forward on food loss and waste reduction. Rím, ISBN 978-92-5-131789-1, licencia CC BY-NC-SA 3.0 IGO. PDF z openknowledge.fao.org (https://openknowledge.fao.org/server/api/core/bitstreams/11f9288f-dc78-4171-8d02-92235b8d7dc7/content), stiahnuté 2026-12-12.
+- Zhrnutie (PDF s. 15): „This report releases the first estimates for the FLI [Food Loss Index], prepared by FAO, which indicates that globally – in terms of economic value – around 14 percent of food produced is lost from post-harvest up to, but not including, the retail level.“ (Iné miesto: „13.8 percent of food produced in 2016 was lost“.)
+- Tamže: „Adequate cold storage, in particular, can be crucial to prevent quantitative and qualitative food losses.“
+- Rámček „Refrigerated warehouse capacities and needs around the world“: „Globally, there is an average 0.2 cubic metres of refrigerated warehousing space per urban resident.“ (podľa Global Cold Chain Alliance)
+- Pozn.: 14 % je strata (od zberu po obchod, nie plytvanie v obchodoch a domácnostiach) a je počítaná v hodnote, nie v hmotnosti.
+
+2) International Institute of Refrigeration (IIR/IIF), 6th Informatory Note „The Role of Refrigeration in Worldwide Nutrition“ (2020), oznam na https://iifiir.org/en/news/the-iir-publishes-a-new-informatory-note-on-the-role-of-refrigeration-in-worldwide-nutrition , stiahnuté 2026-12-12:
+„Some key figures: over 13% of all food is lost due to a lack of refrigeration; an improved cold chain could feed 950 million inhabitants per year; more than 1,600 million tons of food are lost and wasted every year; 63% of all food losses come from developing countries.“
+- 7. Informatory Note IIR (apríl 2021, The carbon footprint of the cold chain) a správa UNEP/FAO Sustainable Food Cold Chains (2022): 526 mil. t potravín (asi 12 % svetovej produkcie) sa stratí pre nedostatok chladenia – **len z vyhľadávania (WebSearch 2026-12-12)**, texty som nestiahol (unep.org blokuje automatický prístup). V knihe radšej IIR 2020 („viac ako 13 %“) alebo FAO 2019.
