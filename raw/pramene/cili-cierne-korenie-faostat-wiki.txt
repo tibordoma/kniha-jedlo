@@ -1,0 +1,15 @@
+Svetová produkcia čili a čierneho korenia podľa FAOSTAT – výňatky z Wikipédie (wikitext cez action=raw), stiahnuté 2026-12-12.
+
+1) en.wikipedia, heslo „Chili pepper“ (https://en.wikipedia.org/wiki/Chili_pepper), oddiel Production, doslovne:
+
+In 2024, world production of green chillies and peppers (as any ''Capsicum'' or ''Pimenta'' fruits) was 45 million tonnes, with China accounting for 39% of the total and India with 12% (table). Global production of dry chillies and peppers in 2024 was 5.5 million tonnes, led by China, Thailand, and Bangladesh, each accounting for over 300,000 tonnes.
+
+Tabuľka: Green chili peppers, 2024, millions of tonnes – China 17.3, India 5.3, Turkey 3.4, Mexico 3.2, Indonesia 3.0, Spain 1.5, Egypt 1.1, World 44.8 (Source: FAOSTAT).
+
+2) en.wikipedia, heslo „Black pepper“ (https://en.wikipedia.org/wiki/Black_pepper), doslovne:
+
+In 2023, world production of black peppercorns was 855,105 [[tonne]]s, led by [[Vietnam]] with 30% of the total, and [[Brazil]], [[Indonesia]], and [[India]] as secondary producers. Peppercorns are among the most widely traded spices in the world, accounting for 20% of all spice imports.
+
+Tabuľka: Black pepper production, 2023, tonnes – Vietnam 257,427; Brazil 126,548; Indonesia 70,169; India 65,740; Malaysia 40,675; China 33,908; World 855,105 (Source: FAOSTAT).
+
+Výpočet: 5,5 mil. t sušeného čili (2024) : 0,855 mil. t čierneho korenia (2023) ≈ 6,4.
