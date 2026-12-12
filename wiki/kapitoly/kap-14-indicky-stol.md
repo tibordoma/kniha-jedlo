@@ -24,6 +24,7 @@ vegetariánstvo, posvätnosť kravy, India ako miesto, kde vznikol kryštálový
 - [[pramene/india-stol]]
 
 ## Obrázky
+- 14-06 Cukrová trstina, Köhler 1887 (voľné dielo), doplnené 2026-12-12 po otázke autora na chýbajúce obrázky plodín.
 - 14-01 AI: Ašokova kuchyňa (autor dodal; spodok orezaný – boli tam fazuľky a tekvica, americké plodiny; pevnosť v pozadí je skôr stredoveká).
 - 14-02 levia hlavica zo Sárnáthu (Chrisi1964, CC BY-SA 4.0).
 - 14-03 varenie guru (The.lawrd, GFDL).

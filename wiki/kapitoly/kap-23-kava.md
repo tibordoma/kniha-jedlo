@@ -32,6 +32,7 @@ Mokka, súfiji, osmanské a európske kaviarne.
 - Etalón: E2 a E3 (čítané celé v tejto relácii), hlas.md, jazyk.md.
 
 ## Obrázky
+- 23-07 Kávovník arabský, Köhler 1887 (voľné dielo), doplnené 2026-12-12 po otázke autora na chýbajúce obrázky plodín.
 - 23-02 Melling, kaviareň v Istanbule (koniec 18. stor., vyd. 1819) – voľné dielo.
 - 23-03 Bouttats, Mokka okolo 1690 – voľné dielo.
 - 23-04 mapa cesty kávy (Natural Earth).

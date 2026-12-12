@@ -23,10 +23,10 @@ od mayského nápoja po tabuľku.
 
 ## Ako sa písalo
 - Etalón E3, E2, hlas.md, jazyk.md (v relácii). 5 podkapitol, asi 3150 slov aj s rámčekmi.
-- Rámčeky: karta kakaovníka, Mýtus (Moctezuma a afrodiziakum – Díaz: „hovorili… a vtedy sme si to nevšímali“, Lockhart 1844 zmiernil), Recept z prameňa (Colmenero 1631 s čili a alexandrijskými ružami, dnešná verzia), Ako to funguje (kryštály kakaového masla, forma V, temperovanie), U nás (Stollwerck Bratislava 1896, „tuhý ako štolverk“, Figaro 1958). Z prameňa (Nevinson) prerobený na citáty v texte – kap. 25 – 27 mali rovnakú sadu rámčekov. Na cestách vynechané.
+- Rámčeky: karta kakaovníka, Mýtus (Moctezuma a afrodiziakum – Díaz: „hovorili… a vtedy sme si to nevšímali“, Lockhart 1844 zmiernil), Recept z prameňa (Colmenero 1631 s čili a alexandrijskými ružami, dnešná verzia), Ako to funguje (kryštály kakaového masla, forma V, temperovanie), U nás (Stollwerck Bratislava 1896, „tuhý ako štolverk“, Figaro 1958). Z prameňa (Nevinson) a Na cestách (Guatemala, Kolín nad Rýnom, Bournville) – pôvodne som ich vynechal pre rovnakú sadu rámčekov ako v kap. 25 – 27, autor 2026-12-12 pripomenul rozhodnutie z 2026-12-10 (rovnaké rámčeky nie sú chyba, ak majú látku), vrátené.
 - Hlas sprievodcu: nevieme – ako kakao prešlo z Amazónie na sever; spor a stanovisko – COSMOS (flavanoly): „kto chce cievam pomôcť, lepšie urobí, keď sa prejde, a čokoládu nech je preto, že je dobrá“; detektív – Zarrillová (tri stopy v črepoch), Stuart a Hurst (Río Azul: nápis a chémia).
 - Scéna 1544 opatrne: dary bez počtov (perie quetzala, čili, liečivé korene, bôby, nápoj), bez mesta; podľa en.wiki (Coe a Coe) a sekundárnych zdrojov. Kukurica na AI obrázku nie je v prameňoch.
-- Overiť: stránky súborov na Commons (LACMA metate – licencia zapísaná bez API).
+- Licencia LACMA obrazu potvrdená autorom (Unidentified Spanish artist, Public domain). Chýba tabuľa kakaovníka (Köhler) – Wikimedia odmietala, autor môže poslať.
 
 ## Pojmy, osoby, plodiny, miesta
 - [[plodiny/kakao]], [[pramene/kakao-cokolada]].

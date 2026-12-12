@@ -72,7 +72,7 @@ Olaudah Equiano písal, že ho ako jedenásťročného chlapca uniesli z jeho de
 #figure(
   image("../obrazky/ch27/27-02-brookes.jpg", width: 80%),
   placement: auto,
-  caption: [Uloženie ľudí na britskej otrokárskej lodi Brookes podľa zákona z roku 1788, ktorý počet ľudí na lodi obmedzil. Rytinu rozšírili odporcovia otroctva ako leták a plagát. Voľné dielo, Wikimedia Commons],
+  caption: [Uloženie ľudí na britskej otrokárskej lodi Brookes podľa zákona z roku 1788, ktorý počet ľudí na lodi obmedzil. Podľa poznámky na plagáte smela loď potom viezť 454 ľudí, predtým ich vraj na jednu plavbu viezla až 609. Plagát vydala plymouthská pobočka Spoločnosti za zrušenie obchodu s otrokmi. Voľné dielo, Wikimedia Commons],
 ) <fig:brookes>
 
 == Bojkot, Haiti a repa

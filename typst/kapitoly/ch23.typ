@@ -28,6 +28,11 @@ Kávovník arabský nepochádza z Arábie. Ako divý ker rastie v horských leso
   ([Dnes], [asi 60~% svetovej produkcie kávy, zvyšok väčšinou robusta (_C. canephora_)]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch23/23-07-kavovnik-kohler.jpg"),
+  [Kávovník arabský na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Vetvička s kvetmi a dozrievajúcimi plodmi, podrobnosti kvetu a semená, z ktorých sa praží káva. Voľné dielo, Wikimedia Commons],
+) <fig:kavovnik>
+
 Kofeín, ktorý sme stretli pri čaji, si rastlina nevyrába pre ľudí. Je to jed, ktorý ochromí a zabije hmyz, ktorý by sa na rastlinu dal. Najviac ho majú mladé semenáčiky, ktoré sa ešte nevedia brániť tvrdými listami, a kofeín, ktorý sa z nich dostane do pôdy, navyše brzdí klíčenie iných semien v okolí @kofein-wiki. Ľudí táto obrana neodradila, ale prilákala.
 
 Kto sa v Etiópii prvý zahryzol do kávovej čerešne, o tom pramene mlčia, a kde mlčia pramene, rozprávajú legendy. Najznámejšia z nich je o pastierovi Kaldim, ktorého kozy po spásaní červených bobúľ celú noc poskakovali, a o mníchovi, ktorý z bobúľ uvaril nápoj, aby mohol bdieť pri modlitbách. Ten príbeh však v nijakom starom prameni nie je. Prvý ho vytlačil v roku 1671 v Ríme maronitský profesor orientálnych jazykov Antoine Faustus Nairon. Jeho pastier nemal meno a pásol ťavy alebo kozy v Jemene, nie v Etiópii. Meno Kaldi mu dali až neskorší rozprávači @history-coffee-wiki. Možno ľudia plody kávovníka najprv jedli. Etiópski Oromovia z pražených zŕn s maslom a soľou pripravovali jedlo. Nápoj z pražených zŕn však písomné pramene prvý raz zachytávajú inde, na druhej strane Červeného mora, v Jemene. V 15.~storočí sa tam kávovník pestoval na terasách v horách nad pobrežím a na prelome 15. a 16.~storočia ju z prístavu Mokka, ktorého meno sa stalo synonymom kávy, začali voziť do Džiddy a Káhiry (mapa~@map:kava, obrázok~@fig:mokka). Podľa genetických rozborov z roku 2020 pochádza z jemenských kríkov drvivá väčšina kávovníkov, ktoré sa dnes pestujú na svete @history-coffee-wiki.

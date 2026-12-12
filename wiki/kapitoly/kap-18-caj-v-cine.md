@@ -31,6 +31,7 @@ Lu Jü, čaj za dynastie Sung, čajovo-konská cesta.
 Mýtus (Šen-nung 2737), karta (čajovník), Recept z prameňa (Lu Jü, tri vary), U nás (čaj/tea, Komárno – Komárom, herbata, bylinkové „čaje“), Na cestách, Na zamyslenie (bez otázky – výzva), Zhrnutie. Ako to funguje zámerne nie je: chémia zeleného a čierneho čaju je v texte 18.2 (kap. 16 a 17 mali rámček).
 
 ## Obrázky
+- 18-06 Čajovník čínsky, Köhler 1887 (voľné dielo), doplnené 2026-12-12 po otázke autora na chýbajúce obrázky plodín.
 - 18-01 Wang Pao a Pien-liao – AI (autor). Voľnosti: stôl vyšší, než bol pri sedení na rohoži zvykom; lístky v košíku vyzerajú ako dnešný zvinutý čaj.
 - 18-02 Literárne stretnutie, pripisované Chuej-cungovi (NPM Tchaj-pej), voľné dielo, dodal autor; nosiči čaju (Wilson) na Commons nenájdení.
 - 18-03 miska z Ťien-jangu, Met 79.2.1358 (CC0), raw/licencie/met-48117-jian-tea-bowl.json.

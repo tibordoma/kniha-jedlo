@@ -32,6 +32,11 @@ Kedy ich ľudia začali variť, sa dá len odhadovať. Staré čínske texty spo
   ([U nás], [nepestuje sa]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch18/18-06-cajovnik-kohler.jpg"),
+  [Čajovník čínsky na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Kvitnúca vetvička s lesklými listami, podrobnosti kvetu a plody so semenami. Voľné dielo, Wikimedia Commons],
+) <fig:cajovnik>
+
 Odpoveď na otázku, aký starý je čaj, nakoniec priniesla archeológia. Pri hrobke cisára Ťinga z dynastie Chan, ktorý zomrel v roku 141 pred~n.~l., vykopali archeológovia desiatky bočných jám, do ktorých cisárovi uložili všetko, čo mal mať na druhom svete. V jednej z nich ležali zásoby rastlín vrátane obilia a medzi nimi drobné zvyšky lístkov a pukov, ktoré tvarom pripomínali puky dnešného zeleného čaju. Tvar však po dvoch tisícročiach v zemi nestačil, a tak skupina čínskych vedcov okolo Lu Chou-jüana hľadala v zvyškoch tri stopy: kofeín, ktorý majú okrem čaju aj káva, kakao či mate, teanín, aminokyselinu, ktorá sa doteraz našla len v čajovníku a jeho príbuzných, a drobné kryštáliky, ktoré čajovník ukladá v pletivách a ktoré majú presne určený tvar. V roku 2016 oznámili, že všetky tri skúšky vyšli @lu2016caj. Cisár si čaj vzal do hrobu vyše osemdesiat rokov predtým, ako Wang Pao písal o Pien-liaovi. Rovnaké stopy našli aj v hrobe v Gurgjame v západnom Tibete, starom asi 1800 rokov, takže čaj už vtedy putoval z Číny cez náhornú plošinu ďaleko na západ (mapa~@map:caj). A o päť rokov neskôr iný tím rozpoznal zuhoľnatené zvyšky v miske z hrobky v Cou-čchengu v provincii Šan-tung, starej asi 2400 rokov. Boli to lístky čaju, ktoré niekto pred pohrebom varil alebo zalial horúcou vodou @jiang2021caj.
 
 #mytus[
