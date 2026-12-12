@@ -35,7 +35,7 @@ plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v 
 ## Obrázky
 - 27-02 Brookes 1788 (Slaveshipposter.jpg, voľné dielo, 960 px; raw/licencie/Slaveshipposter.txt).
 - 27-03 mapa atlantického obchodu (svg/mapa27.py); 27-04 schéma trstina → cukor a rum (svg/rum27.py), podľa Ligona.
-- 27-01 AI (autor 2026-12-12): varňa s medenými kotlami, zotročení robotníci, Angličan so zápisníkom, volský mlyn, veterný mlyn v pozadí. Skontrolovaný: drobné anachronizmy – mlyn s ležatými valcami (v 1647 stojaté, ťahané volmi), veterný mlyn (na Barbadose až po 1650). V popise len „ako to mohlo vyzerať“.
+- 27-01 AI (autor 2026-12-12, druhá verzia): varňa s piatimi medenými kotlami, zotročení robotníci, Angličan so zápisníkom; v pozadí volský mlyn so stojatými valcami pod slamenou strechou, voly ťahajú ramená. Bez veterného mlyna. Prvá verzia (ležaté valce, veterný mlyn) nahradená.
 
 ## Otvorené otázky
 —
