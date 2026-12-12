@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Ópium a ukradnutý čaj
+= Ópium a ukradnutý čaj: ako Británia platila za čaj
 
 #uvodna-scena[
   Ráno 17.~júna 1839 sa k pobrežiu pri Chu-mene, kde Perlová rieka pod Kantonom ústi do mora, priblížila člnom hŕstka cudzincov a medzi nimi americký misionár Elijah Coleman Bridgman. Viedol ich čínsky námorný kapitán a vojnové džonky ich cestou pozdravili. Na brehu stáli pod zástavami dva oddiely vojakov a na svahoch a strechách neďalekej dediny sa tlačili diváci. Za vysokým plotom z bambusu, kam sa vchádzalo len na lístok a kde každého pri odchode prehľadali, boli vykopané tri obdĺžnikové jamy, každá takmer taká veľká ako olympijský plavecký bazén, s dnom z kamenných dosiek a bokmi z hrubých trámov. Do jednej napustili sladkú vodu. Ponad druhú boli položené dosky a robotníci po nich nosili koše s guľami ópia, rozdupávali ich pätou a kopali do vody. Ďalší ich v jame miešali motykami a posýpali soľou a vápnom. Tretia bola do polovice plná čiernej kaše, v ktorej sa ópium pomaly rozkladalo. Keď sa otvorilo úzke stavidlo so sitom, kaša odtiekla do potoka a s odlivom do mora. Spod rohožových striešok na vyvýšených sedadlách na to hľadelo šesťdesiat až osemdesiat úradníkov a jedného robotníka, ktorý sa pokúsil odniesť pod šatami pár kúskov ópia, takmer okamžite popravili. V ten deň vraj zničili skoro trinásťsto truhlíc. Za tri týždne ich bolo vyše dvadsaťtisíc.

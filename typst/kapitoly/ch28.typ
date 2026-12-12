@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Kakao a čokoláda
+= Kakao a čokoláda: od nápoja Mayov k tabuľke
 
 #uvodna-scena[
   Sedemnásťročný princ Filip vládol v roku 1544 Španielsku, kým jeho otec, cisár Karol~V., viedol vojny v Európe. Toho roku pred neho predstúpili ľudia, akých na kastílskom dvore ešte nevideli. Boli to mayskí šľachtici z národa Q'eqchi' z hôr Guatemaly a priviedli ich dominikánski mnísi, ktorí ich kraj, kam sa vojakom nepodarilo preniknúť, získavali pre korunu kázaním. Šľachtici priniesli dary zo svojej krajiny: zväzky dlhých zelených pier vtáka quetzal, papričky čili, liečivé korene a kakaové bôby. A priniesli aj nádoby s nápojom z nich, hustým, tmavým a s penou navrchu, tak ako ho pili ich predkovia.

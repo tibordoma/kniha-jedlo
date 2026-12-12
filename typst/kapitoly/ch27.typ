@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Cukor a rum
+= Cukor a rum: sladkosť z plantáží otrokov
 
 #uvodna-scena[
   Dobytok v podpalubí bučal od hladu tak, že kapitán už nevydržal počúvať. Seno sa minulo a námorníci hobľovali dosky a kŕmili zvieratá hoblinami. Loď Achilles, ktorá v júni 1647 vyplávala z Anglicka, preto zamierila do najbližšieho prístavu, do zálivu Carlisle na Barbadose. Kotvilo v ňom dvadsaťdva lodí a medzi nimi sa preháňali člny s tovarom, ako pod mostom v Londýne. Na ostrove však zúrila nákaza a do mesiaca od ich príchodu „živí sotva stačili pochovávať mŕtvych“. Medzi pasažiermi bol Richard Ligon, rojalista, ktorý v občianskej vojne prišiel o majetok, cítil sa vo vlastnej krajine cudzincom a odišiel na prvej lodi, ktorá sa naskytla, skúsiť šťastie za oceánom. Loď, ktorá ho priviezla, sa chystala pokračovať do Afriky po otrokov. A keď jeho spoločník, plukovník Thomas Modyford, o niekoľko týždňov kupoval polovicu plantáže s cukrovarom, bolo na nej päťsto akrov pôdy, obytný dom, mlyn, varňa, pálenica a sušiareň, „deväťdesiatšesť černochov a tri indiánske ženy s deťmi, dvadsaťosem kresťanov, štyridsaťpäť volov do práce, osem dojníc, tucet koní a kobýl, šestnásť oslov“. Za polovicu toho všetkého zaplatil Modyford sedemtisíc libier.
