@@ -40,7 +40,7 @@
 <text x="53.0" y="156.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">v sudoch</text>
 <text x="53.0" y="165.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">tmavne</text>
 <line x1="401" y1="72" x2="292" y2="124" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
-<text x="360.5" y="100.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#6B5A48">melasa</text>
+<text x="370.5" y="104.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#6B5A48">melasa</text>
 <line x1="288" y1="72" x2="284" y2="124" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
 <text x="272.0" y="100.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#6B5A48">pena</text>
 <line x1="240" y1="153" x2="220" y2="153" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>

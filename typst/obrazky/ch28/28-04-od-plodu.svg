@@ -39,19 +39,22 @@
 <rect x="188" y="112" width="78" height="56" rx="4" fill="#DCE6EA" stroke="#B8A88C" stroke-width="0.6"/>
 <text x="227.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Konšovanie</text>
 <text x="227.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">hodiny až dni miešania;</text>
-<text x="227.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">hladká chuť</text>
+<text x="227.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">hladká na jazyku</text>
 <text x="227.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">(Lindt 1879)</text>
 <rect x="279" y="112" width="78" height="56" rx="4" fill="#EAD7C8" stroke="#B8A88C" stroke-width="0.6"/>
 <text x="318.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Miešanie</text>
-<text x="318.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">cukor, kakaové maslo,</text>
-<text x="318.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">neskôr sušené mlieko</text>
-<text x="318.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">(Peter 1875)</text>
+<text x="318.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">hmota, cukor, maslo;</text>
+<text x="318.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">neskôr kondenzované</text>
+<text x="318.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">mlieko (Peter 1875)</text>
 <rect x="370" y="112" width="78" height="56" rx="4" fill="#E8DCC9" stroke="#B8A88C" stroke-width="0.6"/>
 <text x="409.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Lis</text>
-<text x="409.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">kakaové maslo</text>
-<text x="409.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">a prášok kakao</text>
-<text x="409.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">(Van Houten 1828)</text>
-<line x1="409.0" y1="68" x2="409.0" y2="112" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<text x="409.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">časť hmoty: maslo</text>
+<text x="409.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">do čokolády, prášok</text>
+<text x="409.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">na pitie (1828)</text>
+<line x1="421.0" y1="68" x2="421.0" y2="112" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="384" y1="68" x2="324.0" y2="112" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<text x="358.0" y="86.0" font-family="Lato" font-size="7.1" text-anchor="end" font-weight="normal" font-style="italic" fill="#6B4A36">kakaová hmota</text>
+<text x="425.0" y="90.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#6B4A36">časť</text>
 <line x1="370" y1="140.0" x2="357" y2="140.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
 <line x1="279" y1="140.0" x2="266" y2="140.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
 <line x1="188" y1="140.0" x2="175" y2="140.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>

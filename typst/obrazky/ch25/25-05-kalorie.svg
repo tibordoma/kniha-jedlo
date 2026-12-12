@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="150pt" viewBox="0 0 453.5 150">
 <rect width="453.5" height="150" fill="white"/>
-<text x="10.0" y="14.0" font-family="Lato" font-size="8.4" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">Koľko jedla dá rovnaký kus poľa (obilie = 1)</text>
+<text x="10.0" y="14.0" font-family="Lato" font-size="8.4" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">Koľko kalórií dá rovnaký kus poľa (obilie = 1)</text>
 <text x="117.0" y="51.0" font-family="Lato" font-size="8" fill="#2B2B2B" text-anchor="end" font-weight="normal" font-style="normal">obilie (raž, pšenica)</text>
 <rect x="125" y="34" width="74" height="26" fill="#C9A86A"/>
 <text x="205.0" y="51.0" font-family="Lato" font-size="8" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">1×</text>
@@ -10,5 +10,5 @@
 <rect x="272" y="87" width="2" height="16" fill="#2B2B2B"/>
 <rect x="420" y="87" width="2" height="16" fill="#2B2B2B"/>
 <text x="347.0" y="120.0" font-family="Lato" font-size="7.6" fill="#555" text-anchor="middle" font-weight="normal" font-style="normal">asi 3× (podľa kraja a úrody 2 – 4×)</text>
-<text x="226.8" y="142.0" font-family="Lato" font-size="7.4" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">Zemiaky navyše netreba mlátiť ani mlieť a v zemi ich vojská neodvezú ako zrno zo sýpky.</text>
+<text x="226.8" y="142.0" font-family="Lato" font-size="7.4" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">Zemiaky navyše netreba mlátiť ani mlieť a vojská ich zo zeme vyrabujú ťažšie ako zrno zo sýpky.</text>
 </svg>

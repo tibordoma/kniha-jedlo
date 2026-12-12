@@ -13,14 +13,14 @@
 <path d="M158.6,56.0 L171.4,63.4 L179.6,70.8 L184.9,78.2 L188.3,85.6 L190.5,93.0 L191.7,100.4 L191.5,107.8 L189.3,115.2 L184.2,122.6 L176.8,130.0 L168.9,137.4 L162.0,144.8 L156.1,152.2" fill="none" stroke="#C0272D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
 <path d="M159.4,56.0 L171.9,63.4 L179.7,70.8 L184.6,78.2 L187.9,85.6 L189.3,93.0 L188.4,100.4 L184.5,107.8 L177.8,115.2 L170.0,122.6 L163.1,130.0 L158.4,137.4 L155.6,144.8 L153.2,152.2" fill="none" stroke="#C0272D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
 <path d="M144,16 L150,30 L155,16" fill="white" stroke="#B89A3E" stroke-width="1"/>
-<line x1="222" y1="72" x2="250" y2="36" stroke="#777" stroke-width="0.6"/>
+<line x1="205" y1="62" x2="250" y2="36" stroke="#777" stroke-width="0.6"/>
 <text x="254.0" y="34.0" font-family="Lato" font-size="8" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">dužina</text>
 <text x="254.0" y="44.0" font-family="Lato" font-size="7.3" fill="#555" text-anchor="start" font-weight="normal" font-style="normal">na džem a cukrovinky</text>
 <line x1="190" y1="88" x2="250" y2="72" stroke="#777" stroke-width="0.6"/>
 <text x="254.0" y="70.0" font-family="Lato" font-size="8" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">mieštik</text>
 <text x="254.0" y="80.0" font-family="Lato" font-size="7.3" fill="#555" text-anchor="start" font-weight="normal" font-style="normal">sušený 10 – 14 dní:</text>
 <text x="254.0" y="89.0" font-family="Lato" font-size="7.3" fill="#555" text-anchor="start" font-weight="normal" font-style="normal">muškátový kvet</text>
-<line x1="184" y1="136" x2="250" y2="114" stroke="#777" stroke-width="0.6"/>
+<line x1="172" y1="136" x2="250" y2="114" stroke="#777" stroke-width="0.6"/>
 <text x="254.0" y="112.0" font-family="Lato" font-size="8" fill="#2B2B2B" text-anchor="start" font-weight="bold" font-style="normal">tvrdá škrupina semena</text>
 <ellipse cx="372" cy="154" rx="26" ry="31" fill="#5A3A24" stroke="#3E271A" stroke-width="1"/>
 <ellipse cx="372" cy="154" rx="21" ry="26" fill="#C9A47A"/>
@@ -38,5 +38,4 @@
 <text x="372.0" y="116.0" font-family="Lato" font-size="7.4" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">rez semenom</text>
 <text x="372.0" y="198.0" font-family="Lato" font-size="8" fill="#2B2B2B" text-anchor="middle" font-weight="bold" font-style="normal">jadro semena:</text>
 <text x="372.0" y="207.0" font-family="Lato" font-size="7.3" fill="#555" text-anchor="middle" font-weight="normal" font-style="normal">muškátový oriešok</text>
-<text x="226.8" y="220.0" font-family="Lato" font-size="7.2" fill="#555" text-anchor="middle" font-weight="normal" font-style="italic">Keď plod dozreje, dužina pukne a ukáže sa semeno obalené červeným mieštikom.</text>
 </svg>
