@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="196pt" viewBox="0 0 453.5 196">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B4A36"/></marker></defs>
+<rect width="453.5" height="196" fill="#FBFAF5"/>
+<rect x="6" y="12" width="78" height="56" rx="4" fill="#E6EBD3" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="45.0" y="24.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Plod</text>
+<text x="45.0" y="34.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">semená v sladkej</text>
+<text x="45.0" y="43.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">bielej dužine</text>
+<rect x="97" y="12" width="78" height="56" rx="4" fill="#EFE4CF" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="136.0" y="24.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Kvasenie</text>
+<text x="136.0" y="34.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">3 – 7 dní pod listami;</text>
+<text x="136.0" y="43.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">dužina steká,</text>
+<text x="136.0" y="52.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">semená hnednú</text>
+<rect x="188" y="12" width="78" height="56" rx="4" fill="#F2E6C8" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="227.0" y="24.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Sušenie</text>
+<text x="227.0" y="34.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">na slnku;</text>
+<text x="227.0" y="43.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">z mokrých semien</text>
+<text x="227.0" y="52.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">sú kakaové bôby</text>
+<rect x="279" y="12" width="78" height="56" rx="4" fill="#EBD5C0" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="318.0" y="24.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Praženie</text>
+<text x="318.0" y="34.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">vôňa čokolády;</text>
+<text x="318.0" y="43.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">šupky sa oddelia</text>
+<rect x="370" y="12" width="78" height="56" rx="4" fill="#E3CBB8" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="409.0" y="24.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Drvenie</text>
+<text x="409.0" y="34.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">tuk sa roztopí:</text>
+<text x="409.0" y="43.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">kakaová hmota</text>
+<line x1="84" y1="40.0" x2="97" y2="40.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="175" y1="40.0" x2="188" y2="40.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="266" y1="40.0" x2="279" y2="40.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="357" y1="40.0" x2="370" y2="40.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<rect x="6" y="112" width="78" height="56" rx="4" fill="#D9C3B0" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="45.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Tabuľka</text>
+<text x="45.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">do foriem,</text>
+<text x="45.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">vychladnúť</text>
+<rect x="97" y="112" width="78" height="56" rx="4" fill="#E3E0EC" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="136.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Temperovanie</text>
+<text x="136.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">ohrev a chladenie:</text>
+<text x="136.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">kryštály formy V,</text>
+<text x="136.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">lesk a lom</text>
+<rect x="188" y="112" width="78" height="56" rx="4" fill="#DCE6EA" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="227.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Konšovanie</text>
+<text x="227.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">hodiny až dni miešania;</text>
+<text x="227.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">hladká chuť</text>
+<text x="227.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">(Lindt 1879)</text>
+<rect x="279" y="112" width="78" height="56" rx="4" fill="#EAD7C8" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="318.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Miešanie</text>
+<text x="318.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">cukor, kakaové maslo,</text>
+<text x="318.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">neskôr sušené mlieko</text>
+<text x="318.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">(Peter 1875)</text>
+<rect x="370" y="112" width="78" height="56" rx="4" fill="#E8DCC9" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="409.0" y="124.0" font-family="Lato" font-size="7.8" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Lis</text>
+<text x="409.0" y="134.5" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">kakaové maslo</text>
+<text x="409.0" y="143.3" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">a prášok kakao</text>
+<text x="409.0" y="152.1" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">(Van Houten 1828)</text>
+<line x1="409.0" y1="68" x2="409.0" y2="112" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="370" y1="140.0" x2="357" y2="140.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="279" y1="140.0" x2="266" y2="140.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="188" y1="140.0" x2="175" y2="140.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="97" y1="140.0" x2="84" y2="140.0" stroke="#6B4A36" stroke-width="1.1" marker-end="url(#ah)"/>
+<text x="8.0" y="190.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#666">Kvasenie a sušenie sa robia na plantáži, ostatné kroky v továrni.</text>
+</svg>

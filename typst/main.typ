@@ -159,7 +159,7 @@
 #include "kapitoly/ch25.typ"  // 25. Kolumbovská výmena
 #include "kapitoly/ch26.typ"  // 26. Čili dobýva svet: Sečuán, kimči, kari, paprika
 #include "kapitoly/ch27.typ"  // 27. Cukor a rum
-// #include "kapitoly/ch28.typ"  // 28. Kakao a čokoláda
+#include "kapitoly/ch28.typ"  // 28. Kakao a čokoláda
 // #include "kapitoly/ch29.typ"  // 29. Ópium a ukradnutý čaj
 
 // #part[Priemyselný tanier]

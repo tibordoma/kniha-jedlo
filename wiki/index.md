@@ -48,7 +48,7 @@
 - [[kapitoly/kap-25-kolumbovska-vymena]] – kap. 25: Kolumbovská výmena: čo sa plavilo cez Atlantik (napísaná)
 - [[kapitoly/kap-26-cili-dobyva-svet]] – kap. 26: Čili dobýva svet: Sečuán, kimči, kari, paprika (napísaná)
 - [[kapitoly/kap-27-cukor-a-rum]] – kap. 27: Cukor a rum (napísaná)
-- [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda (osnova)
+- [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda (napísaná)
 - [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj (osnova)
 - [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (osnova)
 - [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (osnova)
@@ -146,6 +146,7 @@
 - [[plodiny/ghi]] – prepúšťané maslo (kap. 14).
 - [[plodiny/muskatovy-oriesok]] – muškátovník, muškátový oriešok a kvet (kap. 24).
 - [[plodiny/cukrova-repa]] – Marggraf, Achard, cukrovary na Slovensku (kap. 27).
+- [[plodiny/kakao]] – kakaovník, kvasenie, teobromín, výroba (kap. 28).
 - [[plodiny/cili]] – paprika ročná, kapsaicín, Scoville, sečuánske korenie (kap. 26).
 
 ## Pramene
@@ -173,6 +174,7 @@
 - Kap. 25: [[pramene/kolumbovska-vymena]].
 - Kap. 26: [[pramene/cili-sirenie]].
 - Kap. 27: [[pramene/cukor-rum]].
+- Kap. 28: [[pramene/kakao-cokolada]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
 

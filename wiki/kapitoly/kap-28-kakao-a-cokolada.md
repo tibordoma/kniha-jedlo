@@ -1,7 +1,7 @@
 # Kapitola 28: Kakao a čokoláda
 
 - Časť: V. Výmena svetov
-- Stav: plán schválený (2026-12-12), rešerš
+- Stav: napísaná (2026-12-12), obrázky kompletné
 - Súbor: `typst/kapitoly/ch28.typ`
 - Predchádzajúca: [[kapitoly/kap-27-cukor-a-rum]] · Nasledujúca: [[kapitoly/kap-29-opium-a-ukradnuty-caj]]
 
@@ -18,13 +18,22 @@ od mayského nápoja po tabuľku.
 - Most dnu: bez nadväzovania (kap. 27 bez mosta). Rozsah asi 3500 slov. Etalón E3, E2.
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
-- Von (prvá veta nasledujúcej kapitoly): —
+- Dnu: bez nadväzovania (kap. 27 bez mosta); spätne cukor (kap. 27), Svätý Tomáš (kap. 27), čili (kap. 26), ružová voda (kap. 15), kaviarne (kap. 23), alkohol z dužiny (kap. 7, 19).
+- Von: bez mosta. Záver: návrat k scéne – mayskí šľachtici by tabuľku nespoznali, nápoj z mexického obchodíka s mlynčekmi áno (kap. 25 tiež končila návratom k scéne, kap. 26 a 27 nie).
+
+## Ako sa písalo
+- Etalón E3, E2, hlas.md, jazyk.md (v relácii). 5 podkapitol, asi 3150 slov aj s rámčekmi.
+- Rámčeky: karta kakaovníka, Mýtus (Moctezuma a afrodiziakum – Díaz: „hovorili… a vtedy sme si to nevšímali“, Lockhart 1844 zmiernil), Recept z prameňa (Colmenero 1631 s čili a alexandrijskými ružami, dnešná verzia), Ako to funguje (kryštály kakaového masla, forma V, temperovanie), U nás (Stollwerck Bratislava 1896, „tuhý ako štolverk“, Figaro 1958). Z prameňa (Nevinson) prerobený na citáty v texte – kap. 25 – 27 mali rovnakú sadu rámčekov. Na cestách vynechané.
+- Hlas sprievodcu: nevieme – ako kakao prešlo z Amazónie na sever; spor a stanovisko – COSMOS (flavanoly): „kto chce cievam pomôcť, lepšie urobí, keď sa prejde, a čokoládu nech je preto, že je dobrá“; detektív – Zarrillová (tri stopy v črepoch), Stuart a Hurst (Río Azul: nápis a chémia).
+- Scéna 1544 opatrne: dary bez počtov (perie quetzala, čili, liečivé korene, bôby, nápoj), bez mesta; podľa en.wiki (Coe a Coe) a sekundárnych zdrojov. Kukurica na AI obrázku nie je v prameňoch.
+- Overiť: stránky súborov na Commons (LACMA metate – licencia zapísaná bez API).
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- [[plodiny/kakao]], [[pramene/kakao-cokolada]].
 
 ## Obrázky
+- 28-02 Muž melie kakao na metate (neznámy španielsky maliar, 1680 – 1780, LACMA), voľné dielo, náhľad 500 px; raw/licencie/Spanish-Unknown-A-Man-Scraping-Chocolate.txt.
+- 28-03 mapa cesty kakaa (svg/mapa28.py), 28-04 schéma od plodu k tabuľke (svg/cokolada28.py).
 - 28-01 AI (autor 2026-12-12): mayskí šľachtici s perím quetzala, dominikáni, princ Filip na tróne, koše s kukuricou, čili, kopálom, nádoby s čokoládou. Skontrolovaný: drobné anachronizmy – veľké okruže (v 1544 len malé nabrané golieriky), pracky na topánkach (17. stor.). Popis: „ako to mohlo vyzerať“.
 
 ## Otvorené otázky
