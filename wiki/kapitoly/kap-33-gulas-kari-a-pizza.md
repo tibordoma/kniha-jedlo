@@ -1,6 +1,6 @@
 # Kapitola 33: Guláš, kari a pizza: jedlo ako identita
 
-- Časť: VI. Priemyselný tanier
+- Časť: VI. Stôl moderného sveta
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch33.typ`
 - Predchádzajúca: [[kapitoly/kap-32-hladomor-a-hnojiva]] · Nasledujúca: [[kapitoly/kap-34-michelin-a-instagram]]

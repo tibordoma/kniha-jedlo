@@ -287,3 +287,4 @@
 - 2026-12-12 · Lint wiki č. 2 (kap. 16 – 30): 26 nových stránok, asi 50 doplnených, stavy kapitol po kontrolách IV a V, zastarané tvrdenia na stránkach prameňov; literatúra uprataná (520 záznamov, všetky citované); drobné opravy textu v kap. 19, 22 – 27, 30. Podrobne kontroly/lint-2.md.
 - 2026-12-12 · Osnova: „Ásam“, prekonaná poznámka pri kimči vypustená, riadok prekryvov s dnešnými číslami kapitol (autor, lint-2 bod 1). Kap. 14/26: veta o kari ostáva ako vedomá ozvena (autor).
 - 2026-12-12 · Kap. 24: nové výťahy raw/pramene/kaartinen-2009-pocet-5000.txt a meulen-2002-vysetrovanie-rezidenta.txt (lint-2 bod 3); text spresnený podľa nich (päťtisíc ľudí: jazyk, islamské úrady, tradície; vyšetrovanie rezidenta: zať prepustený, regentove pôžičky vyrovnané).
+- 2026-12-12 · Časť VI premenovaná na „Stôl moderného sveta“ (autor). Kap. 31: AI obrázok 31-01 uložený, plán schválený a zapísaný, rešerš.

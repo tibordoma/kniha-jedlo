@@ -1,6 +1,6 @@
 # Kapitola 34: Michelin a Instagram: jedlo ako cieľ cesty
 
-- Časť: VI. Priemyselný tanier
+- Časť: VI. Stôl moderného sveta
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch34.typ`
 - Predchádzajúca: [[kapitoly/kap-33-gulas-kari-a-pizza]] · Nasledujúca: [[kapitoly/kap-35-maso-bez-zvierata]]

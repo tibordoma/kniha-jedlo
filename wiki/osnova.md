@@ -43,7 +43,7 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 28. **Kakao a čokoláda: od nápoja Mayov k tabuľke** – od mayského nápoja po tabuľku.
 29. **Ópium a ukradnutý čaj: ako Británia platila za čaj** – ópiové vojny, Robert Fortune, čaj v Ásame.
 
-## VI. Priemyselný tanier
+## VI. Stôl moderného sveta
 30. **Pálenka: gin, vodka, slivovica a prohibícia** – destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
 31. **Chlad: konzerva, chladená loď a banánové republiky** – Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
 32. **Hladomor a hnojivá: Írsko, guáno, Haber – Bosch** – hlad, guánové ostrovy, chlieb zo vzduchu.

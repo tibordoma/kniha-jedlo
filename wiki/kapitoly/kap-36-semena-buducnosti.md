@@ -1,6 +1,6 @@
 # Kapitola 36: Semená budúcnosti: od Vavilova po Borlauga
 
-- Časť: VI. Priemyselný tanier
+- Časť: VI. Stôl moderného sveta
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch36.typ`
 - Predchádzajúca: [[kapitoly/kap-35-maso-bez-zvierata]] · Nasledujúca: —

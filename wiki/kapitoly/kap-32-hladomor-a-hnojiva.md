@@ -1,6 +1,6 @@
 # Kapitola 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch
 
-- Časť: VI. Priemyselný tanier
+- Časť: VI. Stôl moderného sveta
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch32.typ`
 - Predchádzajúca: [[kapitoly/kap-31-chlad]] · Nasledujúca: [[kapitoly/kap-33-gulas-kari-a-pizza]]

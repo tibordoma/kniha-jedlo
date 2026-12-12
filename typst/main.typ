@@ -162,7 +162,7 @@
 #include "kapitoly/ch28.typ"  // 28. Kakao a čokoláda: od nápoja Mayov k tabuľke
 #include "kapitoly/ch29.typ"  // 29. Ópium a ukradnutý čaj: ako Británia platila za čaj
 
-#part[Priemyselný tanier]
+#part[Stôl moderného sveta]
 #include "kapitoly/ch30.typ"  // 30. Pálenka: gin, vodka, slivovica a prohibícia
 // #include "kapitoly/ch31.typ"  // 31. Chlad: konzerva, chladená loď a banánové republiky
 // #include "kapitoly/ch32.typ"  // 32. Hladomor a hnojivá: Írsko, guáno, Haber – Bosch

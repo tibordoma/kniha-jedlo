@@ -1,6 +1,6 @@
 # Kapitola 30: Pálenka: gin, vodka, slivovica a prohibícia
 
-- Časť: VI. Priemyselný tanier
+- Časť: VI. Stôl moderného sveta
 - Stav: napísaná (2026-12-12), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch30.typ`
 - Predchádzajúca: [[kapitoly/kap-29-opium-a-ukradnuty-caj]] · Nasledujúca: [[kapitoly/kap-31-chlad]]

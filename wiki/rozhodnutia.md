@@ -64,6 +64,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-12 – Pchin-jin v zátvorke pri prvej zmienke: kurzívou a bez tónov (rozhodnutie Clauda na pokyn autora „ako v kvalitnej literatúre“). Kórejské „gočudžang“ ostáva, pri prvej zmienke v zátvorke medzinárodný zápis (_gochujang_). Nancy Qian sa neprechyľuje. – Autor (A5).
 - 2026-12-12 – Kontrola časti V, kapitoly: doplniť alebo rozpovedať podľa A6 – A33 (káva na Jáve samostatná podkapitola; VOC rozpovedať, údaje prípadne do tabuľky; kap. 25 rozpovedať krátke podkapitoly; spory priznať; nedokončený koncept „not for citation“ nahradiť publikovanými prameňmi; Mýtus nerušiť, skôr rozšíriť; Haiti a cukor bez zahltenia; Brookes pripísať podľa pravdy). Scéna kap. 26 sa neprepisuje. – Autor.
 - 2026-12-12 – Lint č. 2: osnova opravená („Ásam“, prekryvy s dnešnými číslami); veta „Kto si dnes predstaví indickú kuchyňu…“ v kap. 14 a 26 ostáva ako vedomá ozvena; chýbajúce výťahy v raw ku kap. 24 (Kaartinen, Van der Meulen) sa doplnia. – Autor (lint-2, body 1 – 3).
+- 2026-12-12 – Časť VI sa volá *Stôl moderného sveta* (predtým Priemyselný tanier), ozvena časti IV. – Autor.
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)

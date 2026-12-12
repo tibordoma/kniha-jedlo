@@ -1,6 +1,6 @@
 # Kapitola 35: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso
 
-- Časť: VI. Priemyselný tanier
+- Časť: VI. Stôl moderného sveta
 - Stav: osnova
 - Súbor: `typst/kapitoly/ch35.typ`
 - Predchádzajúca: [[kapitoly/kap-34-michelin-a-instagram]] · Nasledujúca: [[kapitoly/kap-36-semena-buducnosti]]
