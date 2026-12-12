@@ -38,10 +38,10 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 ## V. Výmena svetov
 24. **Muškátový oriešok: Banda a VOC** – ostrovy korenia, holandská Východoindická spoločnosť, Banda a Manhattan.
 25. **Kolumbovská výmena: čo sa plavilo cez Atlantik** – čo putovalo cez Atlantik oboma smermi; zemiaky v Európe.
-26. **Čili dobýva svet: Sečuán, kimči, kari, paprika** – ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili – overiť datovanie).
+26. **Čili dobýva svet: Sečuán, kimči, kari, paprika** – ako americká paprika prerobila kuchyne Ázie aj Uhorska (červené kimči až po príchode čili).
 27. **Cukor a rum: sladkosť z plantáží otrokov** – plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v Karolíne je rozpovedaná v kap. 4 – tu len spätný odkaz; rozhodnutie autora 2026-12-04).
 28. **Kakao a čokoláda: od nápoja Mayov k tabuľke** – od mayského nápoja po tabuľku.
-29. **Ópium a ukradnutý čaj: ako Británia platila za čaj** – ópiové vojny, Robert Fortune, čaj v Assame.
+29. **Ópium a ukradnutý čaj: ako Británia platila za čaj** – ópiové vojny, Robert Fortune, čaj v Ásame.
 
 ## VI. Priemyselný tanier
 30. **Pálenka: gin, vodka, slivovica a prohibícia** – destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
@@ -58,6 +58,6 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 
 - Doplnené: európsky stredovek (16, 17), Afrika (4), tabu (9), banán (30), identita (32), pálenka pred prohibíciou (29).
 - Zrušená samostatná kapitola o Hodvábnej ceste (nemala vlastnú plodinu, prekrývala sa s 12 a 13); materiál ide do 13, 18 a 23.
-- Prekryvy, ktoré treba ustrážiť: čaj (18 = Čína, 28 = krádež a Assam), cukor (14 = India a kryštál, 15 = Arabi a šírenie, 26 = Karibik a plantáže), kimči len v 25.
+- Prekryvy, ktoré treba ustrážiť: čaj (18 = Čína, 29 = krádež a Ásam), cukor (14 = India a kryštál, 15 = Arabi a šírenie, 27 = Karibik a plantáže), kimči len v 26. *(Čísla v tomto riadku sú podľa súčasnej osnovy, upravené 2026-12-12 na pokyn autora.)*
 - Najsilnejšie príbehy: 2, 11, 12, 22, 23, 26, 28, 29, 31. Riziko suchého prehľadu: 14, 21, 33 – každá potrebuje jedno pevné ukotvenie.
 - Na rozdiel od redaktora ostávajú Japonsko (20) a kvasená Ázia (19) oddelené, lebo autor chcel viac kapitol o Ázii.
