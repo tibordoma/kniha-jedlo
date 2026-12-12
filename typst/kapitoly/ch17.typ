@@ -107,7 +107,7 @@ Treska, o ktorej Soncino počul, že sa pri Newfoundlande dá naberať košom, s
 ]
 
 #na-cestach[
-  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v *Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V *Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť bacalà alla vicentina. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
+  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v *Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO @bryggen-unesco, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V *Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť bacalà alla vicentina. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
 ]
 
 #na-zamyslenie[
