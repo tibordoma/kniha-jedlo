@@ -1,0 +1,52 @@
+VÝŤAHY: Najstaršie doklady hummusu – Wusla (Sýria, 13. stor.), Kanz al-fawá'id (Egypt, 14. stor.), Perry o Damasku, medzera do 19. stor.
+Stiahnuté 2026-12-12 (kniha-jedlo-research/1.0). Doslovné citáty; čo je z druhej ruky, je tak označené.
+Kniha už povedala: cícer je jedna z ôsmich zakladateľských plodín Úrodného polmesiaca (kap. 2, ch02.typ r. 117 a zhrnutie r. 167). Arabské kuchárske knihy: Ibn Sajjár al-Warráq, 10. stor., vyše 600 receptov (kap. 15); Charles Perry pri pilafe (kap. 22). Hummus, tahini ani Kanz/Wusla v knihe zatiaľ nie sú (grep 2026-12-12).
+
+======================================================================
+1) BBC Travel, Diana Spechler, „Who invented hummus?“, 11. 12. 2017
+   Originál https://www.bbc.com/travel/article/20171210-who-invented-hummus (dnes 404); citované z dotlače Arab America:
+   https://arabamerica.com/everyone-greeks-turks-syrians-tried-claim
+----------------------------------------------------------------------
+„… tahini, the sesame paste that is vital to hummus b'tahini, is mentioned in 13th-Century Arabic cookbooks. But the combination of ingredients that make up the popular dish is harder to pin down.“
+„… the chickpea dates back more than 10,000 years in Turkey and is, according to Anissa Helou, Syrian-Lebanese author of several Middle Eastern cookbooks, "one of the earliest legumes ever cultivated."“
+Biblia: Kabalo (Raq Hummus, Golany): „It was mentioned in our bible 3,500 years ago.“ – Rút 2,14 „… dip thy morsel in the hometz“; „in modern Hebrew, hometz means vinegar“ → zrejme ocot, nie hummus.
+Liora Gvion: „I think it is an old and stupid debate that is not worth one's attention.“
+Oren Rosenfeld (režisér Hummus! The Movie): „Hummus is a Middle Eastern food claimed by all and owned by none.“
+CHARLES PERRY (prezident Culinary Historians of Southern California, odborník na stredovekú arabskú kuchyňu):
+„I tend to take the Lebanese claim somewhat seriously … Beirut would be my second choice in response to the question of who invented hummus. It stood out as a sophisticated city throughout the Middle Ages, one with a vigorous culinary tradition, and lemons were abundant there.“
+Damask – podávanie v červenej hlinenej mise s vyvýšeným okrajom, hummus sa tĺčikom vyšľahá k okraju: „The practice of whipping hummus up against the wall of the bowl indicates a sophisticated urban product, not an ancient folk dish. I'm inclined to think hummus was developed for the Turkish rulers in Damascus.“
+„Nobody can say who invented hummus, or when. Or where, particularly given the eagerness with which people in the Middle East borrow one another's dishes. But I associate it with Damascus in the 18th Century because it was the largest city with a sophisticated ruling class.“
+Ari Ariel: „The earliest recipe I've seen for hummus that includes tahini is from an Egyptian cookbook.“
+Spechler: „Cookbooks from 13th-Century Cairo describe a dish made of cold pureed chickpeas, vinegar, pickled lemon and herbs and spices. Many claim that it's the hummus we enjoy today. But is it fair to consider those recipes hummus b'tahini if there's no tahini? No garlic?“  [pozn.: Kanz je zo 14. stor.; „13th-Century Cairo“ je nepresnosť]
+Perry: „The thing you have to bear in mind about historical cookbooks is that they tend to record fashionable dishes, and fashionable dishes eventually become unfashionable, so a modern dish that somewhat resembles an ancient one may not have a historical connection.“ … „Historically, Egypt has been more likely to adopt Syrian dishes than vice versa.“
+→ Damask 18. stor. je PERRYHO DOHAD (asociácia), nie doklad. Formulovať: „americký historik Charles Perry si ho spája s Damaskom 18. storočia…, hoci sám priznáva, že nikto nevie…“.
+
+======================================================================
+2) Wusla (Kitáb al-wusla ilá al-habíb fí wasf at-tajjibát wa-t-tíb), Sýria, okolo polovice 13. stor.
+----------------------------------------------------------------------
+- Preklad: Charles Perry (ed. a prekl.), Scents and Flavors: A Syrian Cookbook, Library of Arabic Literature, New York University Press 2017 (dvojjazyčné vyd.), anglické brož. vyd. 2020, ISBN 9781479800810.
+- Perry (cez recenziu Hannah Walhout, Food & Wine 18. 5. 2017, dotlač Portside 26. 6. 2017 https://portside.org/2017-06-26/inside-bestselling-syrian-cookbook-13th-century): „we know that Scents and Flavors was compiled in Syria at some time around the middle of the thirteenth century.“ „More copies of it have survived than of all the other medieval cookbooks combined.“ „the cuisine of this book is definitely banquet food and special-occasion food.“ Recenzent: „Fresh chickpea kisāʾ, while more intricate than a typical hummus with the inclusion of ingredients like pickled lemon and Chinese cinnamon, is still a fairly obvious ancestor.“
+- Autor: Perry ho vedie ako anonymný; tradične sa pripisuje aleppskému historikovi Ibn al-Adímovi (Kamál ad-Dín, † 1262) – New Lines (Kareem Shaheen, 24. 3. 2023): „a 13th-century work attributed to the Aleppo historian Ibn al-Adeem (but that may alternatively have been written by an Ayyubid prince).“ https://newlinesmag.com/reportage/the-true-origins-of-hummus/
+- en.wikipedia „Hummus“ (2026-12-12): „The recipe, which the cookbook calls chickpea kisāʾ (garment), includes chickpeas, lemon, sesame, and olive oil, but omits garlic.“ (odkaz Perry 2020, s. 129 – 130, 146; NYT, Ligaya Mishan, „This Hummus Holds Up After 800 Years“, 26. 7. 2023 – NYT nedostupné)
+- New Lines: „The hummus recipe here predictably incorporates tahini, chickpeas and lemon …“
+- POZOR: blog Eats History („The Oldest Hummus Recipe in the World…“, 2026) tvrdí, že recept má cesnak a je „fully formed“ – v rozpore s Wikipédiou/Perrym (bez cesnaku); blog nie je spoľahlivý (autor sám píše, že nie je historik). Nepoužiť jeho detaily (ružové puky, pistácie, „s. 718 – 719“) bez overenia v Perryho preklade.
+- Wusla už pozná aj tahini (Spechler: tahini „mentioned in 13th-Century Arabic cookbooks“).
+
+======================================================================
+3) Kanz al-fawá'id fí tanwí' al-mawá'id („Poklad úžitkov a rozmanitosti pri stole“), Egypt (Káhira), 14. stor.
+----------------------------------------------------------------------
+- Preklad: Nawal Nasrallah, Treasure Trove of Benefits and Variety at the Table: A Fourteenth-Century Egyptian Cookbook, Leiden – Boston: Brill 2017, ISBN 9789004349919 (Wikipedia odkazuje s. 379).
+- Tasting History (Max Miller), recept „Hummus Kassa“, cituje Nasrallahovej preklad (z druhej ruky, doslovne):
+  „Take boiled chickpeas and pound them into fine mush. Add vinegar, sweet olive oil, tahini, black pepper, atraf tib, mint, Macedonian parsley, and a bit of dried rue. Also add walnuts, almonds, pistachios, and hazelnuts - all pounded as well as Ceylon cinnamon, toasted caraway seeds, coriander, salt, lemon preserved in salt, and olives. Mix it all, spread the mix in a bowl or plate, set it aside for a day and then serve. It will come out good, God willing.“
+  — https://www.tastinghistory.com/recipes/hummuskassa
+  Tasting History: „There are 10 recipes for hummus in the cookbook“ (iné weby „11 variations“) – počet sporný, „asi desať“.
+- Wikipedia „Hummus“: v Kanze „A cold purée of chickpeas with vinegar and pickled lemons with herbs, spices, and oil, but no tahini or garlic“ – a „hummus kasa“ s tahini a octom z „The Book of Dishes“ (al-Bagdádí) – Wikipédia tu zjavne mieša pramene (hummus kasa je v Kanze aj v Kitáb wasf al-at'ima al-mu'táda, Perry in Rodinson – Arberry – Perry, Medieval Arab Cookery, 1998, s. 383). → Bezpečná formulácia: v egyptskej kuchárskej knihe zo 14. stor. je okolo desať receptov na kašu z cíceru, niektoré s tahini, kyslé octom a nakladaným citrónom, plné orieškov a korenia, bez cesnaku; podáva sa rozotretá na tanieri, „odstáta“ cez noc.
+- Kassa / kisá' – „odev, prikrývka“ (Wikipedia: „chickpea kisāʾ (garment)“) – kaša „oblečená“ do prísad. (výklad názvu nie je istý)
+
+======================================================================
+4) Medzera a novovek
+----------------------------------------------------------------------
+- Wikipedia „Hummus“: „According to food historian Nawal Nasrallah, no records of recipes for hummus exist after the 14th century until an 1885 Lebanese cookbook, by which time garlic is established as a standard ingredient.“ (odkaz na NYT Mishan 2023 a Atlas Obscura, Tom Verde, „Medieval Chefs Would Have Liked Dessert Hummus“, 21. 5. 2024 – obe nedostupné skriptu). Názov libanonskej knihy z r. 1885 NEMÁM – overiť.
+- Elihu Grant, The Peasantry of Palestine (1907; v novom vydaní The People of Palestine 1921), opis jedla palestínskych roľníkov: „Salads of all kinds are enjoyed by the people. Ḥumuṣ b'ṭeḥîneh is made from dried chick-peas boiled, mashed with olive-oil and flavored with ṭeḥîneh. Ṭeḥîneh is a mixture of olive-oil, serej and some sour substance, either vinegar or lemon-juice.“ (cez Wikipédiu; s. 85 vyd. 1907)
+- AP 2009: „Its exact origin is unknown, though it's generally seen as an Arab dish.“
+- Slovo: arab. ḥummuṣ „cícer“; plný názov ḥummuṣ bi-ṭaḥína „cícer s tahini“; do angličtiny okolo polovice 20. stor. (Wikipedia).
