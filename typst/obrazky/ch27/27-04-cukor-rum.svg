@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="190pt" viewBox="0 0 453.5 190">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B5A48"/></marker></defs>
+<rect width="453.5" height="190" fill="#FBFAF5"/>
+<rect x="8" y="14" width="90" height="58" rx="4" fill="#E6EBD3" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="53.0" y="26.0" font-family="Lato" font-size="7.9" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Pole</text>
+<text x="53.0" y="37.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">trstina sa reže</text>
+<text x="53.0" y="46.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">a musí sa zomlieť</text>
+<text x="53.0" y="55.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">do dvoch dní</text>
+<rect x="124" y="14" width="96" height="58" rx="4" fill="#EFE4CF" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="172.0" y="26.0" font-family="Lato" font-size="7.9" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Mlyn</text>
+<text x="172.0" y="37.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">tri valce ťahané</text>
+<text x="172.0" y="46.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">volmi alebo koňmi</text>
+<text x="172.0" y="55.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">vytlačia šťavu</text>
+<rect x="240" y="14" width="96" height="58" rx="4" fill="#F2D9C4" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="288.0" y="26.0" font-family="Lato" font-size="7.9" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Varňa</text>
+<text x="288.0" y="37.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">päť kotlov, šťava sa</text>
+<text x="288.0" y="46.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">prelieva z väčšieho</text>
+<text x="288.0" y="55.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">do menšieho a hustne</text>
+<rect x="356" y="14" width="90" height="58" rx="4" fill="#F5E9D0" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="401.0" y="26.0" font-family="Lato" font-size="7.9" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Formy</text>
+<text x="401.0" y="37.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">cukor kryštalizuje,</text>
+<text x="401.0" y="46.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">z otvoru na dne</text>
+<text x="401.0" y="55.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">vyteká melasa</text>
+<line x1="98" y1="43" x2="124" y2="43" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="220" y1="43" x2="240" y2="43" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="336" y1="43" x2="356" y2="43" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
+<rect x="240" y="124" width="96" height="58" rx="4" fill="#E3E0EC" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="288.0" y="136.0" font-family="Lato" font-size="7.9" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Kvasenie</text>
+<text x="288.0" y="147.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">pena z kotlov,</text>
+<text x="288.0" y="156.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">melasa a voda</text>
+<text x="288.0" y="165.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">niekoľko dní kvasia</text>
+<rect x="124" y="124" width="96" height="58" rx="4" fill="#DCE6EA" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="172.0" y="136.0" font-family="Lato" font-size="7.9" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Destilácia</text>
+<text x="172.0" y="147.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">v kotlovom</text>
+<text x="172.0" y="156.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">destilačnom prístroji</text>
+<text x="172.0" y="165.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">sa oddelí lieh</text>
+<rect x="8" y="124" width="90" height="58" rx="4" fill="#EAD7C8" stroke="#B8A88C" stroke-width="0.6"/>
+<text x="53.0" y="136.0" font-family="Lato" font-size="7.9" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Rum</text>
+<text x="53.0" y="147.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">silná pálenka;</text>
+<text x="53.0" y="156.2" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">v sudoch</text>
+<text x="53.0" y="165.4" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3D3D3D">tmavne</text>
+<line x1="401" y1="72" x2="292" y2="124" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
+<text x="360.5" y="100.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#6B5A48">melasa</text>
+<line x1="288" y1="72" x2="284" y2="124" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
+<text x="272.0" y="100.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#6B5A48">pena</text>
+<line x1="240" y1="153" x2="220" y2="153" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="124" y1="153" x2="98" y2="153" stroke="#6B5A48" stroke-width="1.1" marker-end="url(#ah)"/>
+</svg>

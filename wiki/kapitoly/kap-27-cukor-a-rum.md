@@ -1,7 +1,7 @@
 # Kapitola 27: Cukor a rum
 
 - Časť: V. Výmena svetov
-- Stav: plán schválený (2026-12-12), rešerš
+- Stav: napísaná (2026-12-12), obrázky kompletné
 - Súbor: `typst/kapitoly/ch27.typ`
 - Predchádzajúca: [[kapitoly/kap-26-cili-dobyva-svet]] · Nasledujúca: [[kapitoly/kap-28-kakao-a-cokolada]]
 
@@ -19,13 +19,22 @@ plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v 
 - Rozsah asi 3500 slov. Etalón E3 a E2.
 
 ## Most
-- Dnu (posledná veta predchádzajúcej kapitoly): —
-- Von (prvá veta nasledujúcej kapitoly): —
+- Dnu: bez nadväzovania (kap. 26 sa končí bez mosta).
+- Von: bez mosta. Záver: Brazília 1888, vyše polovica svetového cukru z repy; potomkovia zotročených tvoria väčšinu obyvateľov ostrovov; rum s menami ostrovov. Kap. 28 (kakao) môže začať čerstvo; v kap. 27 sa o kakau nehovorí.
+
+## Ako sa písalo
+- Etalón: E3 a E2 (v relácii), hlas.md, jazyk.md. 5 podkapitol (autor sa pýtal, či 6 nie je tik – Madeira, Svätý Tomáš a Brazília spojené). Asi 3200 slov aj s rámčekmi.
+- Rámčeky: Mýtus (Vernon a limetky proti skorbutu – rozkaz 1740), Z prameňa (Equiano 1789), karta cukrovej repy, U nás (Šurany 1854 – 1999, Sládkovičovo 1867 Kuffner, 41 cukrovarov, expozícia), Na cestách (Bridgetown, Liverpool, Sládkovičovo), Zhrnutie. Ako to funguje vypustené – mechanizmus v texte a v schéme 27-04.
+- Hlas sprievodcu: nevieme – pôvod slova rum, pôvod rumu (Brazília?), Equianov pôvod (Carretta 1999); spor a stanovisko – Williams vs. Engerman a Drescher, rozprávač: „v oboch táboroch kus pravdy… rozhodnutie z roku 1807 by bez Foxových čitateľov a Equianových poslucháčov sotva padlo v tom roku“; detektív – Eltis a databáza plavieb (spätne kap. 4), Ligon ako počtár.
+- Krok 6: odsek za scénou preusporiadaný (komentár k vete zo scény mal rovnaký tvar ako kap. 26); koniec bez hádankového mosta ku kakau (vypustený – vyzrádzal fakty kap. 28); „…, nevieme“ nahradené.
+- Overiť: stránku súboru Slaveshipposter.jpg na Commons (licencia zapísaná bez API, rytina 1788 – 1789 je voľné dielo).
 
 ## Pojmy, osoby, plodiny, miesta
-—
+- [[pramene/cukor-rum]], [[plodiny/cukrova-trstina]], [[plodiny/cukrova-repa]]. Spätne: kap. 4 (Eltis), kap. 14 (kryštalizácia), kap. 15 (Arabi, alembik, ružová voda), kap. 25 (La Isabela).
 
 ## Obrázky
+- 27-02 Brookes 1788 (Slaveshipposter.jpg, voľné dielo, 960 px; raw/licencie/Slaveshipposter.txt).
+- 27-03 mapa atlantického obchodu (svg/mapa27.py); 27-04 schéma trstina → cukor a rum (svg/rum27.py), podľa Ligona.
 - 27-01 AI (autor 2026-12-12): varňa s medenými kotlami, zotročení robotníci, Angličan so zápisníkom, volský mlyn, veterný mlyn v pozadí. Skontrolovaný: drobné anachronizmy – mlyn s ležatými valcami (v 1647 stojaté, ťahané volmi), veterný mlyn (na Barbadose až po 1650). V popise len „ako to mohlo vyzerať“.
 
 ## Otvorené otázky
