@@ -1,7 +1,7 @@
 # Kapitola 31: Chlad: konzerva, chladená loď a banánové republiky
 
 - Časť: VI. Stôl moderného sveta
-- Stav: plán schválený (2026-12-12), rešerš
+- Stav: napísaná (2026-12-12), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch31.typ`
 - Predchádzajúca: [[kapitoly/kap-30-palenka]] · Nasledujúca: [[kapitoly/kap-32-hladomor-a-hnojiva]]
 
@@ -30,3 +30,13 @@ Appert, chladiarenské lode, United Fruit, Gros Michel a Cavendish.
 
 ## Otvorené otázky
 —
+
+## Stav po napísaní (2026-12-12)
+- Rozsah: asi 5900 slov bežného textu, s rámčekmi a popismi asi 7900; v knihe 19 strán.
+- Podkapitoly: Ročné obdobia vo fľaši: Appert a konzerva · Ľad ako tovar: z jazier Nového Anglicka do Kalkaty · Stroj, ktorý vyrába zimu: od pivovaru po chladenú loď · Bylina bez semien: odkiaľ prišiel banán · Chobotnica: United Fruit a banánové republiky · Panamská choroba: od Gros Michel k Cavendishu · Chladnička v kuchyni: od Birdseyea k chladiacemu reťazcu.
+- Rámčeky: Z prameňa (Appert 1810, štyri body), Mýtus (Napoleonova súťaž – Montalivetov list), U nás (zaváranie: Rempel v Kluži, Weck, rýhovky, Horehronie), Ako to funguje (chladiaci cyklus, Bell-Coleman, absorpčná chladnička), karta banánovníka, Na cestách, Na zamyslenie (Thoreauova otázka o vedre vody), Zhrnutie. Tabuľka 31.1 `<tab:konzervovanie>` (10 spôsobov, kde v knihe).
+- Hlas: nevieme – Franklin a olovo; detektív – ako rástol príbeh kapitána Whitsona (1907 → 1924 → 1932, Te Ara); banánová príchuť a Gros Michel; spor – United Fruit (stanovisko: tri strany – firma, elity, Washington).
+- Obrázky: 31-01 AI, 31-02 Dunedin (Auckland Libraries), 31-03 Musa Cavendishii (Paxton 1837), 31-04 mapa, 31-05 chladiaci cyklus, 31-06 banány (LoC 1904).
+- Most dnu: kap. 30 sa končí Dňom piva na Islande. Spätne: Pasteur (19), ľad a šerbet (22), jam (4), fytolity (3), kolumbovská výmena (25), fuselové oleje (30).
+- Most von: koniec dneškom (banány dozrievajú v Brne pri 14 °C), bez prezradenia kap. 32.
+- Protokol pisateľa: [[kontroly/kap-31-pisanie]]. Pramene: [[pramene/chlad-konzerva-lad]], [[pramene/chlad-banan]], [[pramene/chlad-u-nas]].

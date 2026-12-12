@@ -22,6 +22,7 @@
 - [[kontroly/lint-1]] – prvý lint wiki (2026-12-10).
 - [[kontroly/lint-2]] – lint wiki č. 2 (kap. 16 – 30) a upratanie literatúry, 2026-12-12; protokoly v kontroly/lint-2/.
 - [[kontroly/kap-30-pisanie]] – protokol pisateľa kap. 30 (2026-12-12).
+- [[kontroly/kap-31-pisanie]] – protokol pisateľa kap. 31 (2026-12-12).
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná, po kontrole časti I)
@@ -54,7 +55,7 @@
 - [[kapitoly/kap-28-kakao-a-cokolada]] – kap. 28: Kakao a čokoláda: od nápoja Mayov k tabuľke (napísaná, po kontrole časti V)
 - [[kapitoly/kap-29-opium-a-ukradnuty-caj]] – kap. 29: Ópium a ukradnutý čaj: ako Británia platila za čaj (napísaná, po kontrole časti V)
 - [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (napísaná)
-- [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (osnova)
+- [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (napísaná)
 - [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (osnova)
 - [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (osnova)
 - [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (osnova)
@@ -210,6 +211,7 @@
 - Kap. 28: [[pramene/kakao-cokolada]].
 - Kap. 29: [[pramene/opium-caj]].
 - Kap. 30: [[pramene/palenka-gin]], [[pramene/palenka-vodka-prohibicia]], [[pramene/palenka-azia-uhorsko]].
+- Kap. 31: [[pramene/chlad-konzerva-lad]], [[pramene/chlad-banan]], [[pramene/chlad-u-nas]].
 - Kap. 15: [[pramene/bagdad-cukor-alembik]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].

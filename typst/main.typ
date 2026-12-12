@@ -164,7 +164,7 @@
 
 #part[Stôl moderného sveta]
 #include "kapitoly/ch30.typ"  // 30. Pálenka: gin, vodka, slivovica a prohibícia
-// #include "kapitoly/ch31.typ"  // 31. Chlad: konzerva, chladená loď a banánové republiky
+#include "kapitoly/ch31.typ"  // 31. Chlad: konzerva, chladená loď a banánové republiky
 // #include "kapitoly/ch32.typ"  // 32. Hladomor a hnojivá: Írsko, guáno, Haber – Bosch
 // #include "kapitoly/ch33.typ"  // 33. Guláš, kari a pizza: jedlo ako identita
 // #include "kapitoly/ch34.typ"  // 34. Michelin a Instagram: jedlo ako cieľ cesty
