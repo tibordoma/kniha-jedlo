@@ -289,3 +289,4 @@
 - 2026-12-12 · Kap. 24: nové výťahy raw/pramene/kaartinen-2009-pocet-5000.txt a meulen-2002-vysetrovanie-rezidenta.txt (lint-2 bod 3); text spresnený podľa nich (päťtisíc ľudí: jazyk, islamské úrady, tradície; vyšetrovanie rezidenta: zať prepustený, regentove pôžičky vyrovnané).
 - 2026-12-12 · Časť VI premenovaná na „Stôl moderného sveta“ (autor). Kap. 31: AI obrázok 31-01 uložený, plán schválený a zapísaný, rešerš.
 - 2026-12-12 · Kap. 31 Chlad napísaná (scéna Dunedin 1882 podľa ODT, 7 podkapitol, tabuľka konzervovania, mapa a schéma chladenia, obrázky z Auckland Libraries, Internet Archive a LoC – Commons blokoval sťahovanie); z literatúry vyradených 37 nepoužitých záznamov z rešerše.
+- 2026-12-12 · Kap. 32: plán schválený (6 podkapitol – guáno a liadok spolu, aby sa počet podkapitol neustálil na 7), AI obrázok 32-01 uložený, rešerš.
