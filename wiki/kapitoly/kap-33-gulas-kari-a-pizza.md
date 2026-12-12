@@ -1,7 +1,7 @@
 # Kapitola 33: Guláš, kari a pizza: jedlo ako identita
 
 - Časť: VI. Stôl moderného sveta
-- Stav: plán schválený (2026-12-12), rešerš
+- Stav: napísaná (2026-12-12), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch33.typ`
 - Predchádzajúca: [[kapitoly/kap-32-hladomor-a-hnojiva]] · Nasledujúca: [[kapitoly/kap-34-michelin-a-instagram]]
 
@@ -29,3 +29,16 @@ národné jedlá, ktoré vznikli nedávno; spor Libanonu a Izraela o hummus (cí
 
 ## Otvorené otázky
 —
+
+## Stav po napísaní (2026-12-12)
+- Rozsah: asi 6500 slov bežného textu, s rámčekmi asi 7800; v knihe 19 strán.
+- Podkapitoly (6): Pastierov kotlík: ako sa guláš stal maďarským · Pizza pre kráľovnú: z neapolských ulíc do sveta · Kari na anglickom stole: ako Británia našla národné jedlo · Päť farieb v miske: bibimbap a jin a jang · Vojna o hummus: komu patrí jedlo celého kraja · Tradícia s pečiatkou: chránené názvy a zoznamy UNESCO.
+- Scéna: Abú Goš 8. 1. 2010 (4 090 kg, satelitná anténa, Brockbank, „tretia libanonská vojna“).
+- Opravy oproti plánu podľa rešerše: guláš symbolom už v 90. rokoch 18. stor. (Hoffmannsegg 1794, Kisbán), nie okolo 1848; pizza pre kráľovnú už 1880, list 1889 podľa Nowaka zrejme z 30. rokov; New York 1894, nie Lombardi 1905; bibimbap a päť farieb – výklad 2007 – 2015 (Hankook Ilbo 2010 ako odpoveď Kurodovi).
+- Rámčeky: Mýtus (segedínsky guláš – Székely, dve verzie legendy, „župný archivár“), Z prameňa (Serao 1884), Recept z prameňa (Glasse 1747, s. 52, + dnes), U nás (Skalický trdelník – CHZO 2007, Gvadányi ústne podanie, Praha, kürtőskalács), Na cestách, Na zamyslenie (čitateľ vo výbore UNESCO a žiadosť o hummus), Zhrnutie.
+- Hlas: nevieme – kto vymyslel tikka masala; detektív – Margherita, bibimbap; spor – komu patrí hummus (stanovisko: kraju, nie štátu; osvojiť áno, vlastniť nie).
+- Obrázky: 33-01 AI, 33-02 pizzaiolo (De Bourcard 1858), 33-03 Glasse 1747, 33-04 pastier na Hortobádi (Fortepan 1908), 33-05 časová os, 33-06 päť farieb.
+- Most dnu: kap. 32 sa končí Smilovým citátom. Spätne: cícer (2), Ibn al-Adím a Perry (22), paprika (26), kari (14, 26), Latini a paradajka (25), kimdžang (26), bryndza a halušky (6), milpa a nixtamalizácia (5), japonský stôl (20).
+- Most von: koniec syntézou (čo k jedlám pribudlo a kedy), bez prezradenia kap. 34.
+- Na overenie: Veeraswamy (súdny spor 2025/2026), Nowak, Helstosky, Kisbán len z druhej ruky; arabské mená (Jawdat Ibrahim, Fadi Abboud) v latinskom zápise ako v tlači.
+- Protokol: [[kontroly/kap-33-pisanie]]. Pramene: [[pramene/identita-hummus-unesco]], [[pramene/identita-gulas-pizza-kari]], [[pramene/identita-bibimbap]], [[pramene/identita-u-nas]].

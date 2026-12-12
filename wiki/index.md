@@ -24,6 +24,7 @@
 - [[kontroly/kap-30-pisanie]] – protokol pisateľa kap. 30 (2026-12-12).
 - [[kontroly/kap-31-pisanie]] – protokol pisateľa kap. 31 (2026-12-12).
 - [[kontroly/kap-32-pisanie]] – protokol pisateľa kap. 32 (2026-12-12).
+- [[kontroly/kap-33-pisanie]] – protokol pisateľa kap. 33 (2026-12-12).
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná, po kontrole časti I)
@@ -58,7 +59,7 @@
 - [[kapitoly/kap-30-palenka]] – kap. 30: Pálenka: gin, vodka, slivovica a prohibícia (napísaná)
 - [[kapitoly/kap-31-chlad]] – kap. 31: Chlad: konzerva, chladená loď a banánové republiky (napísaná)
 - [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (napísaná)
-- [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (osnova)
+- [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (napísaná)
 - [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (osnova)
 - [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso (osnova)
 - [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (osnova)
@@ -214,6 +215,7 @@
 - Kap. 30: [[pramene/palenka-gin]], [[pramene/palenka-vodka-prohibicia]], [[pramene/palenka-azia-uhorsko]].
 - Kap. 31: [[pramene/chlad-konzerva-lad]], [[pramene/chlad-banan]], [[pramene/chlad-u-nas]].
 - Kap. 32: [[pramene/hladomor-irsko]], [[pramene/hnojiva-guano-haber]], [[pramene/hladomor-u-nas]].
+- Kap. 33: [[pramene/identita-hummus-unesco]], [[pramene/identita-gulas-pizza-kari]], [[pramene/identita-bibimbap]], [[pramene/identita-u-nas]].
 - Kap. 15: [[pramene/bagdad-cukor-alembik]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
