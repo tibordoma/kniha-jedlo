@@ -96,6 +96,12 @@ Na európskom kontinente medzitým začal cukor rásť v zemi. Berlínsky chemik
   ([U nás], [cukrovary od polovice 19.~storočia]),
 ))
 
+#figure(
+  image("../obrazky/ch27/27-05-repa.jpg", width: 45%),
+  placement: auto,
+  caption: [Buľvy cukrovej repy. Okolo pätiny ich hmotnosti tvorí ten istý cukor, aký je v trstine. Foto: USDA, voľné dielo, Wikimedia Commons],
+) <fig:repa>
+
 #u-nas[
   Na Slovensku sa cukor vyrábal z repy. Najstarším cukrovarom, ktorý na našom území pracoval bez prestávky, boli Šurany. Postavili ho v roku 1854 a zatvorili až v roku 1999. V roku 1867 založil podnikateľ Karl Kuffner cukrovar v dnešnom Sládkovičove a okolo neho mlyny, liehovar a hospodárske dvory. Bol aj prvým predsedom cukrovarníckeho spolku v Uhorsku. Na území Slovenska pracovalo za tie roky spolu štyridsaťjeden cukrovarov a z budov mnohých z nich ostali len ruiny @sppk-cukrovarnictvo @sppk-cukrovary. V Sládkovičove otvorili prvú expozíciu o dejinách cukrovarníctva na Slovensku.
 ]

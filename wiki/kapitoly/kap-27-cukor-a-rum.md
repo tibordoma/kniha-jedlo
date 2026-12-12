@@ -33,6 +33,7 @@ plantáže, otroctvo, trojuholníkový obchod (téza o africkom pôvode ryže v 
 - [[pramene/cukor-rum]], [[plodiny/cukrova-trstina]], [[plodiny/cukrova-repa]]. Spätne: kap. 4 (Eltis), kap. 14 (kryštalizácia), kap. 15 (Arabi, alembik, ružová voda), kap. 25 (La Isabela).
 
 ## Obrázky
+- 27-05 Cukrová repa, foto USDA (voľné dielo), od autora 2026-12-12.
 - 27-02 Brookes 1788 (Slaveshipposter.jpg, voľné dielo, 960 px; raw/licencie/Slaveshipposter.txt).
 - 27-03 mapa atlantického obchodu (svg/mapa27.py); 27-04 schéma trstina → cukor a rum (svg/rum27.py), podľa Ligona.
 - 27-01 AI (autor 2026-12-12, druhá verzia): varňa s piatimi medenými kotlami, zotročení robotníci, Angličan so zápisníkom; v pozadí volský mlyn so stojatými valcami pod slamenou strechou, voly ťahajú ramená. Bez veterného mlyna. Prvá verzia (ležaté valce, veterný mlyn) nahradená.
