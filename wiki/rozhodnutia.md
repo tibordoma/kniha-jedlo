@@ -63,6 +63,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-12 – Každá kapitola knihy má názov tvaru „Názov: pútavý podtitul“. Doplnené: kap. 4, 7, 10, 12, 13, 15, 27, 28, 29 (osnova). – Autor (A4).
 - 2026-12-12 – Pchin-jin v zátvorke pri prvej zmienke: kurzívou a bez tónov (rozhodnutie Clauda na pokyn autora „ako v kvalitnej literatúre“). Kórejské „gočudžang“ ostáva, pri prvej zmienke v zátvorke medzinárodný zápis (_gochujang_). Nancy Qian sa neprechyľuje. – Autor (A5).
 - 2026-12-12 – Kontrola časti V, kapitoly: doplniť alebo rozpovedať podľa A6 – A33 (káva na Jáve samostatná podkapitola; VOC rozpovedať, údaje prípadne do tabuľky; kap. 25 rozpovedať krátke podkapitoly; spory priznať; nedokončený koncept „not for citation“ nahradiť publikovanými prameňmi; Mýtus nerušiť, skôr rozšíriť; Haiti a cukor bez zahltenia; Brookes pripísať podľa pravdy). Scéna kap. 26 sa neprepisuje. – Autor.
+- 2026-12-12 – Lint č. 2: osnova opravená („Ásam“, prekryvy s dnešnými číslami); veta „Kto si dnes predstaví indickú kuchyňu…“ v kap. 14 a 26 ostáva ako vedomá ozvena; chýbajúce výťahy v raw ku kap. 24 (Kaartinen, Van der Meulen) sa doplnia. – Autor (lint-2, body 1 – 3).
 - 2026-12-04 – Obálka: AI ilustrácia od autora, `typst/obrazky/obalka.jpg` (1254 × 1254 px, originál). – Autor ju dodal.
 
 ## Etalónové kapitoly (najviac 3)
@@ -74,4 +75,3 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 ## Čaká na rozhodnutie
 
 - Kontrola časti II hotová 2026-12-06 ([[kontroly/cast-2]]); A1 – A3 rozhodnuté, rozširovanie kap. 7 – 10 prebieha.
-- 2026-12-12 – Lint č. 2: osnova opravená („Ásam“, prekryvy s dnešnými číslami); veta „Kto si dnes predstaví indickú kuchyňu…“ v kap. 14 a 26 ostáva ako vedomá ozvena; chýbajúce výťahy v raw ku kap. 24 (Kaartinen, Van der Meulen) sa doplnia. – Autor (lint-2, body 1 – 3).
