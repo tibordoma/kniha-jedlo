@@ -74,3 +74,4 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 ## Čaká na rozhodnutie
 
 - Kontrola časti II hotová 2026-12-06 ([[kontroly/cast-2]]); A1 – A3 rozhodnuté, rozširovanie kap. 7 – 10 prebieha.
+- 2026-12-12 – Lint č. 2: osnova opravená („Ásam“, prekryvy s dnešnými číslami); veta „Kto si dnes predstaví indickú kuchyňu…“ v kap. 14 a 26 ostáva ako vedomá ozvena; chýbajúce výťahy v raw ku kap. 24 (Kaartinen, Van der Meulen) sa doplnia. – Autor (lint-2, body 1 – 3).
