@@ -31,6 +31,12 @@ Divý olivovník je tŕnistý ker alebo nízky strom s drobnými plodmi, ktorý 
   ([U nás], [nerastie; olej sa na Slovensko vozil už v rímskych časoch]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch10/10-06-olivovnik-kohler.jpg"),
+  [Olivovník európsky na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Kvitnúca vetvička s úzkymi striebristými listami, podrobnosti kvetu, zrelá oliva, jej rez a kôstka. Voľné dielo, Wikimedia Commons],
+  sirka: 48%,
+) <fig:olivovnik>
+
 Olivovník bol stromom pre ľudí, ktorí sa nikam nesťahovali. Prvú poriadnu úrodu dá po piatich až siedmich rokoch, no potom rodí stáročia a niektoré stromy v Stredomorí sú staré vyše tisíc rokov. Kto ho vysadil, ten sadil pre svoje vnúčatá. Čerstvé olivy sú horké a nedajú sa jesť, kým sa celé týždne nemáčajú v slanej vode alebo v lúhu z popola. Oveľa dôležitejší bol však olej. V Stredomorí nahrádzal maslo a masť, horel v hlinených lampách, ktoré svietili v domoch, chrámoch aj baniach, atléti si ním natierali telo, lekári ho miešali do mastí a kňazi ním pomazávali kráľov. Rímsky učenec Plínius Starší to zhrnul jednou vetou: sú dve tekutiny, ktoré sú ľudskému telu najmilšie, víno vnútri a olej zvonku.
 
 #ako-to-funguje[

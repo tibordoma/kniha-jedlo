@@ -27,6 +27,7 @@ Mapa Stredomoria (Baetica, Ostia a Rím, Pompeje, Leptis Magna, Dunaj). Most von
 - Spätné odkazy: víno a amfory (kap. 8), bravčové u Rimanov (kap. 9). Dopredu: umami a kyselina glutamová (kap. 19), soľ (kap. 11).
 
 ## Obrázky
+- 10-06 Olivovník európsky, Köhler 1887 (voľné dielo; obrázok od autora, 471 px, v knihe na 48 % šírky), doplnené 2026-12-12.
 - `10-02-scaurova-mozaika.jpg` – Claus Ableiter, CC BY-SA 3.0 (+GFDL), 960 px.
 - `10-03-testaccio.jpg` – Flazaza, CC BY-SA 4.0, 960 px.
 - `10-04-mapa-rim.svg` – vlastná mapa, Natural Earth.

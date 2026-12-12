@@ -30,6 +30,11 @@ Kakaovník je nízky strom z podrastu tropického lesa. Rastie len v pásme asi 
   ([U nás], [nerastie; čokoládovňa v Bratislave od roku 1896]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch28/28-05-kakaovnik-kohler.jpg"),
+  [Kakaovník pravý na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Drobné kvety rastú priamo z konára, vedľa veľké listy a podrobnosti kvetu a semeníka. Voľné dielo, Wikimedia Commons],
+) <fig:kakaovnik>
+
 Dlho sa myslelo, že kakao je mezoamerická rastlina, ktorú si Mayovia a ich predchodcovia vypestovali rovnako ako kukuricu. Divé kakaovníky však rastú najmä v Amazónii, a tak sa archeológovia začali pýtať, či sa ich ovocie nejedlo najprv tam. Kanadsko-francúzsky tím archeologičky Sonie Zarrillovej preskúmal v roku 2018 črepy z náleziska Santa Ana-La Florida na juhovýchode Ekvádora @zarrillo2018. Na ich stenách našiel tri nezávislé stopy: škrobové zrná, aké má len kakao, teobromín, látku, ktorej je v kakau najviac zo všetkých amerických rastlín, a úlomky dedičného materiálu kakaovníka. Hrnce mali asi päťtisíc tristo rokov. Ľudia z kultúry Mayo-Chinchipe teda kakao používali o tisícpäťsto rokov skôr, než sa objavilo v Strednej Amerike @cocoa-bean-wiki (mapa~@map:kakao). Ako sa odtiaľ dostalo cez Panamskú šiju a pralesy Kolumbie na sever, či ho niesli obchodníci, alebo putovalo pomaly od dediny k dedine, je zatiaľ otvorená otázka.
 
 #mapa(

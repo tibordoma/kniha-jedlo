@@ -32,6 +32,7 @@ od mayského nápoja po tabuľku.
 - [[plodiny/kakao]], [[pramene/kakao-cokolada]].
 
 ## Obrázky
+- 28-05 Kakaovník pravý, Köhler 1887 (voľné dielo, 960 px), doplnené 2026-12-12; na tabuli sú len kvety, nie plody.
 - 28-02 Muž melie kakao na metate (neznámy španielsky maliar, 1680 – 1780, LACMA), voľné dielo, náhľad 500 px; raw/licencie/Spanish-Unknown-A-Man-Scraping-Chocolate.txt.
 - 28-03 mapa cesty kakaa (svg/mapa28.py), 28-04 schéma od plodu k tabuľke (svg/cokolada28.py).
 - 28-01 AI (autor 2026-12-12): mayskí šľachtici s perím quetzala, dominikáni, princ Filip na tróne, koše s kukuricou, čili, kopálom, nádoby s čokoládou. Skontrolovaný: drobné anachronizmy – veľké okruže (v 1544 len malé nabrané golieriky), pracky na topánkach (17. stor.). Popis: „ako to mohlo vyzerať“.
