@@ -1,0 +1,26 @@
+Rothamsted, John Bennet Lawes, superfosfát a pokus Broadbalk.
+A) e-RA (Electronic Rothamsted Archive), History of Rothamsted Experimental Station, https://www.era.rothamsted.ac.uk/info/rothamsted/history , stiahnuté 2026-12-12.
+B) e-RA, Broadbalk (Experiment Code R/BK/1), https://era.rothamsted.ac.uk/Broadbalk , stiahnuté 2026-12-12.
+C) Rothamsted Long-Term Experiments, The Broadbalk Wheat Experiment (leták, 2024), https://www.era.rothamsted.ac.uk/metadata/rbk1/Broadbalk_handout_2024.pdf , stiahnuté 2026-12-12.
+
+== A. História ==
+„Rothamsted Research is the longest-running agricultural research institution in the world. Its foundation dates from 1843 when John Bennet Lawes, the owner of the Rothamsted Estate, appointed Joseph Henry Gilbert, a chemist, as his scientific collaborator and planted the first of what were to become the classical Rothamsted long term experiments, on Broadbalk field. The scientific partnership between Lawes and Gilbert lasted 57 years, and together they laid the foundations of modern scientific agriculture and established the principles of crop nutrition.“
+„In 1889, Lawes placed in trust his laboratory and experimental fields at the Rothamsted Estate, together with the sum of £100,000, thus creating the Lawes Agricultural Trust (LAT).“
+Lawes a superfosfát: „… started a number of small-scale experiments in pots between 1837 and 1839, and in the field between 1840 and 1841. He tested various ammonium salts on cabbages and showed that ammonium phosphate gave the greatest yields, thus highlighting the importance of phosphorus in plant nutrition. He also found that bones, treated with sulphuric acid produced a more soluble phosphorus fertiliser, later named superphosphate, which greatly increased the yields of turnips grown in the soils at Rothamsted. This invention, patented in 1842, enabled him to construct the world's first commercial fertiliser factory.“
+(Továreň v Deptforde pri Londýne, 1843 – podľa en.wiki John Bennet Lawes; na e-RA sa Deptford nespomína.)
+
+== B. Broadbalk ==
+„Started in 1843, Broadbalk is the longest running scientific experiment in the world. Wheat is grown every year on all or part of the experiment. Established to test the effects of various combinations of inorganic fertilizers (N, P, K, Na and Mg) and organic manures on the yield of winter wheat, many of these treatments continue today. A control strip has received no fertilizer or organic manures since 1843. It was started by Lawes and Gilbert in autumn 1843, and the first crop was harvested in summer 1844.“
+Pole pred pokusom: „The first experimental crop was harvested in 1844 after a rotation of turnips (dunged) 1839, barley 1840, peas 1841, wheat 1842 and oats 1843. The last four crops being entirely unmanured. The field was therefore considered to be exhausted according to contemporary practice.“ – Lawes zámerne začal na vyčerpanom poli.
+Pôda 1843: celkový dusík 0,11 %, organický uhlík asi 1 % (odhad).
+
+== C. Leták 2024 ==
+„… first sown to wheat in autumn 1843 and still growing wheat more than 180 years later …“
+„The experiment consists mainly of single treatment strips 320 m long by 6 m wide. It was first ploughed by oxen, hand-hoed to remove weeds and cut with sickles.“
+Dnešné varianty: bez hnojenia (Unmanured), 35 t maštaľného hnoja/ha/rok, hnoj + 144 kg N, „minerály“ (P, K, Mg) + 0 až 288 kg N/ha.
+Výnosy: „Best early grain yields were about 3 t ha-1. Now, the largest yields exceed 13 t ha-1 with either, fertilizers only or FYM plus extra N in spring. The biggest benefits are from nitrogen, new cultivars, rotational cropping, herbicides and fungicides.“
+Vyplavovanie dusíka: drény od 1849, vzorky drenážnej vody od 70. rokov 19. stor.; straty najväčšie pri >200 kg N/ha alebo pri hnoji každý rok.
+Archív: „Samples of dried grain and straw have been archived every year since 1844 in the Rothamsted Sample Archive.“ – detail pre Na cestách (archív vzoriek od 1844).
+Broadbalk Wilderness: časť poľa ohradená a opustená 1882; „The wheat survived for 4 years, but was barely recognisable by this time.“ Dnes listnatý les (jaseň, javor, hloh). → pekný obraz: pšenica bez človeka vydržala štyri roky (spätne kap. 2 – pestovaná pšenica sa bez človeka nerozmnoží).
+Výnos nehnojeného pásika: v letáku neuvedený; v správe Rothamsted z 60. rokov pozemok bez N okolo 2,4 t/ha (OCR, neisté) – NEPOUŽÍVAŤ bez overenia; bežne citované „asi 1 t/ha“ som v prameni nenašiel.
+Návšteva: „Visit Permitted?: Yes – Contact Dr Andrew Gregory“ (e-RA) – Na cestách: Harpenden (Hertfordshire), asi 40 km severne od Londýna; prehliadky po dohode.
