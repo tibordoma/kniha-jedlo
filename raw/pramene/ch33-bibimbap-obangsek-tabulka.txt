@@ -1,0 +1,54 @@
+Obangsek (오방색 五方色) a päť prvkov: priradenia farba – prvok – svetová strana – orgán – chuť; použitie v kórejskej kultúre; prísady bibimbapu podľa dnešného výkladu
+Stiahnuté 2026-12-12 (UA kniha-jedlo-research/1.0). Preklady rešeršista.
+
+======================================================================
+1. ČÍNSKY ZÁKLAD: Chuang-ti nej-ťing, Su-wen, kap. 5 „Jin-jang jing-siang ta-lun“ (黃帝內經·素問·陰陽應象大論第五)
+   Text: Wikisource, https://zh.wikisource.org/wiki/黃帝內經/素問第二卷 (kap. 5). Dielo sa zvyčajne datuje do obdobia Chan (asi 2.–1. stor. pred n. l.; zostavovanie dlhšie – formulovať opatrne).
+======================================================================
+„東方生風，風生木，木生酸，酸生肝，肝生筋 … 在藏為肝，在色為蒼 … 在味為酸 …“
+= „Východ rodí vietor, vietor rodí drevo, drevo rodí kyslé, kyslé rodí pečeň, pečeň rodí šľachy … medzi orgánmi je to pečeň, medzi farbami modrozelená (蒼) … medzi chuťami kyslá …“
+„南方生熱，熱生火，火生苦，苦生心 … 在藏為心，在色為赤 … 在味為苦 …“
+= „Juh rodí horúčavu, horúčava oheň, oheň horké, horké srdce … orgán srdce, farba červená, chuť horká.“
+„中央生濕，濕生土，土生甘，甘生脾 … 在藏為脾，在色為黃 … 在味為甘 …“
+= „Stred rodí vlhkosť, vlhkosť zem, zem sladké, sladké slezinu … orgán slezina, farba žltá, chuť sladká.“
+„西方生燥，燥生金，金生辛，辛生肺 … 在藏為肺，在色為白 … 在味為辛 …“
+= „Západ rodí sucho, sucho kov, kov štipľavé, štipľavé pľúca … orgán pľúca, farba biela, chuť štipľavá (ostrá).“
+„北方生寒，寒生水，水生鹹，鹹生腎 … 在藏為腎，在色為黑 … 在味為鹹 …“
+= „Sever rodí chlad, chlad vodu, voda slané, slané obličky … orgán obličky, farba čierna, chuť slaná.“
+
+======================================================================
+2. KÓREJSKÉ PRIRADENIE (Encyclopedia of Korean Culture, heslo 색, Ho Kjun 1995/2024)
+   https://encykorea.aks.ac.kr/Article/E0027476 (doslovne v ch33-bibimbap-encykorea.txt)
+======================================================================
+„오행을 색으로 나타내면 목(木)은 청(靑), 화(火)는 적(赤), 토(土)는 황(黃), 금(金)은 백(白), 수(水)는 흑(黑)이 되고, 방향으로 나타내면 동(東)은 청, 서(西)는 백, 남(南)은 적, 북(北)은 흑, 중앙(中央)은 황이 된다.“
+
+======================================================================
+3. TABUĽKA (pre schému 33-06)
+======================================================================
+Farba (kór. / hanča)       | prvok      | strana  | orgán (Su-wen) | chuť (Su-wen) | strážca strany (kogurjské hrobky)  | prísada v bibimbape PODĽA DNEŠNÉHO VÝKLADU
+čchong 청 靑 modrozelená    | drevo 木   | východ  | pečeň           | kyslá          | modrý drak                           | špenát, vodná petržlenovka (minari), uhorka, cuketa
+čok 적 赤 červená           | oheň 火    | juh     | srdce           | horká          | červený vták                         | gočudžang, mrkva, jukhoe (surové hovädzie), jujuba
+hwang 황 黃 žltá            | zem 土     | stred   | slezina         | sladká         | (stred)                               | žĺtok (vajíčko navrch v strede)
+pek 백 白 biela             | kov 金     | západ   | pľúca           | štipľavá       | biely tiger                          | ryža, klíčky fazule mungo, reďkev, bedrovník (toradži), biela omeleta
+hŭk 흑 黑 čierna            | voda 水    | sever   | obličky         | slaná          | čierna korytnačka (s hadom)          | papraď (kosari), šiitake (pchjogo), riasy (kim, dasima)
+
+Pramene stĺpcov: farba/prvok/strana – Encykorea 색; orgán/chuť – Su-wen 5; strážcovia – Encykorea 오행론 (사신도 v kogurjských hrobkách); prísady – thinkfood 2024 a Korea.net 2015 (pozri ch33-bibimbap-pat-farieb-vyklad-2007-2024.txt) a Encykorea 고명 (komjong: biela = bielok, sezam, píniové oriešky; žltá = žĺtok; modrozelená = minari, cuketa, uhorka; červená = čili; čierna = sogi, šiitake, ucho Judášovo).
+POZOR pri schéme: stĺpec „prísada“ je dnešný výklad, nie historické pravidlo – v popise schémy to povedať. Pomenovanie 청 zahŕňa modrú aj zelenú (v ozdobách je to vždy zelená zelenina).
+
+======================================================================
+4. KDE SA PÄŤ FARIEB V KÓREJSKEJ KULTÚRE DOLOŽENE POUŽÍVA
+======================================================================
+(a) Akhak kwebom 樂學軌範 (1493), tanec Čchojongmu – farby odevov tanečníkov podľa strán. Podľa slovníka odevov AKS:
+https://dh.aks.ac.kr/~katd/wiki/index.php/복식사전:오방색 (zdroj: 한국연구재단 한국복식사전)
+„청·백·적·흑·황은 오방정색으로 각 동·서·남·북·중앙을 상징하는데『악학궤범(樂學軌範)』에 기록된 동방청의(東方靑衣)·서방백의(西方白衣)·남방홍의(南方紅衣)·북방흑의(北方黑衣)·중앙황의(中央黃衣)는 위치에 따라 무희들의 복색을 지정한 것으로 오행사상을 따른 예라 하겠다. 또한 청·백·적·흑·황 등 오색을 두룬 아동의 까치두루마기에서도 음양오행적 우주관에 바탕을 둔 상생의 원리를 적용하여 의복을 통해 상서롭지 못한 기운을 막고 무병장수를 기원하였다.“
+= „Modrozelená, biela, červená, čierna a žltá sú päť pravých farieb strán a symbolizujú východ, západ, juh, sever a stred. ‚Modrý odev na východe, biely na západe, červený na juhu, čierny na severe, žltý v strede‘, ako ich zaznamenáva Akhak kwebom, určujú farbu odevu tanečníkov podľa ich miesta – príklad uplatnenia učenia o piatich prvkoch. Aj na detskom plášti kkačchi-durumagi lemovanom piatimi farbami sa uplatňuje princíp vzájomného rodenia podľa kozmológie jin-jang a piatich prvkov: odev mal odháňať zlé sily a priniesť dlhý život bez chorôb.“
+(b) Encykorea 색: pásiky sektong na detských rukávoch (podľa vzájomného rodenia), plášť obangdžang-durumagi, vrecúško obangnang, tanec Čchojongmu, maľba stavieb tančchong, vojenské zástavy Čosonu, šamanské zástavy, svadobný odev hwarot, červená a modrá niť pri svadbe, žltá ako farba panovníka (stred).
+(c) Jedlo: komjong – päť farieb ozdôb (Encykorea 고명, Hwang 1995 podľa Jun So-soka 1983, „odpradávna“, bez prameňa); príklad v hesle sú rezance (guksu), nie bibimbap. Hankook Ilbo 2010 spomína ozdoby rezancov na hostinách.
+(d) Moderné: Pchjongčchang 2018 – logo olympiády (en.wiki Obangsaek, Yonhap 2013).
+Kimdžang ani kimči s piatimi farbami nespája nijaký prameň, ktorý som našiel.
+
+======================================================================
+5. PREPISY (návrh, podľa konvencie knihy: gočudžang, sodžu, kimdžang, medžu, Čoson)
+======================================================================
+오방색 obangsaek → obangsek (pri prvej zmienke _obangsaek_); 오행 ohaeng a 음양오행 eumyang ohaeng – v texte radšej preložiť „učenie o jin a jang a piatich prvkoch“ (čínske jin-jang je v slovenčine zaužívané).
+Pozri wiki/pramene/identita-bibimbap.md, oddiel Prepisy.

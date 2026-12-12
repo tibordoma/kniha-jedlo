@@ -1,0 +1,78 @@
+Bibimbap: najstarší recept (Siŭidžonso) a staršie zmienky (goldongban, hondonban, prvé kórejské mená)
+Stiahnuté 2026-12-12 (UA kniha-jedlo-research/1.0).
+
+PRAMENE
+[A] 정경란 Čong Kjong-ran (Chung Kyung Rhan), 「비빔밥의 역사」 (The History of Bibimbap), 한국콘텐츠학회논문지 15/11 (2015), s. 603–615. doi:10.5392/JKCA.2015.15.11.603
+    PDF: https://koreascience.kr/article/JAKO201535258425465.pdf
+[B] 김유진 Kim Ju-džin, 장대자 Čang Te-dža (Korea Food Research Institute), 「비빔밥 조리법이 기록된 최초의 조리서, 「시의전서(是議全書)」」, 한국콘텐츠학회 2018 춘계종합학술대회 (zborník), s. 103–104.
+    PDF: https://koreascience.kr/article/CFKO201816363645424.pdf
+    (cituje text podľa: 장대자, 이애자, 『21세기 음식으로 발전한 시의전서』, 송현종합문화사 2018)
+Upozornenie: Čong Kjong-ran je spoluautorka aj článku Chung, Yang, Jang, Kwon, „Historical and biological aspects of bibimbap, a Korean ethnic food“, Journal of Ethnic Foods 2/2 (2015), 74–83, doi:10.1016/j.jef.2015.05.002 (ScienceDirect blokuje skript, nečítané). Skupina okolo Kwon Dae-younga (Korea Food Research Institute) má tendenciu predlžovať dejiny kórejských jedál (porov. kap. 26: ten istý inštitút a „domáca paprika pred Imdžinskou vojnou“). Výroky typu „bibimbap má vyše tisícročnú históriu“ sú v [A] výslovne odhad.
+
+----------------------------------------------------------------------
+1. SIÜDŽONSO (是議全書), koniec 19. storočia (odpis ~1919) – originálny text
+----------------------------------------------------------------------
+Text podľa [A] (s. 608), ktorý ho uvádza v starom pravopise; pri prevode PDF vypadli znaky so samohláskou arae-a (ᆞ) – doplnené v hranatých zátvorkách podľa prekladu v [A] a [B]:
+
+„汨蕫飯 부븸밥
+밥을 졍히 짓고 고기[를 재]여 복가 너코 간랍 부쳐 쎠흐러 너며 각[색] 나무[ᆯ] 복가 너코 조흔 다시마 튀각 튀여 부숴 너코 고초가로 [깨]소곰 기럼 만히 너코 뷔비여 그릇 담아 우희난 [잡]탕거지쳐로 계란 부쳐 골[패짝]만치 쎠흐러 언고 완[자]난 고기 곱게 다져 [잘 재]여 구실만치 부뷔여 밀가로 약간 무쳐 게란 시워 부쳐 언난니라
+부뷤밥에 [장]국을 [잡]탕국으로 [하]여 노난니라“
+
+V [A] aj [B] sa nadpis číta: hanča 汨董飯 (kol-dong-ban) + kórejsky 부븸밥 (pubŭimbap). [A] uvádza, že kniha používa aj podobu 부빔밥.
+
+Moderný preklad v [A] (s. 608) a [B]:
+„밥을 잘 짓고 고기는 재웠다가 볶아 넣고 전도 부쳐 썰어 넣는다. 각색 나물도 볶아 넣고 좋은 다시마도 튀겨 부숴 넣는다. 고춧가루, 깨소금, 기름을 많이 넣고 비벼 그릇에 담는다. 위에는 잡탕거리처럼 달걀을 부쳐 골패만 하게 썰어 얹고 완자는 고기를 곱게 다져서 잘 재워 구슬만 하게 빚은 다음 밀가루를 약간 묻히고 달걀을 씌워 부쳐 얹는다. 비빔밥 상에 장국을 함께 놓는다.“
+
+Slovenský preklad (rešeršista):
+„Kolttongban – pubimbap. Ryžu uvar poriadne, mäso nalož, opraž a pridaj; usmaž placky (kannap/čon), nakrájaj a pridaj. Opraž rozličnú zeleninu (namul) a pridaj; z dobrej riasy dasima usmaž tchwigak, rozdrv a pridaj. Pridaj veľa mletého čili, praženého sezamu so soľou a oleja, premiešaj a daj do misky. Navrch polož vajíčko usmažené ako na čaptchang a nakrájané na kúsky veľké ako kocky kolpchä. Fašírky: mäso jemne nasekaj, dobre nalož, vyformuj guľôčky veľké ako korálky, obal v trošku múky, namoč vo vajíčku, usmaž a polož navrch. K bibimbapu sa podáva vývar ako čaptchangová polievka.“
+
+Čo recept obsahuje: ryža, mäso (nakladané, opražené), placky, rozličná zelenina, vyprážaná riasa dasima, mleté čili, sezam so soľou, olej; navrch vaječná omeleta a fašírky v múke a vajíčku; k tomu polievka.
+Čo recept NEOBSAHUJE: zmienku o farbách, o piatich farbách, o jin-jang či piatich prvkoch; gočudžang (len mleté čili); a hlavne – všetko sa PREMIEŠA V KUCHYNI predtým, než sa naloží do misky („비벼 그릇에 담는다“). Navrchu je len vajíčko a fašírky. Pestrofarebný aranžmán neexistuje.
+[B] záver: „밥과 먼저 비벼 고명을 얹고 장국과 함께 상에 올린다“ = „najprv sa premieša s ryžou, navrch sa dajú ozdoby a podáva sa s polievkou.“
+
+----------------------------------------------------------------------
+2. STARŠIE ZMIENKY (bez receptu) – podľa [A] a [B]
+----------------------------------------------------------------------
+[B] s. 103: „일부 학자들은 「시의전서(是議全書)」가 비빔밥에 대해 최초로 언급된 문헌이라고 하지만 그 이전에 기록된 고문헌들 속에서 비빔밥의 기록들을 찾을 수 있다. 그러나 비빔밥에 대한 조리법이 소개된 것은 「시의전서(是議全書)」가 최초이며“
+= „Niektorí bádatelia píšu, že Siŭidžonso je prvý prameň, ktorý bibimbap spomína, no záznamy o ňom sa dajú nájsť v starších textoch. Recept na bibimbap však prvý prináša Siŭidžonso.“
+
+(a) Pak Tong-rjang 朴東亮 (1569–1635), 『기재잡기 寄齋雜記』 (časť 歷朝舊聞), koniec 16./zač. 17. stor. – [A] s. 604:
+„遂以飯一盆。襍以魚菜。如俗所謂混沌飯。“
+[A] preklad: „마침내 밥 한 그릇에 어육과 채소를 섞어서 세속에 말하는 “비빔밥”과 같이 만들고“
+= „Nakoniec do misky ryže primiešali ryby, mäso a zeleninu a urobili z toho niečo ako to, čomu ľudia hovoria hondonban (混沌飯, ‚ryža chaosu‘).“
+→ Najstarší doklad VECI (ryža zmiešaná s rybou a zeleninou) a ľudového mena; nie recept. Datovanie „okolo 1590“ (en.wiki) / „16. stor.“ – [A] hovorí „500 rokov“, čo je zaokrúhlenie.
+
+(b) 1724, 『청대일기 淸臺日記』 (Kwon Sang-il 權相一) – [A] s. 605:
+„二十一日進御汨董飯, 卽氣塞, 蒼黃救療, 堇得鎭定, 而因泄瀉大發“
+= „Dvadsiateho prvého [kráľ] zjedol kolttongban, hneď sa mu zastavil dych, narýchlo ho liečili, ledva sa upokojil, a potom dostal prudkú hnačku.“
+(Kráľ = Kjongdžong, zomrel 1724 – súvislosť v [A] nerozoberá; OVERIŤ, ak sa použije.)
+
+(c) I Ik 李瀷 (1681–1763), 『성호전집 星湖全集』: báseň „骨董吾無厭 …“ = „Kolttong nikdy nemám dosť…“ ([A] s. 605).
+
+(d) I Tok-mu 李德懋 (1741–1793), 『청장관전서』: „僕參祭于宗人家晨喫汨董飯日登溷七八度“ = „Bol som na obrade u príbuzného, nadránom som zjedol kolttongban a cez deň som musel sedem-osemkrát na záchod.“ ([A] s. 605)
+→ [A]: jedlá sa v denníkoch a zbierkach spomínajú hlavne vtedy, keď po nich niekomu prišlo zle. Pekný detail.
+
+(e) I Hak-kju 李學逵 (1770–1835), 『낙하생집』: „豪富夏月骨董飯一盌之費。至六百錢“ = „Boháči v lete platia za misku kolttongbanu až šesťsto peňazí.“ ([A] s. 605; [B])
+
+(f) So Ju-gu 徐有榘 (1764–1845), 『임원십육지 林園十六志』 (~1835), časť 鼎俎志 – [A] s. 607:
+„今人用菜茹和肉、油醬炒熟，拌和白飯，俗呼骨董飯。“
+= „Dnešní ľudia opražia zeleninu s mäsom, olejom a sójovou omáčkou a primiešajú do bielej ryže; ľudovo sa tomu hovorí kolttongban.“
+So Ju-gu ho porovnáva s čínskym 社飯 zo Sungov (Dongjing menghua lu) – nakrájané mäso položené NA ryžu.
+
+(g) I Kju-gjong 李圭景 (1788–1856), 『오주연문장전산고 五洲衍文長箋散稿』 – [A] s. 606:
+„骨董飯。菜蔬骨董飯。以平壤爲珍品。… 美椒醬骨董飯 … 人皆嗜爲珍美“
+= „Kolttongban. Zeleninový kolttongban je najlepší v Pchjongjangu. … [zoznam ~13 druhov: s rybou na surovo, s pečenou sardinkou, so sušenými krevetami, s krevetovou ikrou, s krabovou pastou, s divou cibuľkou, s čerstvou uhorkou, s rozdrvenými riasami, s čili pastou (美椒醬 = gočudžang), s praženou sójou] … všetci ich majú radi ako pochúťku.“
+Inde: „平壤之紺紅露、冷麪、骨蕫飯“ = „pchjongjangský pálenka kamhongno, studené rezance a bibimbap“.
+→ Najznámejším bibimbapom 19. storočia teda bol PCHJONGJANSKÝ, nie čondžuský.
+
+(h) 1810, Čang Hon 張混 (1759–1828), 『몽유편 蒙喩篇』: „骨董飯 브뷔음“ – PRVÉ KÓREJSKÉ MENO (pŭbwiŭm) – [A] s. 607 (s faksimile).
+(i) 1849, Hong Sok-mo 洪錫謨, 『동국세시기 東國歲時記』: „盤遊飯“, „飯之骨董“ (11. mesiac) – len v tabuľke [A], kontext NEOVERENÝ.
+(j) 1870, 『명물기략 名物紀略』: „骨董飯골동반 取飮食雜和飯俗言捊排飯부빔밥又曰谷董“ = „Kolttongban: jedlo zmiešané s ryžou; ľudovo pubimbap (napísané znakmi 捊排飯), hovorí sa aj koktong.“ – [A] s. 607
+(k) 1925, Čchö Jong-njon 崔永年, 『해동죽지 海東竹枝』: „海州交飯 海州名物 如俗所謂汨董飯 調味甚良 堪稱奇品“ = „Hedžuský kjoban, slávne jedlo Hedžu, podobné tomu, čomu ľudia hovoria kolttongban; výborne ochutené, právom vzácnosť.“ Ten istý zdroj: „虛祭飯 東俗祭之餕餘 作汨董飯 大邱府內倣此 調味賣於市店 名曰 헛제사밥“ = „Falošná obradná ryža: u nás sa zo zvyškov po obrade robí kolttongban; v meste Tegu to napodobňujú, ochucujú a predávajú v obchodoch pod menom hotčesapap.“ ([A] s. 606, 611)
+(l) Dnešné slovo 비빔밥 prvý raz: 1921, časopis 『개벽』 č. 17 (výlet do kláštora Tehungsa, „이곳 別味의 비빔밥“ – „tunajší vychýrený bibimbap“). [A] s. 611
+(m) Slovo 골동 a čínsky pôvod: Ming 董其昌 Tung Čchi-čchang, 『骨董十三說』 – 骨董羹, 骨董飯 (podľa Weekly Kyunghyang 2008, nie primárne). Kolttong = „zmes, starožitnosti/haraburdie“.
+
+[A] súhrn (s. 612): „비빔밥을 混沌飯, 骨董飯, 汨董飯 등의 한자로만 표기했던 시기는 1500년대에서 1700년대까지이고, 1800년대에는 처음으로 한자 骨董飯과 함께 한글 브뷔음이 몽유편(1810년)에 나타나면서 … 현재와 같은 한글 비빔밥 용어는 1921년 개벽 17호에 처음 나타나며, 일제시대에는 부빔밥과 비빔밥의 용어가 혼용되어 사용되다가 해방후에는 비빔밥으로 통일되어 쓰여지고 있다.“
+= „Obdobie, keď sa bibimbap zapisoval len znakmi (混沌飯, 骨董飯, 汨董飯), trvá od 16. do 18. storočia; v 19. storočí sa popri znakoch prvý raz objavuje kórejské pŭbwiŭm v Mongjupchjone (1810) … dnešné slovo bibimbap sa prvý raz objavuje v Kebjoku č. 17 (1921), za japonskej nadvlády sa striedali pubimbap a bibimbap, po oslobodení sa ustálilo bibimbap.“
+
+ZÁVER PRE KNIHU: Vec (ryža zmiešaná s prílohami) je doložená od konca 16. stor. (hondonban), meno kolttongban od 1724, kórejské meno od 1810, recept od konca 19. stor. (Siŭidžonso, odpis ~1919). Ani jeden z týchto textov nespomína farby.
