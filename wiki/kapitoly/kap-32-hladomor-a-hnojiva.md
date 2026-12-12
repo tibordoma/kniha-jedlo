@@ -1,7 +1,7 @@
 # Kapitola 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch
 
 - Časť: VI. Stôl moderného sveta
-- Stav: plán schválený (2026-12-12), rešerš
+- Stav: napísaná (2026-12-12), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch32.typ`
 - Predchádzajúca: [[kapitoly/kap-31-chlad]] · Nasledujúca: [[kapitoly/kap-33-gulas-kari-a-pizza]]
 
@@ -29,3 +29,15 @@ hlad, guánové ostrovy, chlieb zo vzduchu.
 
 ## Otvorené otázky
 —
+
+## Stav po napísaní (2026-12-12)
+- Rozsah: asi 6050 slov bežného textu; v knihe 20 strán.
+- Podkapitoly (6): Jedna plodina, jedna odroda: zemiak v Írsku pred hladom · Pleseň zo zámoria: Phytophthora a herbárové listy · Veľký hlad: Írsko v rokoch 1845 – 1852 · Guáno a liadok: dusík z vtákov a z púšte · Chlieb zo vzduchu: Haber, Bosch a vojna · Dusík v nás: koho živí amoniak z tovární.
+- Scéna: Cummins v South Reen pri Skibbereene 15. 12. 1846 (len pasáže, v ktorých sa oba prepisy listu zhodujú).
+- Rámčeky: Mýtus (sultánov dar v troch vrstvách), U nás (hlad 1847 na Orave, Kysuciach a v Šariši podľa SNN, Demian a týfus, Štúrova otázka – bez antisemitských pasáží), Z prameňa (Crookes 1898 aj s rasovým rámcom), Ako to funguje (N≡N, nitrogenáza, Haber – Bosch) + schéma 32-08, Na cestách, Na zamyslenie (Haberova Nobelova prednáška a čo v nej zamlčal), Zhrnutie. Tabuľka 32.1 `<tab:europa>` (pleseň v šiestich krajinách, Vanhaute a kol. 2006).
+- Hlas: nevieme – počet mŕtvych (vypočítaný, nie spočítaný); detektív – HERB-1 z herbárových listov; spor – genocída (stanovisko: politika, ktorá smrť vedome prijala ako cenu; Mitchelova veta rozobratá po kúskoch: vývoz, peniaze, úmysel; Belgicko a škótska vysočina).
+- Obrázky: 32-01 AI, 32-02 ILN 1847 (Mahony), 32-03 guáno Chincha (Moulton/Gardner), 32-04 graf ľudia a dusík, 32-05 mapa (írske grófstva 1841 – 1851 + Pacifik), 32-06 Oppau (Rijksmuseum), 32-07 Haberove prístroje (foto cez sklo), 32-08 schéma Haber – Bosch.
+- Most dnu: kap. 31 sa končí banánmi v Brne. Spätne: zemiak (25), klon a Gros Michel (31), strukoviny (2, 5), sinice (3), ľad so sanitrou (22), Mathew a spolky miernosti (30).
+- Most von: koniec Smilovým obrazom detí v Chu-nane a na Jáve (citát), bez prezradenia kap. 33 a 36.
+- Na overenie pred tlačou: Cumminsov list s faksimile The Times; citáty SNN s obrazom strany (DIKDA); dátum ukážky 2. 7. 1909 (Chagas raz 3. 7.); vek syna Hermanna (12/13); severoírske grófstva na mape okrem Antrimu z wiki.
+- Protokol pisateľa: [[kontroly/kap-32-pisanie]]. Pramene: [[pramene/hladomor-irsko]], [[pramene/hnojiva-guano-haber]], [[pramene/hladomor-u-nas]].

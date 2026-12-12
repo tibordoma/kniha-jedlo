@@ -290,3 +290,4 @@
 - 2026-12-12 · Časť VI premenovaná na „Stôl moderného sveta“ (autor). Kap. 31: AI obrázok 31-01 uložený, plán schválený a zapísaný, rešerš.
 - 2026-12-12 · Kap. 31 Chlad napísaná (scéna Dunedin 1882 podľa ODT, 7 podkapitol, tabuľka konzervovania, mapa a schéma chladenia, obrázky z Auckland Libraries, Internet Archive a LoC – Commons blokoval sťahovanie); z literatúry vyradených 37 nepoužitých záznamov z rešerše.
 - 2026-12-12 · Kap. 32: plán schválený (6 podkapitol – guáno a liadok spolu, aby sa počet podkapitol neustálil na 7), AI obrázok 32-01 uložený, rešerš.
+- 2026-12-12 · Kap. 32 Hladomor a hnojivá napísaná (scéna Cummins v South Reen 1846, 6 podkapitol, tabuľka pleseň v Európe, mapa grófstiev a Pacifiku, graf ľudia a dusík, schéma Haber – Bosch dokreslená podľa rozhodnutia z 2026-12-04, foto Oppau z Rijksmusea); z literatúry vyradených 22 nepoužitých záznamov.
