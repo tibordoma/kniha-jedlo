@@ -126,3 +126,7 @@ Autor: A1 Na zamyslenie do 3 – 4 kapitol; A2 schválený odsek; A3 a A4 podľa
 - **Kap. 29:** uzavretie časti V, robotníci v Ásame (Varma 2017), Maniram Dewan, U nás o maku pri ópiu, „Čajovník z Ásamu: čaj Singphov“. Meno čínskeho úradníka sa nenašlo.
 
 Otvorené pre autora: Drax Hall (kap. 27), samostatná podkapitola o repe (kap. 27), vanilka v dnešnej verzii receptu (kap. 28), úmrtia v scéne kap. 26 stoja na novinových stĺpčekoch.
+
+### Doplnky (autor 2026-12-12)
+- Kap. 27: Drax Hall a Richard Drax (drax-hall-wiki, Barbados Today 10. 11. 2026) v závere za CARICOM; James Drax predtým v kapitole nebol, uvedený tu. Repa je samostatná podkapitola „Cukrová repa: sladkosť z európskych polí“, predchádzajúca sa volá „Bojkot, povstania a koniec otroctva“.
+- Kap. 28: do dnešnej verzie receptu jeden struk vanilky na sto bôbov (Colmenero podľa franc. a lat. prekladu, Cruz-Cabanillas 2022); veta o princovi Filipovi a ľahko oblečených hosťoch ostáva.
