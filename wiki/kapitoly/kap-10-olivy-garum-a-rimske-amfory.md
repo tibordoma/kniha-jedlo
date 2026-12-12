@@ -1,4 +1,4 @@
-# Kapitola 10: Olivy, garum a rímske amfory
+# Kapitola 10: Olivy, garum a amfory: ako sa najedol Rím
 
 - Časť: II. Chlieb, pivo a víno
 - Stav: napísaná (2026-12-05), opravená po kontrole časti II (2026-12-06, [[kontroly/cast-2]])

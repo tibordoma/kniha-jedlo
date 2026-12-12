@@ -1,4 +1,4 @@
-# Kapitola 28: Kakao a čokoláda
+# Kapitola 28: Kakao a čokoláda: od nápoja Mayov k tabuľke
 
 - Časť: V. Výmena svetov
 - Stav: napísaná (2026-12-12), obrázky kompletné

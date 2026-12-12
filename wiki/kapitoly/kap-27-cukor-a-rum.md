@@ -1,4 +1,4 @@
-# Kapitola 27: Cukor a rum
+# Kapitola 27: Cukor a rum: sladkosť z plantáží otrokov
 
 - Časť: V. Výmena svetov
 - Stav: napísaná (2026-12-12), obrázky kompletné

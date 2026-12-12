@@ -1,4 +1,4 @@
-# Kapitola 4: Sorgo, jam a africká ryža
+# Kapitola 4: Sorgo, jam a africká ryža: Afrika ako kolíska polí
 
 - Časť: I. Prvé sústa
 - Stav: napísaná a opravená po nezávislej kontrole časti I (2026-12-04, [[kontroly/cast-1]]); čaká na pripomienky autora

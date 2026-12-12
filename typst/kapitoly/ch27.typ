@@ -119,7 +119,7 @@ Na európskom kontinente medzitým začal cukor rásť v zemi. Berlínsky chemik
 Keď Brazília v roku 1888 ako posledná krajina Ameriky zrušila otroctvo, pochádzala už vyše polovica svetového cukru z repy. Na Barbadose a ostatných ostrovoch ostali potomkovia ľudí, ktorí tam prišli v podpalubí, a dnes tvoria väčšinu ich obyvateľov. Dnešné karibské štáty, združené v Karibskom spoločenstve (CARICOM), od roku 2013 žiadajú od Británie a ďalších európskych štátov, ktoré na otroctve zbohatli, odškodnenie. Pripomínajú pritom, že odškodné z roku 1833 dostali len majitelia @caricom-reparations. Ostal aj rum. _Kill-devil_, ktorý Ligon pokladal za nepríjemný nápoj, pri ktorom ľudia zaspávajú na zemi, sa stal jedným z najznámejších destilátov sveta a na mnohých jeho fľašiach sú mená ostrovov, kde sa kedysi varil cukor.
 
 #na-zamyslenie[
-  Eric Williams tvrdil, že zisky z cukru a otrokov pomohli rozbehnúť priemyselnú revolúciu a že Británia sa otroctva vzdala, až keď sa jej cukrové ostrovy prestali oplácať. Jeho kritici namietali, že tie zisky tvorili len malú časť britského hospodárstva a že ostrovy v roku 1807 ešte vynášali, takže o zákaze podľa nich rozhodla verejnosť, ktorá podpisovala petície a odmietala cukor. Aký doklad by ste museli vidieť, aby ste uverili Williamsovi, a aký, aby ste uverili jeho kritikom?
+  Predstavte si, že v roku 1791 držíte v ruke Foxov pamflet a na stole máte cukornicu. Cukor bol vtedy pre robotnícku rodinu jedným z mála pôžitkov, ktoré si mohla dovoliť, a Fox od nej žiadal, aby sa ho takmer dva roky vzdávala pre ľudí, ktorých nikdy neuvidí, a nevedela, či jej odriekanie niečo zmení. Prestali by ste ho kupovať?
 ]
 
 #zhrnutie[

@@ -1,4 +1,4 @@
-# Kapitola 12: Kadidlová cesta
+# Kapitola 12: Kadidlová cesta: vôňa na chrbtoch tiav
 
 - Časť: III. Cesty vône
 - Stav: napísaná (2026-12-06), opravená a rozšírená po kontrole časti III (2026-12-09 – 10, [[kontroly/cast-3]]); čaká na pripomienky autora

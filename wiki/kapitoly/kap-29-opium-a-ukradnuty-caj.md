@@ -1,4 +1,4 @@
-# Kapitola 29: Ópium a ukradnutý čaj
+# Kapitola 29: Ópium a ukradnutý čaj: ako Británia platila za čaj
 
 - Časť: V. Výmena svetov
 - Stav: napísaná (2026-12-12)

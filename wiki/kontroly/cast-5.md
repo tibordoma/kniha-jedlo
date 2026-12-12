@@ -110,3 +110,19 @@ Z redaktorovej správy, skrátené (celé znenie v `cast-5/sprava-redaktor.md`, 
 - *Hovorí Na cestách to isté ako U nás? Je Na cestách zoznam múzeí?*
 - *Nekončí sa kapitola radou čitateľovi?* (kap. 28 – opravené.)
 - *Nekončí sa časť opisom „dnes“ bez toho, aby ju uzavrela?* (kap. 29, pozri A2.)
+
+## Rozhodnutia autora (2026-12-12) a čo sa urobilo
+
+Autor: A1 Na zamyslenie do 3 – 4 kapitol; A2 schválený odsek; A3 a A4 podľa návrhov a každá kapitola knihy „Názov: pútavý podtitul“; A5 pchin-jin kurzívou (Claude zvolil bez tónov), gočudžang s _gochujang_, Qian; A6 – A33 jednotlivo (protokoly `cast-5/kolo2-chNN.md`); do drift.md nič. Zapísané v rozhodnutia.md.
+
+- **Názvy kapitol** s podtitulom: kap. 4, 7, 10, 12, 13, 15, 27, 28, 29 (osnova, main.typ, index, stránky kapitol).
+- **Pchin-jin** v kap. 1 – 23 kurzívou bez tónov (`cast-5/pinyin-1-23.md`), v kap. 26 a 29 tiež.
+- **Na zamyslenie:** kap. 24 (ako súdiť sprisahanie z vynútených výpovedí), 25 (zemiak ako dar alebo nástroj), 27 (cukornica a Foxov pamflet v roku 1791), 29 (dvojaká miera: laudánum doma, ópium v Číne) – každé iného tvaru.
+- **Kap. 24:** nové podkapitoly „Akcie, delá a Angličan na Rune“ (VOC ako nový druh firmy, tabuľka VOC v číslach, Courthope z Purchasa 1625) a „Káva na Jáve: od povinných dodávok po Maxa Havelaara“ (Breman 2015, De Zwart 2022, Multatuli s úryvkom); genocída a vyľudnenie (Mostert); Banda Eli a Banda Elat (Kaartinen 2009); hongi (Mostert 2023); Poivre; „Breda a koniec monopolu“. Milton 1999 nezískaný.
+- **Kap. 25:** rozpovedané podkapitoly (Komančovia, osem prasníc z Gomery, Darwin na pampách, kukurica a maniok v Afrike, Latini); Florentský kódex (Lockhart); pšenica na Hispaniole (Sánchez de Mora 2024, López – del Río 1993, Las Casas); bez hádankového mosta; nadpisy. Earle 2012 a Crosby nedostupné.
+- **Kap. 26:** Krondlov koncept nahradený publikovanými a primárnymi prameňmi (Fuchs, Monardes, Dodoens, Gerard, Clusius 1605, Preusz 2015, Watt 1908, FAOSTAT cez wiki), krondl2020 vyradený z bib; spor o Indiu priznaný (Collingham vs. mlčanie Ortu; Wattov omyl v čítaní Clusia); kimči pred čili v rozšírenom Mýte; úmrtia zo scény ako dohad (len novinové stĺpčeky – na zváženie); scéna sa neprepisovala (A16).
+- **Kap. 27:** Haiti a Kuba (Ferrer 2014), Bussovo povstanie ako príbeh, európski sluhovia (Handler – Reilly 2017), CARICOM, plagát Brookes pripísaný podľa pravdy (Plymouth 1788 + Londýn 1789). Licenčný súbor v raw ostáva s pôvodným údajom z Commons.
+- **Kap. 28:** koniec dneškom (Oaxaca), detská práca podľa NORC 2020 a Tulane 2018 (1,56 mil. detí 2018/19), dary 1544 podľa Maxwella 1996 (bez kakaových bôbov), vanilka z Campeche (kampeškové drevo bola chyba anglického prekladu).
+- **Kap. 29:** uzavretie časti V, robotníci v Ásame (Varma 2017), Maniram Dewan, U nás o maku pri ópiu, „Čajovník z Ásamu: čaj Singphov“. Meno čínskeho úradníka sa nenašlo.
+
+Otvorené pre autora: Drax Hall (kap. 27), samostatná podkapitola o repe (kap. 27), vanilka v dnešnej verzii receptu (kap. 28), úmrtia v scéne kap. 26 stoja na novinových stĺpčekoch.
