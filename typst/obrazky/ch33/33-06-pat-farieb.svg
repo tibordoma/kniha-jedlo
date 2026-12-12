@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="262pt" viewBox="0 0 453.5 262">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8A8A80"/></marker></defs>
+<rect width="453.5" height="262" fill="#FBFAF5"/>
+<text x="10.0" y="15.0" font-family="Lato" font-size="8.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">Päť farieb, päť prvkov, päť strán</text>
+<circle cx="216" cy="133.0" r="28" fill="#3F7F5F" stroke="#8A8A80" stroke-width="0.8"/>
+<text x="216.0" y="129.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="white">modrozelená</text>
+<text x="216.0" y="139.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="white">drevo</text>
+<text x="216.0" y="148.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="white">východ</text>
+<circle cx="150" cy="199.0" r="28" fill="#B5412C" stroke="#8A8A80" stroke-width="0.8"/>
+<text x="150.0" y="195.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="white">červená</text>
+<text x="150.0" y="205.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="white">oheň</text>
+<text x="150.0" y="214.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="white">juh</text>
+<circle cx="84" cy="133.0" r="28" fill="#F4F1E8" stroke="#8A8A80" stroke-width="0.8"/>
+<text x="84.0" y="129.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">biela</text>
+<text x="84.0" y="139.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#2B2B2B">kov</text>
+<text x="84.0" y="148.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#2B2B2B">západ</text>
+<circle cx="150" cy="67.0" r="28" fill="#2E2B28" stroke="#8A8A80" stroke-width="0.8"/>
+<text x="150.0" y="63.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="white">čierna</text>
+<text x="150.0" y="73.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="white">voda</text>
+<text x="150.0" y="82.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="white">sever</text>
+<circle cx="150" cy="133.0" r="28" fill="#E3B93A" stroke="#8A8A80" stroke-width="0.8"/>
+<text x="150.0" y="129.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">žltá</text>
+<text x="150.0" y="139.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#2B2B2B">zem</text>
+<text x="150.0" y="148.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#2B2B2B">stred</text>
+<text x="300.0" y="40.0" font-family="Lato" font-size="7.6" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">Prísady bibimbapu podľa</text>
+<text x="300.0" y="49.0" font-family="Lato" font-size="7.6" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">dnešného výkladu</text>
+<rect x="300" y="59" width="10" height="10" fill="#E3B93A" stroke="#8A8A80" stroke-width="0.5"/>
+<text x="315.0" y="67.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">žĺtok</text>
+<rect x="300" y="78" width="10" height="10" fill="#3F7F5F" stroke="#8A8A80" stroke-width="0.5"/>
+<text x="315.0" y="86.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">špenát, uhorka</text>
+<text x="315.0" y="95.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">vodná petržlenovka</text>
+<rect x="300" y="106" width="10" height="10" fill="#B5412C" stroke="#8A8A80" stroke-width="0.5"/>
+<text x="315.0" y="114.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">gočudžang, mrkva</text>
+<text x="315.0" y="123.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">surové hovädzie</text>
+<rect x="300" y="134" width="10" height="10" fill="#F4F1E8" stroke="#8A8A80" stroke-width="0.5"/>
+<text x="315.0" y="142.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">ryža, klíčky</text>
+<text x="315.0" y="151.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">reďkev</text>
+<rect x="300" y="162" width="10" height="10" fill="#2E2B28" stroke="#8A8A80" stroke-width="0.5"/>
+<text x="315.0" y="170.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">papraď, huby šiitake</text>
+<text x="315.0" y="179.0" font-family="Lato" font-size="7.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2B2B">riasy</text>
+<text x="300.0" y="203.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">V strede misy žĺtok,</text>
+<text x="300.0" y="212.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">po okrajoch ostatné farby.</text>
+<text x="10.0" y="242.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">Päť farieb (obangsek) je v Kórei doložených stáročia, napríklad v odevoch tanečníkov (1493) a na detských rukávoch.</text>
+<text x="10.0" y="251.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">Že ich v sebe nesie bibimbap, sa vykladá až od prelomu 20. a 21. storočia; staršie kuchárske knihy o tom mlčia.</text>
+</svg>
