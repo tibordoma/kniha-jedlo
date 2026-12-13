@@ -184,7 +184,6 @@
   show "?.": "?"
   show "OTHERS": "kol"                  // „a OTHERS.“ → „a kol.“
   show regex("\\.? ?technical report\\."): "."   // aj pri zázname s url (bez bodky za názvom)
-  show regex(" ?Online\\. "): ""      // webové zdroje jednotne len s adresou
   show "Available from: ": ""
   show "Accessed": "citované"
   show "[no date]": "[b. r.]"
@@ -193,7 +192,11 @@
   show regex("\bp\."): "s."
   // adresy URL a DOI: pri zalomení za spojovníkom sa v slovenčine spojovník
   // opakuje na novom riadku, čo by adresu pokazilo
-  show link: it => { set text(lang: "en"); it; " " }
+  // za adresou bodka a medzera (poznámka za adresou sa tak oddelí);
+  // na konci záznamu sa zdvojená bodka zlúči
+  show link: it => { text(lang: "en", it); ". " }
+  show regex("\\. \\."): "."
+  show regex("\\d–\\d"): it => it.text.replace("–", "–\u{2060}")  // rozsah strán sa nezalomí
   show regex("(https?://|doi:)\S+"): set text(lang: "en")
   // nesklonené dátumy (31 marec 2017, 13 december 2026) → 31. marca 2017;
   // pravidlo musí byť posledné, aby text nerozdelili iné pravidlá
@@ -214,7 +217,7 @@
   "literatura.bib",
   title: [Literatúra],
   full: true,                 // vypíše aj necitované položky
-  style: "iso-690-numeric",
+  style: "iso690-sk.csl",
 )
 
 // Zoznamy máp, obrázkov a tabuliek: len prvá veta popisu, nadpisy v Obsahu.

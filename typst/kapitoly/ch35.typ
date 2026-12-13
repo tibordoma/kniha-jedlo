@@ -21,7 +21,7 @@ Brin vo filme vysvetlil, prečo do toho išiel: „V podstate sa môžu stať tr
 
 #figure(
   image("../obrazky/ch35/35-01-burger-ai.jpg", width: 100%),
-  placement: auto,
+  placement: top,
   caption: [Ochutnávka prvého burgera z mäsa vypestovaného z buniek v Riverside Studios v Hammersmithe 5.~augusta 2013, ako to mohlo vyzerať. Mäso bolo samo osebe bledé a doružova ho dofarbili šťavou z cvikle a šafranom. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:burger-ai>
 
