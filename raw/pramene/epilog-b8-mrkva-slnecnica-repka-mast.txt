@@ -1,0 +1,79 @@
+Epilóg B8 – mrkva, slnečnica, repka, masť vs. olej: odborné pramene
+Stiahnuté 2026-12-13. Doslovne. Abstrakty z PubMed (efetch).
+
+=== MRKVA ===
+Iorizzo, M. et al.: Genetic structure and domestication of carrot (Daucus carota subsp. sativus) (Apiaceae). American Journal of Botany 100 (2013), 930 – 938. doi:10.3732/ajb.1300055. PubMed 23594914 (https://pubmed.ncbi.nlm.nih.gov/23594914/):
+„Structure and phylogenetic analysis indicated a clear separation between wild and cultivated accessions as well as between eastern and western cultivated carrot. Among the wild carrots, those from Central Asia were genetically most similar to cultivated accessions. Furthermore, we found that wild carrots from North America were most closely related to European wild accessions.“
+„Comparing the genetic diversity of wild and cultivated accessions suggested the absence of a genetic bottleneck during carrot domestication. In conjunction with historical documents, our results suggest an origin of domesticated carrot in Central Asia. Wild carrots from North America were likely introduced as weeds with European colonization.“
+
+Grzebelus, D. et al.: Diversity, genetic mapping, and signatures of domestication in the carrot … Molecular Breeding 33 (2014), 625 – 637. PubMed 24532979:
+„The accessions were attributed to three separate groups: wild, Eastern cultivated and Western cultivated.“
+
+=== SLNEČNICA ===
+Blackman, B. K. et al.: Sunflower domestication alleles support single domestication center in eastern North America. PNAS 108 (2011), 14360 – 14365. doi:10.1073/pnas.1104853108. PubMed 21844335:
+„Although the scientific consensus had long been that sunflower was domesticated once in eastern North America, the discovery of pre-Columbian sunflower remains at archaeological sites in Mexico led to the proposal of a second domestication center in southern Mexico.“
+„Our evidence from multiple evolutionarily important loci and from neutral markers supports a single domestication event for extant cultivated sunflower in eastern North America.“
+
+Smith, B. D.: Eastern North America as an independent center of plant domestication. PNAS 103 (2006), 12223 – 12228. doi:10.1073/pnas.0604335103. PubMed 16894156:
+„Genetic and archaeological evidence provides strong support for the independent domestication of all four of these plant species in the eastern United States and reconfirms the region as one of the world's independent centers of domestication.“ (štyri druhy: Iva annua, Chenopodium berlandieri, Cucurbita pepo, Helianthus annuus)
+Z plného textu (https://pmc.ncbi.nlm.nih.gov/articles/PMC1567861/, len cez WebFetch – výťah, overiť v PDF): najstarší doklad domestikovanej slnečnice na východe USA – šesť zuhoľnatených semien z vrstvy 14 náleziska Hayes v Tennessee; AMS datovanie jedného semena „yielded a conventional radiocarbon age of 4,265 ± 60 B.P.“, kalibrované 4 840 B.P.; nález zo San Andrés (Tabasco, Mexiko) Smith neuznáva: „its identification as H. annuus is not supported“.
+
+Smith, B. D. – Yarnell, R. A.: Initial formation of an indigenous crop complex in eastern North America at 3800 B.P. PNAS 106 (2009), 6561 – 6566. PubMed 19366669:
+„By 3800 B.P., however, at least 5 domesticated seed-bearing plants formed a coherent complex in the river valley corridors of ENA. … documents the contemporary cultivation at 3800 B.P. of domesticated bottle gourd (Lagenaria siceraria), marshelder (Iva annua var. macrocarpa), sunflower (Helianthus annuus var. macrocarpus), and 2 cultivated varieties of chenopod …“ (Riverton, Illinois)
+
+Radanović, A. et al.: Sunflower Genetics from Ancestors to Modern Hybrids – A Review. Genes 9 (2018), 528. doi:10.3390/genes9110528. https://www.mdpi.com/2073-4425/9/11/528/htm :
+„All modern domesticated sunflowers (Helianthus annuus L.) can be traced back to a single center of domestication in the interior mid-latitudes of eastern North America [1]. The beginnings of domestication and the first steps of sunflower breeding date back to the time when it was cultivated by native Americans over 4000 years ago [2].“
+„Archaeological findings show that the Native American started the domestication of sunflower in 4225 B.C. [5].“
+„After its introduction into Europe in 1510 [7], the sunflower was used exclusively as an ornamental plant for more than two centuries. It became an oil crop only when it reached Russia.“
+(Odkaz [7] a [5] v článku – nečítané; rok 1510 je bez bližšieho prameňa, kam a kto.)
+
+Pravoslávny pôst – Heiser cez študentskú stránku KU (sekundárne, parafráza): https://aihd.ku.edu/foods/sunflowers.html
+„It was in Russia where sunflowers found their way into the European diet. The Russian Orthodox Church imposed heavy restrictions on russian diets during Lent, and had a list of foods that were not to be consumed. Perhaps due to their obscurity, the Church failed to include sunflowers on the list (Heiser).“
+Prameň stránky: Heiser, Charles B.: Sunflower. In: Kiple, K. F. – Ornelas, K. C. (eds.): The Cambridge World History of Food. Cambridge UP 2000, s. 427 – 430. [NEČÍTANÉ]
+
+ru.wikipedia, Бокарев, Даниил Семёнович (https://ru.wikipedia.org/wiki/Бокарев,_Даниил_Семёнович, action=raw):
+„Бокарёву принадлежит открытие подсолнечника как масличной культуры. В 1829 году он придумал способ получения масла из семян подсолнечника. Через четыре года в 1833 году в Алексеевке купцом Папушиным при содействии Бокарёва был построен первый в России маслобойный завод. Год спустя Бокарёв открыл в Алексеевке собственную маслобойню. В 1835 году начался экспорт масла за границу.“
+„К 1860 году в Алексеевке было около 160 маслобойных заводов. … Церковь признала подсолнечное масло постным продуктом, отсюда появилось его второе название — постное масло.“ (bez odkazu na prameň)
+Bokarev: nevoľník grófa Šeremetieva, od 1805 v slobode Alexejevka (Biriučský újezd, Voronežská gubernia).
+en.wikipedia, Common sunflower: „Sunflowers were introduced to the Russian Empire during the Grand Embassy of Peter the Great from The Netherlands as an ornamental plant.“ (odkaz na NSA, bez strany)
+
+=== REPKA ===
+en.wikipedia, Rapeseed oil (https://en.wikipedia.org/wiki/Rapeseed_oil, action=raw):
+„Canola was bred from rapeseed cultivars of B. napus and B. rapa at the University of Manitoba in the early 1970s to contain much less erucic acid. This work was performed at the National Research Council of Canada laboratories in Saskatoon using gas liquid chromatography. Canola was originally a trademark name of the Rapeseed Association of Canada; the name is a portmanteau of "can" from Canada and "ola" referring to "oil" …“
+„Brassica oilseed varieties are some of the oldest plants cultivated, with documentation of its use tracing back to India 4,000 years ago, and use in China and Japan 2,000 years ago.“
+(Rok 1974 – odroda Tower, Baldur Stefansson – v stiahnutom texte doslovne nie je; neoverené.)
+
+=== MASŤ VS. OLEJ NA SLOVENSKU ===
+Stoličná-Mikolajová, R.: Socializmus na tanieri (2015), PDF https://www.sav.sk/uploads/monography/40/96/fulltext/10221211Socializmus%20na%20tanieri.pdf (strany podľa tlače):
+s. 30 – 31:
+Odborníkom na výživu išlo v prvom rade o odbúravanie živo-
+číšnych nasýtených tukov v strave ako nežiaduceho zdravotného
+rizika. Hlavný útok sa preto viedol proti konzumácii bravčového
+tuku ako prežitku tradičnej dedinskej stravy. Dobové články sa sna-
+žili propagovať prednosti rastlinných olejov z repky, slnečnice, pod-
+zemnice olejnej či kukuričných klíčkov, predávaných pod názvami
+PALMOL, HELIOL či MAJA. Ešte v 70. rokoch 20. storočia sa však
+stávalo, že na trhu nebol dostatok rastlinných olejov a obyvateľstvo
+Slovenska ho chodilo kupovať do Maďarska, ktoré muselo jeho pre-
+daj cudzincom regulovať. Aj napriek vysokému obsahu cholesterolu
+sa podporovala spotreba masla ako súčasti žiaduceho objemu kon-
+zumácie mlieka a mliečnych výrobkov. Substitúcia masti a slaniny
+maslom bola považovaná za jeden z dokladov rastu životnej úrov-
+ne. Avšak aj časť masla musela byť do Československa dovážaná
+– v 50. rokoch 20. storočia z Dánska a v 60. rokoch zo ZSSR. Maslo
+sa predávalo na váhu. Najmä v 50. rokoch bola odborníkmi na vý-
+živu odporúčaná aj vyššia spotreba rybieho tuku, ktorým sa kŕmili
+predovšetkým deti. Medzi obyvateľstvom nevzbudzovali nadšenie
+ani tzv. umelé tuky, aj keď sa propagovali, pretože sa obohacovali
+vitamínmi A a D, ktorých bol v strave nedostatok. Predávali sa pod
+názvami POKRMOVÝ TUK, VISA, IVA, JUNO, HERA, SMETOL,
+SANA. Podľa dobových výskumov obyvateľstvo uprednostňovalo
+oleje a maslo a na Slovensku stále dominovala bravčová masť (Jan-
+čík – Zeman: 1962, 202 – 209).
+s. 97 (Spiš, 2. pol. 80. rokov, Ušaková 1989):
+každodenným pokrmom. (...) Dodnes sa neudomácnilo používanie ku-
+povaných rastlinných olejov, stále sa preferuje domáca masť zo zabí-
+jačiek. (...) Spotreba vajec je pokrytá vlastným chovom sliepok. (...)
+s. 88 (Horehronie 1955 – 1961, Markuš): „Aj užívanie bravčovej masti – šmalca – na mastenie jedál je na Horehroní úplne novým javom a súviselo to so systémom potravinových lístkov. Na časť ,tukových´ lístkov bola v predajniach vydávaná masť, a tak si na ňu gazdiné začali privykať.“
+
+Stoličná-Mikolajová – Nováková: Kulinárna kultúra regiónov Slovenska (2012), Záver s. 470: od 2. pol. 19. stor. „sa začali produkovať potraviny vo väčších množstvách, napríklad cukor, rastlinné oleje, kávoviny, pivo, liehoviny, ocot, droždie, ktoré sa začali predávať v rozvíjajúcej sa obchodnej sieti.“ (plný výťah v epilog-stolicna-novakova-2012-kulinarna-kultura-regionov.txt)
