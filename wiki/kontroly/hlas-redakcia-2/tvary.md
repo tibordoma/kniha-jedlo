@@ -46,3 +46,9 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „Ostal aj rum, hoci _kill-devil_ pokladal Ligon za nepríjemný nápoj, pri ktorom ľudia zaspávajú na zemi. Patrí k najznámejším destilátom sveta…“ (prípustka „hoci“ pripnutá k slovesu „ostal“, ozvena „ostali potomkovia“ z predošlého odseku, namiesto „N, ktorý A, sa stal B“; posledný odsek kapitoly)
 - Bod 4: „Prečo to Británia urobila? Historici sa o tom prú dodnes.“ (priama otázka na začiatku odseku o spore, odpoveď vo vrstvách Williams – Engerman – Drescher – Inikori, stanovisko rozprávača v samostatnom odseku)
 - Ponechané: kataforické „Pridali však niečo, čo…“ (r. 22, jediné); „Kto číta tieto spory, nájde v oboch táboroch kus pravdy.“ (r. 92).
+
+## Kap. 31
+- „Najvyššie z dobových čísel teda pochádzajú od samej United Fruit.“ (kladná veta, iróniu nesie „samej“, namiesto „nepochádzajú od A, ale od B“ pri počte mŕtvych)
+- „Meno je z Chatsworthu, no o pôvode dnešných banánov veľa neprezradí: odrodu Valery…“ (návrat k prvej vete odseku + dvojbodka s dokladom namiesto „N, ktoré dnes A, B“)
+- Bod 4: „Otrávili ich konzervy? Keď antropológ … našiel …, odpoveď sa zdala jasná.“ (krátka otázka uprostred odseku v chvíli podozrenia, odpoveď vo vrstvách až po „rozhodujúce zrejme nebolo“; odsek otvára veta o otázke bez istej odpovede)
+- Ponechané: „Loď, ktorá … začala, sa jeho rozmachu nedožila.“ (r. 120, jediné „N, ktorá A, B“); „pramene sa rozchádzajú“ (r. 106) a „Počty mŕtvych sa rozchádzajú takmer o dva rády“ (r. 167) – konkrétne, nie na mieste verdiktu.
