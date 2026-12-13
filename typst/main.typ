@@ -116,6 +116,8 @@
 // kapitoly (na pravej, nepárnej strane PDF) mali párne čísla.
 #counter(page).update(1)
 
+// riadok kapitoly v obsahu neostane sám na spodku strany
+#show outline.entry.where(level: 1): it => block(sticky: true, it)
 #tableofcontents
 
 // Osnova knihy. Časť alebo kapitolu stačí odkomentovať, keď je jej súbor

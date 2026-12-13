@@ -147,7 +147,7 @@
   bytes(read("obrazky/ikony/" + subor).replace("#000000", farba.to-hex())),
   width: sirka,
 )
-#let ram-s-ikonou(subor, color, body) = block(breakable: false, grid(
+#let ram-s-ikonou(subor, color, body) = block(breakable: true, grid(
   columns: (auto, 1fr),
   column-gutter: 0.75em,
   align: top + left,

@@ -50,17 +50,17 @@ Kolumbus hľadal na prvej plavbe korenie a na Hispaniole našiel niečo, čo ho 
 
 Kolumbus doviezol čili do Španielska a odtiaľ sa rozšírilo nie po trhoch, ale po záhradách. V Európe 16.~storočia bolo módou pestovať vzácne rastliny z nových krajín a lekári, lekárnici a šľachtici si posielali semená poštou. Prvý botanický opis čili uverejnil v roku 1542 v Bazileji nemecký lekár Leonhart Fuchs v herbári, ktorý sa stal jednou z najslávnejších kníh o rastlinách svojej doby @fuchs1542. Pridal k nemu tri drevorezy rôznych odrôd (obrázok~@fig:fuchs) a niekoľko mien: španielske, indické, kalikutské korenie. Podľa neho ho v Nemecku „už takmer všade sejú v hlinených nádobách a črepníkoch“, hoci ho Nemci „ešte pred niekoľkými málo rokmi nepoznali“, a mnohí jeho semená „nie bez dôvodu používajú namiesto pravého korenia“ @fuchs1542. Meno po indickom prístave Kalikat by mohlo prezrádzať, že Fuchs dostal semená z Indie. Fuchs ho však uvádza len ako meno, ktoré používajú iní @fuchs1542, a meno Kalikat sa v Nemecku tých rokov lepilo aj na veci, ktoré s Indiou nemali nič spoločné. Na drevorezoch Triumfálneho sprievodu cisára Maximiliána~I., ktoré vznikali v rokoch 1516 až 1519, kráčajú pod menom kalikutskí ľudia aj muži v sukniach a čelenkách z peria, v ktorých dnešné opisy vidia amerických Indiánov @met-calicut @triumphal-procession-wiki.
 
-#figure(
-  image("../obrazky/ch26/26-02-fuchs.jpg", width: 62%),
-  placement: auto,
-  caption: [„Dlhé indické korenie“, jedna z odrôd čili vo Fuchsovom herbári. Ručne kolorovaný drevorez podľa kresby Albrechta Meyera z nemeckého vydania z roku 1543. Voľné dielo, Wikimedia Commons],
-) <fig:fuchs>
-
 Lekári sa nového korenia trochu báli. Flámsky botanik Rembert Dodoens varoval, že má v sebe „akúsi skrytú zlú vlastnosť, pre ktorú zabíja psov“, a Angličan John Gerard o ňom napísal, že je „nepriateľom pečene“ @dodoens1578 @gerard1597. Chudobným to neprekážalo. Sevillský lekár Nicolás Monardes, ktorý v šesťdesiatych rokoch 16.~storočia začal písať knihu o liekoch z Ameriky, zapísal, že v Španielsku „niet záhrady ani sadu ani črepníka“, kde by ho nemali zasadené, a jeho výhodu vysvetlil jednou vetou: od korenia z Indie sa líši tým, že „tamto stojí mnoho dukátov a toto nestojí viac, ako ho zasiať, lebo v jednej rastline je korenie na celý rok“ @monardes1574. Paprika sa tak v Európe stala korením tých, ktorí si pravé korenie nemohli dovoliť. To jej zostalo dlho, a nielen v Európe.
 
 #z-pramena[Carolus Clusius, _Curae posteriores_ (Leiden 1611), s.~104, vlastný preklad z latinčiny @clusius1611][
   Keď som v roku Kristovom 1564 putoval po Španielsku, videl som v mnohých provinciách kráľovstva, najmä v celej Starej a Novej Kastílii, ako americké korenie veľmi starostlivo pestujú záhradníci aj ženy v závesných záhradkách svojich domov, lebo ho celý rok používali čerstvé aj sušené ako prísadu do jedál. […] Pamätám sa, že som ho v roku Kristovom 1585 videl pestovať vo veľkom množstve v záhradách na predmestí Brna, slávneho mesta Moravského markgrófstva, a pestovatelia z neho mali nemalý zisk, lebo ho prostý ľud často používal.
 ]
+
+#figure(
+  image("../obrazky/ch26/26-02-fuchs.jpg", width: 62%),
+  placement: auto,
+  caption: [„Dlhé indické korenie“, jedna z odrôd čili vo Fuchsovom herbári. Ručne kolorovaný drevorez podľa kresby Albrechta Meyera z nemeckého vydania z roku 1543. Voľné dielo, Wikimedia Commons],
+) <fig:fuchs>
 
 Clusius je ten istý flámsky botanik, ktorý v predchádzajúcej kapitole kreslil jeden z prvých zemiakov v Európe. Jeho poznámka o Brne nie je osamotená. Polia s čili spomína na Morave prameň už z roku 1583. Archeológovia našli semená čili zo 16.~storočia v Brne a zvyšok jeho plodu v Prahe. Čeština tých čias mu hovorila indické alebo turecké korenie, _pepř indiánský_ a~_pepř turecký_ @preusz2015. Zemiaky v tom čase v strednej Európe poznalo len zopár botanikov. Na čili už pestovatelia zarábali.
 
