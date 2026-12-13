@@ -1,0 +1,44 @@
+PRAMEŇ: J. R. Stevenson, N. Villoria, D. Byerlee, T. Kelley, M. Maredia, „Green Revolution research saved an estimated 18 to 27 million hectares from being brought into agricultural production“, PNAS 110 (21), 2013, s. 8363–8368. doi:10.1073/pnas.1208065110. PMID 23671086, PMCID PMC3666715.
+URL: https://pubmed.ncbi.nlm.nih.gov/23671086/ ; https://www.pnas.org/doi/10.1073/pnas.1208065110
+Stiahnuté: 2026-12-13 (PubMed/PMC eutils; plný text vydavateľ v XML neposkytuje – NEČÍTANÉ celé, len abstrakt). Doslovne:
+
+4. Proc Natl Acad Sci U S A. 2013 May 21;110(21):8363-8. doi: 
+10.1073/pnas.1208065110. Epub 2013 May 13.
+
+Green Revolution research saved an estimated 18 to 27 million hectares from 
+being brought into agricultural production.
+
+Stevenson JR(1), Villoria N, Byerlee D, Kelley T, Maredia M.
+
+Author information:
+(1)CGIAR Independent Science and Partnership Council Secretariat, Food and 
+Agriculture Organization, Rome 00185, Italy. james.stevenson@fao.org
+
+New estimates of the impacts of germplasm improvement in the major staple crops 
+between 1965 and 2004 on global land-cover change are presented, based on 
+simulations carried out using a global economic model (Global Trade Analysis 
+Project Agro-Ecological Zone), a multicommodity, multiregional computable 
+general equilibrium model linked to a global spatially explicit database on land 
+use. We estimate the impact of removing the gains in cereal productivity 
+attributed to the widespread adoption of improved varieties in developing 
+countries. Here, several different effects--higher yields, lower prices, higher 
+land rents, and trade effects--have been incorporated in a single model of the 
+impact of Green Revolution research (and subsequent advances in yields from crop 
+germplasm improvement) on land-cover change. Our results generally support the 
+Borlaug hypothesis that increases in cereal yields as a result of widespread 
+adoption of improved crop germplasm have saved natural ecosystems from being 
+converted to agriculture. However, this relationship is complex, and the net 
+effect is of a much smaller magnitude than Borlaug proposed. We estimate that 
+the total crop area in 2004 would have been between 17.9 and 26.7 million 
+hectares larger in a world that had not benefited from crop germplasm 
+improvement since 1965. Of these hectares, 12.0-17.7 million would have been in 
+developing countries, displacing pastures and resulting in an estimated 2 
+million hectares of additional deforestation. However, the negative impacts of 
+higher food prices on poverty and hunger under this scenario would likely have 
+dwarfed the welfare effects of agricultural expansion.
+
+DOI: 10.1073/pnas.1208065110
+PMCID: PMC3666715
+PMID: 23671086 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.

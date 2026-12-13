@@ -1,0 +1,49 @@
+Prameň A: Svalbard Global Seed Vault (oficiálny web, Ministerstvo poľnohospodárstva a výživy Nórska), hlavná stránka. URL: https://www.seedvault.no/ (stiahnuté 2026-12-13)
+Počítadlo na hlavnej stránke (stav k 2026-12-13, doslovne): „1 417 799 seed samples“ · „135 depositors“ · „6 587 species“.
+
+Prameň B: „The History“. URL: https://www.seedvault.no/about/history/ (stiahnuté 2026-12-13)
+Doslovne:
+„The Seed Vault was opened 26 February 2008 in the presence of the Prime Minister of Norway, Jens Stoltenberg, the President of the European Union, José Manuel Barroso, Director-General of the Food and Agriculture Organization (FAO) of the United Nations, Jacques Diouf, and Nobel Peace Prize laureate, Wangari Maathai.“ [pozn.: Barroso bol predseda Európskej komisie – tak to správne uvádza NPR 2008]
+„Permafrost, available infrastructure and cooperation with the coal company Store Norske Spitsbergen Kullkompani led to the mid-1980s establishment of a gene bank that would conserve security copies of the Nordic seed collection in a steel container inside Coal Mine #3 in Longyearbyen.“
+„… a feasibility study carried out in 2004 revealed that the permafrost – which maintained a temperature of approximately -3,5°C – was not optimal for the high security storage … It also determined that the Nordic seed collection’s storage in a coal mine periodically facing a high level of hydrocarbon gases was not sufficiently safe.“
+„… in October 2004, the Norwegian Government committed to fund and establish the Svalbard Global Seed Vault.“
+„The Finnish architect Peter Söderman made the engineering drawing.“
+„More than 320,000 seed accessions were deposited in the Seed Vault as part of the opening ceremony activities.“
+„The seed samples shipped to Svalbard would still be the property of the country or the gene banks that sent the seeds.“
+
+Prameň C: „The Facility“. URL: https://www.seedvault.no/about/the-facility/ (stiahnuté 2026-12-13)
+Doslovne:
+„The entrance portal is a simple concrete construction that has gained status as a global icon, in part due to “Perpetual Repercussion”, an illuminated fiber optic art installation created by the Norwegian artist, Dyveke Sanne, that decorates the entrance. Many Svalbard visitors go the Vault’s entrance to take selfies and tick off “been there”.“
+„The mountain mass has permafrost, with a stable temperature of between minus 3 and 4°C. The seed storage area has an additional cooling system, to bring the seed storing temperature to minus 18°C and ensure that it remains constant.“
+„The seed store facility consists of three halls, each with a base measuring about 9.5 x 27 meters. Each hall can accommodate about 1.5 million seed samples, thus giving the Seed Vault a total capacity to store 4.5 million seed accessions.“
+„Only one of the three halls is in use …“ [stránka je staršia – uvádza „more than1 200,000 seed samples“; podľa správy z 2019 (pozri ch36-trezor-slovensko-svalbard.txt) sa mala v r. 2020 otvoriť druhá sála – aktuálny stav sál NEOVERENÝ]
+„… the permafrost ensures that the seed samples will remain frozen for a long time, even in the event of no artificial cooling.“
+
+Prameň D: „Purpose, Operations and Organisation“. URL: https://www.seedvault.no/about/purpose-operations-and-organisation/ (stiahnuté 2026-12-13)
+Doslovne:
+„While there may be a role for the Seed Vault in the event of a global catastrophe, its value is considered to lie much more in providing back-up to individual collections in the event that the original samples, and their duplicates in conventional genebanks, are lost due to natural disasters, human conflict, changing policies, mismanagement, or any other circumstances.“
+„Seeds are deposited free of charge, under so called “black box conditions”. This means that any seed boxes and containers stored in the Seed Vault will not be opened. The seeds are indisputably owned by the depositing gene bank, and only that gene bank can request return of seeds stored in the Seed Vault.“
+„The dried seeds destined for storage in the Seed Vault are packed in specially designed airtight aluminum pouches. … the pouches are packed in standard 60x40x28 cm boxes …“
+„The Seed Vault receives seeds three times a year …“
+„… Norway has taken precautionary measures and carried out a major upgrade of the facility from 2016 to 2019. The Seed Vault’s entrance tunnel was made waterproof which, together with the installation of a more efficient and environmentally friendly cooling system, has made the Seed Vault well prepared in the face of future climate change.“
+
+Prameň E: „Svalbard Global Seed Vault Crosses Major Milestone – 1.4 Million Seed Samples Secured“, seedvault.no, 18. 6. 2026. URL: https://www.seedvault.no/2026/06/18/svalbard-global-seed-vault-crosses-major-milestone-1-4-million-seed-samples-secured/
+Doslovne: „Since the opening of the Seed Vault in 2008, this is the 70th deposit and brings the total number of seed samples in the Seed Vault to 1,401,285.“ „In total, 15,387 seed samples from 11 genebanks were deposited …“ „Burkina Faso and Niger became first-time depositors …“
+
+Prameň F: „Thousands of Seeds Deposited in Svalbard as Global Cooperation Safeguards Food Security“, seedvault.no, 14. 10. 2026. URL: https://www.seedvault.no/2026/10/14/thousands-of-seeds-deposited-in-svalbard-as-global-cooperation-safeguards-food-security/
+Doslovne:
+„The deposit comes ahead of the ceremony for the 2026 Princess of Asturias Award for International Cooperation at the end of October. Awarded to the Seed Vault …“
+„The 13 October of 2026 deposit added to the more than 1.4 million seed samples already safeguarded inside the Arctic mountain.“ Spolu 16 676 vzoriek od 21 inštitúcií; CIMMYT 3 370 (pšenice, tritikale, kukurica); ICARDA (Libanon) 2 039.
+Ukrajina, 773 vzoriek (pohánka a i.): „“We had to prepare the seeds in close proximity to military hostilities, check and complete the necessary documents, and arrange the packaging and transportation.”“ (Viktor K. Riabchoun, vedúci Národnej génovej banky rastlín Ukrajiny). O pohánke: „Used in porridge and soups, it has a special place in Ukraine’s food and farming traditions. It also serves as an ‘insurance’ crop with a short growing season that allows farmers to sow it when winter crops fail.“
+Taliansko (CREA, prvý vklad, 271/272 vzoriek): „Among them was Mentana, developed by Italian wheat breeder Nazareno Strampelli in the early twentieth century.“
+„ICARDA knows first-hand why such backups matter. After conflict disrupted access to its collections, the organization became the first depositor to withdraw seeds from the Seed Vault …“
+
+Prameň G: Seed Portal (NordGen), zoznam vkladateľov. URL: https://seedvault.nordgen.org/Information/Depositors (tabuľka cez /Information/FilterInstitutes?pageSize=200, stiahnuté 2026-12-13; 135 inštitúcií)
+Výber (inštitúcia – kód – vzoriek – taxónov):
+Research Institute of Plant Production Piestany – SVK001 – 1,591 – 38
+CIMMYT (Mexiko) – MEX002 – 190,453 – 69
+ICARDA – SYR002 – 71,229 – 345; ICARDA – LBN002 – 57,804 – 405
+N.I. Vavilov All-Russian Scientific Research Institute of Plant Industry (VIR) – RUS001 – 6,082 – 349
+Millennium Seed Bank, RBG Kew, Wakehurst – GBR004 – 25 – 24
+Nordic Genetic Resource Center – SWE054 – 31,021 – 723
+Czech Agrifood Research Center – CZE122 – 2,132 – 272; AGES (Rakúsko) – AUT001 – 2,363 – 396
