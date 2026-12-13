@@ -93,6 +93,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-12 – Lint č. 2: osnova opravená („Ásam“, prekryvy s dnešnými číslami); veta „Kto si dnes predstaví indickú kuchyňu…“ v kap. 14 a 26 ostáva ako vedomá ozvena; chýbajúce výťahy v raw ku kap. 24 (Kaartinen, Van der Meulen) sa doplnia. – Autor (lint-2, body 1 – 3).
 - 2026-12-13 – Epilóg: mapa v nečíslovanom epilógu sa označuje „Mapa E.1“ (lokálne číslovanie v epilog.typ). – Autor.
 - 2026-12-13 – Kontrola časti VI (cast-6): aktuálne správy 2025 – 2026 bez presného dňa, burzové správy zhustiť (A1); Na cestách nie ako katalóg, 3 – 4 miesta (A3); predhovor opraviť (A4); časť VI bez vlastného záverečného odseku, uzatvára ju epilóg (A5); epilóg dostane odsek o cene taniera bez vety „…pokojne neprišli“ (A6); kap. 30 doplniť slivovicu, preriediť mená, Mýtus nechať (A7, A8); ostatné body podľa A9 – A34 (nové pramene pri A10 – A12, A16, A22, A23, A33, A34; veličiny v rámčeku kap. 32 ostávajú; spotrebiteľská časť kap. 35 ostáva; scéna kap. 35 sa neskracuje; kuchári v scéne kap. 34 prípadne do tabuľky). – Autor.
+- 2026-12-13 – Po porovnaní štýlu č. 2 (styl-2): jemná redakcia hlasu kap. 24 – 36 v štyroch bodoch – citácie k vete, ktorú dokladajú; rozdeliť najdlhšie odseky; obmeniť nové tiky na mieste verdiktu; otázka tam, kde ju látka ponúka. Úvodné scény sa nemenia. Najprv pilot kap. 34. – Autor.
 
 ## 10. Etalónové kapitoly (najviac 3)
 

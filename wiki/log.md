@@ -313,3 +313,4 @@
 - 2026-12-13 · Kontrola VI, kolo 2 hotová: rozhodnutia A1 – A34 zapracované (7 opravárov + predhovor, epilóg, čísla v celej knihe), 36 nových bib záznamov, 21 vyradených; kniha 577 strán, bez chýb; zmenené súbory poslané autorovi.
 - 2026-12-13 · Na pokyn autora spustené porovnanie štýlu hlavného textu č. 2 (len analýza): A = kap. 1 – 4, B = 8 – 10, C = 26 – 28, D = 34 – 36 + epilóg; slovakistka, redaktor, štylometrista; správy do wiki/kontroly/styl-2/.
 - 2026-12-13 · Porovnanie štýlu č. 2 hotové (styl-2.md): veta nediverguje; rozprávač ostáva overovateľ (posun zo styl-1 sa zastavil, nevrátil); nový posun – cudzie hlasy a odkaz na konci odseku, dlhšie odseky a scény; noví kandidáti na tik na mieste verdiktu. Bez rozhodnutí.
+- 2026-12-13 · Autor schválil jemnú redakciu hlasu č. 2 (kap. 24 – 36, body 1 – 4, scény bez zmeny); spustený pilot na kap. 34 (protokoly vo wiki/kontroly/hlas-redakcia-2/).
