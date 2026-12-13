@@ -22,6 +22,7 @@
 - [[kontroly/styl-2]] – porovnanie štýlu hlavného textu č. 2 (kap. 1 – 4, 8 – 10, 26 – 28, 34 – 36, epilóg; slovakistka, redaktor, štylometrista), 2026-12-13, len analýza.
 - [[kontroly/hlas-redakcia-2]] – jemná redakcia hlasu č. 2 (kap. 24 – 36, štyri body), 2026-12-13, s premeraním.
 - [[kontroly/kniha]] – celková kontrola knihy (súdržnosť, fakty po kontrolách, literatúra a licencie, overiť pred tlačou), 2026-12-13.
+- [[kontroly/citacie]] – preriedenie odkazov na literatúru podľa pravidiel autora (6 agentov), 2026-12-13: 1925 → 943 miest, 0 odsekov nad 2 miesta.
 - [[kontroly/korektura]] – záverečná jazyková korektúra celej knihy (6 korektorov + opravár), 2026-12-13; K1 – K5 pre autora.
 - [[kontroly/sadzba]] – kontrola sadzby celej knihy (automatické kontroly + 4 vizuálne správy v kontroly/sadzba/), 2026-12-13; deliteľné rámčeky, plávajúce botanické tabule, literatúra (vlastný CSL); S1 – S3 pre autora.
 - [[kontroly/styl-1]] – porovnanie štýlu hlavného textu kap. 1 – 4, 5 – 7, 16 – 18, 21 – 23 (slovakistka, redaktor, štylometrista), 2026-12-11; len analýza.
