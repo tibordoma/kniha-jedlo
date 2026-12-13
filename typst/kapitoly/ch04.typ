@@ -35,7 +35,7 @@ Keď sa podnebie asi pred päťtisíc rokmi znovu vysušilo, jazerá zmizli a pa
 
 == Sorgo, perlové proso a fonio: zrná Sahelu
 
-Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou metlinou plnou okrúhlych zŕn, ktorá môže dorásť do výšky niekoľkých metrov (obrázok~@fig:sorgo). Divé sorgo rastie v savanách od Sudánu po Etiópiu a ľudia ho zbierali odnepamäti. Kedy ho začali pestovať, dlho nikto nevedel, lebo zuhoľnatené zrná sorga sú v Afrike vzácne. Pomohli hrnce. Hrnčiari kultúry, ktorú archeológovia nazývajú podľa náhornej plošiny Butana vo východnom Sudáne, primiešavali do hliny plevy a kúsky klasov, ktoré im zostali po mlátení, a tie v keramike zanechali odtlačky. Keď ich archeobotanici preskúmali pod mikroskopom, našli medzi nimi aj klásky sorga, ktoré sa samy neodlomili. Ľudia teda pestovali sorgo vo východnom Sudáne už najneskôr v štvrtom tisícročí pred~n.~l. a aj tu sa rastlina menila pomaly, celé tisícročia @winchell2017.
+Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou metlinou plnou okrúhlych zŕn, ktorá môže dorásť do výšky niekoľkých metrov (obrázok~@fig:sorgo). Divé sorgo rastie v savanách od Sudánu po Etiópiu a ľudia ho zbierali odnepamäti. Kedy ho začali pestovať, dlho nikto nevedel, lebo zuhoľnatené zrná sorga sú v Afrike vzácne. Pomohli hrnce. Hrnčiari kultúry, ktorú archeológovia nazývajú podľa náhornej plošiny Butana vo východnom Sudáne, primiešavali do hliny plevy a kúsky klasov, ktoré im zostali po mlátení, a tie v keramike zanechali odtlačky. Keď ich archeobotanici preskúmali pod mikroskopom, našli medzi nimi aj klásky sorga, ktoré sa samy neodlomili. Ľudia teda pestovali sorgo vo východnom Sudáne už najneskôr vo štvrtom tisícročí pred~n.~l. a aj tu sa rastlina menila pomaly, celé tisícročia @winchell2017.
 
 #karta-plodiny("Cirok dvojfarebný (sorgo)", "Sorghum bicolor", (
   ([Čeľaď], [lipnicovité (_Poaceae_)]),
@@ -130,7 +130,7 @@ Na spore o čiernu ryžu vidno, ako ťažko sa píšu dejiny ľudí, ktorí po s
 
 
 #na-zamyslenie[
-  Ako by sa dalo zistiť, čo si zotročení Afričania priniesli do Ameriky, keď o nich písali takmer výlučne tí, ktorí ich kúpili? Ktoré stopy by ste hľadali vy: v slovách, v nástrojoch, v piesňach, alebo v genómoch rastlín?
+  Ako by sa dalo zistiť, čo si zotročení Afričania priniesli do Ameriky, keď o nich písali takmer výlučne tí, ktorí ich kúpili? Ktoré stopy by ste hľadali vy: v slovách, v nástrojoch, v piesňach alebo v genómoch rastlín?
 ]
 
 #zhrnutie[

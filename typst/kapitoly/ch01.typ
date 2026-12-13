@@ -7,7 +7,7 @@
   Bolo to pred takmer osemstotisíc rokmi na severe Jordánskeho údolia, na brehu plytkého jazera, ktoré dnes poznáme pod menom Chula. Z rákosia sa dvíhal dym. Pri malom ohni, obloženom kameňmi z čiernej sopečnej horniny, ktorej je tu všade plno, čupelo niekoľko ľudí. Neboli to ľudia ako my. Mali zrejme mohutné nadočnicové oblúky, nižšie čelo a menší mozog, no stáli vzpriamene, chodili ako my a vyrábali si pästné kliny tak súmerné, že by ich nezahanbil ani zručný kamenár. Do ohňa prikladali konáre olivovníkov a divého viniča. Z jazera vytiahli niekoľko veľkých rýb z príbuzenstva kaprov a položili ich k pahrebe, nie do plameňov. Ryby sa piekli pomaly, kým mäso nezmäklo natoľko, že sa dalo odtrhnúť od kostí.
 ]
 
-Kto presne boli, ako sa dorozumievali a o čom pri ohni premýšľali, sa nikdy nedozvieme. Po rybách z toho večera však zostali drobné hltanové zuby, ktoré sa uložili v bahne na dne jazera. V roku 2022 ich izraelská archeozoologička Irit Zoharová s kolegami z Izraela, Nemecka a Británie vložila do röntgenového prístroja a zistili, že sa kryštály ich skloviny zmenili presne tak, ako sa menia pri teplote 200 až 500 stupňov. Ryby podľa jej tímu neboli spálené ani pohodené do ohňa. Boli upečené @zohar2022.
+Kto presne boli, ako sa dorozumievali a o čom pri ohni premýšľali, sa nikdy nedozvieme. Po rybách z toho večera však zostali drobné hltanové zuby, ktoré sa uložili v bahne na dne jazera. V roku 2022 ich izraelská archeozoologička Irit Zoharová s kolegami z Izraela, Nemecka a Británie vložila do röntgenového prístroja a zistila, že sa kryštály ich skloviny zmenili presne tak, ako sa menia pri teplote 200 až 500 stupňov. Ryby podľa jej tímu neboli spálené ani pohodené do ohňa. Boli upečené @zohar2022.
 
 #figure(
   image("../obrazky/ch01/01-01-chula-ai.jpg", width: 100%),
@@ -21,7 +21,7 @@ Nijaké zviera si jedlo nevarí. Šimpanz žuje surové ovocie, lev trhá surov�
 
 == Jediný druh, ktorý varí: Darwin, šimpanzy a Wranghamova hypotéza
 
-Charles Darwin si význam ohňa uvedomoval. V knihe _Pôvod človeka_, ktorú vydal v roku 1871, vymenúva, čím sa človek povzniesol nad ostatných tvorov: rečou, zbraňami, nástrojmi, pltami na rybolov. A potom pridáva oheň.
+Charles Darwin si význam ohňa uvedomoval. V knihe _Pôvod človeka_, ktorú vydal v roku 1871, vymenúva, čím sa človek povzniesol nad ostatné tvory: rečou, zbraňami, nástrojmi, pltami na rybolov. A potom pridáva oheň.
 
 #z-pramena[Charles Darwin, _Pôvod človeka_ (1871), zv. 1, kap. IV, vlastný preklad, porovnaj @darwin1871][
   Objavil umenie zakladať oheň, ktorým sa dajú tvrdé a vláknité korene urobiť stráviteľnými a jedovaté korene či byliny neškodnými. Tento posledný objav, pravdepodobne najväčší, aký kedy človek okrem reči urobil, siaha do čias pred úsvitom dejín.
