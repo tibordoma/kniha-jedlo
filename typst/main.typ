@@ -170,6 +170,7 @@
 #include "kapitoly/ch34.typ"  // 34. Michelin a Instagram: jedlo ako cieľ cesty
 #include "kapitoly/ch35.typ"  // 35. Mäso bez zvieraťa: od kačice z lepku po bunkové mäso
 #include "kapitoly/ch36.typ"  // 36. Semená budúcnosti: od Vavilova po Borlauga
+#include "kapitoly/epilog.typ"  // Epilóg: polievka, rezeň a koláč (nečíslovaný)
 
 #show: appendix
 

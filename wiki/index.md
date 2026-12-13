@@ -28,6 +28,7 @@
 - [[kontroly/kap-34-pisanie]] – protokol pisateľa kap. 34 (2026-12-13).
 - [[kontroly/kap-35-pisanie]] – protokol pisateľa kap. 35 (2026-12-13).
 - [[kontroly/kap-36-pisanie]] – protokol pisateľa kap. 36 (2026-12-13).
+- [[kontroly/epilog-pisanie]] – protokol pisateľa epilógu (2026-12-13).
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná, po kontrole časti I)
@@ -66,7 +67,7 @@
 - [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (napísaná)
 - [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od kačice z lepku po bunkové mäso (napísaná)
 - [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (napísaná)
-- [[kapitoly/epilog]] – Epilóg (nečíslovaný): nedeľný obed a návrat k ohňu (zámer)
+- [[kapitoly/epilog]] – Epilóg (nečíslovaný): polievka, rezeň a koláč – nedeľný obed a návrat k ohňu (napísaný)
 
 ## Obrázky
 - [[obrazky/obalka]] – obálka knihy (AI ilustrácia od autora).
