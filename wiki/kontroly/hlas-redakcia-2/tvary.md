@@ -41,3 +41,8 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „O storočie skôr sa pre muškát vyľudnilo celé súostrovie. V Osbeckových časoch sa už strúhal do nápoja…, a recept naň mohol poslúžiť ako doklad skromnosti.“ (namiesto „N, kvôli ktorému…, sa stal B“: dve vety s časovým protikladom, pointa sa vracia k prameňu z toho istého odseku)
 - Bod 4 bez zásahu (otázky r. 101, 163).
 - Ponechané: „Banďanom, ktorí…, ten mier nepriniesol nič.“ (jediný tvar „N, ktorí A, B“ na konci odseku); „nie A, ale B“ 2× (r. 10, 131).
+
+## Kap. 27
+- „Ostal aj rum, hoci _kill-devil_ pokladal Ligon za nepríjemný nápoj, pri ktorom ľudia zaspávajú na zemi. Patrí k najznámejším destilátom sveta…“ (prípustka „hoci“ pripnutá k slovesu „ostal“, ozvena „ostali potomkovia“ z predošlého odseku, namiesto „N, ktorý A, sa stal B“; posledný odsek kapitoly)
+- Bod 4: „Prečo to Británia urobila? Historici sa o tom prú dodnes.“ (priama otázka na začiatku odseku o spore, odpoveď vo vrstvách Williams – Engerman – Drescher – Inikori, stanovisko rozprávača v samostatnom odseku)
+- Ponechané: kataforické „Pridali však niečo, čo…“ (r. 22, jediné); „Kto číta tieto spory, nájde v oboch táboroch kus pravdy.“ (r. 92).
