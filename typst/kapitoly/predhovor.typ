@@ -51,7 +51,7 @@ Výklad dopĺňajú farebné rámčeky. Nie sú v každej kapitole všetky, len 
 ]
 
 #vedeli-ste[
-  Zaujímavosti, ktoré síce nie sú nevyhnutné, ale robia z dejín jedla dejiny.
+  Zaujímavosti, ktoré síce nie sú nevyhnutné, ale robia z dejín jedla živé dejiny.
 ]
 
 #pojem-box("domestikácia")[

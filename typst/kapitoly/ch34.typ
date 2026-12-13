@@ -92,7 +92,7 @@ Do iných krajín sa sprievodca šíril pomaly. Belgický vyšiel už v roku 190
 #figure(
   image("../obrazky/ch34/34-05-hviezdy.svg", width: 100%),
   placement: auto,
-  caption: [Reštaurácie s tromi hviezdami Michelin podľa krajín, podľa posledného vydania každého sprievodcu ku koncu roka 2026 (pri Španielsku, Taliansku a Švajčiarsku je to už vydanie na rok 2027). Pri Japonsku je to súčet sprievodcov po Tokiu a po Kjóte a Ósake, pri Spojených štátoch súčet regionálnych sprievodcov; počty pre Kjóto a Ósaku a pre Spojené štáty sú podľa Wikipédie @michelin-france2026 @michelin-tokyo2026 @michelin-kyoto-osaka2026 @michelin-spain2027 @michelin-italy2027 @michelin-germany2026 @michelin-gbi2026 @michelin-hkmacau2026 @michelin-nordic2026 @michelin-switzerland2027 @michelin-at2026 @michelin-hu2026 @michelin-cz2026 @michelin-3star-en-wiki],
+  caption: [Reštaurácie s tromi hviezdami Michelin podľa krajín, stav v poslednom vydaní každého sprievodcu ku koncu roka 2026 (pri Španielsku, Taliansku a Švajčiarsku je to už vydanie na rok 2027). Pri Japonsku je to súčet sprievodcov po Tokiu a po Kjóte a Ósake, pri Spojených štátoch súčet regionálnych sprievodcov; počty pre Kjóto a Ósaku a pre Spojené štáty sú podľa Wikipédie @michelin-france2026 @michelin-tokyo2026 @michelin-kyoto-osaka2026 @michelin-spain2027 @michelin-italy2027 @michelin-germany2026 @michelin-gbi2026 @michelin-hkmacau2026 @michelin-nordic2026 @michelin-switzerland2027 @michelin-at2026 @michelin-hu2026 @michelin-cz2026 @michelin-3star-en-wiki],
 ) <fig:hviezdy>
 
 #u-nas[

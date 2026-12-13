@@ -119,7 +119,7 @@ Pšenica a jačmeň neboli na prvých poliach samy. Izraelský botanik Daniel Zo
 #karta-plodiny("Pšenica letná (chlebová)", "Triticum aestivum", (
   ([Čeľaď], [lipnicovité (_Poaceae_)]),
   ([Predkovia], [divá pšenica urartská, divá tráva príbuzná mnohoštetu a mnohoštet _Aegilops tauschii_]),
-  ([Domestikácia], [jednozrnku a dvojzrnku začali v Úrodnom polmesiaci pestovať pred 11~000 až 10~500 rokmi, domestikované formy prevládli až do 7500 rokov; chlebová pšenica vznikla krížením asi pred 9000 rokmi]),
+  ([Domestikácia], [jednozrnku a dvojzrnku začali v Úrodnom polmesiaci pestovať pred 11~000 až 10~500 rokmi, domestikované formy prevládli až pred asi 7500 rokmi; chlebová pšenica vznikla krížením asi pred 9000 rokmi]),
   ([Chromozómy], [42, šesť sád (tri pôvodné druhy)]),
   ([Dnes], [pestuje sa na najväčšej ploche zo všetkých plodín, na všetkých kontinentoch okrem Antarktídy]),
   ([U nás], [najdôležitejšia obilnina Slovenska; prví roľníci tu pestovali jednozrnku a dvojzrnku]),

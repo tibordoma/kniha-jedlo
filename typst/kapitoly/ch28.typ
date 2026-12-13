@@ -107,7 +107,7 @@ O zvyšok sa postarali Švajčiari. Daniel Peter z Vevey bol pôvodne sviečkar,
 
 == Horká čokoláda
 
-S mliečnou tabuľkou sa zmenilo aj to, kde kakao rástlo. Portugalci ho v roku 1824 priviezli z Brazílie na ostrov Svätý Tomáš v Guinejskom zálive, ktorý sme stretli pri cukre. Kakaovník sa na sopečnej pôde ostrova ujal, a s ním sa ujal aj starý model plantáže. Portugalsko síce v roku 1869 pod medzinárodným tlakom zrušilo otroctvo, no plantáže si právnymi trikmi udržali nútených robotníkov, ktorým sa odteraz hovorilo zmluvní @history-chocolate-wiki. V roku 1905 bol Svätý Tomáš najväčším vývozcom kakaa na svete. V tom istom roku sa tam vypravil britský novinár Henry Nevinson, ktorého poslal americký časopis _Harper's_ preveriť chýry o obchode s ľuďmi.
+S mliečnou tabuľkou sa zmenilo aj to, kde kakao rástlo. Portugalci ho v roku 1824 priviezli z Brazílie na ostrov Svätý Tomáš v Guinejskom zálive, ktorý sme stretli pri cukre. Kakaovník sa na sopečnej pôde ostrova ujal, a s ním sa ujal aj starý model plantáže. Portugalsko síce v roku 1869 pod medzinárodným tlakom zrušilo otroctvo, no plantáže si právnymi trikmi udržali nútených robotníkov, ktorým sa odvtedy hovorilo zmluvní @history-chocolate-wiki. V roku 1905 bol Svätý Tomáš najväčším vývozcom kakaa na svete. V tom istom roku sa tam vypravil britský novinár Henry Nevinson, ktorého poslal americký časopis _Harper's_ preveriť chýry o obchode s ľuďmi.
 
 #z-pramena[Henry W. Nevinson, _A Modern Slavery_ (Londýn – New York 1906), vlastný preklad z angličtiny @nevinson1906][
   Prosperitu vytvorilo kakao. […] Ostrovy majú presne také podnebie, ktoré zabíja ľudí a v ktorom sa kakaovníku darí. […] Väčšinou žijú [majitelia] v Lisabone a užívajú si plody kakaovníka a životy mužov a žien.

@@ -322,3 +322,5 @@
 - 2026-12-13 · Rozhodnutia autora k celkovej kontrole zapísané (Wikipédia ostáva, podkapitoly bez povinného tvaru, Sečuán, Jelínek); Pochlebkin → Pochľobkin (ё po l → ľo, ako Koroľov). Začína kontrola sadzby.
 - 2026-12-13 · Kontrola sadzby: automatické kontroly a 4 vizuálne správy; rámčeky deliteľné, botanické tabule plávajú, literatúra cez vlastný iso690-sk.csl (bez zlepených slov, bodka za adresou), mapa 22.1, kap. 26, 34, 35, obsah; kniha 567 strán. Otvorené S1 – S3 (mapy ďaleko od odkazu, titulná strana, záhlavie literatúry).
 - 2026-12-13 · Sadzba S1 – S3 podľa autora: 11 máp presunutých k prvému odkazu (1 – 2 strany), titulná strana bez zmeny, záhlavie literatúry a zoznamov na oboch stranách; kniha 569 strán.
+- 2026-12-13 · Záverečná jazyková korektúra: 6 korektorov (38 opráv) + opravár (37 bodov), zoznamy obrázkov za „n. l.“, nezalomiteľné rozsahy, „517 n. l.“ v CSL; README.md o knihe. Otvorené K1 – K5; kniha 569 strán.
+- 2026-12-13 · Korektúra K1 – K5 podľa autora: „živé dejiny“ v predhovore, „mieško“ v kap. 24 a schéme 24-05; Haber – Bosch, intonačné čiarky a Sandgruber ostávajú. Kniha 569 strán.

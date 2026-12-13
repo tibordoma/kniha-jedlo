@@ -21,25 +21,25 @@ Ostrovy, na ktorých sa to stalo, sa na mape sveta ľahko prehliadnu. Banda je h
 
 Muškátovník voňavý je strom, ktorý sa pestuje ťažšie, ako by sa zdalo. Každý strom je buď samčí, alebo samičí, a plody nesú len samičie. Zo semien vyrastú zhruba z polovice samčie stromy, ktoré nikdy neprinesú ani jeden orech, a spoľahlivý spôsob, ako ich rozoznať zavčasu, nepoznali starí pestovatelia a nepoznajú ho ani dnešní botanici. Prvú úrodu dá strom po siedmich až deviatich rokoch a naplno rodí až po dvadsiatich @nutmeg-wiki. Kto sadil muškátovník zo semena, nevedel celé roky, či zasadil strom, ktorý bude rodiť, alebo taký, ktorý bude len kvitnúť.
 
-Plod je žltkastý a mäsitý. Keď dozreje, dužina pukne a ukáže sa to, pre čo ho ľudia zbierali (obrázok~@fig:plod). Okolo tmavej lesklej škrupiny sa ovíja jasnočervená sieťka, mieštik. Zberači ho opatrne stiahli a desať až štrnásť dní sušili, kým nezmenil farbu na oranžovú a žltkastú. To je muškátový kvet, hoci s kvetom nemá nič spoločné. Pod ním je škrupina a v nej jadro, muškátový oriešok, ktorý tiež nie je orechom, ale semenom. Z jedného plodu boli teda dve korenia. Ani dužina nešla nazmar. V Indonézii sa z nej varí džem a cukrujú sa z nej plátky @nutmeg-wiki.
+Plod je žltkastý a mäsitý. Keď dozreje, dužina pukne a ukáže sa to, pre čo ho ľudia zbierali (obrázok~@fig:plod). Okolo tmavej lesklej škrupiny sa ovíja jasnočervená sieťka, mieško. Zberači ho opatrne stiahli a desať až štrnásť dní sušili, kým nezmenil farbu na oranžovú a žltkastú. To je muškátový kvet, hoci s kvetom nemá nič spoločné. Pod ním je škrupina a v nej jadro, muškátový oriešok, ktorý tiež nie je orechom, ale semenom. Z jedného plodu boli teda dve korenia. Ani dužina nešla nazmar. V Indonézii sa z nej varí džem a cukrujú sa z nej plátky @nutmeg-wiki.
 
 #karta-plodiny("Muškátovník voňavý", "Myristica fragrans", (
   ([Čeľaď], [muškátovníkovité (_Myristicaceae_)]),
   ([Pôvod], [súostrovie Banda na Molukách, do 70.~rokov 18.~storočia jediné miesto na svete, kde sa pestoval]),
   ([Pestovanie], [dvojdomý strom, rodia len samičie stromy; prvá úroda po 7 – 9 rokoch, plná po 20]),
-  ([Využitie], [semeno (muškátový oriešok), mieštik (muškátový kvet), dužina na džem a cukrovinky, olej]),
+  ([Využitie], [semeno (muškátový oriešok), mieško (muškátový kvet), dužina na džem a cukrovinky, olej]),
   ([Dnes], [pestuje sa v trópoch, okrem Indonézie napríklad na Grenade a na Zanzibare]),
 ))
 
 #figure(
   image("../obrazky/ch24/24-05-plod.svg", width: 100%),
   placement: auto,
-  caption: [Plod muškátovníka v reze. Pod dužinou je semeno obalené červeným mieštikom. Sušený mieštik je muškátový kvet, jadro semena muškátový oriešok],
+  caption: [Plod muškátovníka v reze. Pod dužinou je semeno obalené červeným mieškom. Sušené mieško je muškátový kvet, jadro semena muškátový oriešok],
 ) <fig:plod>
 
 #botanicka-tabula(
   image("../obrazky/ch24/24-02-muskat-kohler.jpg"),
-  [Muškátovník voňavý na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Kvitnúca vetvička so samčími kvetmi, podrobnosti kvetov a dole plod s puknutou dužinou, semeno s červeným mieštikom a bez neho a rez semenom. Voľné dielo, Wikimedia Commons],
+  [Muškátovník voňavý na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Kvitnúca vetvička so samčími kvetmi, podrobnosti kvetov a dole plod s puknutou dužinou, semeno s červeným mieškom a bez neho a rez semenom. Voľné dielo, Wikimedia Commons],
 ) <fig:muskat>
 
 Vôňu dáva muškátu éterický olej a v ňom aj látka, ktorá sa volá myristicín. V množstve, ktoré sa nastrúha do jedla, nespôsobí nič, len chuť. Vo veľkých dávkach však mení vnímanie, vyvoláva zmätenosť, úzkosť a niekedy aj halucinácie a lekári poznajú otravy muškátom u detí aj u ľudí, ktorí ho zneužili ako lacnú drogu @nutmeg-wiki @myristicin-wiki. Myristicín pritom nie je výsadou muškátu. V menšom množstve ho majú aj petržlen, mrkva či kôpor, ktoré nikoho neomámia. Rozhoduje dávka, ako pri mnohých koreninách, ktoré ľudia od nepamäti pokladali zároveň za jedlo aj za liek.
@@ -62,7 +62,7 @@ Holanďania prišli takmer o deväťdesiat rokov neskôr a s inými úmyslami. V
   tabulka-udajov(
     ([Údaj], [VOC v rokoch 1602 – 1799]),
     (
-      ([Založenie], [20.~marca 1602; výsada od generálnych stavov na 21 rokov, neskôr viackrát obnovená]),
+      ([Založenie], [20.~marca 1602; výsada od Generálnych stavov na 21 rokov, neskôr viackrát obnovená]),
       ([Kapitál], [asi 6,4 milióna guldenov, v spoločnosti natrvalo; podiel sa dal len predať, najmä na burze v Amsterdame]),
       ([Vedenie], [Sedemnásti páni: osem z amsterdamskej komory, štyria zo zélandskej, po jednom z menších komôr, sedemnáste miesto sa striedalo]),
       ([Lode do Ázie (1602 – 1796)], [4785; anglická Východoindická spoločnosť ich vyslala 2690]),
@@ -150,7 +150,7 @@ Najviac vynášala káva a zo systému zmizla posledná. Posledné povinné vrec
 
 Kto musel časť roka pracovať na vládnych plodinách, nestihol sa postarať o ryžu. V 40.~rokoch 19.~storočia prišli hladomory, najprv v kraji Cirebon a potom na strednej Jáve @cultivation-system-wiki. Úradníci o nich do Batávie písali neradi, lebo zlé správy z ich kraja im mohli zničiť kariéru. Rezident zo Semarangu ešte v januári 1850 hlásil, že správy o hladomore v jeho kraji sú „divoko prehnané a celkom nepravdivé“ @dezwart2022. Cenu v životoch sa pokúsili aspoň odhadnúť hospodárski historici Pim de Zwart, Daniel Gallardo-Albarrán a Auke Rijpma. Porovnali úmrtnosť v jednotlivých krajoch Jávy s tým, koľko nútenej práce sa v nich v ktorom roku žiadalo. Kde jej bolo viac, tam viac ľudí umieralo, a bez zrušenia systému by podľa ich výpočtu koncom 70.~rokov zomieralo na Jáve o desať až tridsať percent ľudí viac @dezwart2022. Iní historici pripomínajú, že systém v niektorých krajoch priniesol roľníkom peniaze, cesty a cukrovary a že kraje okolo starých cukrovarov sú bohatšie dodnes. Oba pohľady môžu platiť naraz, lebo systém fungoval v každom kraji inak, a už holandský historik Cornelis Fasseur upozorňoval, že pri ňom treba byť s každým zovšeobecnením mimoriadne opatrný @dezwart2022.
 
-Najostrejšie ho však obžaloval človek, ktorý mu slúžil. Eduard Douwes Dekker bol holandský koloniálny úradník a v januári 1856 nastúpil ako pomocný rezident do Lebaku na západe Jávy. Čoskoro obvinil miestneho regenta, že ľudí nezákonne ženie na prácu a vymáha od nich dávky v naturáliách. Vláda v Batávii sa 23.~marca 1856 rozhodla odvolať z Lebaku jeho, nie regenta, a Dekker o šesť dní neskôr požiadal o prepustenie zo služby. Vyšetrovanie, ktoré potom viedol rezident, jeho nadriadený, Dekkerovi čiastočne dalo za pravdu. Regentov zať bral ľuďom byvoly za príliš malú náhradu a o úrad prišiel. Sám regent si v peňažnej tiesni dal od poddaných vyberať peniaze, hoci dlh neskôr vyrovnal, a rezident jeho správanie ospravedlnil @meulen2002. Štyri roky sa potom, ako sám napísal, márne pokúšal dosiahnuť nápravu „bez verejnosti, bez rozruchu, predovšetkým bez škandálu“. Román napísal v zime 1859 v Bruseli, „sčasti v izbičke bez kúrenia, sčasti pri vratkom a špinavom hostinskom stolíku“, a v roku 1860 ho vydal pod menom Multatuli, po latinsky „veľa som zniesol“ @multatuli1881 @multatuli-wiki.
+Najostrejšie ho však obžaloval človek, ktorý mu slúžil. Eduard Douwes Dekker bol holandský koloniálny úradník a v januári 1856 nastúpil ako pomocný rezident do Lebaku na západe Jávy. Čoskoro obvinil miestneho regenta, že ľudí nezákonne ženie na prácu a vymáha od nich dávky v naturáliách. Vláda v Batávii sa 23.~marca 1856 rozhodla odvolať z Lebaku jeho, nie regenta, a Dekker o šesť dní neskôr požiadal o prepustenie zo služby. Vyšetrovanie, ktoré potom viedol rezident, jeho nadriadený, Dekkerovi čiastočne dalo za pravdu. Regentov zať bral ľuďom byvoly za príliš malú náhradu a o úrad prišiel. Sám regent si v peňažnej tiesni dal od poddaných vyberať peniaze, hoci dlh neskôr vyrovnal, a rezident jeho správanie ospravedlnil @meulen2002. Dekker sa potom štyri roky, ako sám napísal, márne pokúšal dosiahnuť nápravu „bez verejnosti, bez rozruchu, predovšetkým bez škandálu“. Román napísal v zime 1859 v Bruseli, „sčasti v izbičke bez kúrenia, sčasti pri vratkom a špinavom hostinskom stolíku“, a v roku 1860 ho vydal pod menom Multatuli, po latinsky „veľa som zniesol“ @multatuli1881 @multatuli-wiki.
 
 Volá sa _Max Havelaar alebo Kávové aukcie Holandskej obchodnej spoločnosti_ a začína sa slávnou vetou: „Som maklér s kávou a bývam na Lauriergracht číslo 37.“ Hovorí ju Batavus Droogstoppel, samoľúby amsterdamský obchodník, ktorému sa dostane do rúk balík rukopisov chudobného známeho. Droogstoppel v nich vidí najmä hrozbu pre obchod a v tridsiatich miliónoch zisku z tovaru, ktorý dodali „pohania“, vidí Božiu odmenu za svoju vieru @multatuli1881. Medzi jeho rečami však Multatuli rozložil to, čo na Jáve videl, a na niektorých miestach prestáva žartovať.
 
@@ -181,7 +181,7 @@ Banda sa napokon stala tým, čím je dnes: niekoľkými tichými ostrovmi, kde 
 ]
 
 #zhrnutie[
-  - Muškátovník sa do 70.~rokov 18.~storočia pestoval len na súostroví *Banda*. Z jeho plodu sú dve korenia: semeno, *muškátový oriešok*, a červený mieštik, *muškátový kvet*. Strom je dvojdomý a rodí až po siedmich až deviatich rokoch.
+  - Muškátovník sa do 70.~rokov 18.~storočia pestoval len na súostroví *Banda*. Z jeho plodu sú dve korenia: semeno, *muškátový oriešok*, a červené mieško, *muškátový kvet*. Strom je dvojdomý a rodí až po siedmich až deviatich rokoch.
   - Stopy muškátu na črepoch z ostrova Ai sú staré asi 3500 rokov. Prví Európania prišli na Bandu v roku *1512*, Holanďania v roku 1599.
   - Holandská *Východoindická spoločnosť* (VOC, 1602) mala trvalý kapitál, jej podiely sa predávali na burze v Amsterdame a smela viesť vojny. *Coen* jej v roku 1614 napísal, že obchod sa bez vojny ani vojna bez obchodu udržať nedá.
   - Angličan *Nathaniel Courthope* bránil s hŕstkou mužov ostrovček *Run* v rokoch 1616 – 1620, hoci pomoc, ktorú mu poslali, k nemu nedoplávala. Zahynul mesiac predtým, ako prišla správa, že sa obe spoločnosti zmierili.
