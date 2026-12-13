@@ -297,3 +297,4 @@
 - 2026-12-12 · Kap. 33 Guláš, kari a pizza napísaná (scéna Abú Goš 2010, 6 podkapitol vrátane bibimbapu na návrh autora, časová os a schéma piatich farieb); kap. 22: Ibn al-Adím „v 13. storočí“ (zjednotené s kap. 33); z literatúry vyradených 31 nepoužitých záznamov.
 - 2026-12-13 · Kap. 34: plán schválený (6 podkapitol), AI obrázok 34-01 uložený, rešerš.
 - 2026-12-13 · Kap. 34 Michelin a Instagram napísaná (scéna posledný deň elBulli 2011, 6 podkapitol, graf trojhviezdičkových reštaurácií podľa krajín, obrázky Michelin 1900, Bibendum, Grimodova porota); z literatúry vyradených 35 nepoužitých záznamov.
+- 2026-12-13 · Kap. 35: plán schválený (6 podkapitol, tabuľka rastlinných mliek – autor), AI obrázok 35-01 uložený, rešerš.
