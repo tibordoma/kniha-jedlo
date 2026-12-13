@@ -314,3 +314,4 @@
 - 2026-12-13 · Na pokyn autora spustené porovnanie štýlu hlavného textu č. 2 (len analýza): A = kap. 1 – 4, B = 8 – 10, C = 26 – 28, D = 34 – 36 + epilóg; slovakistka, redaktor, štylometrista; správy do wiki/kontroly/styl-2/.
 - 2026-12-13 · Porovnanie štýlu č. 2 hotové (styl-2.md): veta nediverguje; rozprávač ostáva overovateľ (posun zo styl-1 sa zastavil, nevrátil); nový posun – cudzie hlasy a odkaz na konci odseku, dlhšie odseky a scény; noví kandidáti na tik na mieste verdiktu. Bez rozhodnutí.
 - 2026-12-13 · Autor schválil jemnú redakciu hlasu č. 2 (kap. 24 – 36, body 1 – 4, scény bez zmeny); spustený pilot na kap. 34 (protokoly vo wiki/kontroly/hlas-redakcia-2/).
+- 2026-12-13 · Pilot kap. 34 schválený; jemná redakcia č. 2 spustená na kap. 24 – 29 (1. vlna), potom 30 – 33, 35, 36; register tvarov wiki/kontroly/hlas-redakcia-2/tvary.md.
