@@ -303,3 +303,4 @@
 - 2026-12-13 · Kap. 32: vrátené Blairovo vyhlásenie z roku 1997 (a že ho napísal tajomník) a Haberov pokus o zlato z mora (autor).
 - 2026-12-13 · Kap. 36: plán schválený, AI obrázok 36-01 uložený. Návrh upratania rozhodnutia.md (wiki/rozhodnutia-navrh.md) poslaný autorovi; po kap. 36 bude nečíslovaný Epilóg.
 - 2026-12-13 · rozhodnutia.md upratané podľa tém (autor schválil návrh; priebežné poznámky len v logu, prekonané v osobitnom oddiele); zámer Epilógu (nedeľný obed, mapa, návrat k ohňu) zapísaný do osnovy a wiki/kapitoly/epilog.md.
+- 2026-12-13 · kap. 36: rešerš hotová (Vavilov a Leningrad, Borlaug a zelená revolúcia, trezory/vesmír/U nás); obrázky 36-02 mapa centier (1935), 36-03 graf výnosov pšenice 1961 – 2024 (FAOSTAT/OWID), 36-04 schéma polozakrpatenej pšenice, 36-05 Vavilov (LoC), 36-06 Svalbard (Miksu, CC BY-SA 3.0); spustené písanie. IR8/IRRI v kap. 3 nie sú – predstaví ich kap. 36. Spustená rešerš epilógu.
