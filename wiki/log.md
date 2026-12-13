@@ -316,3 +316,4 @@
 - 2026-12-13 · Autor schválil jemnú redakciu hlasu č. 2 (kap. 24 – 36, body 1 – 4, scény bez zmeny); spustený pilot na kap. 34 (protokoly vo wiki/kontroly/hlas-redakcia-2/).
 - 2026-12-13 · Pilot kap. 34 schválený; jemná redakcia č. 2 spustená na kap. 24 – 29 (1. vlna), potom 30 – 33, 35, 36; register tvarov wiki/kontroly/hlas-redakcia-2/tvary.md.
 - 2026-12-13 · Jemná redakcia hlasu č. 2 hotová (kap. 24 – 36): ~55 rozdelených odsekov, ~40 obmenených tikov, ~30 presunutých citácií, 5 otázok; premeranie: odseky kratšie, veta a profil funkčných slov bez zmeny. Kniha 581 strán.
+- 2026-12-13 · Drobnosti po redakcii č. 2 opravené: kap. 24 (2× „Koľko…, sa nevie“), kap. 27 („v oboch táboroch kus pravdy“), kap. 30 (druhý „Rozhodujúci obrat“ → „Zlom“), kap. 35 (2× „ako sme videli pri“); návrat k cisárovi Wu ostal len v závere kap. 35.
