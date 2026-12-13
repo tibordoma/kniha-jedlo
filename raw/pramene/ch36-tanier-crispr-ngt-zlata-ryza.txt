@@ -1,0 +1,33 @@
+Nové šľachtenie: prvá CRISPR potravina, pravidlá EÚ pre NGT, Zlatá ryža
+
+Prameň A: Emily Waltz, „GABA-enriched tomato is first CRISPR-edited food to enter market“, Nature Biotechnology 40 (2022), 9–11, online 14. 12. 2021, doi:10.1038/d41587-021-00026-2. URL: https://www.nature.com/articles/d41587-021-00026-2 ; plný text prebratý v Scientific American 24. 12. 2021: https://www.scientificamerican.com/article/crispr-edited-tomatoes-are-supposed-to-help-you-chill-out/ (stiahnuté 2026-12-13)
+Doslovne:
+„Genome-edited food made with CRISPR–Cas9 technology is being sold on the open market for the first time. Since September, the Sicilian Rouge tomatoes, which are genetically edited to contain high amounts of γ-aminobutyric acid (GABA), have been sold direct to consumers in Japan by Tokyo-based Sanatech Seed.“
+Hiroshi Ezura (Sanatech, Univ. Tsukuba): „“GABA is a famous health-promoting compound in Japan. It’s like vitamin C,”“
+„… first tested the appetite of consumers in Japan for the genome-edited fruit in May 2021 when it sent free seedling CRISPR-edited tomato plants to about 4,200 home gardeners … Japan’s regulators approved the tomato in December 2020.“
+„… they disabled a gene that encodes calmodulin-binding domain (CaMBD). Removal of CaMBD enables increased activity of the enzyme glutamic acid decarboxylase, which catalyzes the decarboxylation of glutamate to GABA …“
+„… contain about four to five times more GABA than their conventional counterpart, Ezura says.“
+Skepsa: „“There’s no consensus” on the health benefits of consuming GABA …“ (Renger Witkamp, Wageningen); systematický prehľad 2020: „“There is limited evidence for stress and very limited evidence for sleep benefits of oral GABA intake.”“
+„… such crops aren’t being called “GMOs” … Instead, they’re dubbed “genome-edited.” This change in nomenclature alone seems to have quelled a lot of the backlash …“
+
+Prameň B: Nariadenie Európskeho parlamentu a Rady (EÚ) 2026/1388 zo 17. júna 2026 o rastlinách získaných určitými novými genomickými technikami a ich produktoch …, Ú. v. EÚ L, 26. 6. 2026. URL: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601388 (stiahnuté 2026-12-13)
+Doslovne (EN):
+Čl. (záverečný) „This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 17 July 2028. However, Articles 29, 30 and 31 shall apply from 16 July 2026.“
+Príloha I (kritériá rovnocennosti s konvenčnými rastlinami, cielená mutagenéza): „substitution or insertion of no more than 20 nucleotides; deletion of any number of nucleotides. The number of those genetic modifications does not exceed a limit of three for each protein-coding sequence …“
+Čl. 10 ods. 1: osivo NGT-1 „shall bear a label with the indication ‘NGT-1’ …“
+Odôvodnenie 83: „The use of category 1 NGT plants should therefore be prohibited in organic production until such further consideration takes place.“
+Odôvodnenie 57: rastliny tolerantné voči herbicídom „should be excluded from category 1 status …“
+Odôvodnenie 89: kategória 2 ostáva pod pravidlami GMO, štáty môžu jej pestovanie obmedziť alebo zakázať.
+Priebeh (podľa USDA FAS GAIN 2026 a Osborne Clarke, cez vyhľadávač): Rada prijala 21. 4. 2026, Parlament definitívne 17. 6. 2026. [Slovenská verzia názvu nariadenia – NEOVERENÁ, v texte opísať]
+Pre text: v EÚ teda prvé „CRISPR plodiny bez nálepky GMO“ najskôr od leta 2028; na obale potravín sa NGT-1 neoznačuje, osivo áno; v bio zakázané.
+
+Prameň C: Donald Danforth Plant Science Center (cez EurekAlert!), „Golden Rice Approved for Commercial Propagation in the Philippines“, 26. 7. 2021. URL: https://www.eurekalert.org/news-releases/923503
+Doslovne: „Dr. John C. de Leon, executive director of the Department of Agriculture (DA) Philippine Rice Research Institute (PhilRice), announced that a biosafety permit for propagating the Golden Rice was issued on July 21, 2021.“ „This biosafety approval of Golden Rice is the first authorization for commercial propagation of a genetically engineered rice in South and Southeast Asia.“ „… a one-cup portion of cooked Golden Rice contains enough beta-carotene to meet 30 to 50 percent of the estimated average requirement of vitamin A for children aged 6 months to 5 years …“ „… food safety approvals in Australia, New Zealand, Canada, the U.S., and the Philippines.“
+
+Prameň D: Philstar, „CA halts planting of Golden Rice, Bt eggplant“, 24. 4. 2024. URL: https://www.philstar.com/headlines/2024/04/24/2350079/ca-halts-planting-golden-rice-bt-eggplant
+Doslovne: „The Court of Appeals (CA) has ordered a halt to the commercial propagation of Golden Rice and Bt Eggplant, citing their potential risks to the environment and public health.“ „The appellate court granted the privilege of Writ of Kalikasan to the Magsasaka at Siyentipiko para sa Pag-unlad Agrikultura (MASIPAG), Greenpeace Southeast Asia-Philippines and others …“ „The CA said the petitioners were able to prove that the adverse health and ecological effects of the Golden Rice and Bt Eggplant projects, while scientifically plausible, are uncertain.“ „The appellate court applied the precautionary principle … due to the lack of “full scientific certainty” on the effects – good or bad …“
+
+Prameň E: Philstar, „Lift ban on Golden Rice, High Court urged“, 10. 11. 2024. URL: https://www.philstar.com/business/2024/11/10/2398904/lift-ban-golden-rice-high-court-urged
+Doslovne: PhilRice podala na Najvyšší súd „petition for review on certiorari“; „Golden Rice, which is locally branded as Malusog Rice“; „In 2023, PhilRice expanded the cultivation of Malusog Rice to 117 hectares across 18 provinces …“
+Stav 2025/2026: podľa správy USDA (cez Manila Bulletin 2. 12. 2025, vyhľadávač; mb.com.ph vracia 403) Najvyšší súd vec ešte posudzoval; rozhodnutie z 2026 som NENAŠIEL. V texte: „Súd v apríli 2024 pestovanie zastavil a spor ešte neskončil.“
+[Obhajcovia: goldenrice.org – „estimated 100,000 avoidable child deaths per year“ – advokačné číslo, nepoužiť ako fakt.]

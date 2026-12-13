@@ -1,0 +1,31 @@
+PRAMENE: IRRI a IR8; CIMMYT – história. Stiahnuté 2026-12-13 (curl, UA kniha-jedlo-research/1.0).
+
+=== 1) Rice Today (IRRI), „The brains and brawn behind IR8“ (bez dátumu na stránke; séria k 50. výročiu IR8, 2016) ===
+URL: https://ricetoday.irri.org/the-brains-and-brawn-behind-ir8/
+Dr. Robert Chandler was appointed by the Rockefeller and Ford Foundations to be IRRI’s first director general and charged with a mission to develop higher-yielding rice varieties in the face of famine in Asia. In the final analysis, he was certainly the right person at the right place and right time to get the ball rolling for rice research in the early 1960s.
+During that 1960 trip, Jennings and Sterling Wortman, a plant geneticist for Rockefeller Foundation (see below), who later became IRRI’s associate director, traveled across Asia in 1960, looking at rice varieties, meeting rice scientists, and interviewing prospective trainees and staff for the new IRRI. In India, they saw Taichung Native 1 (TN1), a Taiwanese variety that was actually the first semidwarf variety in the tropics, grown mostly in Taiwan. Having Dee-geo-woo-gen (DGWG) as the dwarf parent (as did the future IR8), TN1 yielded much better than tall varieties, but was highly susceptible to major disease and insect pests. So, there was still a great need to develop a much better semidwarf variety.
+Jennings and Akiro Tanaka, IRRI’s first plant physiologist (see below), conceptualized the traits of a semidwarf rice plant and systematically studied the causes, and effects, of lodging during IRRI’s first 3 years. By then, the 38 crosses made using the materials, which might emulate the required traits, including the Peta x DGWG cross, had been made. Ultimately, Jennings discarded the tall, late-maturing plants from the Peta-DGWG cross and others and saved only short, early-maturing plants. (See more details about this in the introduction, IR8, a rice variety for the ages.)
+From the third (F3) generation, Beachell selected 298 of the best individual plants. Seeds from each plant were sown as individual “pedigree rows”—the fourth (F4) generation. He selected from row 288, a single plant—the third one—and he designated it to be IR8-288-3. Its seeds, the fifth generation (F5), were grown to produce the basic IR8-288-3 seed stock. IR8-288-3 was eventually named as variety IR8.
+In a 1994 video, Beachell confessed tongue-in-cheek that he was foolish enough to actually eat IR8, but that he wanted to eat it right out of the pot. “I didn’t want it to set around very long because it would get hard and would indeed scratch the throat,” he said. “But cooking and milling quality were secondary; the main thing was production at the time.”
+Mr. Rodolfo ‘Rudy’ Aquino
+Mr. Rodolfo ‘Rudy’ Aquino, a 25-year-old research assistant at the time on IRRI’s national staff, worked with Peter Jennings in 1962 to come up with a list of 38 crosses including both short- and tall-statured materials from Taiwan, Indonesia, and elsewhere.
+During the 1966 dry season, Dr. S.K. De Datta, a young Indian agronomist who had joined IRRI in early 1964, demonstrated IR8’s yield potential. He examined the variety’s fertilizer response, along with other varieties. “We wanted to determine maximum yields under the best management possible,” he said.
+De Datta was amazed when he harvested the trials in May. IR8 averaged 9.4 tons per hectare, yielding as high as 10.3 tons per hectare in one trial. Average yields in the Philippines then were about 1 ton per hectare. “The IR8 yield data were the most exciting thing that ever happened to me,” recalled De Datta who spent 28 years at IRRI an IRRI agronomist and principal scientist (1964-92).
+
+=== 2) Wikipédia (en), IR8 – sekundárne, na kontrolu dátumov ===
+URL: https://en.wikipedia.org/wiki/IR8 (raw 2026-12-13)
+„IR8 was the eighth of 38 crossbred rice varieties in a 1962 experiment by IRRI.“ – „a cross of Peta, a high yield rice variety from Indonesia, and Dee-geo-woo-gen (DGWG), a dwarf variety from Taiwan.“ – „In November 1966, IR8 was introduced in the Philippines and India.“ – gén semidwarf-1 (sd-1) kóduje enzým biosyntézy giberelínu (Hedden 2003).
+
+=== 3) Gaud 1968 (pozri ch36-gaud-1968-green-revolution.txt) o IR8: ===
+„It matures quickly, allowing for two - sometimes three - crops in a single year. Some call it the "miracle rice".“
+
+=== 4) Borlaug, Nobelova prednáška 1970 (pozri ch36-borlaug-nobel-1970.txt): ===
+„the International Rice Research Institute (IRRI) at Los Baños, the Philippines, in 1960 … jointly financed by the Ford and Rockefeller Foundations in collaboration with the government of the Philippines.“ Gaud uvádza 1962 (= otvorenie).
+
+=== 5) CIMMYT, „Our history“ ===
+URL: https://www.cimmyt.org/about/our-history/
+CIMMYT grew out of a pilot program sponsored by the Mexican government and the Rockefeller Foundation in the 1940s and 50s and aimed at raising farm productivity in Mexico.
+Under the scientific leadership of Norman E. Borlaug, the program developed higher yielding wheat varieties that were more resistant to diseases and provided stable yields in changing conditions for developing countries.
+These varieties helped Mexico attain self-sufficiency in wheat production in the 1950s. In the 1960s and 70s, the same varieties helped India and Pakistan to stave off famine and produce record harvests. 
+In 1970, Borlaug, who was leading wheat research at CIMMYT, received the Nobel Peace Prize for his contributions to the Green Revolution.
+Over the years since its official establishment in 1966, CIMMYT has built upon this strong legacy of award-winning work.

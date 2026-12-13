@@ -1,0 +1,49 @@
+PRAMENE: Podzemná voda v Pandžábe – CGWB (cez PIB), Down To Earth 2026, Rodell et al. 2009, Karam Singh 2009.
+Stiahnuté: 2026-12-13 (curl, UA kniha-jedlo-research/1.0). cgwb.gov.in počas rešerše neodpovedal (connection reset) – údaje CGWB len cez tlačovú správu PIB a tlač.
+
+=== 1) PIB, Ministry of Jal Shakti, 18. 12. 2025 (písomná odpoveď v Lok Sabhe, minister Raj Bhushan Choudhary) – National Compilation of Dynamic Ground Water Resources of India 2025 ===
+URL: https://pib.gov.in/PressReleasePage.aspx?PRID=2206073
+Dynamic Ground Water Resources of the country are being annually assessed, jointly by Central Ground Water Board (CGWB) and State Governments. As per the 2025 assessment, the total Annual Ground Water Recharge in the country is 448.52 Billion Cubic Meter (BCM) and the Annual Extractable Ground Water Resources is estimated as 407.75 BCM. The Further, total Annual Ground Water Extraction of the entire country for the year 2025 has been assessed as 247.22 BCM. Based on this, the Stage of Ground Water Extraction (SoE), which is a measure of Annual Ground Water Extraction for all uses (irrigation, industrial and domestic uses) over Annual Extractable Ground Water Resource is worked out to be 60.63% for the country as a whole.
+Regarding categorization of units in terms of their stage of ground water extraction, out of the total 6762 Assessment Units (Blocks/Taluks/Mandals) in the country, 730 (10.80%) units have been categorized as ‘Over- exploited’ indicating ground water extraction exceeding the annually replenishable ground water recharge. Further, 201 units (2.97 %) have been categorized as ‘Critical’, 758 units (11.21 %) as ‘Semi-critical’ and 4946 units (73.14 %) are in ‘Safe’ category. Additionally, 127 assessment units (1.88%) are categorized as ‘saline’. State/UT-wise details are provided in Annexure -I. 
+Annexure-I, STATE-WISE GROUND WATER RESOURCES OF INDIA, 2025 – riadok Punjab (stĺpce: Total Annual Ground Water Recharge BCM | Annual Extractable GW Resource BCM | Annual GW Extraction for all uses BCM | Stage of Ground Water Extraction %): Punjab 18.60 | 16.80 | 26.27 | 156.36
+Kategórie (CGWB): Safe ≤ 70 %, Semi-Critical 70–90 %, Critical 90–100 %, Over-Exploited > 100 %.
+Annexure-III (post-monsoon 2024 vs. priemer 2019–2023), Pandžáb: analyzovaných 174 studní; stúpanie 43 (24,7 %), pokles 131 (z toho 0–2 m: 74 = 42,5 %; 2–4 m: 30 = 17,2 % …) – čítané z tabuľky, overiť.
+
+=== 2) Down To Earth (2026), „Punjab’s groundwater crisis: 52% more groundwater extraction than annual availability, canals being sought as a solution“ ===
+URL: https://www.downtoearth.org.in/water/punjabs-groundwater-crisis-52-more-groundwater-extraction-than-annual-availability-canals-being-sought-as-a-solution
+While the groundwater crisis in Punjab has shown some signs of improvement, the state’s groundwater situation remains critical. According to the latest report, Dynamic Groundwater Resource Assessment, prepared by a 10-member committee in the state, the number of over-exploited groundwater blocks in Punjab has declined from 115 to 110 in the last two years. Despite this, about 72 per cent of the state’s 153 assessed blocks still fall in the critical category.
+According to the latest assessment, Punjab recharges approximately 19.14 billion cubic metres (BCM) of groundwater each year. Of this, 17.29 BCM is considered available for annual withdrawal, but in 2025-26, 26.32 BCM of groundwater was extracted from the state. This means that Punjab is extracting approximately 52 per cent more than the annual groundwater available for withdrawal. Meanwhile, the total level of groundwater exploitation in the state stood at 152.22 per cent.
+Agriculture plays a major role in this massive groundwater withdrawal. 24.95 BCM of groundwater was extracted for irrigation alone. This clearly indicates that Punjab’s groundwater crisis is primarily linked to agricultural irrigation systems. In this latest assessment, Punjab’s 153 groundwater assessment blocks have been divided into four categories. According to this report, 110 blocks in Punjab have been classified as over-exploited, 6 as critical, 17 as semi-critical, and 20 as safe.
+Thus, only 20 blocks in the state are in the safe category, while 116 blocks are either over-exploited or critical. However, the assessment has also revealed a positive change. The pace of groundwater exploitation has slowed in 95 assessed blocks compared to earlier. Media reports, citing this latest assessment report, state that to address the groundwater crisis, Punjab is emphasising the need to increase canal-based irrigation. The new assessment considers recharge from canals and surface water as an important component of groundwater balance.
+
+=== 3) Rodell, Velicogna, Famiglietti, „Satellite-based estimates of groundwater depletion in India“, Nature 460 (2009), 999–1002, doi:10.1038/nature08238 (PubMed 19675570) – abstrakt doslovne ===
+Groundwater is a primary source of fresh water in many parts of the world. Some 
+regions are becoming overly dependent on it, consuming groundwater faster than 
+it is naturally replenished and causing water tables to decline unremittingly. 
+Indirect evidence suggests that this is the case in northwest India, but there 
+has been no regional assessment of the rate of groundwater depletion. Here we 
+use terrestrial water storage-change observations from the NASA Gravity Recovery 
+and Climate Experiment satellites and simulated soil-water variations from a 
+data-integrating hydrological modelling system to show that groundwater is being 
+depleted at a mean rate of 4.0 +/- 1.0 cm yr(-1) equivalent height of water 
+(17.7 +/- 4.5 km(3) yr(-1)) over the Indian states of Rajasthan, Punjab and 
+Haryana (including Delhi). During our study period of August 2002 to October 
+2008, groundwater depletion was equivalent to a net loss of 109 km(3) of water, 
+which is double the capacity of India's largest surface-water reservoir. Annual 
+rainfall was close to normal throughout the period and we demonstrate that the 
+other terrestrial water storage components (soil moisture, surface waters, snow, 
+glaciers and biomass) did not contribute significantly to the observed decline 
+in total water levels. Although our observational record is brief, the available 
+evidence suggests that unsustainable consumption of groundwater for irrigation 
+and other anthropogenic uses is likely to be the cause. If measures are not 
+taken soon to ensure sustainable groundwater usage, the consequences for the 
+114,000,000 residents of the region may include a reduction of agricultural 
+output and shortages of potable water, leading to extensive socioeconomic 
+
+=== 4) Karam Singh, „Act to Save Groundwater in Punjab: Its Impact on Water Table, Electricity Subsidy and Environment“, Agricultural Economics Research Review 22 (Conference Number), 2009, s. 365–386 ===
+URL: https://ageconsearch.umn.edu/record/57482/files/6-Karam-Singh.pdf
+Doslovne (s. 365–366): „The rate of fall in water table per year was 18 cm during 1982-87; it increased to 42 cm during 1997-2002 (Hira et al., 2004) and further to 75 cm during 2002-06 (Singh, 2006).“
+„The area under rice in Punjab increased from 1182 thousand hectares in 1980-81 to 2016 thousand hectares in 1990-91 and further to 2612 thousand hectares in 2000-01. It continues to be around that level since then.“
+„rice remains the more profitable, more stable and less risky crop with assured market and minimum support price.“
+Abstrakt: „“The Punjab Preservation of Sub Soil Water Act” (not to sow paddy nursery before May 10 and not to transplant paddy before June 10) was promulgated as an Ordinance in 2008 and encouraged by the response, it has been changed into an Act in March 2009.“ … „the fall in water table can be checked by about 30 cm, which is about 65 per cent of the long-term falling rate“.
+Z vyhľadávania (NEOVERENÉ, iný článok Karama Singha): stredný Pandžáb – hladina v júni 1973 5,7 m, v júni 2005 14,6 m pod povrchom.

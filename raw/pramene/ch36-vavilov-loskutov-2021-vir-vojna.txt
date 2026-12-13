@@ -1,0 +1,64 @@
+VIR v rokoch vojny – archívna štúdia (hlavný doložený prameň ku scéne). Zostavené 2026-12-13.
+
+== I. G. Loskutov, „Wartime activities of the Vavilov Institute / Деятельность ВИР им. Н.И. Вавилова в годы войны“, Trudy po prikladnoj botanike, genetike i selekcii / Proceedings on Applied Botany, Genetics and Breeding 182 (2), 2021, s. 151 – 162, DOI 10.30901/2227-8834-2021-2-151-162. PDF: https://elpub.vir.nw.ru/jour/article/download/967/444 (stiahnuté 2026-12-13). Anglický text s rusky abstraktom; pramene: archív VIR (Rozkazy a smernice 1945, Osobné spisy 1942, Dokumenty N. R. Ivanova 1945, Vedecká správa 1945), zborník „V osaždennom Leningrade“ (1969), Pavlov 1967. Autor je historik VIR (vedúci oddelenia ovsa, raže a jačmeňa). ==
+
+-- Abstrakt (ru/en, s. 151) --
+„Этот героизм стоил жизни более 20 специалистам и ученым.“ / „This heroism cost more than 20 experts and scientists their lives.“
+
+-- Evakuácia (s. 152 – 153) --
+„When the Government decreed evacuation of the Institute’s staff (100 employees with their families), the Oktyabrskaya Railway allocated two standard cars and one open freight car for the collection of seeds.“
+Prvá zásielka (ručná batožina): „about 20,000 accessions from the collection: 100 grains for a cereal crop accession, and from 50 to 200 seeds for each of the other crops. They were packed in 100 soft parcels, 2 kg each.“ Druhá: „over 100,000 accessions, 20–50 g each; they were packed in 300 double-wall containers with a total weight of 5 metric tons.“
+Evakuácia naplánovaná na 25. 8. 1941; 27. 8. Nemci prerušili poslednú trať, 8. 9. 1941 sa kruh uzavrel, zamestnanci sa vrátili. Otvorený vagón so semenami ostal na vedľajšej koľaji.
+Komisár VASChNIL pre poľnohospodárske ústavy bol Isaj Izrailevič Prezent (Lysenkov ideológ): „he left Leningrad at the first opportunity. He did not take any part in saving the seeds of VIR’s invaluable collection.“
+Po neúspešnej evakuácii (s. 153): „A team of 10–12 people daily removed up to 3,000–4,000 boxes from the racks, tying them together into 400–500 packs. ... Wheat accessions were the first to be handled – over 20,000 boxes ... All in all, up to 100,000 boxes with seeds of those crops were tied together.“ „Over 3,000 boxes from 40 rooms in the entire building were moved to 16 rooms on the second floor, away from cold and burglars.“
+
+-- Zemiaky z Pavlovska (s. 153 – 154) --
+„In 1941, most of them (6,000) were planted in the fields of Pavlovsk Experiment Station of VIR, 30 km from Leningrad. ... The Institute’s researchers A. Ya. Kameraz and O. A. Voskresenskaya organized potato harvesting in as short time as possible, so that each accession was harvested separately. They managed to collect 1–2 bushes of each accession out of 6,000 planted ones“. Kameraz vyžiadal vojenskú dopravu do sídla na Isakijevskom námestí; „completed a few days before the complete occupation of Pavlovsk“.
+→ V Pavlovsku sa zemiaky pod paľbou ZBIERALI (august – september 1941), nie sadili.
+
+-- Režim v budove (s. 154) --
+Služobná miestnosť na 2. poschodí Herzenovej 44 (dnes izba č. 12 oddelenia ovsa, raže a jačmeňa): liatinová piecka, stôl, reproduktor, mestský telefón, dve poľné postele, pohovka, desať stoličiek. Denník: poplachy, zásahy bômb, „the state of 16 rooms where the collection was locked under a wax seal“.
+„The rooms where the accessions were stored were sealed. Groups of 3-4 people were allowed to enter and work there. The keys were kept in a safe by the superintendent K. A. Panteleyeva. ... Once a week, on-duty overseers, in the presence of the chief keeper R. Ya. Kordon, opened the doors of the rooms and the basement and checked the condition of the boxes.“
+Vedúci leningradskej skupiny: R. Ja. Kordon, K. A. Panteleieva, G. N. Reiter (bývalý pohraničník OGPU, šéf kádrov a straník).
+Eichfeld (riaditeľ po Vavilovovi) v správe: „the temperature in the laboratories dropped to –15–20°C“ (s. 152; v texte omylom „In August 1940“).
+
+-- Prvé obete (s. 156) --
+Nov. 1941: domovník Grigorij Iljič Goleniščev – prvá obeť ostreľovania. „On November 11, 1941, Pavel Pavlovich Gusev, an adviser at VIR and former personal secretary of N. I. Vavilov, died of exhaustion.“ V ten istý deň bibliografka Marija Parfinievna Dmitričevová; 23. 11. Jelizaveta Nikolajevna Vojková (zást. vedúcej knižnice).
+„In the very first fall of the siege, the Institute lost more than 30 researchers: some died from bombing, some from dystrophy, or perished at the front.“
+„January and February were the most difficult months ... when temperatures dropped to record levels – 36–40°C (In the besieged Leningrad…, 1969).“ ← POZOR: absolútne minimum Petrohradu je −35,9 °C (1883); v januári 1942 priemer −18,7 °C, v niektoré dni −30 až −35 °C (ru.wiki Klimat Sankt-Peterburga). Údaj −36 až −40 je prehnaný, nepoužiť.
+„the daily ration (for dependents and employees) per card reached only 125 g of bread mixed in half with bran.“
+Budova nebola zasiahnutá: oproti bolo nemecké veľvyslanectvo (Herzenova 41) a hotel Astoria; „where Hitler, according to unconfirmed reports, planned to celebrate the occupation of Leningrad“ – sám autor označuje za nepotvrdené.
+21. 12. 1941 prof. Jevgenij Vladimirovič Wulff (herbár) zabitý črepinou granátu.
+
+-- Potkany a mráz (s. 157) --
+„In the winter of 1942, hordes of mice and rats gathered in the Institute’s building at 44 Herzen Street. All protective measures against rodents did not save the day. Rats began to enter the premises, throw off the metal boxes with seed accessions from the shelves, and eat the grain and seeds. In this grave situation, the weakened employees decided to remove the remaining boxes from the shelves, tie them into bundles and install the bundles between the shelves. The work on tying the boxes and stacking the packs proceeded in the frozen rooms of the Institute under the scanty light of kerosene lamps, since the windows were boarded up with plywood instead of glass broken by shelling“. „Three to five employees were on duty 24 hours every day. In the spring of 1942, there were several thefts of seeds. Thieves broke into the rooms through the boarded windows, but the losses were insignificant.“
+N. R. Ivanov (dokumenty 1945): „On damp frosty days, the columns of St. Isaac’s Cathedral gleamed beautifully from hoarfrost; on those days the metal boxes were covered with frost, giving light to the rooms in which the collection was kept. Such a picture could be observed on cold and humid days during the three winters of the siege of Leningrad. The germination of seeds in the collection reduced from dampness...“ ← najlepší doložený obraz pre scénu.
+Tamže: povinnosť čistiť ulicu a časť námestia od snehu, zhadzovať sneh zo strechy, voziť ho na saniach k Mojke – „a very difficult task for dystrophic people“.
+
+-- Mŕtvi (s. 157 – 158), poradie a dátumy podľa Loskutova --
+„On December 27, 1941, Aleksandr Gavrilovich Shchukin, an associate researcher of the collection of industrial and forage crops, a peanut expert, died of emaciation at his writing desk.“
+5. 1. 1942 Nikolaj Petrovič Leontievskij (agrometeorológ). [Loskutov 2025: 3. januára]
+„On January 9, 1942, Dmitry Sergeyevich Ivanov, a senior researcher and the head of the rice section, died of exhaustion in his office. He had worked at VIR since 1938. ... In the past, he had been a warrant officer in the engineering troops of the Russian Army. During the Civil War, he served in the Red Army as a divisional engineer. ... awarded the Order of the Red Banner ... After his death, an inventory was made in his office, and several thousand packages with rice seeds were found – dying from starvation, he had saved them at the cost of his own life“.
+12. 1. 1942 Georgij Karlovič Kreyer (liečivé rastliny) „died from hunger in his office“; v ten istý deň Alexander Jakovlevič Moliboga (agrometeorológ, v 30. rokoch represovaný).
+16. 1. 1942 Georgij Viktorovič Heintz (Gejnc), vedúci knižnice.
+„In January, Lydia Mikhailovna Rodina, an associate researcher and keeper of the oat collection, died of hunger in the room where the oat collection was stored (In the besieged Leningrad…, 1969).“ ← meno je LIDIJA, nie Lilija.
+Začiatok 1942: Georgij Vladimirovič Kovalevskij, Nikolaj Nikolajevič Lichvonen, Anisija Ivanovna Malginová (archív), prof. Samuil Abramovič Egiz (tabak, čaj), Andrej Ivanovič Bajkov (šofér, Vavilovov sprievodca na výpravách 1935 – 1937).
+„Many other employees (M. Shcheglov, A. Korzun and others) also starved to death at their workplaces. They were slowly dying of starvation, but did not use the grain and seeds of rice, pea, maize and wheat accessions to mitigate their hunger.“
+Evakuácia 17. 2. 1942 cez Ladogu: „three VIR’s employees died on the way, having in their meager luggage packages with seeds“; pšeničiar M. M. Jakubciner prežil „with a small bag of unique wheat accessions from the VIR collection saved on his chest“. 14. 4. 1942 Grigorij Alexandrovič Rubcov (hruškár): „On his chest a small bag was found: it contained seeds“.
+Ďalší: 15. 3. 1942 účtovníčka E. I. Dmitrijevová, 22. 3. M. N. Lavrovová, 14. 4. Serafima Arsenievna Ščavinská.
+
+-- Zemiaky v pivnici (s. 158 – 159), V. S. Lechnovič v zborníku „V osaždennom Leningrade“ (1969), s. 133 – 134 --
+„The task turned out to be very difficult. We had to protect the tubers from rats, frosts, and starving people. For greater safety, I began to seal the basement and close it with three different locks. I bound the door with iron. However, petty thefts could not be avoided... Twice a day, despite severe exhaustion, I made my way from my home on Nekrasova Street, where I lived, to St. Isaac’s Square, where the collection was kept, and each one-way trip took about an hour and a half... ... In any case, the temperature in the premises never dropped below zero.“
+„VIR’s employees preserved the unique collection of 6,000 potato accessions, which weighed about 2 metric tons. Only one cultivar, ‘Tesma’, was lost.“
+Marec 1942: lietadlom do Krasnoufimska „about 40,000 seed packages, weighing half a ton, and a full duplicate set of potato accessions“ (odviezol Jan Janovič Virs).
+Telegram Eichfelda z Krasnoufimska Panteleievovej a Reiterovi: „Spare nothing to support people.“
+
+-- Hrášok a jar 1942 (s. 159) --
+Proti skorbutu klíčky hrachu: 40 kg semien z reprodukcií, klíčené v izbe č. 12 (jediná teplá, +10 až +16 °C), „The daily consumption was 30 sprouted peas per person“.
+Sadenie zemiakov 1942: sovchoz Lesnoje (Lechnovič) a sovchoz Zelenstroja na Vyborgskej strane (Voskresenská); „The planting of potatoes was finished only on June 22“; Lechnovič strážil pole 38 nocí. Riaditeľ kvetinárstva A. F. Nikitin: „And you didn’t touch it, didn’t eat it, did you?“ V auguste nemecký granát rozbil sklenník s juhoamerickými odrodami.
+Obilie: sovchoz Predportovyj, „Under gunfire, they started replanting 200 early-ripening varieties“ na 250 m² (N. R. Ivanov; v štúdii raz k jari 1942, raz k jari 1943).
+
+-- Bilancia (s. 160 – 161) --
+Pavlov (splnomocnenec GKO pre zásobovanie, 1967, s. 153): „the Institute of Plant Industry (and not only it) was lost in the commotion of the wartime days. ... they could have disposed of the collection at their own discretion, and no one would have make them responsible if the seed accessions had died“.
+„according to the data of the Extraordinary State Commission, the Institute lost about 40,000 accessions of the collection.“ Nacisti odviezli z Puškina (Detskoje Selo) 10 000 vzoriek a 66 000 kvetín; stopy po vzorkách sa po vojne v Nemecku (Gatersleben) nenašli.
+Kordon po prelomení blokády: „All work was carried out under the slogan of preserving the collection. The rest of the issues were considered secondary.“

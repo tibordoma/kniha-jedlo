@@ -1,0 +1,46 @@
+U nás: Génová banka SR (NPPC – VÚRV Piešťany), šľachtiteľské stanice, staré odrody, Mendel
+
+Prameň A: VÚRV Piešťany (NPPC), „Génová banka Slovenskej republiky“. URL: https://www.vurv.sk/pracoviska/vyskumny-ustav-rastlinnej-vyroby-vurv-piestany/genova-banka-slovenskej-republiky (stiahnuté 2026-12-13; stránka uvádza Národný program 2015 – 2019 a stav k 31. 12. 2015 – zastaraná)
+Doslovne:
+„Génová banka SR vznikla v roku 1996 ako účelové technické zariadenie pre strednodobé a dlhodobé uchovávanie semien genetických zdrojov rastlín (ďalej GZR) v životaschopnom stave.“
+„Vzorky semien v Génovej banke SR sú uchovávané v základnej kolekcii a v aktívnej kolekcii. V základnej kolekcii sú vzorky semien uskladňované pri teplote -17 °C na dobu 50 rokov a viac, v závislosti od životaschopnosti uloženého semena. V aktívnej kolekcii sú uskladnené duplicitne semenné vzorky pri teplote 0 až 4 °C. Okrem toho je z bezpečnostných dôvodov z najcennejších vzoriek vytvorená tzv. bezpečnostná kolekcia v Génovej banke VÚRV v.v.i. Praha-Ruzyně v Českej republike. K 31. 12. 2015 bolo v Génovej banke SR uskladnených v aktívnej kolekcii 18 268 vzoriek, v základnej kolekcii 3 884 vzoriek a v bezpečnostnej kolekcii v ČR 3 884 vzoriek semien.“
+„… sa podieľa okrem pracovísk VÚRV i ďalších 20 cudzích riešiteľských pracovísk, ktoré evidujú celkom 22 152 genotypov rastlín.“
+
+Prameň B: Erika Zetochová, „Manažment genetických zdrojov rastlín a aktivity génovej banky v roku 2018“, Genofond (informačný spravodajca NPPC-VÚRV) 22 (2018), č. 1–2, s. 5–6. URL: https://zenodo.org/records/4315103/files/Genofond_2018.pdf (stiahnuté 2026-12-13)
+Doslovne:
+„Génová banka ako jediné špeciálne zariadenie tohto druhu na Slovensku …“
+„… sme v Génovej banke SR zabezpečili uchovávanie 181 kolekcií genetických zdrojov rastlín. V centrálnej databáze GRISS je evidovaných 27085 pasportných údajov …“
+„Ku koncu roka sa v kolekciách génovej banky nachádza 23056 položiek, pričom v aktívnej kolekcii je 18945 a v základnej kolekcii 4111 semenných vzoriek genetických zdrojov.“
+„… 429 vzoriek v základnej kolekcii, ktoré boli uložené desať rokov pri -17 °C …“
+„Do bezpečnostnej kolekcie v Génovej banky Praha Ruzyňe sme doteraz uložili spolu 3932 genetických zdrojov.“ „Česká bezpečnostná kolekcia z Génovej banky Praha Ruzyňe uchovávaná v Génovej banke SR tvorí 2520 vzoriek.“ [vzájomná výmena bezpečnostných kópií s Prahou – pekný detail]
+„V poľnej kolekcii je udržiavaných celkom 97 genetických zdrojov viniča, 106 genetických zdrojov marhúľ, 117 genetických zdrojov broskýň a 42 genetických zdrojov čerešní. V in vitro podmienkach je uchovávaných 75 klonov z 11 odrôd chmeľu obyčajného a 599 výhonkových kultúr ľuľka zemiakového.“
+„… navštívilo Génovú banku SR 18 exkurzií zo škôl, univerzít a rôznych inštitúcií, spolu 298 účastníkov …“ [verejnosti nie je otvorená ako múzeum; exkurzie po dohode – NEOVERENÉ pre dnešok]
+Novší súhrnný počet (2025/2026) som NENAŠIEL – v texte: „vyše dvadsaťtritisíc vzoriek (2018)“.
+
+Prameň C: TASR (teraz.sk), „Matečná odovzdala semená slovenských rastlín do Svetovej génovej banky“, 22. 10. 2019. URL: https://www.teraz.sk/ekonomika/matecna-odovzdala-semena-slovenskych/425667-clanok.html (rovnaký text SITA, 22. 10. 2019)
+Doslovne:
+„Od dnešného dňa tak má Slovensko vo Svetovej génovej banke uložených 630 vzoriek našich pôvodných rastlín. Ide napríklad o jačmeň siaty, ovos nahý, pšenicu dvojzrnnú či letnú, pšenicu špaldovú, raž siatu, mak siaty, tritikale, pohánku jedlú, láskavec, proso siate, bôb záhradný, cícer baraní, hrach siaty, šošovicu jedlú a ďalšie.“
+„… celkovou kapacitou 50.000 vzoriek semenných druhov …“
+„Uchovávajú sa tu staré odrody pšenice, jačmeňa a strukovín, ktoré boli na Slovensku vyšľachtené v medzivojnovom období. Vzorky sa skladujú pri teplote -17 stupňov Celzia na obdobie 50 rokov a pri teplote 4 stupne Celzia pre ich ďalšie využívanie.“
+René Hauptvogel (riaditeľ VÚRV): „"Semená poľnohospodársky významných druhov rastlín podliehajú v čase a priestore predovšetkým genetickej erózii, čiže strate niektorých alel a zmene frekvencie ich výskytu v populácii. Mnohé tradične pestované odrody boli vytlačené novšími výkonnejšími odrodami momentálne lepšie prispôsobenými k agroklimatickým podmienkam určitého územia. a preto sme ich stratili - 'erodovali' z bežného pestovateľského sortimentu,"“
+[„Svetová génová banka“ = nepresný názov Svalbardu; Matečnej tvrdenie o „reintrodukcii v Afrike“ semenami zo Svalbardu je NEOVERENÉ (jediný výber bola ICARDA) – nepoužiť.]
+Pozri aj ch36-trezor-slovensko-svalbard.txt (spolu 1 591 vzoriek na Svalbarde k 12/2026; 2022 aj semená jabloní, čerešní a marhúľ z konkrétnych slovenských okresov).
+
+Prameň D: VÚRV, „Stručná história a súčasné zameranie VÚRV“. URL: https://www.vurv.sk/vurv-piestany/strucna-historia-a-sucasne-zameranie-vurv
+Doslovne: „Výskumný ústav rastlinnej výroby v Piešťanoch … bol zriadený Vyhláškou ministra pôdohospodárstva č. 71/1951/ÚV zo dňa 3. 5. 1951 s účinnosťou od 1. 3. 1951 … v Borovciach pri Piešťanoch (od r. 1956 sú sídlom ústavu Piešťany).“ „Organizačne bol ústav v roku 1951 pobočkou Výskumného ústavu rastlinnej výroby v Prahe-Ruzyni …“ 1977: „… bolo k ústavu pričlenených 9 šľachtiteľských staníc …: Sládkovičovo, Solary, Horná Streda, Radošina, Špačince (predtým Borovce), Vígľaš-Pstruša, Malý Šariš, Levočské Lúky a Trebišov.“ Od 1. 1. 2014 súčasť NPPC (Lužianky).
+
+Prameň E: VÚRV, „Výskumno-šľachtiteľská stanica Vígľaš-Pstruša“. URL: https://www.vurv.sk/pracoviska/vyskumny-ustav-rastlinnej-vyroby-vurv-piestany/vyskumno-slachtitelska-stanica-viglas-pstrusa
+Doslovne: „Výskumno-šľachtiteľská stanica (VŠS) Vígľaš - Pstruša (okres Detva) bola založená v roku 1941.“ Odrody: „ozimnej pšenice Vígľašská (1949) … Viglanka (2010) …“, „ozimnej raže Vígľašská (1949)“, „ovsa nahého Detvan (2002), Tatran (2010), Hronec (2012), Važec (2013), Dunajec (2015) a Inovec (2017)“, „jarnej pšenice Slovenka (2016) …“, „ďateliny plazivej Slovenská (1949)“. „Na stanici je umiestnený dlhodobý stacionárny výživársky poľný pokus založený v roku 1957.“
+
+Prameň F: VÚRV, „Výskumno-šľachtiteľská stanica Malý Šariš“. URL: https://www.vurv.sk/pracoviska/vyskumny-ustav-rastlinnej-vyroby-vurv-piestany/vyskumno-slachtitelska-stanica-maly-saris
+Doslovne: „Výskumno-šľachtiteľská stanica (VŠS) Malý Šariš (okres Prešov) bola založená v roku 1953. Hlavnou náplňou činnosti stanice je výskum a novošľachtenie pšenice ozimnej, tritikale a maku siateho …“ Odrody maku: „Dubník (1985), Gerlach (1990), Albín (1991), Magik (1993), Opál (1995), Bergam (1997), Maratón (2000), Major (2002) a Malsar (2002), MS Harlekyn (2018) …“ [spätný odkaz na mak v kap. 29]
+
+Prameň G (stará odroda): CGN Wageningen, záznam CGN04448 „Slovenska 777; Diosecka 777“. URL: https://cgngenis.wur.nl/accessiondetails/CGN04448 (stiahnuté 2026-12-13)
+Údaje: ozimná pšenica, „Breeders variety“, „Country of origin: Slovakia“, „Collection site: Vrbove Region“, „Collecting date: 1921“, „Selection from: Lv Slovack (Fr. Vrbove Region)“ [Lv = landrace]. Tá istá odroda aj v IPK Gatersleben a USDA (GRIN W 1753) podľa vyhľadávača.
+Frančáková & Bojňanská, „Staré genotypy pšenice, zdroj významných kvalitatívnych vlastností“, Journal of Central European Agriculture 2 (2001/2002), URL: https://hrcak.srce.hr/file/24263 – Slovenská 777 medzi odrodami s dobrou kvalitou lepku; aj „Slovenská B“.
+Pre text (opatrne): Slovenská 777 = výber z krajovej pšenice z okolia Vrbového (asi 1921), šľachtená zrejme v Dioseku (dnes Sládkovičovo – podľa synonyma „Diosecká“, NEOVERENÉ); dnes v génových bankách v Holandsku, Nemecku a USA. „Slovenská 200“ – NENAŠIEL som, nepoužiť.
+
+Prameň H (Mendel): Wikipedia (en), „Experiments on Plant Hybridization“, s odkazom na Mendel 1866, Verhandlungen des naturforschenden Vereines in Brünn, Bd. IV für das Jahr 1865, s. 3–47. URL: https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization
+Doslovne (citát z vydania Cosimo 2008): „Mendel's paper "Versuche über Pflanzenhybriden", was read at meetings of the Brunn Natural History Society on 8th February and 8th March 1865, and was published in the Verhandlungen … 4, 1865, which appeared in 1866“.
+Mendelovo múzeum (Masarykova univerzita), web https://mendelmuseum.muni.cz/en (stiahnuté 2026-12-13): „The Mendel Museum invites you to the Augustinian abbey in old Brno. It was here that Gregor Johann Mendel conducted his experiments with peas …“ „You can visit us from Tuesday to Sunday between 10 a.m. and 5 p.m.“ „Garden, apiary and Mendel’s greenhouse“ (prehliadka záhrady, včelína a skleníka). Adresa Mendlovo náměstí 1a, Brno – podľa všeobecných znalostí, NEOVERENÉ na webe.
+Kniha Mendela zatiaľ nespomína (grep ch01 – ch35: len Mendelejev v kap. 30).
