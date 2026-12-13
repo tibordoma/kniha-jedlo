@@ -1,9 +1,9 @@
 # Kapitola 36: Semená budúcnosti: od Vavilova po Borlauga
 
 - Časť: VI. Stôl moderného sveta
-- Stav: plán schválený (2026-12-13), rešerš
+- Stav: napísaná (2026-12-13), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch36.typ`
-- Predchádzajúca: [[kapitoly/kap-35-maso-bez-zvierata]] · Nasledujúca: —
+- Predchádzajúca: [[kapitoly/kap-35-maso-bez-zvierata]] · Nasledujúca: [[kapitoly/epilog]]
 
 ## Z osnovy
 banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
@@ -28,3 +28,16 @@ banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 
 ## Otvorené otázky
 —
+
+## Stav po napísaní (2026-12-13)
+- Rozsah: asi 7 400 slov bežného textu + scéna asi 400; v knihe 20 strán (s. 453 – 472).
+- Podkapitoly (6): Lovec semien: Nikolaj Vavilov a centrá pôvodu plodín · Banka v obliehanom meste: čo je doložené a čo legenda · Pšenica pre Mexiko: Borlaug a zelená revolúcia · Cena úrody: voda Pandžábu a spor o zelenú revolúciu · Trezor v permafroste: Svalbard, Halab a semená na Mesiaci · Tanier zajtrajška: podnebie, staré odrody a nové šľachtenie.
+- Scéna: VIR v zime 1941 – 1942 (inovať, preglejka, potkany, zväzované škatule, pečate, 125 g chleba), smrť D. S. Ivanova 9. 1. 1942.
+- Rámčeky: Ako to funguje (Rht, giberelín, zberový index, sd1 v IR8), Z prameňa (Borlaug, Oslo 1970), Mýtus (miliarda životov – reťaz Easterbrook 1997 → zákon 2006 → Stone 2019), U nás (Génová banka SR Piešťany, Svalbard 2019, Slovenská 777, Malý Šariš a mak), Na cestách (VIR, Svalbard, Wakehurst, Brno), Na zamyslenie (nový tvar: úloha na výpočet – 10 t zrna, 18 strážcov, 125 g), Zhrnutie.
+- Obrázky: 36-01 AI Leningrad, 36-02 mapa centier 1935, 36-03 graf výnosov pšenice 1961 – 2024, 36-04 schéma polozakrpatenej pšenice, 36-05 Vavilov 1933 (LoC), 36-06 Svalbard (Miksu, CC BY-SA 3.0).
+- Stanoviská: strážcovia – rozhodnutie sa dá obdivovať aj spochybniť, nie príbeh svätcov; zelená revolúcia – nebola zázrak ani zločin, ale výmena.
+- Most dnu: kap. 35 sa končí zhrnutím o bunkovom mäse; kap. 36 nadväzuje cez „tanier zajtrajška“ a spätne pri mäse z bioreaktora (EÚ). Spätne: raž (16), klas (2), hnojivá (32), banán (31), glutaman v kombu (19 – 20), mak a ópium (29), pšenica z Karadže (2).
+- Most von: posledná veta – ukrajinská pohánka na Svalbarde (október 2026) „varí sa do kaše a polievok“; k ohňu z kap. 1 sa nevracia (nechané epilógu).
+- IR8 a IRRI predstavené tu (v kap. 3 nie sú).
+- Meno riaditeľa VÚRV: TASR 2019 a seedvault 2022 píšu René, seedvault 2019 Pavol Hauptvogel – v texte bez mena („vysvetľovali v piešťanskom ústave“); overiť u autora.
+- Protokol: [[kontroly/kap-36-pisanie]]. Pramene: [[pramene/semena-vavilov-leningrad]], [[pramene/semena-borlaug-zelena-revolucia]], [[pramene/semena-trezor-vesmir-u-nas]].

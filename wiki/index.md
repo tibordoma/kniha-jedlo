@@ -27,6 +27,7 @@
 - [[kontroly/kap-33-pisanie]] – protokol pisateľa kap. 33 (2026-12-12).
 - [[kontroly/kap-34-pisanie]] – protokol pisateľa kap. 34 (2026-12-13).
 - [[kontroly/kap-35-pisanie]] – protokol pisateľa kap. 35 (2026-12-13).
+- [[kontroly/kap-36-pisanie]] – protokol pisateľa kap. 36 (2026-12-13).
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná, po kontrole časti I)
@@ -64,7 +65,7 @@
 - [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (napísaná)
 - [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (napísaná)
 - [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od kačice z lepku po bunkové mäso (napísaná)
-- [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (osnova)
+- [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (napísaná)
 - [[kapitoly/epilog]] – Epilóg (nečíslovaný): nedeľný obed a návrat k ohňu (zámer)
 
 ## Obrázky
@@ -221,6 +222,8 @@
 - Kap. 33: [[pramene/identita-hummus-unesco]], [[pramene/identita-gulas-pizza-kari]], [[pramene/identita-bibimbap]], [[pramene/identita-u-nas]].
 - Kap. 34: [[pramene/restauracia-michelin]], [[pramene/gastroturistika-instagram]], [[pramene/restauracie-u-nas]].
 - Kap. 35: [[pramene/maso-bez-zvierata-historia]], [[pramene/rastlinne-mlieka-u-nas]], [[pramene/maso-bez-zvierata-moderne]].
+- Kap. 36: [[pramene/semena-vavilov-leningrad]], [[pramene/semena-borlaug-zelena-revolucia]], [[pramene/semena-trezor-vesmir-u-nas]].
+- Epilóg: [[pramene/epilog-nedelny-obed]].
 - Kap. 15: [[pramene/bagdad-cukor-alembik]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
