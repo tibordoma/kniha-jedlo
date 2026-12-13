@@ -88,7 +88,7 @@ Od začiatku 15.~storočia stavali Holanďania na lov sleďov zvláštne lode, k
 
 == Treska z druhého brehu oceánu
 
-V decembri 1497 písal milánsky vyslanec v Londýne Raimondo de Soncino svojmu vojvodovi o Benátčanovi Zoaneovi Cabotovi, ktorý v službách anglického kráľa preplával Atlantik a vrátil sa so správou o novej zemi. Najviac ho zaujalo jedno.
+V decembri 1497 písal milánsky vyslanec v Londýne Raimondo de Soncino svojmu vojvodovi o Benátčanovi Zoanem Cabotovi, ktorý v službách anglického kráľa preplával Atlantik a vrátil sa so správou o novej zemi. Najviac ho zaujalo jedno.
 
 #z-pramena[Raimondo de Soncino, list milánskemu vojvodovi, 18.~decembra 1497, vlastný preklad podľa anglického prekladu, porovnaj @soncino1497][
   Tvrdia, že more je tam plné rýb, takže ich možno chytať nielen sieťou, ale aj košmi, ktoré spustia do vody so závažím z kameňa. Tak som to počul hovoriť samého messera Zoaneho. Tí istí Angličania, jeho spoločníci, hovoria, že by mohli priviezť toľko rýb, že by toto kráľovstvo už nepotrebovalo Island, odkiaľ prichádza veľké množstvo rýb, ktorým sa hovorí stockfish.
@@ -107,7 +107,7 @@ Treska, o ktorej Soncino počul, že sa pri Newfoundlande dá naberať košom, s
 ]
 
 #na-cestach[
-  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v~*Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO @bryggen-unesco, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V~*Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť bacalà alla vicentina. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
+  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v~*Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO @bryggen-unesco, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V~*Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť _bacalà alla vicentina_. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
 ]
 
 #na-zamyslenie[
@@ -120,6 +120,6 @@ Treska, o ktorej Soncino počul, že sa pri Newfoundlande dá naberať košom, s
   - *Sleď* z Baltu sa predával na trhu v~*Skåne* a solil soľou z~*Lüneburgu*. Obchod ovládala *Hanza* s centrom v~*Lübecku*.
   - Nemecký *kontor v Bergene* (asi 1350 – 1754) vymieňal obilie za sušenú tresku zo severu Nórska. V drevených domoch sa nesmelo kúriť, v zime sa žilo v spoločných *schøtstuer*.
   - *Holanďania* lovili sleďa na otvorenom mori z lodí *buizen* a nakladali ho metódou *kaken*. Willem Beukelszoon ju nevynašiel.
-  - Po *Cabotovej* plavbe (1497) sa pri Newfoundlande lovila treska, z ktorej vznikol *bacalhau* a bacalao. *Baskovia* lovili v Labradore aj veľryby.
+  - Po *Cabotovej* plavbe (1497) sa pri Newfoundlande lovila treska, z ktorej vznikol *bacalhau* a *bacalao*. *Baskovia* lovili v Labradore aj veľryby.
   - V roku *1992* sa populácia tresky pri Newfoundlande zrútila a Kanada lov zakázala na vyše tridsať rokov.
 ]
