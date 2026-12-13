@@ -67,3 +67,10 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - Pánt „Počty obetí sa v prameňoch rozchádzajú.“ vypustený; rozdiel nesie sama veta „Friedrich píše o …, iní uvádzajú menej aj viac“ (ch31:167 má „Počty mŕtvych sa rozchádzajú…“).
 - Bod 4: „Odkiaľ však klon plesne prišiel do Ameriky?“ (priama otázka na začiatku odseku hneď za vyriešenou detektívkou, bez „historici sa prú“; odpoveď: dve stopy, chýbajúce vzorky, hypotéza o lodiach s guánom)
 - Ponechané: „Listy povedali niečo iné.“ (r. 40, jediné, ako v E3), „…obchodu, ktorý mal európske polia urobiť úrodnejšími“ (r. 42, jediné „N, ktorý mal A“), verdikty záporom v časti o genocíde a Blairovi (r. 108 – 112, obsah podľa autora).
+
+## Kap. 36
+- „Jedno číslo mŕtvych nedá ani archív.“ (namiesto „lebo každý prameň počíta niečo iné“: „ani“ + inštitúcia z látky; čo kto ráta, ukážu až nasledujúce vety)
+- „…, číta sa jej kniha ako obžaloba.“ (súd o texte cez „číta sa ako“ namiesto „píše skôr A ako B“)
+- „Chladiť tak dnes treba aj samotný permafrost.“ (iróniu nesie oblúk od prvej vety odseku a „samotný“ namiesto chiazmu „N, ktorý A, dnes B“)
+- „Číslo sa opakuje … ako výstraha, no koľko odrôd sa naozaj stratilo, nepovie.“ (verdikt slovesom, číslo ako podmet, namiesto „je to skôr varovanie ako meranie“)
+- Bod 4 bez zásahu (otázky r. 74, 180). Ponechané: „lebo každý počítal niečo iné: …“ (r. 146, jediné), „skôr mapou miest…, ako odpoveďou“ (r. 42), „Muž, ktorý…, umrel vyhladovaný“ (r. 56), „iná cena“ / „iná výčitka“ (r. 132, 136), záver r. 188.
