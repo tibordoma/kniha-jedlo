@@ -74,3 +74,11 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „Chladiť tak dnes treba aj samotný permafrost.“ (iróniu nesie oblúk od prvej vety odseku a „samotný“ namiesto chiazmu „N, ktorý A, dnes B“)
 - „Číslo sa opakuje … ako výstraha, no koľko odrôd sa naozaj stratilo, nepovie.“ (verdikt slovesom, číslo ako podmet, namiesto „je to skôr varovanie ako meranie“)
 - Bod 4 bez zásahu (otázky r. 74, 180). Ponechané: „lebo každý počítal niečo iné: …“ (r. 146, jediné), „skôr mapou miest…, ako odpoveďou“ (r. 42), „Muž, ktorý…, umrel vyhladovaný“ (r. 56), „iná cena“ / „iná výčitka“ (r. 132, 136), záver r. 188.
+
+## Kap. 30
+- „O rok neskôr sa štát tohto zisku vzdal sám.“ (časový posun + „sám“ ako protiklad k číslu na konci predošlého odseku namiesto kataforického „stalo sa niečo, čo by nikto nečakal“)
+- „…sa už takmer storočie pálilo zo sliviek, ktoré rástli…“ (vec pomenovaná rovno vo vzťažnej vete namiesto „z niečoho iného ako“)
+- „Odvtedy sa jenever delí na starý a mladý, hoci o veku pálenky tie mená nič nehovoria: starý je ten, v ktorom…“ (prípustka „hoci“ + dvojbodka s vymedzením namiesto „A, nie B“)
+- „…pripisujú celú zásluhu na poklese spotreby drahému obiliu“ (zosilnenie „celú“ namiesto druhého „skôr A ako B“ za citátom)
+- Bod 4: „Naučili sa Číňania páliť až za Mongolov, od ľudí zo Západu, alebo to vedeli už pred nimi?“ (alternatívna otázka hneď za vetou o spore, pomenuje obe strany; odpovedajú dva odseky – „Za Li Š'-čenom stoja texty…“ / „Proti textom stoja nálezy.“)
+- Ponechané: jedno kataforické „líši niečím, čo by európsky pálenkár pokladal za nemožné“ (r. 147); „skôr ľudový výklad ako doložená udalosť“ (r. 40); „vecou receptu, nie poľa“ (r. 80); „páliť dalo, nie že sa v ňom pálilo“ (r. 145).
