@@ -1,0 +1,12 @@
+Guide Michelin, Édition 1900 – obálka prvého sprievodcu Michelin („Offert gracieusement aux Chauffeurs“, s motívom pneumatiky na ventile). Vydavateľ: Michelin & Cie, Clermont-Ferrand, 1900. Autor obálky neznámy (firemné dielo).
+Stiahnuté z Wikimedia Commons: File:Guidem michelin 1900.jpg – https://commons.wikimedia.org/wiki/File:Guidem_michelin_1900.jpg
+Náhľad 960 px cez https://commons.wikimedia.org/wiki/Special:FilePath/Guidem_michelin_1900.jpg?width=960 (960 × 1443), 2026-12-13. Rozmer originálu na Commons nezistený (API vracalo 429).
+Wikitext stránky súboru (action=raw, 2026-12-13):
+  |description={{en|1=The first Michelin Guide ever published.}}
+  |date=1900
+  |source=[https://crystalclearcomms.com/117-years-content-marketing-teaches-us/ here]
+  |author={{unknown|author}}
+  licencia: {{PD-US-expired|PD-France}}
+Licencia: voľné dielo – anonymné/firemné dielo vydané 1900 (vo Francúzsku chránené 70 rokov od zverejnenia, v USA vydané pred 1931).
+Úpravy: žiadne (len prevzatý náhľad 960 px).
+Pozn.: zdroj na Commons je marketingový blog, nie inštitúcia – provenienca slabšia, ale ide o známy objekt (exempláre má napr. BnF/Gallica; Gallica bola pre skript za Cloudflare). Ak by autor chcel lepší sken: hľadať „Guide Michelin 1900“ na gallica.bnf.fr alebo na stránke L'Aventure Michelin.
