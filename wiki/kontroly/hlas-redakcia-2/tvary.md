@@ -52,3 +52,11 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „Meno je z Chatsworthu, no o pôvode dnešných banánov veľa neprezradí: odrodu Valery…“ (návrat k prvej vete odseku + dvojbodka s dokladom namiesto „N, ktoré dnes A, B“)
 - Bod 4: „Otrávili ich konzervy? Keď antropológ … našiel …, odpoveď sa zdala jasná.“ (krátka otázka uprostred odseku v chvíli podozrenia, odpoveď vo vrstvách až po „rozhodujúce zrejme nebolo“; odsek otvára veta o otázke bez istej odpovede)
 - Ponechané: „Loď, ktorá … začala, sa jeho rozmachu nedožila.“ (r. 120, jediné „N, ktorá A, B“); „pramene sa rozchádzajú“ (r. 106) a „Počty mŕtvych sa rozchádzajú takmer o dva rády“ (r. 167) – konkrétne, nie na mieste verdiktu.
+
+## Kap. 33
+- „Ktoré z paprikových jedál je to národné, nebolo ešte v polovici 19.~storočia celkom jasné.“ (nepriama otázka ako téma vety namiesto kataforického „videl X inak, ako by sme čakali“)
+- „Za hranicami Uhorska sa však guláš … šíril…“ (pánt „Svet však poznal X inak.“ zlúčený do vety, ktorá protiklad dokladá)
+- „Dnešné britské kari prinieslo do krajiny povojnové prisťahovalectvo z južnej Ázie.“ (vec povedaná rovno namiesto „N, ktoré dnes A, prišlo s inými“)
+- „V starých prameňoch pritom chýba práve mesto, ktoré sa dnes pokladá za domov bibimbapu: Čondžu.“ (verdikt vpredu, meno za dvojbodkou ako pointa namiesto „N, ktoré dnes A, nenájdeme“)
+- „Libanonci preto preniesli boj na váhu.“ (konkrétny obraz z látky namiesto „siahli po inej zbrani“)
+- Bod 4 bez zásahu (otázky r. 124, 142, 148). Ponechané: „Kari, ktoré Angličania poznali, už vtedy bolo…“ (r. 90, jediné), „Palestínčania to vidia inak.“ (r. 142), „o inej strate ako o ušlom zisku“ (r. 146, kolo 2), záver r. 170.
