@@ -59,7 +59,7 @@ Holanďania prišli takmer o deväťdesiat rokov neskôr a s inými úmyslami. V
       ([Založenie], [20.~marca 1602; výsada od generálnych stavov na 21 rokov, neskôr viackrát obnovená]),
       ([Kapitál], [asi 6,4 milióna guldenov, v spoločnosti natrvalo; podiel sa dal len predať, najmä na burze v Amsterdame]),
       ([Vedenie], [Sedemnásti páni: osem z amsterdamskej komory, štyria zo zélandskej, po jednom z menších komôr, sedemnáste miesto sa striedalo]),
-      ([Lode do Ázie (1602 – 1796)], [4~785; anglická Východoindická spoločnosť ich vyslala 2~690]),
+      ([Lode do Ázie (1602 – 1796)], [4785; anglická Východoindická spoločnosť ich vyslala 2690]),
       ([Ľudia], [takmer milión Európanov vyslaných do Ázie; na vrchole 25~000 zamestnancov v Ázii a 11~000 na cestách]),
       ([Dividendy], [v priemere asi 18~% ročne, takmer dvesto rokov]),
       ([Korenie v 17.~storočí], [muškát, muškátový kvet a klinčeky predávala za 14- až 17-násobok ceny, ktorú za ne zaplatila v Indonézii]),

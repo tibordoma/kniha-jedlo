@@ -74,6 +74,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Francúzske miestne mená sa píšu v pôvodnom pravopise (Djenné-Djeno, Djenné). – Autor (A11).
 - 2026-12-11 – Ženské mená z východnej Ázie sa neprechyľujú; mená vedcov v texte ostávajú. Slovenské názvoslovie solí: glutaman sodný, inozinan (jazyk.md). – Autor (cast-4 A7, A11).
 - 2026-12-12 – Pchin-jin v zátvorke pri prvej zmienke: kurzívou a bez tónov (rozhodnutie Clauda na pokyn autora „ako v kvalitnej literatúre“). Kórejské „gočudžang“ ostáva, pri prvej zmienke v zátvorke medzinárodný zápis (_gochujang_). Nancy Qian sa neprechyľuje. – Autor (A5).
+- 2026-12-13 – Čísla: štvorciferné bez medzery (6187, 5000), päť- a viacciferné s nezlomiteľnou medzerou (14 363, 1 417 799); platí aj v schémach. – Autor (kontrola VI, A2).
 
 ## 8. Obrázky, schémy a sadzba
 
@@ -91,6 +92,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-12 – Kontrola časti V, kapitoly: doplniť alebo rozpovedať podľa A6 – A33 (káva na Jáve samostatná podkapitola; VOC rozpovedať, údaje prípadne do tabuľky; kap. 25 rozpovedať krátke podkapitoly; spory priznať; nedokončený koncept „not for citation“ nahradiť publikovanými prameňmi; Mýtus nerušiť, skôr rozšíriť; Haiti a cukor bez zahltenia; Brookes pripísať podľa pravdy). Scéna kap. 26 sa neprepisuje. – Autor.
 - 2026-12-12 – Lint č. 2: osnova opravená („Ásam“, prekryvy s dnešnými číslami); veta „Kto si dnes predstaví indickú kuchyňu…“ v kap. 14 a 26 ostáva ako vedomá ozvena; chýbajúce výťahy v raw ku kap. 24 (Kaartinen, Van der Meulen) sa doplnia. – Autor (lint-2, body 1 – 3).
 - 2026-12-13 – Epilóg: mapa v nečíslovanom epilógu sa označuje „Mapa E.1“ (lokálne číslovanie v epilog.typ). – Autor.
+- 2026-12-13 – Kontrola časti VI (cast-6): aktuálne správy 2025 – 2026 bez presného dňa, burzové správy zhustiť (A1); Na cestách nie ako katalóg, 3 – 4 miesta (A3); predhovor opraviť (A4); časť VI bez vlastného záverečného odseku, uzatvára ju epilóg (A5); epilóg dostane odsek o cene taniera bez vety „…pokojne neprišli“ (A6); kap. 30 doplniť slivovicu, preriediť mená, Mýtus nechať (A7, A8); ostatné body podľa A9 – A34 (nové pramene pri A10 – A12, A16, A22, A23, A33, A34; veličiny v rámčeku kap. 32 ostávajú; spotrebiteľská časť kap. 35 ostáva; scéna kap. 35 sa neskracuje; kuchári v scéne kap. 34 prípadne do tabuľky). – Autor.
 
 ## 10. Etalónové kapitoly (najviac 3)
 

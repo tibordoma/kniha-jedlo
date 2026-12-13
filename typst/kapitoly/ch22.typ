@@ -37,10 +37,10 @@ Kuchyne viedli účty. Knihy palácovej kuchyne, _matbah-i amire defterleri_, za
     (
       ([Budovy], [10 s kupolami: sultánova kuchyňa, kuchyne pre palácovú školu, hárem a služobníctvo, kuchyňa nápojov, cukráreň (_helvahane_), mliekáreň, sklady, izby kuchárov]),
       ([Prestavba], [po požiari v roku 1574, architekt Mimar Sinan, dva rady komínov]),
-      ([Stravníci], [asi 4~000 ľudí]),
+      ([Stravníci], [asi 4000 ľudí]),
       ([Kuchári a pomocníci], [vyše 800 mužov]),
       ([Zelenina za Mehmeda~II.], [mrkva, uhorky, baklažány, petržlen, špenát, mangold]),
-      ([Čínsky porcelán v paláci], [16.~storočie asi 400 kusov, 17.~storočie vyše 3~600, 18.~storočie 16~566]),
+      ([Čínsky porcelán v paláci], [16.~storočie asi 400 kusov, 17.~storočie vyše 3600, 18.~storočie 16~566]),
     ),
     stlpce: (auto, 1fr),
   ),
