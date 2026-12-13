@@ -15,28 +15,18 @@
 <line x1="40" y1="45.5" x2="447.5" y2="45.5" stroke="#ddd" stroke-width="0.4" stroke-dasharray="2,3"/>
 <text x="35.0" y="48.0" font-family="Lato" font-size="7.1" text-anchor="end" font-weight="normal" font-style="normal" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">150 cm</text><text x="35.0" y="48.0" font-family="Lato" font-size="7.1" text-anchor="end" font-weight="normal" font-style="normal" fill="#555">150 cm</text>
 <line x1="40" y1="218" x2="447.5" y2="218" stroke="#7a6a4a" stroke-width="1.2"/>
-<path d="M105,218 Q105.0,126.3 105.0,51.2" fill="none" stroke="#7A8B3A" stroke-width="2.0" stroke-linecap="round"/>
-<path d="M105.0,185.5 Q119.0,169.5 131.0,179.5 Q117.0,179.5 105.0,185.5Z" fill="#7A8B3A" fill-opacity="0.8"/>
-<path d="M105.0,154.1 Q91.0,138.1 79.0,148.1 Q93.0,148.1 105.0,154.1Z" fill="#7A8B3A" fill-opacity="0.8"/>
-<path d="M105.0,122.2 Q119.0,106.2 131.0,116.2 Q117.0,116.2 105.0,122.2Z" fill="#7A8B3A" fill-opacity="0.8"/>
-<ellipse cx="103.2" cy="49.2" rx="2.4" ry="2.4" transform="rotate(-120 103.2 49.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="49.2" rx="2.4" ry="2.4" transform="rotate(-60 106.8 49.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="46.0" rx="2.4" ry="2.4" transform="rotate(-120 103.2 46.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="46.0" rx="2.4" ry="2.4" transform="rotate(-60 106.8 46.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="42.6" rx="2.4" ry="2.4" transform="rotate(-120 103.2 42.6)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="42.6" rx="2.4" ry="2.4" transform="rotate(-60 106.8 42.6)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="39.4" rx="2.4" ry="2.4" transform="rotate(-120 103.2 39.4)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="39.4" rx="2.4" ry="2.4" transform="rotate(-60 106.8 39.4)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="36.0" rx="2.4" ry="2.4" transform="rotate(-120 103.2 36.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="36.0" rx="2.4" ry="2.4" transform="rotate(-60 106.8 36.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="32.8" rx="2.4" ry="2.4" transform="rotate(-120 103.2 32.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="32.8" rx="2.4" ry="2.4" transform="rotate(-60 106.8 32.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="29.5" rx="2.4" ry="2.4" transform="rotate(-120 103.2 29.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="29.5" rx="2.4" ry="2.4" transform="rotate(-60 106.8 29.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="26.2" rx="2.4" ry="2.4" transform="rotate(-120 103.2 26.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="26.2" rx="2.4" ry="2.4" transform="rotate(-60 106.8 26.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="103.2" cy="22.9" rx="2.4" ry="2.4" transform="rotate(-120 103.2 22.9)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="106.8" cy="22.9" rx="2.4" ry="2.4" transform="rotate(-60 106.8 22.9)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<path d="M105,218 Q105.0,130.7 105.0,59.3" fill="none" stroke="#7A8B3A" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M105.0,187.1 Q119.0,171.1 131.0,181.1 Q117.0,181.1 105.0,187.1Z" fill="#7A8B3A" fill-opacity="0.8"/>
+<path d="M105.0,157.2 Q91.0,141.2 79.0,151.2 Q93.0,151.2 105.0,157.2Z" fill="#7A8B3A" fill-opacity="0.8"/>
+<path d="M105.0,126.8 Q119.0,110.8 131.0,120.8 Q117.0,120.8 105.0,126.8Z" fill="#7A8B3A" fill-opacity="0.8"/>
+<ellipse cx="103.2" cy="57.3" rx="2.4" ry="2.4" transform="rotate(-120 103.2 57.3)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="106.8" cy="57.3" rx="2.4" ry="2.4" transform="rotate(-60 106.8 57.3)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="103.2" cy="54.0" rx="2.4" ry="2.4" transform="rotate(-120 103.2 54.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="106.8" cy="54.0" rx="2.4" ry="2.4" transform="rotate(-60 106.8 54.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="103.2" cy="50.7" rx="2.4" ry="2.4" transform="rotate(-120 103.2 50.7)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="106.8" cy="50.7" rx="2.4" ry="2.4" transform="rotate(-60 106.8 50.7)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="103.2" cy="47.4" rx="2.4" ry="2.4" transform="rotate(-120 103.2 47.4)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="106.8" cy="47.4" rx="2.4" ry="2.4" transform="rotate(-60 106.8 47.4)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
 <path d="M230,218 Q260,98 322,156" fill="none" stroke="#7A8B3A" stroke-width="2.0" stroke-linecap="round"/>
 <path d="M241.8,180.6 Q227.8,164.6 215.8,174.6 Q229.8,174.6 241.8,180.6Z" fill="#7A8B3A" fill-opacity="0.8"/>
 <path d="M257.4,152.5 Q271.4,136.5 283.4,146.5 Q269.4,146.5 257.4,152.5Z" fill="#7A8B3A" fill-opacity="0.8"/>
@@ -55,56 +45,30 @@
 <ellipse cx="333.7" cy="170.5" rx="3.4" ry="2.4" transform="rotate(73 333.7 170.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
 <ellipse cx="339.7" cy="169.0" rx="3.4" ry="2.4" transform="rotate(13 339.7 169.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
 <ellipse cx="336.1" cy="172.8" rx="3.4" ry="2.4" transform="rotate(73 336.1 172.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="342.1" cy="171.2" rx="3.4" ry="2.4" transform="rotate(13 342.1 171.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="338.6" cy="175.0" rx="3.4" ry="2.4" transform="rotate(73 338.6 175.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="344.5" cy="173.5" rx="3.4" ry="2.4" transform="rotate(13 344.5 173.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="341.0" cy="177.3" rx="3.4" ry="2.4" transform="rotate(73 341.0 177.3)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="346.9" cy="175.8" rx="3.4" ry="2.4" transform="rotate(13 346.9 175.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="343.4" cy="179.6" rx="3.4" ry="2.4" transform="rotate(73 343.4 179.6)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="349.3" cy="178.0" rx="3.4" ry="2.4" transform="rotate(13 349.3 178.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="345.8" cy="181.8" rx="3.4" ry="2.4" transform="rotate(73 345.8 181.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="351.7" cy="180.3" rx="3.4" ry="2.4" transform="rotate(13 351.7 180.3)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="348.2" cy="184.1" rx="3.4" ry="2.4" transform="rotate(73 348.2 184.1)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="354.2" cy="182.5" rx="3.4" ry="2.4" transform="rotate(13 354.2 182.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="350.6" cy="186.3" rx="3.4" ry="2.4" transform="rotate(73 350.6 186.3)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<path d="M385,218 Q385.0,162.3 385.0,116.8" fill="none" stroke="#7A8B3A" stroke-width="3.0" stroke-linecap="round"/>
-<path d="M385.0,198.3 Q399.0,182.3 411.0,192.3 Q397.0,192.3 385.0,198.3Z" fill="#7A8B3A" fill-opacity="0.8"/>
-<path d="M385.0,179.2 Q371.0,163.2 359.0,173.2 Q373.0,173.2 385.0,179.2Z" fill="#7A8B3A" fill-opacity="0.8"/>
-<path d="M385.0,159.8 Q399.0,143.8 411.0,153.8 Q397.0,153.8 385.0,159.8Z" fill="#7A8B3A" fill-opacity="0.8"/>
-<ellipse cx="382.4" cy="114.8" rx="3.4" ry="2.4" transform="rotate(-120 382.4 114.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="114.8" rx="3.4" ry="2.4" transform="rotate(-60 387.6 114.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="111.5" rx="3.4" ry="2.4" transform="rotate(-120 382.4 111.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="111.5" rx="3.4" ry="2.4" transform="rotate(-60 387.6 111.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="108.2" rx="3.4" ry="2.4" transform="rotate(-120 382.4 108.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="108.2" rx="3.4" ry="2.4" transform="rotate(-60 387.6 108.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="104.9" rx="3.4" ry="2.4" transform="rotate(-120 382.4 104.9)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="104.9" rx="3.4" ry="2.4" transform="rotate(-60 387.6 104.9)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="101.6" rx="3.4" ry="2.4" transform="rotate(-120 382.4 101.6)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="101.6" rx="3.4" ry="2.4" transform="rotate(-60 387.6 101.6)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="98.3" rx="3.4" ry="2.4" transform="rotate(-120 382.4 98.3)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="98.3" rx="3.4" ry="2.4" transform="rotate(-60 387.6 98.3)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="95.0" rx="3.4" ry="2.4" transform="rotate(-120 382.4 95.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="95.0" rx="3.4" ry="2.4" transform="rotate(-60 387.6 95.0)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="91.7" rx="3.4" ry="2.4" transform="rotate(-120 382.4 91.7)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="91.7" rx="3.4" ry="2.4" transform="rotate(-60 387.6 91.7)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="88.4" rx="3.4" ry="2.4" transform="rotate(-120 382.4 88.4)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="88.4" rx="3.4" ry="2.4" transform="rotate(-60 387.6 88.4)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="85.1" rx="3.4" ry="2.4" transform="rotate(-120 382.4 85.1)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="85.1" rx="3.4" ry="2.4" transform="rotate(-60 387.6 85.1)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="81.8" rx="3.4" ry="2.4" transform="rotate(-120 382.4 81.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="81.8" rx="3.4" ry="2.4" transform="rotate(-60 387.6 81.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="78.5" rx="3.4" ry="2.4" transform="rotate(-120 382.4 78.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="78.5" rx="3.4" ry="2.4" transform="rotate(-60 387.6 78.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="382.4" cy="75.2" rx="3.4" ry="2.4" transform="rotate(-120 382.4 75.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
-<ellipse cx="387.6" cy="75.2" rx="3.4" ry="2.4" transform="rotate(-60 387.6 75.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<path d="M385,218 Q385.0,170.6 385.0,131.8" fill="none" stroke="#7A8B3A" stroke-width="3.0" stroke-linecap="round"/>
+<path d="M385.0,201.2 Q399.0,185.2 411.0,195.2 Q397.0,195.2 385.0,201.2Z" fill="#7A8B3A" fill-opacity="0.8"/>
+<path d="M385.0,185.0 Q371.0,169.0 359.0,179.0 Q373.0,179.0 385.0,185.0Z" fill="#7A8B3A" fill-opacity="0.8"/>
+<path d="M385.0,168.4 Q399.0,152.4 411.0,162.4 Q397.0,162.4 385.0,168.4Z" fill="#7A8B3A" fill-opacity="0.8"/>
+<ellipse cx="382.4" cy="129.8" rx="3.4" ry="2.4" transform="rotate(-120 382.4 129.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="387.6" cy="129.8" rx="3.4" ry="2.4" transform="rotate(-60 387.6 129.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="382.4" cy="126.5" rx="3.4" ry="2.4" transform="rotate(-120 382.4 126.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="387.6" cy="126.5" rx="3.4" ry="2.4" transform="rotate(-60 387.6 126.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="382.4" cy="123.2" rx="3.4" ry="2.4" transform="rotate(-120 382.4 123.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="387.6" cy="123.2" rx="3.4" ry="2.4" transform="rotate(-60 387.6 123.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="382.4" cy="119.8" rx="3.4" ry="2.4" transform="rotate(-120 382.4 119.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="387.6" cy="119.8" rx="3.4" ry="2.4" transform="rotate(-60 387.6 119.8)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="382.4" cy="116.5" rx="3.4" ry="2.4" transform="rotate(-120 382.4 116.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="387.6" cy="116.5" rx="3.4" ry="2.4" transform="rotate(-60 387.6 116.5)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="382.4" cy="113.2" rx="3.4" ry="2.4" transform="rotate(-120 382.4 113.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
+<ellipse cx="387.6" cy="113.2" rx="3.4" ry="2.4" transform="rotate(-60 387.6 113.2)" fill="#C9A04A" stroke="#9C7A2E" stroke-width="0.4"/>
 <text x="105.0" y="230.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">Vysoká pšenica</text><text x="105.0" y="230.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Vysoká pšenica</text>
-<text x="105.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">bez veľa dusíka</text><text x="105.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#555">bez veľa dusíka</text>
+<text x="105.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">slabo hnojená</text><text x="105.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#555">slabo hnojená</text>
 <text x="105.0" y="248.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">stojí, ale klas je malý</text><text x="105.0" y="248.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#2B2B2B">stojí, ale klas je malý</text>
 <text x="262.0" y="230.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">Vysoká pšenica</text><text x="262.0" y="230.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Vysoká pšenica</text>
-<text x="262.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">s veľa dusíkom</text><text x="262.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#555">s veľa dusíkom</text>
+<text x="262.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">silno hnojená dusíkom</text><text x="262.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#555">silno hnojená dusíkom</text>
 <text x="262.0" y="248.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">ťažký klas, steblo poľahne</text><text x="262.0" y="248.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#2B2B2B">ťažký klas, steblo poľahne</text>
 <text x="385.0" y="230.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">Polozakrpatená pšenica</text><text x="385.0" y="230.0" font-family="Lato" font-size="7.6" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">Polozakrpatená pšenica</text>
-<text x="385.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">s veľa dusíkom</text><text x="385.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#555">s veľa dusíkom</text>
+<text x="385.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">silno hnojená dusíkom</text><text x="385.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="italic" fill="#555">silno hnojená dusíkom</text>
 <text x="385.0" y="248.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">krátke pevné steblo unesie ťažký klas</text><text x="385.0" y="248.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#2B2B2B">krátke pevné steblo unesie ťažký klas</text>
 <text x="4.0" y="268.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#FBFAF5" stroke="#FBFAF5" stroke-width="2.2" stroke-linejoin="round">Schéma, výšky sú približné. Gény zakrpatenosti (Rht) prišli do Borlaugových pšeníc z japonskej odrody Norin 10.</text><text x="4.0" y="268.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">Schéma, výšky sú približné. Gény zakrpatenosti (Rht) prišli do Borlaugových pšeníc z japonskej odrody Norin 10.</text>
 </svg>

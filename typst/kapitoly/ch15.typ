@@ -104,7 +104,7 @@ Kalif al-Mustakfí, ktorý si dal priniesť jedlá zo všetkých básní, sa ich
 Soľ, kadidlo, korenie aj cukor, ktoré sme v tejto časti sledovali, cestovali ďaleko od miest, kde sa zrodili, a všade, kam prišli, menili chuť jedla aj bohatstvo tých, ktorí s nimi obchodovali. Európa, kam prichádzali, ich však ešte dlho poznala len z kostolov, lekární a stolov boháčov. Bežný človek jedol to, čo mu dorástlo za humnom, a jedol podľa kalendára, ktorý mu určoval, kedy sa smie najesť do sýtosti a kedy sa musí postiť.
 
 #na-cestach[
-  V *Kášáne* v Iráne sa každoročne v máji počas sviatku Golábgírí destiluje ružová voda v medených kotloch tak ako pred stáročiami a v okolitých dedinách sa dá navštíviť destilácia priamo v domoch. V *Motrile* v Andalúzii ukazuje múzeum cukrovej trstiny, ako sa tu cukor varil od arabských čias. Keramiku a sklo z abbásovských čias vystavujú *Louvre* v Paríži, Museum für Islamische Kunst v *Berlíne* a Freerova galéria vo *Washingtone*. V *Káhire* sa dá prejsť stredovekou ulicou al-Muizz, ktorá vedie celým historickým centrom.
+  V~*Kášáne* v Iráne sa každoročne v máji počas sviatku Golábgírí destiluje ružová voda v medených kotloch tak ako pred stáročiami a v okolitých dedinách sa dá navštíviť destilácia priamo v domoch. V~*Motrile* v Andalúzii ukazuje múzeum cukrovej trstiny, ako sa tu cukor varil od arabských čias. Keramiku a sklo z abbásovských čias vystavujú *Louvre* v Paríži, Museum für Islamische Kunst v~*Berlíne* a Freerova galéria vo *Washingtone*. V~*Káhire* sa dá prejsť stredovekou ulicou al-Muizz, ktorá vedie celým historickým centrom.
 ]
 
 #na-zamyslenie[
@@ -112,10 +112,10 @@ Soľ, kadidlo, korenie aj cukor, ktoré sme v tejto časti sledovali, cestovali 
 ]
 
 #zhrnutie[
-  - V *Bagdade* 10.~storočia sa o jedle písalo a recitovalo. Kalif *al-Mustakfí* si dal priniesť jedlá, ktoré mu hostia opísali vo veršoch.
+  - V~*Bagdade* 10.~storočia sa o jedle písalo a recitovalo. Kalif *al-Mustakfí* si dal priniesť jedlá, ktoré mu hostia opísali vo veršoch.
   - Najstaršia arabská kuchárska kniha *Ibn Sajjára al-Warráqa* má vyše šesťsto receptov. Typické boli kyslo-sladké jedlá, šafran, mandle, ružová voda a cukor. Kuchárka *Bidba* varila kalifovi al-Amínovi *sikbádž*, mäso v octe s medom, z ktorého sa stalo španielske escabeche.
   - S rozširovaním islamu sa *cukrová trstina* dostala z Perzie do Egypta, na Sicíliu a do Andalúzie. *Watson* to nazval poľnohospodárskou revolúciou, kritici považujú slovo za prehnané. Križiaci ju v roku 1099 cmúľali pri Tripolise.
-  - Najstaršie opisy *alembiku* zanechali alexandrijskí alchymisti, medzi nimi *Mária Židovka*. Učenci islamského sveta ho zdokonalili a *al-Kindí* v ňom destiloval ružovú vodu.
+  - Najstaršie opisy *alembiku* zanechali alexandrijskí alchymisti, medzi nimi *Mária Židovka*. Učenci islamského sveta ho zdokonalili a~*al-Kindí* v ňom destiloval ružovú vodu.
   - Alkohol vrie pri 78~°C, voda pri 100~°C, a preto je destilát vína silnejší. Pitie destilátov je najskôr doložené v Európe, prvý návod je zo *Salerna* asi z roku 1150.
-  - Slová *alembik* a *alkohol* pochádzajú z arabčiny.
+  - Slová *alembik* a~*alkohol* pochádzajú z arabčiny.
 ]

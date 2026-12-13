@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="303pt" viewBox="0 0 453.5 303">
 <rect width="453.5" height="303" fill="#FBFAF5"/>
-<text x="8.0" y="15.0" font-family="Lato" font-size="8.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">Reštaurácie s tromi hviezdami Michelin podľa krajín (2026)</text>
+<text x="8.0" y="15.0" font-family="Lato" font-size="8.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">Reštaurácie s tromi hviezdami Michelin vo vybraných krajinách (stav na konci roka 2026)</text>
 <line x1="150.0" y1="30" x2="150.0" y2="259" stroke="#E2DED2" stroke-width="0.5"/>
 <text x="150.0" y="269.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#555">0</text>
 <line x1="243.5" y1="30" x2="243.5" y2="259" stroke="#E2DED2" stroke-width="0.5"/>
@@ -11,7 +11,7 @@
 <text x="430.6" y="269.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" font-style="normal" fill="#555">30</text>
 <text x="144.0" y="44.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Francúzsko a Monako</text>
 <rect x="150" y="37" width="290.0" height="9" rx="1" fill="#8C2F39"/>
-<text x="444.0" y="44.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4A4A">31   (84 s dvoma, 553 s jednou)</text>
+<text x="436.0" y="44.0" font-family="Lato" font-size="7.1" text-anchor="end" font-weight="normal" font-style="normal" fill="#FFFFFF">31   (84 s dvoma, 553 s jednou)</text>
 <text x="144.0" y="59.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Japonsko (Tokio, Kjóto, Osaka)</text>
 <rect x="150" y="52" width="196.5" height="9" rx="1" fill="#8C2F39"/>
 <text x="350.5" y="59.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4A4A">21</text>
@@ -39,15 +39,15 @@
 <text x="144.0" y="179.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Švajčiarsko</text>
 <rect x="150" y="172" width="46.8" height="9" rx="1" fill="#8C2F39"/>
 <text x="200.8" y="179.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4A4A">5   (22 s dvoma, 106 s jednou)</text>
-<text x="144.0" y="194.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="bold" font-style="normal" fill="#2B2B2B">Rakúsko</text>
+<text x="144.0" y="194.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Rakúsko</text>
 <rect x="150" y="187" width="18.7" height="9" rx="1" fill="#8C2F39"/>
 <text x="172.7" y="194.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4A4A">2   (19 s dvoma, 80 s jednou)</text>
-<text x="144.0" y="209.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="bold" font-style="normal" fill="#2B2B2B">Slovinsko</text>
+<text x="144.0" y="209.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Slovinsko</text>
 <rect x="150" y="202" width="9.4" height="9" rx="1" fill="#8C2F39"/>
 <text x="163.4" y="209.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4A4A">1   (1 s dvoma, 8 s jednou)</text>
-<text x="144.0" y="224.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="bold" font-style="normal" fill="#2B2B2B">Maďarsko</text>
+<text x="144.0" y="224.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Maďarsko</text>
 <text x="154.0" y="224.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4A4A">0   (1 s dvoma, 8 s jednou)</text>
-<text x="144.0" y="239.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="bold" font-style="normal" fill="#2B2B2B">Česko</text>
+<text x="144.0" y="239.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="normal" font-style="normal" fill="#2B2B2B">Česko</text>
 <text x="154.0" y="239.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4A4A">0   (1 s dvoma, 12 s jednou)</text>
 <text x="144.0" y="254.0" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="bold" font-style="normal" fill="#2B2B2B">Slovensko</text>
 <text x="153.0" y="254.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">sprievodca Michelin tu nevychádza</text>

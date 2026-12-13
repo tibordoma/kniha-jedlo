@@ -68,7 +68,7 @@ Ako sa z močiara stávalo pole, najlepšie ukazuje osada, ktorej zvyšky dnes l
 O niekoľko storočí neskôr, asi pred siedmimi tisícročiami, žili neďaleko, pri dnešnom meste Jü-jao (_Yuyao_), ľudia kultúry Che-mu-tu (_Hemudu_). Ich osadu objavili náhodou v roku 1973 pri stavebných prácach. Domy stáli na koloch nad mokrou zemou, medzi nimi ležali hrubé vrstvy ryžových pliev a slamy a pôdu tu obrábali rýľmi z lopatkových kostí byvolov a jeleňov, ku ktorým sa priväzovala drevená násada. Ryža už bola hlavnou potravinou, no stále nie celkom domestikovanou. V neďalekej osade Tchien-luo-šan (_Tianluoshan_) totiž archeobotanici spočítali, koľko ryžových kláskov sa odlomilo samo a koľko až pri mlátení, a zistili, že podiel tých druhých za tri storočia stúpol len z necelých troch desatín na štyri @fuller2009. Aj ryža sa teda domestikovala pomaly, rovnako ako pšenica, a aj tu ľudia popri nej stále zbierali žalude, kotvice a iné divé plody. Genetici, ktorí porovnali genómy stoviek odrôd, síce hľadajú kolísku pestovanej ryže skôr ďalej na juhu, v povodí Perlovej rieky @huang2012, no archeologické nálezy zatiaľ ukazujú na dolný Jang-c'-ťiang.
 
 #ako-to-vieme[
-  *Fytolity: kamenné odliatky buniek.* Ryža a proso, ako mnohé iné trávy, nasávajú z pôdy rozpustený kremík a ukladajú ho v bunkách svojich pliev, listov a stoniek. Keď rastlina zhnije, kremík ostane v zemi v podobe mikroskopických sklených teliesok, ktoré verne zachovávajú tvar buniek. Tieto telieska sa volajú fytolity, z gréckeho _fyton_, rastlina, a _lithos_, kameň. Fytolity z pliev ryže majú typický tvar s dvoma hrbmi a plevy prosa siateho a béru talianskeho sa líšia jemným vzorom na povrchu. Archeobotanik ich vie rozoznať aj tam, kde zo samotného zrna dávno nezostalo nič, napríklad na dne zásobnej jamy, na črepe hrnca alebo v rezancoch z La-ťia. Práve fytolity a zvyšky škrobových zŕn umožnili Lü Chou-jüanovi zistiť, z čoho boli rezance urobené, aj to, že jamy v Cch'-šane obsahovali proso siate, a nie bér.
+  *Fytolity: kamenné odliatky buniek.* Ryža a proso, ako mnohé iné trávy, nasávajú z pôdy rozpustený kremík a ukladajú ho v bunkách svojich pliev, listov a stoniek. Keď rastlina zhnije, kremík ostane v zemi v podobe mikroskopických sklených teliesok, ktoré verne zachovávajú tvar buniek. Tieto telieska sa volajú fytolity, z gréckeho _fyton_, rastlina, a~_lithos_, kameň. Fytolity z pliev ryže majú typický tvar s dvoma hrbmi a plevy prosa siateho a béru talianskeho sa líšia jemným vzorom na povrchu. Archeobotanik ich vie rozoznať aj tam, kde zo samotného zrna dávno nezostalo nič, napríklad na dne zásobnej jamy, na črepe hrnca alebo v rezancoch z La-ťia. Práve fytolity a zvyšky škrobových zŕn umožnili Lü Chou-jüanovi zistiť, z čoho boli rezance urobené, aj to, že jamy v Cch'-šane obsahovali proso siate, a nie bér.
 ]
 
 #mapa(
@@ -139,11 +139,11 @@ Aj skromnejšie proso sa vydalo na dlhú cestu, len opačným smerom. Cez stepi 
 ]
 
 #zhrnutie[
-  - V severnej Číne, v krajine *spraše* okolo Žltej rieky, ľudia domestikovali *proso siate* a *bér taliansky*, ktoré znesú sucho. Najstaršie proso z *Cch'-šanu* je asi 10~000 rokov staré.
+  - V severnej Číne, v krajine *spraše* okolo Žltej rieky, ľudia domestikovali *proso siate* a~*bér taliansky*, ktoré znesú sucho. Najstaršie proso z~*Cch'-šanu* je asi 10~000 rokov staré.
   - Najstaršie rezance na svete sú z prosa, z osady *La-ťia* zničenej zemetrasením a povodňou asi pred 4000 rokmi. Príbeh, že cestoviny priniesol do Talianska *Marco Polo*, je mýtus z roku 1929.
-  - Na juhu, v močiaroch dolného *Jang-c'-ťiangu*, ľudia domestikovali *ryžu*. Najstarší doklad, že ľudia upravovali močiar pre ryžu, je z *Kchua-chu-čchiao* (7700 rokov) a ryža sa domestikovala pomaly, ako ukázali nálezy z *Tchien-luo-šanu*.
+  - Na juhu, v močiaroch dolného *Jang-c'-ťiangu*, ľudia domestikovali *ryžu*. Najstarší doklad, že ľudia upravovali močiar pre ryžu, je z~*Kchua-chu-čchiao* (7700 rokov) a ryža sa domestikovala pomaly, ako ukázali nálezy z~*Tchien-luo-šanu*.
   - Ryža vďaka *aerenchýmu* vydrží s koreňmi pod vodou. *Mokré pole* potláča burinu a dáva úrodu stáročia, no vyžaduje veľa práce a spolupráce a vypúšťa metán.
-  - V *Ťia-chu* sa pred 9000 rokmi pil kvasený nápoj z ryže, medu a ovocia, najstarší známy alkoholický nápoj.
+  - V~*Ťia-chu* sa pred 9000 rokmi pil kvasený nápoj z ryže, medu a ovocia, najstarší známy alkoholický nápoj.
   - Mesto *Liang-ču* pred 5000 rokmi chránila sústava hrádzí. Asi pred 4500 rokmi prišla na sever Číny *pšenica*, a odvtedy sa Čína delí na pšeničný sever a ryžový juh. *Ryžová teória* o rozdielnom myslení zostáva sporná.
-  - Ryža dnes živí viac ako polovicu ľudstva. Proso sa dostalo do Európy v 16. – 15. storočí pred~n.~l. a kaša z *pšena* bola po stáročia jedlom aj na našom území.
+  - Ryža dnes živí viac ako polovicu ľudstva. Proso sa dostalo do Európy v 16. – 15. storočí pred~n.~l. a kaša z~*pšena* bola po stáročia jedlom aj na našom území.
 ]

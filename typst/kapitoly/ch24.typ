@@ -171,7 +171,7 @@ Anglický prekladateľ Osbeckovej knihy cítil potrebu ospravedlniť sa za ten r
 Banda sa napokon stala tým, čím je dnes: niekoľkými tichými ostrovmi, kde stále rastú muškátovníky a kde nad prístavom stojí holandská pevnosť. Muškát stojí v každom obchode pár centov a málokto si pri strúhaní do omáčky spomenie na bambusovú ohradu pred pevnosťou Nassau. Kým Holanďania strážili stromy na niekoľkých ostrovčekoch na druhom konci sveta, cez Atlantik už dávno putovali rastliny, ktoré strážiť nevedel nikto.
 
 #na-cestach[
-  Na *Banda Neira* sa nad prístavom týči obnovená päťuholníková pevnosť *Belgica*, ktorú Holanďania začali stavať v roku 1611 a neskôr prestavali. Na ostrovoch *Lontor* a *Ai* sa dajú navštíviť staré plantáže s muškátovníkmi. V holandskom meste *Hoorn* stojí na námestí Roode Steen bronzová socha Jana Pieterszoona Coena s heslom „Dispereert niet“ a od roku 2012 je na jej podstavci text, ktorý pripomína aj to, čo sa stalo na Bande @coen-wiki. Multatuliho múzeum je v *Amsterdame* v dome, kde sa narodil, a od roku 2018 aj v meste *Rangkasbitung*, hlavnom meste Lebaku na Jáve @multatuli-wiki.
+  Na *Banda Neira* sa nad prístavom týči obnovená päťuholníková pevnosť *Belgica*, ktorú Holanďania začali stavať v roku 1611 a neskôr prestavali. Na ostrovoch *Lontor* a~*Ai* sa dajú navštíviť staré plantáže s muškátovníkmi. V holandskom meste *Hoorn* stojí na námestí Roode Steen bronzová socha Jana Pieterszoona Coena s heslom „Dispereert niet“ a od roku 2012 je na jej podstavci text, ktorý pripomína aj to, čo sa stalo na Bande @coen-wiki. Multatuliho múzeum je v~*Amsterdame* v dome, kde sa narodil, a od roku 2018 aj v meste *Rangkasbitung*, hlavnom meste Lebaku na Jáve @multatuli-wiki.
 ]
 
 #na-zamyslenie[
@@ -185,8 +185,8 @@ Banda sa napokon stala tým, čím je dnes: niekoľkými tichými ostrovmi, kde 
   - Angličan *Nathaniel Courthope* bránil s hŕstkou mužov ostrovček *Run* v rokoch 1616 – 1620, hoci pomoc, ktorú mu poslali, k nemu nedoplávala. Zahynul mesiac predtým, ako prišla správa, že sa obe spoločnosti zmierili.
   - V roku *1621* dobyl Coen Bandu. Zo zhruba pätnásťtisíc obyvateľov ostala podľa odhadu tisícka, desiatky náčelníkov popravili (podľa dobovej správy štyridsaťštyri). Mnohí historici to nazývajú *genocídou*, iní *vyľudnením*; rozsudok ako príliš krutý odsúdil už dobový prameň z roku 1622. Potomkovia utečencov žijú na ostrovoch *Kei* v dedinách Banda Eli a Banda Elat.
   - Prázdne ostrovy spoločnosť rozdelila na plantáže, _perken_, na ktorých pracovali privezení otroci. Klinčekovníky, ktoré nemala pod dozorom, vyrubovala s flotilami *hongi*.
-  - Mier v *Brede* (1667) nechal Holanďanom Run a Angličanom Manhattan; nebola to výmena, ale „čo máš, to si drž“.
+  - Mier v~*Brede* (1667) nechal Holanďanom Run a Angličanom Manhattan; nebola to výmena, ale „čo máš, to si drž“.
   - Monopol zlomili *Pierre Poivre* (klinčeky a muškát, 1770 – 1772) a Briti, ktorí presadili muškát až na *Grenadu*.
-  - Káva sa na Jáve od 18.~storočia pestovala v povinných dodávkach a v 19.~storočí v *systéme nútených kultúr* (1830 – 1870, káva až do roku 1917), ktorý sa spája s hladomormi. Napadol ho román *Max Havelaar* (Multatuli, 1860).
+  - Káva sa na Jáve od 18.~storočia pestovala v povinných dodávkach a v 19.~storočí v~*systéme nútených kultúr* (1830 – 1870, káva až do roku 1917), ktorý sa spája s hladomormi. Napadol ho román *Max Havelaar* (Multatuli, 1860).
   - Muškát sa strúhal do *punču* z batávskeho araku.
 ]

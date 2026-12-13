@@ -120,7 +120,7 @@ Lisovaný čaj však nezmizol. Prežil tam, kam ho nosili nosiči, a v Jün-nane
 ) <fig:caj-tea>
 
 #na-cestach[
-  V *Chang-čou* je Čínske národné múzeum čaju, postavené medzi plantážami, kde sa pestuje zelený čaj Lung-ťing, a v okolí sa dá prejsť cez čajové terasy pešo. Pri *Si-ane* je v múzeu Chan Jang-ling pod sklom vidieť bočné jamy pri hrobke cisára Ťinga, v ktorých sa našiel najstarší čaj. *Kchang-ting* a *Ja-an* v S'-čchuane ležia na Čajovo-konskej ceste a v *Pchu-eri* v Jün-nane sa dodnes lisujú čajové koláče. V *I-singu* sa stále vyrábajú hlinené kanvičky.
+  V~*Chang-čou* je Čínske národné múzeum čaju, postavené medzi plantážami, kde sa pestuje zelený čaj Lung-ťing, a v okolí sa dá prejsť cez čajové terasy pešo. Pri *Si-ane* je v múzeu Chan Jang-ling pod sklom vidieť bočné jamy pri hrobke cisára Ťinga, v ktorých sa našiel najstarší čaj. *Kchang-ting* a~*Ja-an* v S'-čchuane ležia na Čajovo-konskej ceste a v~*Pchu-eri* v Jün-nane sa dodnes lisujú čajové koláče. V~*I-singu* sa stále vyrábajú hlinené kanvičky.
 ]
 
 #na-zamyslenie[
@@ -128,10 +128,10 @@ Lisovaný čaj však nezmizol. Prežil tam, kam ho nosili nosiči, a v Jün-nane
 ]
 
 #zhrnutie[
-  - Čajovník (_Camellia sinensis_) pochádza z hôr na pomedzí *juhozápadnej Číny*, Indie a Mjanmarska. Najstarší čaj sa našiel v miske z hrobky v *Šan-tungu* (asi pred 2400 rokmi) a v hrobke cisára *Ťinga* (141 pred~n.~l.), ktorý vedci rozpoznali podľa kofeínu a *teanínu*.
-  - *Wang Paova zmluva* (59 pred~n.~l.) je prvou písomnou zmienkou, v ktorej sa čaj takmer isto pije. Legenda o *Šen-nungovi* a roku 2737 pred~n.~l. je mýtus.
+  - Čajovník (_Camellia sinensis_) pochádza z hôr na pomedzí *juhozápadnej Číny*, Indie a Mjanmarska. Najstarší čaj sa našiel v miske z hrobky v~*Šan-tungu* (asi pred 2400 rokmi) a v hrobke cisára *Ťinga* (141 pred~n.~l.), ktorý vedci rozpoznali podľa kofeínu a~*teanínu*.
+  - *Wang Paova zmluva* (59 pred~n.~l.) je prvou písomnou zmienkou, v ktorej sa čaj takmer isto pije. Legenda o~*Šen-nungovi* a roku 2737 pred~n.~l. je mýtus.
   - *Lu Jü* napísal okolo rokov 760 – 780 *Knihu o čaji*. Čaj sa vtedy naparoval, lisoval do koláčikov a varil so soľou.
-  - Za *Sungov* sa čaj mlel a *šľahal*, najkrajšie v čiernych miskách z *Ťien-jangu*. Cisár *Chuej-cung* o tom napísal rozpravu a v Japonsku sa tak čaj pije dodnes.
+  - Za *Sungov* sa čaj mlel a~*šľahal*, najkrajšie v čiernych miskách z~*Ťien-jangu*. Cisár *Chuej-cung* o tom napísal rozpravu a v Japonsku sa tak čaj pije dodnes.
   - V roku *1074* vznikol Úrad pre čaj a kone, ktorý ovládol s'-čchuanský čaj a menil ho za *kone*. Monopol zruinoval pestovateľov, nosiči niesli tehly čaju po *Čajovo-konskej ceste* do Tibetu.
-  - Cisár *Chung-wu* zakázal dračie koláče a ujal sa *sypaný lístok* zalievaný v kanvici. Slová _čaj_ a _tea_ prezrádzajú, či čaj prišiel po súši, alebo po mori.
+  - Cisár *Chung-wu* zakázal dračie koláče a ujal sa *sypaný lístok* zalievaný v kanvici. Slová _čaj_ a~_tea_ prezrádzajú, či čaj prišiel po súši, alebo po mori.
 ]

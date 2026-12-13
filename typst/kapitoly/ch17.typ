@@ -55,7 +55,7 @@ Stredoveký sleď prichádzal do strednej Európy najmä z Baltu. Každú jeseň
 #figure(
   image("../obrazky/ch17/17-02-olaus-magnus-skane.jpg", width: 62%),
   placement: auto,
-  caption: [Sleďový trh v Skåne na drevoreze z _Dejín severských národov_ švédskeho arcibiskupa v exile Olausa Magnusa (1555). Rybár prináša úlovok, slede sa ukladajú do košov a skladajú na hromady. Voľné dielo, Wikimedia Commons],
+  caption: [Sleďový trh v Skåne na drevoreze z~_Dejín severských národov_ švédskeho arcibiskupa v exile Olausa Magnusa (1555). Rybár prináša úlovok, slede sa ukladajú do košov a skladajú na hromady. Voľné dielo, Wikimedia Commons],
 ) <fig:olaus>
 
 Hanza nebola štát. Bolo to spoločenstvo kupcov a neskôr miest, od Brúgg na západe po Novgorod na východe, ktoré si navzájom chránili lode, cesty a výsady. Jej srdcom bol Lübeck a Lübeck mal k sleďom to najdôležitejšie: soľ. Necelých sto kilometrov na juh leží Lüneburg, pod ktorým je ložisko soli, a z jeho slaných prameňov sa varila soľ, ktorá sa vozila po starej soľnej ceste a neskôr kanálom do Lübecku a odtiaľ na trh v Skåne (mapa~@map:sled). Soľ z Lüneburgu a sleď zo Skåne boli dve polovice jedného obchodu a kto ovládal oboje, ovládal pôstny stôl celej strednej Európy.
@@ -107,7 +107,7 @@ Treska, o ktorej Soncino počul, že sa pri Newfoundlande dá naberať košom, s
 ]
 
 #na-cestach[
-  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v *Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO @bryggen-unesco, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V *Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť bacalà alla vicentina. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
+  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v~*Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO @bryggen-unesco, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V~*Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť bacalà alla vicentina. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
 ]
 
 #na-zamyslenie[
@@ -117,7 +117,7 @@ Treska, o ktorej Soncino počul, že sa pri Newfoundlande dá naberať košom, s
 #zhrnutie[
   - Benátčan *Pietro Querini* stroskotal v roku 1432 pri *Røste* na Lofotoch a opísal, ako sa tam suší treska a posiela do *Bergenu*.
   - Ryba sa uchovávala *vetrom* (sušená treska), *soľou* (sleď v sudoch) alebo oboma (solená sušená treska). Baktérie bez voľnej vody nežijú.
-  - *Sleď* z Baltu sa predával na trhu v *Skåne* a solil soľou z *Lüneburgu*. Obchod ovládala *Hanza* s centrom v *Lübecku*.
+  - *Sleď* z Baltu sa predával na trhu v~*Skåne* a solil soľou z~*Lüneburgu*. Obchod ovládala *Hanza* s centrom v~*Lübecku*.
   - Nemecký *kontor v Bergene* (asi 1350 – 1754) vymieňal obilie za sušenú tresku zo severu Nórska. V drevených domoch sa nesmelo kúriť, v zime sa žilo v spoločných *schøtstuer*.
   - *Holanďania* lovili sleďa na otvorenom mori z lodí *buizen* a nakladali ho metódou *kaken*. Willem Beukelszoon ju nevynašiel.
   - Po *Cabotovej* plavbe (1497) sa pri Newfoundlande lovila treska, z ktorej vznikol *bacalhau* a bacalao. *Baskovia* lovili v Labradore aj veľryby.

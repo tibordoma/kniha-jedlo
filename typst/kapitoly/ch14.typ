@@ -119,7 +119,7 @@ Ašokova ríša sa po jeho smrti rozpadla, no myšlienka, ktorú dal vytesať do
 Trstina a umenie variť cukor sa však nezastavili na hraniciach Indie. Putovali na západ, k Peržanom a od nich k Arabom, ktorí z cukru urobili prepych palácov od Bagdadu po Andalúziu. A v tom istom svete, kde cukor rafinovali do biela, prišli učenci aj na ďalšiu vec: ako z kvaseného nápoja vyvariť jeho podstatu.
 
 #na-cestach[
-  Ašokove edikty sú dodnes vytesané na skalách po celej Indii, napríklad v *Girnáre* pri meste Džunágarh v Gudžaráte alebo v *Dhaulí* pri Bhuvanéšvare, neďaleko bojiska v Kalinge. V *Sárnáthe* pri Váránasí, kde Buddha podľa tradície prvý raz kázal, stojí zvyšok Ašokovho stĺpa a v múzeu jeho levia hlavica. V *Patne*, kde stála Pátaliputra, sa v parku Kumhrár dajú vidieť zvyšky maurijskej siene so stĺpmi. V zime sa na indickom vidieku v otvorených kotloch varí gur a na trhoch sa predáva v blokoch a kužeľoch.
+  Ašokove edikty sú dodnes vytesané na skalách po celej Indii, napríklad v~*Girnáre* pri meste Džunágarh v Gudžaráte alebo v~*Dhaulí* pri Bhuvanéšvare, neďaleko bojiska v Kalinge. V~*Sárnáthe* pri Váránasí, kde Buddha podľa tradície prvý raz kázal, stojí zvyšok Ašokovho stĺpa a v múzeu jeho levia hlavica. V~*Patne*, kde stála Pátaliputra, sa v parku Kumhrár dajú vidieť zvyšky maurijskej siene so stĺpmi. V zime sa na indickom vidieku v otvorených kotloch varí gur a na trhoch sa predáva v blokoch a kužeľoch.
 ]
 
 #na-zamyslenie[

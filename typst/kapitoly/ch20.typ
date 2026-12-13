@@ -90,7 +90,7 @@ Na Západe Ikedovi dlho neverili. Umami tam pokladali za japonskú zvláštnosť
 ]
 
 #na-cestach[
-  V *Kjóte* sa v budhistických kláštoroch, napríklad v zenových chrámoch v Arašijame, dá ochutnať šódžin rjóri. Pri jazere *Biwa* sa v reštauráciách a obchodoch predáva funazuši. V *Ósake* sú obchody, ktoré sa kombu venujú stáročia, a v *Tokiu* sa na rybom trhu Tojosu dražia tuniaky. Firma *Adžinomoto* má v Kawasaki pri Tokiu návštevnícke centrum o umami.
+  V~*Kjóte* sa v budhistických kláštoroch, napríklad v zenových chrámoch v Arašijame, dá ochutnať šódžin rjóri. Pri jazere *Biwa* sa v reštauráciách a obchodoch predáva funazuši. V~*Ósake* sú obchody, ktoré sa kombu venujú stáročia, a v~*Tokiu* sa na rybom trhu Tojosu dražia tuniaky. Firma *Adžinomoto* má v Kawasaki pri Tokiu návštevnícke centrum o umami.
 ]
 
 #na-zamyslenie[
@@ -100,8 +100,8 @@ Na Západe Ikedovi dlho neverili. Umami tam pokladali za japonskú zvláštnosť
 #zhrnutie[
   - *Ikeda Kikunae* v rokoch 1907 – 1908 vyvaril z riasy kombu *glutaman* a chuť nazval *umami*. V roku 1909 sa začalo predávať *Adžinomoto*.
   - Edikt cisára *Temmu* (675) zakázal jesť mäso hovädzieho dobytka, koní, psov, opíc a kúr, nie zverinu. Neskôr sa mäso stalo aj šintoistickou *nečistotou*. Zákaz skončil, keď cisár *Meidži* v roku *1872* jedol hovädzie.
-  - *Ryža* bola v Japonsku mierou bohatstva. V období Edo sa úroda a platy počítali v *koku*.
+  - *Ryža* bola v Japonsku mierou bohatstva. V období Edo sa úroda a platy počítali v~*koku*.
   - Plnosť chuti dáva japonským jedlám *dáši* z riasy *kombu* a sušenej ryby *kacuobuši*. Kombu sa cez Sacumu a Rjúkjú pašovala až do Číny.
   - *Suši* bolo pôvodne ryba kvasená v ryži (funazuši). V Ede sa z neho stalo rýchle jedlo z ryže s octom a čerstvej ryby.
-  - Strach z *glutamanu sodného* sa nepotvrdil v slepých pokusoch. Receptory pre umami na jazyku vedci opísali v roku 2000.
+  - Strach z~*glutamanu sodného* sa nepotvrdil v slepých pokusoch. Receptory pre umami na jazyku vedci opísali v roku 2000.
 ]

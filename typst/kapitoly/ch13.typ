@@ -97,7 +97,7 @@ Džbán v Berenike asi stál pri chráme, kde sa obetovalo bohom, a nikto nevie,
 Rimania poznali Indiu najmä z prístavov a z gréckych cestopisov, ktoré o nej rozprávali všeličo pravdivé aj rozprávkové. Vedeli, že tam žijú askéti, ktorí nejedia mäso, no o tom, ako sa v tej obrovskej krajine žije a čo sa tam varí, vedeli málo. A práve v tých storočiach sa tam menil vzťah k zvieraťu, ktoré Rimania zapriahali do pluhu.
 
 #na-cestach[
-  V indickej *Kerale* pri meste Kodungallúr predstavuje Muziris Heritage Project nálezisko Pattanam a pamiatky starého prístavu a v *Kóčine* sa dá prejsť starou štvrťou Mattančéri so skladmi a obchodmi s korením. Na plantážach v kopcoch Západných Ghát, napríklad pri Munnáre, sa dá vidieť korenie na kôloch aj na stromoch. Papyrus z Muzirisu patrí do zbierky Rakúskej národnej knižnice vo *Viedni*, ktorá má aj papyrusové múzeum. V *Ríme* leží na mieste skladov korenia Maxentiova bazilika na Fóre.
+  V indickej *Kerale* pri meste Kodungallúr predstavuje Muziris Heritage Project nálezisko Pattanam a pamiatky starého prístavu a v~*Kóčine* sa dá prejsť starou štvrťou Mattančéri so skladmi a obchodmi s korením. Na plantážach v kopcoch Západných Ghát, napríklad pri Munnáre, sa dá vidieť korenie na kôloch aj na stromoch. Papyrus z Muzirisu patrí do zbierky Rakúskej národnej knižnice vo *Viedni*, ktorá má aj papyrusové múzeum. V~*Ríme* leží na mieste skladov korenia Maxentiova bazilika na Fóre.
 ]
 
 #na-zamyslenie[
@@ -108,7 +108,7 @@ Rimania poznali Indiu najmä z prístavov a z gréckych cestopisov, ktoré o nej
   - *Korenie čierne* je popínavá rastlina z Malabáru v juhozápadnej Indii. Čierne, biele aj zelené korenie sú bobule tej istej rastliny, len inak spracované. Štipľavosť spôsobuje *piperín*.
   - Zrnká korenia sa našli už v múmii *Ramesseho~II.* (1213 pred~n.~l.). Ako sa tam dostali, nevieme.
   - *Monzún* fúka v lete z juhozápadu, v zime zo severovýchodu. Lode s ním preplávali Arabské more za štyridsať dní a vrátili sa v tom istom roku.
-  - Hlavným prístavom korenia bol *Muziris*. Rimania za korenie platili zlatom a striebrom, ako dosvedčujú tamilské básne, poklady mincí a *papyrus z Muzirisu* vo Viedni.
-  - V *Berenike* sa našlo vyše sedem kilogramov korenia v indickom džbáne.
+  - Hlavným prístavom korenia bol *Muziris*. Rimania za korenie platili zlatom a striebrom, ako dosvedčujú tamilské básne, poklady mincí a~*papyrus z Muzirisu* vo Viedni.
+  - V~*Berenike* sa našlo vyše sedem kilogramov korenia v indickom džbáne.
   - V Ríme stála libra čierneho korenia štyri denáre. *Alarich* žiadal v roku 408 ako výkupné aj tritisíc libier korenia.
 ]

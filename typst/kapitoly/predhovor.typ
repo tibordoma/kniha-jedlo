@@ -86,7 +86,7 @@ Mapy majú vlastné číslovanie a vlastný zoznam na konci knihy. Polohy nález
 
 Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský čitateľ vyslovil čo najsprávnejšie. Čínske mená sú v slovenskej transkripcii (Jang-c'-ťiang, Liang-ču) a pri prvej zmienke dôležitého mena uvádzame v zátvorke aj pinyin, úradný prepis, pod ktorým ho čitateľ nájde na mapách a v cudzej literatúre. Japonské a arabské mená prepisujeme podľa slovenských zvyklostí (Džómon, Ibn Battúta), miestne mená z krajín, kde sa píše po francúzsky, ponechávame v pôvodnom tvare (Djenné-Djeno). Tam, kde sa v slovenčine ustálil vlastný tvar, má prednosť: Peking, Tokio, Bagdad. Latinské mená rastlín sú kurzívou a cudzie ženské priezviská prechyľujeme (Dolores Pipernová).
 
-Pri najstarších obdobiach udávame vek nálezov v rokoch pred dneškom („pred 10~000 rokmi“), pri mladších v letopočtoch s označením _pred~n.~l._ a _n.~l._, pričom to druhé vynechávame všade, kde je z kontextu zrejmé. Rozdiel je približne dvetisíc rokov, takže „pred 11~500 rokmi“ a „okolo roku 9500 pred~n.~l.“ znamenajú to isté.
+Pri najstarších obdobiach udávame vek nálezov v rokoch pred dneškom („pred 10~000 rokmi“), pri mladších v letopočtoch s označením _pred~n.~l._ a~_n.~l._, pričom to druhé vynechávame všade, kde je z kontextu zrejmé. Rozdiel je približne dvetisíc rokov, takže „pred 11~500 rokmi“ a „okolo roku 9500 pred~n.~l.“ znamenajú to isté.
 
 Kniha hovorí aj o tom, čo jedlo robí s ľudským telom, a niekedy aj o chorobách z nesprávnej stravy. Nie je to však výživová poradňa a nič z nej nenahrádza radu lekára.
 

@@ -95,7 +95,7 @@ V posledných päťsto rokoch africkú ryžu vytlačila ázijská, ktorú do zá
 ) <fig:dzenne>
 
 #na-cestach[
-  Mesto *Djenné* v Mali s Veľkou mešitou, najväčšou stavbou z nepálenej hliny na svete, je od roku 1988 zapísané v zozname svetového dedičstva UNESCO spolu s archeologickým náleziskom Djenné-Djeno. Hlinenú omietku mešity každý rok na jar obnovujú obyvatelia mesta pri veľkej slávnosti a pred mešitou sa každý pondelok koná trh, kam ľudia z delty privážajú ryžu, ryby a zeleninu. Pre bezpečnostnú situáciu v Mali však treba pred cestou sledovať odporúčania ministerstva zahraničných vecí, ktoré cesty do tejto oblasti v posledných rokoch neodporúča. Nálezy z Djenné-Djeno vystavuje Národné múzeum v *Bamaku*.
+  Mesto *Djenné* v Mali s Veľkou mešitou, najväčšou stavbou z nepálenej hliny na svete, je od roku 1988 zapísané v zozname svetového dedičstva UNESCO spolu s archeologickým náleziskom Djenné-Djeno. Hlinenú omietku mešity každý rok na jar obnovujú obyvatelia mesta pri veľkej slávnosti a pred mešitou sa každý pondelok koná trh, kam ľudia z delty privážajú ryžu, ryby a zeleninu. Pre bezpečnostnú situáciu v Mali však treba pred cestou sledovať odporúčania ministerstva zahraničných vecí, ktoré cesty do tejto oblasti v posledných rokoch neodporúča. Nálezy z Djenné-Djeno vystavuje Národné múzeum v~*Bamaku*.
 ]
 
 == Jam a palma olejná: plodiny lesa
@@ -136,7 +136,7 @@ Na spore o čiernu ryžu vidno, ako ťažko sa píšu dejiny ľudí, ktorí po s
 #zhrnutie[
   - Pred 11~000 až 5000 rokmi bola *Sahara zelená*, s pastvinami a jazerami vrátane obrovského jazera *Mega-Čad*. V Afrike sa najprv *choval dobytok* a až potom pestovali plodiny.
   - *Sorgo* domestikovali vo východnom Sudáne najneskôr v 4. tisícročí pred~n.~l., *perlové proso* v Saheli v 3. tisícročí pred~n.~l. Obe znesú sucho a rozšírili sa až do Indie. Zo sorga sa varí pivo.
-  - *Africká ryža* (_Oryza glaberrima_) pochádza z *vnútrozemskej delty Nigeru*. Najstaršia je z mesta *Djenné-Djeno* (asi 2000 rokov). Niektoré jej odrody rastú spolu so záplavou.
-  - V lesoch západnej Afriky ľudia domestikovali *jam* a *palmu olejnú*. Z Afriky pochádzajú aj fonio, teff, fazuľa čiernooká, melón vodový, zrejme aj okra a z Etiópie kávovník.
+  - *Africká ryža* (_Oryza glaberrima_) pochádza z~*vnútrozemskej delty Nigeru*. Najstaršia je z mesta *Djenné-Djeno* (asi 2000 rokov). Niektoré jej odrody rastú spolu so záplavou.
+  - V lesoch západnej Afriky ľudia domestikovali *jam* a~*palmu olejnú*. Z Afriky pochádzajú aj fonio, teff, fazuľa čiernooká, melón vodový, zrejme aj okra a z Etiópie kávovník.
   - Téza, že pestovanie ryže v Južnej Karolíne priniesli *zotročení Afričania*, je sporná. Isté je, že ryžu tam pestovala ich práca.
 ]

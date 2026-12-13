@@ -122,7 +122,7 @@ Väčšinou však nejde o otroctvo ako na Svätom Tomáši. Vyše deväť z desi
 Inú otázku kladú lekári. Kakao obsahuje flavanoly, látky, o ktorých malé a krátke pokusy naznačovali, že by mohli chrániť cievy, a výrobcovia čokolády to radi pripomínajú. Najväčší pokus doteraz, americká štúdia COSMOS, dával vyše 21~000 starším ľuďom počas troch a pol roka buď kapsuly s veľkou dávkou flavanolov z kakaa, alebo placebo. Výsledok bol skromný. Počet srdcových a cievnych príhod sa významne neznížil, len úmrtí na ne bolo o štvrtinu menej, a autori sami napísali, že treba ďalší výskum @cosmos2022. A tie kapsuly neboli čokoláda. Tabuľka mliečnej čokolády obsahuje flavanolov málo a cukru a tuku veľa.
 
 #na-cestach[
-  Kanvicu s nápisom _kakaw_ z hrobky v Río Azul vystavuje Národné múzeum archeológie a etnológie v meste *Guatemala*. V *Kolíne nad Rýnom*, odkiaľ pochádzala firma Stollwerck, stojí na brehu Rýna Múzeum čokolády s malou výrobnou linkou a skleníkom s kakaovníkmi. Pri *Birminghame* sa dá prejsť obcou Bournville, ktorú pre svojich robotníkov postavili kvakeri Cadburyovci @history-chocolate-wiki.
+  Kanvicu s nápisom _kakaw_ z hrobky v Río Azul vystavuje Národné múzeum archeológie a etnológie v meste *Guatemala*. V~*Kolíne nad Rýnom*, odkiaľ pochádzala firma Stollwerck, stojí na brehu Rýna Múzeum čokolády s malou výrobnou linkou a skleníkom s kakaovníkmi. Pri *Birminghame* sa dá prejsť obcou Bournville, ktorú pre svojich robotníkov postavili kvakeri Cadburyovci @history-chocolate-wiki.
 ]
 
 V mexickej Oaxace a v mestečkách okolo nej stoja pri trhoch obchodíky s mlynčekmi, kde si ľudia dávajú mlieť kakaové bôby podľa vlastnej chuti, so škoricou a s mandľami, niekde aj s vanilkou alebo s čili @cocoa-bean-wiki @prinz2009. Zákazník povie, koľko bôbov, škorice a mandlí chce, majiteľ to nasype do mlynčeka a teplá tekutá hmota z neho steká rovno do misy s cukrom. Doma ju rozotrú na plech, nechajú stuhnúť a narežú na tabuľky, z ktorých si potom celé týždne varia na raňajky nápoj @prinz2009.
@@ -130,9 +130,9 @@ V mexickej Oaxace a v mestečkách okolo nej stoja pri trhoch obchodíky s mlyn�
 #zhrnutie[
   - *Kakaovník* pochádza z hornej Amazónie. Najstaršie stopy kakaa sú z nádob zo *Santa Ana-La Florida* v Ekvádore spred asi 5300 rokov. Prvé nápoje sa zrejme robili z kvasenej dužiny.
   - Semená musia *kvasiť*, sušiť sa a pražiť, aby chutili ako čokoláda. Účinnou látkou je *teobromín*.
-  - Mayovia a Aztékovia pili kakao *horké a spenené*, často s čili. Bôby slúžili ako *peniaze*. Nádoba z *Río Azul* nesie nápis _kakaw_ a obsahovala teobromín.
+  - Mayovia a Aztékovia pili kakao *horké a spenené*, často s čili. Bôby slúžili ako *peniaze*. Nádoba z~*Río Azul* nesie nápis _kakaw_ a obsahovala teobromín.
   - Do Európy priniesli čokoládu podľa najstaršej správy mayskí šľachtici v roku *1544*. Európania do nej pridali *cukor*, spor o pôst trval vyše storočia. *Colmenero* v roku 1631 opísal recept s čili a vanilkou.
-  - *Van Houten* (1828) oddelil kakaové maslo, *Fry* (1847) predával čokoládu na jedenie, *Peter* (1875) s kondenzovaným mliekom vymyslel mliečnu a *Lindt* (1879) konšovanie. *Temperovanie* vytvára kryštály formy V.
+  - *Van Houten* (1828) oddelil kakaové maslo, *Fry* (1847) predával čokoládu na jedenie, *Peter* (1875) s kondenzovaným mliekom vymyslel mliečnu a~*Lindt* (1879) konšovanie. *Temperovanie* vytvára kryštály formy V.
   - Na *Svätom Tomáši* sa kakao pestovalo nútenou prácou; *Nevinson* to opísal v roku 1906, britské firmy nákupy zastavili až v roku 1909, hoci o nútenej práci vedeli od roku 1901. Dnes vyrábajú Pobrežie Slonoviny a Ghana zhruba *polovicu* bôbov. Deti, ktoré na farmách pracujú, väčšinou pomáhajú vlastným rodinám, časť z nich však pracuje nútene.
   - Veľká štúdia *COSMOS* nepotvrdila, že by flavanoly z kakaa znižovali počet srdcových a cievnych príhod.
   - V Bratislave vyrába čokoládu od roku *1896* továreň, ktorá sa od roku 1958 volá *Figaro*.

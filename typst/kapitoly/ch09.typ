@@ -98,7 +98,7 @@ Antiochova ríša sa asi o storočie neskôr rozpadla a jej zvyšky pohltil Rím
 #zhrnutie[
   - Asi v roku 167 pred~n.~l. nútil *Antiochos~IV.* Židov jesť bravčové. Podľa Druhej knihy Makabejcov starý *Eleazár* radšej zomrel. Zákaz bravčového dodržiavajú dodnes Židia aj moslimovia.
   - Prasa je všežravec, potrebuje tieň a vodu a nedá mlieko ani vlnu. Na suchom Blízkom východe ho v dobe bronzovej chovali čoraz menej a sčasti ho možno nahradila *sliepka*.
-  - V horských dedinách Izraelitov a v Judsku sa prasacie kosti takmer nenachádzajú, u *Filištíncov* je ich veľa. Podobne sa však správali aj ďalší susedia a severný Izrael bravčové jedol. Zákaz sa upevnil postupne.
-  - Pre veriacich je zákaz Božím príkazom. Vysvetlenia: sebaovládanie (*Filón*), zdravie (*Maimonides*), poriadok sveta (*Mary Douglasová*), ekológia (*Marvin Harris*). Výklad o *trichinelóze* je moderný mýtus.
-  - Väčšina kresťanov zákaz neprevzala, Korán bravčové zakazuje tiež. V *Číne* je bravčové najdôležitejšie mäso, u nás bola základom zimných zásob *zabíjačka*.
+  - V horských dedinách Izraelitov a v Judsku sa prasacie kosti takmer nenachádzajú, u~*Filištíncov* je ich veľa. Podobne sa však správali aj ďalší susedia a severný Izrael bravčové jedol. Zákaz sa upevnil postupne.
+  - Pre veriacich je zákaz Božím príkazom. Vysvetlenia: sebaovládanie (*Filón*), zdravie (*Maimonides*), poriadok sveta (*Mary Douglasová*), ekológia (*Marvin Harris*). Výklad o~*trichinelóze* je moderný mýtus.
+  - Väčšina kresťanov zákaz neprevzala, Korán bravčové zakazuje tiež. V~*Číne* je bravčové najdôležitejšie mäso, u nás bola základom zimných zásob *zabíjačka*.
 ]

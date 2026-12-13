@@ -80,7 +80,7 @@ Nemecký sociológ Norbert Elias, ktorý utiekol pred nacistami do Anglicka, si 
 ]
 
 #na-cestach[
-  V *An-jangu* v provincii Che-nan sa dá navštíviť nálezisko Jin-sü, posledné hlavné mesto Šangov, ktoré patrí k svetovému dedičstvu UNESCO. V normandskom meste *Bayeux* je v múzeu vystavená celá tapiséria aj s hostinou biskupa Oda.
+  V~*An-jangu* v provincii Che-nan sa dá navštíviť nálezisko Jin-sü, posledné hlavné mesto Šangov, ktoré patrí k svetovému dedičstvu UNESCO. V normandskom meste *Bayeux* je v múzeu vystavená celá tapiséria aj s hostinou biskupa Oda.
 ]
 
 #na-zamyslenie[
@@ -93,5 +93,5 @@ Nemecký sociológ Norbert Elias, ktorý utiekol pred nacistami do Anglicka, si 
   - Najstaršie *paličky* z Jin-sü (asi 1200 pred~n.~l.) slúžili na varenie. Ryža sa v Číne ešte za Tchangov jedla lyžicou a v Kórei sa tak je dodnes.
   - V Európe bol prvým príborom *nôž*. Ľudovít XIV. v roku 1669 zakázal špicaté nože vo flámskych provinciách.
   - *Vidlička* prišla z Byzancie do Talianska (Mária Argyropulina, 1004), vo väčšine Európy sa ujala až v 18.~storočí. Legenda o Kataríne Medicejskej je mýtus.
-  - *Erazmus* (1530) a *Norbert Elias* (1939) ukazujú, ako sa posúval prah hanby pri stole.
+  - *Erazmus* (1530) a~*Norbert Elias* (1939) ukazujú, ako sa posúval prah hanby pri stole.
 ]

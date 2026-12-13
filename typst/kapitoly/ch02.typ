@@ -109,7 +109,7 @@ Otázka, či ľudia nezačali pestovať obilie skôr kvôli pivu ako kvôli chle
 Výskum, ktorý v Göbekli Tepe pokračoval po Schmidtovej smrti, priniesol prekvapenie aj Schmidtovej teórii. Archeológovia tu našli obydlia, tisíce mlynských kameňov a drvidiel, ktoré slúžili najmä na drvenie obilia, ba aj kanály a nádrže vytesané do skaly, do ktorých sa zmestilo najmenej stopäťdesiat kubických metrov dažďovej vody. Göbekli Tepe teda nebolo len odľahlou svätyňou, kam sa ľudia schádzali na slávnosti. Bolo to aj miesto, kde ľudia žili, a to v čase, keď sa v okolí začínalo pestovať obilie. Schmidtova veta o chráme, ktorý predbehol mesto, dnes neplatí tak jednoznačne, ako si myslel. Jedno však Göbekli Tepe ukázalo presvedčivo: lovci a zberači, ktorí žali divé obilie na svahoch Karadže, neboli jednoduchí kočovníci. Vedeli sa zorganizovať, stavať monumenty a žiť na jednom mieste dlhšie, než sa predpokladalo, a poľnohospodárstvo sa zrodilo práve v takom spoločenstve.
 
 #na-cestach[
-  *Göbekli Tepe* leží asi pätnásť kilometrov severovýchodne od mesta *Šanlıurfa* na juhovýchode Turecka. Od roku 2018 je zapísané v zozname svetového dedičstva UNESCO, má návštevnícke centrum a nad stavbami strechu, z ktorej sa dá pozerať na piliere. Mnohé nálezy vrátane sôch a reliéfov sú vystavené v Archeologickom múzeu v Šanlıurfe, jednom z najväčších múzeí v Turecku. V *Nitre* má bohaté zbierky z praveku vrátane neolitu Ponitrianske múzeum.
+  *Göbekli Tepe* leží asi pätnásť kilometrov severovýchodne od mesta *Šanlıurfa* na juhovýchode Turecka. Od roku 2018 je zapísané v zozname svetového dedičstva UNESCO, má návštevnícke centrum a nad stavbami strechu, z ktorej sa dá pozerať na piliere. Mnohé nálezy vrátane sôch a reliéfov sú vystavené v Archeologickom múzeu v Šanlıurfe, jednom z najväčších múzeí v Turecku. V~*Nitre* má bohaté zbierky z praveku vrátane neolitu Ponitrianske múzeum.
 ]
 
 == Ôsmi zakladatelia: pšenica, jačmeň a ich spoločníci
@@ -160,8 +160,8 @@ Mal teda Diamond pravdu? Pre jednotlivca, ktorý sa narodil v neolitickej dedine
 ]
 
 #zhrnutie[
-  - Divé obilie rástlo v *Úrodnom polmesiaci* v hustých porastoch. *Jack Harlan* v roku 1966 nazbieral pri *Karadži* asi kilogram čistého zrna divej jednozrnky za hodinu.
-  - Divý klas sa po dozretí *rozpadne*. Pri žatve kosákom a siatí sa nevedomky presadili zriedkavé rastliny s klasom, ktorý drží zrno. Pri jačmeni za to môžu gény *Btr1* a *Btr2*.
+  - Divé obilie rástlo v~*Úrodnom polmesiaci* v hustých porastoch. *Jack Harlan* v roku 1966 nazbieral pri *Karadži* asi kilogram čistého zrna divej jednozrnky za hodinu.
+  - Divý klas sa po dozretí *rozpadne*. Pri žatve kosákom a siatí sa nevedomky presadili zriedkavé rastliny s klasom, ktorý drží zrno. Pri jačmeni za to môžu gény *Btr1* a~*Btr2*.
   - *Domestikácia* pšenice trvala podľa väčšiny botanikov *dve až tri tisícročia*, nebola to rýchla revolúcia. Jednozrnku zrejme domestikovali pri Karadži.
   - *Göbekli Tepe* s piliermi z obdobia okolo roku 9500 pred~n.~l. postavili ľudia, ktorí ešte nepestovali domestikované obilie. *Klaus Schmidt* v ňom videl svätyňu, ktorá predbehla poľnohospodárstvo, nové výskumy ukazujú aj obydlia a nádrže na vodu.
   - Osem *zakladateľských plodín*: jednozrnka, dvojzrnka, jačmeň, šošovica, hrach, cícer, vika horká a ľan. *Chlebová pšenica* vznikla krížením s divým mnohoštetom asi pred 9000 rokmi.

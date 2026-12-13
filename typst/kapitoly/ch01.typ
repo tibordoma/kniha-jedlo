@@ -132,7 +132,7 @@ Hrniec zmenil varenie možno viac ako čokoľvek po objavení ohňa. Vo vode sa 
 ]
 
 #na-cestach[
-  V *Bojniciach* sa dá navštíviť Prepoštská jaskyňa s Múzeom praveku priamo v centre mesta, pár krokov od známeho zámku. Na južnej Morave pri *Dolných Věstoniciach* stojí Archeopark Pavlov, moderné múzeum zapustené do zeme priamo na nálezisku lovcov mamutov, a originál Věstonickej Venuše patrí Moravskému zemskému múzeu v *Brne*. V *Tokiu* vystavuje Národné múzeum v parku Ueno bohatú zbierku keramiky Džómon vrátane nádob z najstaršieho obdobia. Jaskyňa *Wonderwerk* leží v Severnom Kapsku v Južnej Afrike, medzi mestečkami Danielskuil a Kuruman.
+  V~*Bojniciach* sa dá navštíviť Prepoštská jaskyňa s Múzeom praveku priamo v centre mesta, pár krokov od známeho zámku. Na južnej Morave pri *Dolných Věstoniciach* stojí Archeopark Pavlov, moderné múzeum zapustené do zeme priamo na nálezisku lovcov mamutov, a originál Věstonickej Venuše patrí Moravskému zemskému múzeu v~*Brne*. V~*Tokiu* vystavuje Národné múzeum v parku Ueno bohatú zbierku keramiky Džómon vrátane nádob z najstaršieho obdobia. Jaskyňa *Wonderwerk* leží v Severnom Kapsku v Južnej Afrike, medzi mestečkami Danielskuil a Kuruman.
 ]
 
 == Chlieb skôr ako pole: Ohalo a Šubajka
@@ -152,8 +152,8 @@ Keby sme sa pozreli na celé dejiny ľudského jedla naraz, uvideli by sme v nic
 
 #zhrnutie[
   - Človek je jediný tvor, ktorý si jedlo varí, a nijaká ľudská spoločnosť nežije len zo surovej potravy. *Darwin* považoval oheň za najväčší objav človeka okrem reči.
-  - Podľa *Wranghamovej hypotézy* sa varenie začalo už s _Homo erectus_ pred asi 1,9 milióna rokov a vysvetľuje menšie zuby, čeľuste a črevá a väčší mozog. Archeologické doklady také staré zatiaľ chýbajú a menšie zuby sa dajú vysvetliť aj kamennými nástrojmi.
-  - Najstarší všeobecne uznávaný doklad ohňa pochádza z jaskyne *Wonderwerk* (asi 1 milión rokov), najstaršie varené jedlo sú zrejme *ryby z Gešer Benot Ja’akov* (asi 780~000 rokov). V Európe sa pravidelný oheň objavuje asi pred 400~000 rokmi a z rovnakej doby je aj zrejme najstarší doklad kresania ohňa z *Barnhamu*.
+  - Podľa *Wranghamovej hypotézy* sa varenie začalo už s~_Homo erectus_ pred asi 1,9 milióna rokov a vysvetľuje menšie zuby, čeľuste a črevá a väčší mozog. Archeologické doklady také staré zatiaľ chýbajú a menšie zuby sa dajú vysvetliť aj kamennými nástrojmi.
+  - Najstarší všeobecne uznávaný doklad ohňa pochádza z jaskyne *Wonderwerk* (asi 1 milión rokov), najstaršie varené jedlo sú zrejme *ryby z Gešer Benot Ja’akov* (asi 780~000 rokov). V Európe sa pravidelný oheň objavuje asi pred 400~000 rokmi a z rovnakej doby je aj zrejme najstarší doklad kresania ohňa z~*Barnhamu*.
   - Teplo *zmazovatí škrob*, *denaturuje bielkoviny*, ničí choroboplodné zárodky a niektoré jedy a jedlo zmäkčí. Z vareného vajca sa strávi asi 91~% bielkovín, zo surového 51~%. *Maillardova reakcia* dáva pečenému farbu a vôňu.
   - Podľa *hypotézy drahých tkanív* si človek „zaplatil“ veľký mozog menším črevom, čo umožnila kvalitná potrava. Ľudia na prísnej surovej strave dnes často trpia podváhou.
   - Hlinu ľudia pálili už pred 29~000 rokmi (*Dolné Věstonice*), najstaršie hrnce sú z jaskyne *Sien-žen-tung* v Číne (asi 20~000 rokov). V hrncoch kultúry Džómon sa varili ryby.

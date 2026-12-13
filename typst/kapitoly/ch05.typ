@@ -130,7 +130,7 @@ Najväčším problémom zemiakov je, že sa nedajú dlho skladovať. Čerstvé 
 ) <map:amerika>
 
 #na-cestach[
-  Jaskyňa *Guilá Naquitz* leží v údolí Oaxaca neďaleko mestečka Mitla a od roku 2010 patrí k pamiatkam svetového dedičstva UNESCO spolu s ďalšími jaskyňami v okolí Yagulu a Mitly. Samotná jaskyňa nie je prístupná, no v *Oaxace* sa na trhoch dá ochutnať tradičná kuchyňa z kukurice vrátane veľkých opekaných tortíl tlayudas. Pri meste *Cusco* v Peru je takzvaný Park zemiakov, kde andské komunity pestujú stovky starých odrôd, a v *Lime* sídli Medzinárodné stredisko pre zemiaky s jednou z najväčších génových bánk zemiakov na svete. Na trhoch okolo jazera *Titicaca* sa čuňo predáva dodnes.
+  Jaskyňa *Guilá Naquitz* leží v údolí Oaxaca neďaleko mestečka Mitla a od roku 2010 patrí k pamiatkam svetového dedičstva UNESCO spolu s ďalšími jaskyňami v okolí Yagulu a Mitly. Samotná jaskyňa nie je prístupná, no v~*Oaxace* sa na trhoch dá ochutnať tradičná kuchyňa z kukurice vrátane veľkých opekaných tortíl tlayudas. Pri meste *Cusco* v Peru je takzvaný Park zemiakov, kde andské komunity pestujú stovky starých odrôd, a v~*Lime* sídli Medzinárodné stredisko pre zemiaky s jednou z najväčších génových bánk zemiakov na svete. Na trhoch okolo jazera *Titicaca* sa čuňo predáva dodnes.
 ]
 
 Andskí roľníci chovali aj zvieratá, lamy a alpaky, ktoré im nosili náklady a dávali vlnu a mäso. Nikdy ich však nedojili. V celej Amerike pred príchodom Európanov nikto nepil mlieko zvierat a dospelí ľudia ho ani nepotrebovali. V Starom svete sa medzitým odohral jeden z najzvláštnejších príbehov o jedle a ľudskom tele, ktorý sa začal tým, že niekto prvýkrát podojil kravu, a skončil tým, že sa zmenil dedičný materiál celých národov. O ňom bude nasledujúca kapitola.

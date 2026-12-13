@@ -120,7 +120,7 @@ Podobne videli Gréci a neskôr Rimania aj Keltov, ktorých opisovali ako ľudí
 Víno sa tak za päťtisíc rokov dostalo z hôr Kaukazu až na kopce nad Dunajom a Rhônou. Všade, kam prišlo, sa okolo neho vytvorili pravidlá: kto ho smie piť, z čoho, s čím a koľko. Nebol to obyčajný nápoj, ale znak postavenia a súčasť obradov. Aj symposionu predchádzala hostina z mäsa obetných zvierat, ktoré kňaz rozdeľoval medzi bohov a ľudí. Nie každé zviera sa však hodilo na obetu a nie každé mäso sa smelo jesť. Na východnom pobreží Stredozemného mora, v horách Judska, žil národ, ktorého zákon zakazoval bravčové tak prísne, že ľudia boli ochotní radšej zomrieť, ako by ho zjedli. Prečo práve prasa?
 
 #na-cestach[
-  V *Gruzínsku* sa dá v Kachetii, vinárskom kraji na východe krajiny, navštíviť desiatky marani s kvevri, mnohé aj v kláštoroch, ako v Alaverdi alebo v Ikalte. Najstaršie nálezy vrátane črepov z Gadachrili Gory vystavuje Gruzínske národné múzeum v *Tbilisi*. Jaskyňa *Areni* v Arménsku je prístupná a v dedine sa každú jeseň koná slávnosť vína. Krater z Vix patrí múzeu v Châtillon-sur-Seine v *Burgundsku*. Na Slovensku vedie po vinárskych obciach Malokarpatská vínna cesta z *Bratislavy* cez Pezinok a Modru a slovenský Tokaj sa dá spoznať vo *Viničkách* a v *Malej Tŕni*.
+  V~*Gruzínsku* sa dá v Kachetii, vinárskom kraji na východe krajiny, navštíviť desiatky marani s kvevri, mnohé aj v kláštoroch, ako v Alaverdi alebo v Ikalte. Najstaršie nálezy vrátane črepov z Gadachrili Gory vystavuje Gruzínske národné múzeum v~*Tbilisi*. Jaskyňa *Areni* v Arménsku je prístupná a v dedine sa každú jeseň koná slávnosť vína. Krater z Vix patrí múzeu v Châtillon-sur-Seine v~*Burgundsku*. Na Slovensku vedie po vinárskych obciach Malokarpatská vínna cesta z~*Bratislavy* cez Pezinok a Modru a slovenský Tokaj sa dá spoznať vo *Viničkách* a v~*Malej Tŕni*.
 ]
 
 #na-zamyslenie[
@@ -129,9 +129,9 @@ Víno sa tak za päťtisíc rokov dostalo z hôr Kaukazu až na kopce nad Dunajo
 
 #zhrnutie[
   - Divý vinič je *dvojdomý*, pestovaný obojpohlavný. Podľa genetickej štúdie ho domestikovali dvakrát, možno už pred 11~000 rokmi, na *Kaukaze* a v západnej Ázii. Množí sa odrezkami.
-  - Víno nepotrebuje slad: hrozno má cukor a *kvasinky* sa naň dostanú samy. Najstaršie víno z hrozna je z *Gadachrili Gory* v Gruzínsku (asi 6000 pred~n.~l.), víno so živicou z *Hadži Firuz Tepe*, najstaršia vinárňa z jaskyne *Areni* (asi 4000 pred~n.~l.).
-  - Gruzínci dodnes kvasia víno v *kvevri*, hlinených nádobách zakopaných do zeme.
+  - Víno nepotrebuje slad: hrozno má cukor a~*kvasinky* sa naň dostanú samy. Najstaršie víno z hrozna je z~*Gadachrili Gory* v Gruzínsku (asi 6000 pred~n.~l.), víno so živicou z~*Hadži Firuz Tepe*, najstaršia vinárňa z jaskyne *Areni* (asi 4000 pred~n.~l.).
+  - Gruzínci dodnes kvasia víno v~*kvevri*, hlinených nádobách zakopaných do zeme.
   - V Egypte bolo víno nápojom elity. *Tutanchamonove* džbány niesli ročník, vinicu a meno vinára. *Feničania* a Gréci rozšírili vinič po Stredomorí.
-  - Na gréckom *symposione* sa víno miešalo s vodou v *kratere*. Nezriedené víno pili podľa Grékov len *barbari*, napríklad Skýti.
+  - Na gréckom *symposione* sa víno miešalo s vodou v~*kratere*. Nezriedené víno pili podľa Grékov len *barbari*, napríklad Skýti.
   - Kelti kupovali víno z gréckej Massalie. *Krater z Vix* je najväčšia zachovaná grécka bronzová nádoba. Vinič sa na Slovensku pestuje asi od rímskych čias.
 ]

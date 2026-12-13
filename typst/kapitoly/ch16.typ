@@ -118,7 +118,7 @@ Najdlhšie sa z tohto kalendára u nás udržal pôst na Štedrý deň. Katolíc
 Ryba bola na pôstnom stole odjakživa, no ľudia ďaleko od mora a od rybníkov ju dlho poznali najmä nasolenú a sušenú, privezenú v sudoch zo severných morí.
 
 #na-cestach[
-  V *Bingene* nad Rýnom pripomína Hildegardu múzeum a nad neďalekým *Eibingenom*, kde založila druhý kláštor, stojí opátstvo svätej Hildegardy, v ktorom dodnes žijú benediktínky. Plán kláštora zo Sankt Gallenu je v kláštornej knižnici v *Sankt Gallene*, ktorá patrí k svetovému dedičstvu UNESCO. Isenheimský oltár vystavuje Múzeum Unterlinden v *Colmare*. V *Rouene* sa dá pozrieť Maslová veža katedrály. V *Žatci* majú chmeľové múzeum a chmeľový maják, z ktorého je výhľad na chmeľnice. Pivovar vo *Vyhniach* pri Banskej Štiavnici varí dodnes.
+  V~*Bingene* nad Rýnom pripomína Hildegardu múzeum a nad neďalekým *Eibingenom*, kde založila druhý kláštor, stojí opátstvo svätej Hildegardy, v ktorom dodnes žijú benediktínky. Plán kláštora zo Sankt Gallenu je v kláštornej knižnici v~*Sankt Gallene*, ktorá patrí k svetovému dedičstvu UNESCO. Isenheimský oltár vystavuje Múzeum Unterlinden v~*Colmare*. V~*Rouene* sa dá pozrieť Maslová veža katedrály. V~*Žatci* majú chmeľové múzeum a chmeľový maják, z ktorého je výhľad na chmeľnice. Pivovar vo *Vyhniach* pri Banskej Štiavnici varí dodnes.
 ]
 
 #na-zamyslenie[

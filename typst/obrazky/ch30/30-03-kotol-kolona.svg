@@ -73,10 +73,10 @@
 <text x="250.0" y="180.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">para dnu</text>
 <text x="250.0" y="194.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#4A4A4A">stúpa hore</text>
 <path d="M340.0,194 L376.0,194" fill="none" stroke="#8A5428" stroke-width="1.4" stroke-dasharray="none" marker-end="url(#al)"/>
-<text x="378.0" y="197.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">výpalky</text>
+<text x="382.0" y="197.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">výpalky</text>
 <path d="M320,40 L320,28 L382,28 L382,40" fill="none" stroke="#C9A227" stroke-width="2.4" marker-end="url(#av)"/>
 <rect x="368" y="44" width="28" height="56" rx="3" fill="#9DB8C9" fill-opacity="0.55" stroke="#6E8CA0" stroke-width="0.7"/>
-<text x="382.0" y="112.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">chladič</text>
+<text x="400.0" y="74.0" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">chladič</text>
 <path d="M382,100 L382,128" stroke="#C9A227" stroke-width="2" marker-end="url(#av)"/>
 <path d="M370,132 L394,132 L392,158 L372,158 z" fill="#C9A227" fill-opacity="0.75" stroke="#555" stroke-width="0.5"/>
 <text x="382.0" y="168.0" font-family="Lato" font-size="7.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2B2B2B">lieh 90 – 96 %</text>

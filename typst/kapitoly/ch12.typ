@@ -106,7 +106,7 @@ Prví kresťania sa kadidlu vyhýbali práve preto, že ho spájali s obetami po
 Kadidlová cesta po súši však mala konkurenciu. Rimania, ktorí si podmanili Egypt, sa naučili plávať po Červenom mori a ďalej, a v prístavoch južnej Arábie zistili, že tamojší kupci nepredávajú len kadidlo. Predávali aj tovar z ešte vzdialenejšej krajiny za oceánom, kam sa dalo doplávať len s vetrom, ktorý pol roka fúka jedným smerom a pol roka druhým.
 
 #na-cestach[
-  V ománskom *Dhofare* sú pod spoločným menom Krajina kadidla v zozname UNESCO údolie Wadi Dawkah s kadidlovníkmi, oáza Šisr a staré prístavy Khor Rori a al-Balíd, v ktorom je aj múzeum. Na trhu v Salále sa dá kúpiť kadidlo všetkých akostí. *Petra* v Jordánsku patrí k najnavštevovanejším pamiatkam Blízkeho východu a nabatejské mestá *Avdat*, Mamšit a Šivta v izraelskom Negeve sú zapísané do zoznamu UNESCO ako Kadidlová cesta. Reliéfy výpravy do Puntu sú v chráme Hatšepsut v *Dér el-Bahrí* pri Luxore.
+  V ománskom *Dhofare* sú pod spoločným menom Krajina kadidla v zozname UNESCO údolie Wadi Dawkah s kadidlovníkmi, oáza Šisr a staré prístavy Khor Rori a al-Balíd, v ktorom je aj múzeum. Na trhu v Salále sa dá kúpiť kadidlo všetkých akostí. *Petra* v Jordánsku patrí k najnavštevovanejším pamiatkam Blízkeho východu a nabatejské mestá *Avdat*, Mamšit a Šivta v izraelskom Negeve sú zapísané do zoznamu UNESCO ako Kadidlová cesta. Reliéfy výpravy do Puntu sú v chráme Hatšepsut v~*Dér el-Bahrí* pri Luxore.
 ]
 
 #na-zamyslenie[
@@ -114,11 +114,11 @@ Kadidlová cesta po súši však mala konkurenciu. Rimania, ktorí si podmanili 
 ]
 
 #zhrnutie[
-  - *Kadidlo* a *myrha* sú zaschnuté živice stromov z južnej Arábie a z Afriky pri ústí Červeného mora. Zbierajú sa z nárezov v kôre.
+  - *Kadidlo* a~*myrha* sú zaschnuté živice stromov z južnej Arábie a z Afriky pri ústí Červeného mora. Zbierajú sa z nárezov v kôre.
   - *Hatšepsut*, ktorá vládla Egyptu ako faraón, poslala okolo roku 1470 pred~n.~l. loďami výpravu do krajiny *Punt* a dala ju vytesať na steny chrámu v Dér el-Bahrí.
   - Pozemný obchod umožnila až *ťava jednohrbá*, domestikovaná asi v rokoch 1100 – 800 pred~n.~l. na juhovýchode Arábie. Do južnej Levanty prišla okolo roku 900 pred~n.~l.
   - *Saba* žila z kadidla aj z vody, ktorú zachytávala *Maribská priehrada*; prelomila sa okolo roku 570.
-  - Na *kadidlovej ceste* zbohatli kráľovstvá *Saba*, *Kataban* a *Hadramaut*. Podľa Plínia viedla cesta do Gazy cez šesťdesiatpäť zastávok a poplatky narástli na 688 denárov za ťavu.
+  - Na *kadidlovej ceste* zbohatli kráľovstvá *Saba*, *Kataban* a~*Hadramaut*. Podľa Plínia viedla cesta do Gazy cez šesťdesiatpäť zastávok a poplatky narástli na 688 denárov za ťavu.
   - Severný koniec cesty ovládli *Nabatejci* s hlavným mestom *Petra*, ktoré Rím pripojil v roku 106.
   - Najviac kadidla zhorelo pri rímskych pohreboch. Drahšie ako zlato však nebolo, libra najlepšieho stála asi desaťdňový plat vojaka.
 ]

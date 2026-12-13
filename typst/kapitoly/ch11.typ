@@ -108,7 +108,7 @@ Muž v soli z Hallstattu by tej rozprávke rozumel. Celý život vynášal z hor
 Existoval však aj tovar, bez ktorého sa žiť dalo, ktorý sa nejedol a ktorý nikoho nenasýtil, a predsa sa zaň platilo ako za poklad. Vozili ho na ťavách cez arabskú púšť, a keď horel, stúpal z neho k bohom voňavý dym.
 
 #na-cestach[
-  V *Hallstatte* sa dá navštíviť soľná baňa Salzwelten so sklzmi, ktorými kedysi baníci zachádzali do hĺbky, a Múzeum Hallstatt s nálezmi z bane aj z cintorína. Najkrajšie hallstattské nálezy vystavuje Prírodovedné múzeum vo *Viedni*. Soľná baňa vo *Wieliczke* pri Krakove patrí k najnavštevovanejším pamiatkam Poľska a od roku 1978 je v zozname svetového dedičstva UNESCO, kam v roku 2013 pribudla aj baňa v *Bochni*. Solivar pri *Prešove* je národnou kultúrnou pamiatkou a pobočkou Slovenského technického múzea; zachoval sa v ňom gápeľ nad šachtou Leopold, zásobníky soľanky, varne aj veľký sklad soli. Pri bulharskej *Provadii* je prístupné nálezisko Solnicata a v čínskom meste *C'-kung* múzeum dejín soli v starej cechovej sieni soľných kupcov.
+  V~*Hallstatte* sa dá navštíviť soľná baňa Salzwelten so sklzmi, ktorými kedysi baníci zachádzali do hĺbky, a Múzeum Hallstatt s nálezmi z bane aj z cintorína. Najkrajšie hallstattské nálezy vystavuje Prírodovedné múzeum vo *Viedni*. Soľná baňa vo *Wieliczke* pri Krakove patrí k najnavštevovanejším pamiatkam Poľska a od roku 1978 je v zozname svetového dedičstva UNESCO, kam v roku 2013 pribudla aj baňa v~*Bochni*. Solivar pri *Prešove* je národnou kultúrnou pamiatkou a pobočkou Slovenského technického múzea; zachoval sa v ňom gápeľ nad šachtou Leopold, zásobníky soľanky, varne aj veľký sklad soli. Pri bulharskej *Provadii* je prístupné nálezisko Solnicata a v čínskom meste *C'-kung* múzeum dejín soli v starej cechovej sieni soľných kupcov.
 ]
 
 #na-zamyslenie[
@@ -117,9 +117,9 @@ Existoval však aj tovar, bez ktorého sa žiť dalo, ktorý sa nejedol a ktorý
 
 #zhrnutie[
   - Telo potrebuje *sodík*. Lovci ho dostávali z mäsa, roľníci, ktorí žili z obilia, museli soľ pridávať. Soľ navyše umožnila uchovať jedlo na zimu.
-  - V *Provadii* v Bulharsku sa soľanka varila už okolo roku 5500 pred~n.~l. a okolo roku 4700 pred~n.~l. vznikla pri soľovarni opevnená osada.
-  - V *Hallstatte* sa soľ ťažila v bani od doby bronzovej. Soľ zachovala nástroje, schody staré vyše tritisíc rokov aj exkrementy baníkov, ktorí jedli kašu a podľa jednej vzorky zrejme aj modrý syr a pili pivo. Podľa Hallstattu sa volá staršia doba železná.
+  - V~*Provadii* v Bulharsku sa soľanka varila už okolo roku 5500 pred~n.~l. a okolo roku 4700 pred~n.~l. vznikla pri soľovarni opevnená osada.
+  - V~*Hallstatte* sa soľ ťažila v bani od doby bronzovej. Soľ zachovala nástroje, schody staré vyše tritisíc rokov aj exkrementy baníkov, ktorí jedli kašu a podľa jednej vzorky zrejme aj modrý syr a pili pivo. Podľa Hallstattu sa volá staršia doba železná.
   - V Číne bola soľ od roku 117 pred~n.~l. štátnym *monopolom*; v roku 81 pred~n.~l. sa o ňom viedol slávny spor. V S'-čchuane sa studne na soľanku vŕtali do hĺbky až tisíc metrov a soľanka sa varila na zemnom plyne.
-  - Za saharskú soľ z *Taghazy*, ktorú ťažili otroci, sa platilo zlatom. Rímski vojaci však plat v soli nedostávali, to je moderný *mýtus*.
-  - Soľné bane *Wieliczka* a *Bochnia* patrili poľským kráľom. Na Slovensku sa soľ ťažila a varila v *Solivare* pri Prešove.
+  - Za saharskú soľ z~*Taghazy*, ktorú ťažili otroci, sa platilo zlatom. Rímski vojaci však plat v soli nedostávali, to je moderný *mýtus*.
+  - Soľné bane *Wieliczka* a~*Bochnia* patrili poľským kráľom. Na Slovensku sa soľ ťažila a varila v~*Solivare* pri Prešove.
 ]

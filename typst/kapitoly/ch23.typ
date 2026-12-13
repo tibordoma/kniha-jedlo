@@ -23,7 +23,7 @@ Kávovník arabský nepochádza z Arábie. Ako divý ker rastie v horských leso
 
 #karta-plodiny("Kávovník arabský", "Coffea arabica", (
   ([Čeľaď], [marenovité (_Rubiaceae_)]),
-  ([Pôvod], [horské lesy juhozápadnej Etiópie; kríženec _C. canephora_ a _C. eugenioides_]),
+  ([Pôvod], [horské lesy juhozápadnej Etiópie; kríženec _C. canephora_ a~_C. eugenioides_]),
   ([Pestovanie], [Jemen od 15.~storočia; dnes v trópoch, najlepšie vo výške 1200 – 1500~m, neznesie mráz]),
   ([Dnes], [asi 60~% svetovej produkcie kávy, zvyšok väčšinou robusta (_C. canephora_)]),
 ))
@@ -115,9 +115,9 @@ Keď sa táto časť knihy začínala, stavala väčšina Európanov svoj stôl 
 
 #zhrnutie[
   - *Kávovník arabský* je kríženec dvoch druhov kávovníka z horských lesov juhozápadnej *Etiópie*. *Kofeín* je pre rastlinu jed proti hmyzu.
-  - Nápoj z *pražených* zŕn sa zrodil v 15.~storočí v *Jemene*. Pastier *Kaldi* je legenda, ktorú prvý vytlačil *Nairon* v roku 1671.
+  - Nápoj z~*pražených* zŕn sa zrodil v 15.~storočí v~*Jemene*. Pastier *Kaldi* je legenda, ktorú prvý vytlačil *Nairon* v roku 1671.
   - Kávu rozšírili *súfiji*, ktorým pomáhala bdieť pri nočných modlitbách. Kofeín obsadí receptory *adenozínu*, ktorý vyvoláva únavu.
-  - V roku *1511* dal emir *Chájir Beg* zakázať kávu v *Mekke*. Sultán v Káhire zákaz neschválil. Prvú kaviareň v *Istanbule* otvorili v roku *1554*.
-  - Do Európy prišla káva cez prístavy obchodujúce s Osmanmi (*Malta* 1633, *Benátky* 1645). *Pasqua Rosée* otvoril v roku *1652* prvú kaviareň v *Londýne*. Kaviarne sa stali miestom debát, obchodu a správ.
-  - Príbeh o *Kolschitzkom* a prvej viedenskej kaviarni je vymyslený. V *Košiciach* zriadili kaviareň v starej radnici v roku *1756*.
+  - V roku *1511* dal emir *Chájir Beg* zakázať kávu v~*Mekke*. Sultán v Káhire zákaz neschválil. Prvú kaviareň v~*Istanbule* otvorili v roku *1554*.
+  - Do Európy prišla káva cez prístavy obchodujúce s Osmanmi (*Malta* 1633, *Benátky* 1645). *Pasqua Rosée* otvoril v roku *1652* prvú kaviareň v~*Londýne*. Kaviarne sa stali miestom debát, obchodu a správ.
+  - Príbeh o~*Kolschitzkom* a prvej viedenskej kaviarni je vymyslený. V~*Košiciach* zriadili kaviareň v starej radnici v roku *1756*.
 ]

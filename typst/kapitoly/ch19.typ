@@ -57,7 +57,7 @@ Ako sa to robí, opísal okolo roku 540 úradník Ťia S'-sie v knihe _Čchi-min
   caption: [Čo dokáže pleseň kódži. Na naparenom zrne alebo sóji vylučuje enzýmy, ktoré štiepia škrob na cukry a bielkoviny na aminokyseliny. S varenou sójou a soľou z nej vznikne miso, so slaným nálevom sójová omáčka a s ryžou, vodou a kvasinkami saké],
 ) <fig:kodzi>
 
-V Číne a Kórei sa pleseň pestovala inak ako v Japonsku. Číňania miesili mleté obilie s vodou do tehál a nechali ich zarásť zmesou plesní, najmä z rodov _Rhizopus_ a _Mucor_, a tieto tehly, ktorým hovorili _čchü_, potom drvili a pridávali do kvasu @aoryzae-wiki. Japonci naopak pestovali jedinú pleseň na naparenej ryži, ktorú nechali dva až tri dni ležať v teplej a vlhkej miestnosti, kým zrno neprerástli biele vlákna. Takto vypestované kódži je dnes v Japonsku také vážené, že ho v roku 2006 japonská spoločnosť pre kvasenie vyhlásila za „národnú pleseň“.
+V Číne a Kórei sa pleseň pestovala inak ako v Japonsku. Číňania miesili mleté obilie s vodou do tehál a nechali ich zarásť zmesou plesní, najmä z rodov _Rhizopus_ a~_Mucor_, a tieto tehly, ktorým hovorili _čchü_, potom drvili a pridávali do kvasu @aoryzae-wiki. Japonci naopak pestovali jedinú pleseň na naparenej ryži, ktorú nechali dva až tri dni ležať v teplej a vlhkej miestnosti, kým zrno neprerástli biele vlákna. Takto vypestované kódži je dnes v Japonsku také vážené, že ho v roku 2006 japonská spoločnosť pre kvasenie vyhlásila za „národnú pleseň“.
 
 == Pasta v džbánoch a omáčka
 
@@ -111,7 +111,7 @@ Saké dlho varili predovšetkým mnísi. Budhistické kláštory a šintoistick�
 ]
 
 #na-cestach[
-  V *Kjongdžu* na juhovýchode Kórey stoja uprostred mesta trávnaté mohyly kráľov Silly a celé historické centrum patrí k svetovému dedičstvu UNESCO. V *Nare* je kláštor Kófukudži aj svätyňa Kasuga, kde tofu obetovali v roku 1183. V *Juase* na polostrove Kii sa v starej štvrti dá navštíviť dielňa Kadočó, ktorá varí sójovú omáčku od roku 1841 @juasa-wiki. Pivovary saké v oblasti *Nada* v Kóbe majú múzeá, v ktorých sa dá pozrieť, ako sa saké varilo, a ochutnať ho. V Číne vystavuje Provinčné múzeum v *Čchang-ša* nálezy z hrobiek v Ma-wang-tuej.
+  V~*Kjongdžu* na juhovýchode Kórey stoja uprostred mesta trávnaté mohyly kráľov Silly a celé historické centrum patrí k svetovému dedičstvu UNESCO. V~*Nare* je kláštor Kófukudži aj svätyňa Kasuga, kde tofu obetovali v roku 1183. V~*Juase* na polostrove Kii sa v starej štvrti dá navštíviť dielňa Kadočó, ktorá varí sójovú omáčku od roku 1841 @juasa-wiki. Pivovary saké v oblasti *Nada* v Kóbe majú múzeá, v ktorých sa dá pozrieť, ako sa saké varilo, a ochutnať ho. V Číne vystavuje Provinčné múzeum v~*Čchang-ša* nálezy z hrobiek v Ma-wang-tuej.
 ]
 
 #na-zamyslenie[
@@ -124,5 +124,5 @@ Saké dlho varili predovšetkým mnísi. Budhistické kláštory a šintoistick�
   - Najstarší podrobný návod na kvasené bôby je v čínskej knihe *Čchi-min jao-šu* (asi 540). Zo sójovej *pasty* vytiekla sójová *omáčka*, ktorá dostala meno za Sungov.
   - V Kórei sa pasta robí z tehál *medžu*. Sójová pasta a kvasené bôby boli medzi svadobnými darmi kráľa *Sinmuna* v roku 683.
   - *Tofu* je sójové mlieko zrazené sadrou alebo lúhom *nigari*. Legenda o Liou Anovi je mýtus, prvá istá zmienka je z 10.~storočia.
-  - *Ryžové víno* a *saké* vznikajú, keď plesne rozložia škrob na cukor. Japonskí mnísi zohrievali saké, aby sa nepokazilo, storočia pred Pasteurom.
+  - *Ryžové víno* a~*saké* vznikajú, keď plesne rozložia škrob na cukor. Japonskí mnísi zohrievali saké, aby sa nepokazilo, storočia pred Pasteurom.
 ]

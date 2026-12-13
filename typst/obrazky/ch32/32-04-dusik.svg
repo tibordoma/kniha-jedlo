@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="453.5pt" height="230pt" viewBox="0 0 453.5 230">
 <rect width="453.5" height="230" fill="#FBFAF5"/>
-<text x="8.0" y="15.0" font-family="Lato" font-size="8.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">Ľudia a dusík z tovární v 20. storočí</text>
+<text x="8.0" y="15.0" font-family="Lato" font-size="8.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#2B2B2B">Ľudia a dusíkaté hnojivá v rokoch 1900 – 2020</text>
 <line x1="46" y1="185.0" x2="410" y2="185.0" stroke="#E2DED2" stroke-width="0.5"/>
 <text x="41.0" y="187.5" font-family="Lato" font-size="7.2" text-anchor="end" font-weight="normal" font-style="normal" fill="#3E6E8E">0</text>
 <text x="415.0" y="187.5" font-family="Lato" font-size="7.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#B8860B">0</text>
@@ -25,8 +25,6 @@
 <text x="288.7" y="196.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#555">1980</text>
 <text x="349.3" y="196.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#555">2000</text>
 <text x="410.0" y="196.0" font-family="Lato" font-size="7.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#555">2020</text>
-<rect x="41.5" y="185.0" width="9" height="0.6" fill="#B8860B" fill-opacity="0.35" stroke="#B8860B" stroke-width="0.5" stroke-dasharray="2,1"/>
-<rect x="71.8" y="185.0" width="9" height="0.6" fill="#B8860B" fill-opacity="0.35" stroke="#B8860B" stroke-width="0.5" stroke-dasharray="2,1"/>
 <rect x="132.5" y="183.3" width="9" height="1.7" fill="#B8860B" fill-opacity="0.35" stroke="#B8860B" stroke-width="0.5" stroke-dasharray="2,1"/>
 <rect x="193.2" y="180.5" width="9" height="4.5" fill="#B8860B" fill-opacity="0.35" stroke="#B8860B" stroke-width="0.5" stroke-dasharray="2,1"/>
 <rect x="226.5" y="170.2" width="9" height="14.8" fill="#B8860B" fill-opacity="0.8" stroke="#B8860B" stroke-width="0.5" stroke-dasharray="none"/>
@@ -56,6 +54,6 @@
 <text x="88.4" y="46.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="normal" fill="#8C2F39">Oppau 1913</text>
 <text x="315.0" y="73.7" font-family="Lato" font-size="7.4" text-anchor="end" font-weight="bold" font-style="normal" fill="#3E6E8E">počet ľudí</text>
 <text x="152.2" y="156.6" font-family="Lato" font-size="7.3" text-anchor="middle" font-weight="bold" font-style="normal" fill="#B8860B">dusíkaté hnojivá (stĺpce)</text>
-<text x="8.0" y="210.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">Stĺpce pred rokom 1961 (svetlé) sú len odhady; pre roky 1920 a 1940 spoľahlivé údaje chýbajú. Podľa Erismana a kol. by bez syntetického</text>
-<text x="8.0" y="219.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">dusíka v roku 2008 nebolo dosť jedla pre 48 % ľudstva.</text>
+<text x="8.0" y="210.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">Svetlé stĺpce (1930, 1950) sú len odhady vrátane čilského liadku; pre ostatné roky pred 1961 porovnateľné údaje chýbajú.</text>
+<text x="8.0" y="219.0" font-family="Lato" font-size="7.1" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">Podľa Erismana a kol. by bez syntetického dusíka v roku 2008 nebolo dosť jedla pre 48 % ľudstva.</text>
 </svg>

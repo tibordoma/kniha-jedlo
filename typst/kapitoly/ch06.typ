@@ -102,7 +102,7 @@ Na salaši sa ovčie mlieko hneď po podojení zrazí syridlom a zrazenina sa v 
 ) <fig:halusky>
 
 #na-cestach[
-  Salaše, kde sa dá ochutnať čerstvá bryndza, žinčica a oštiepky, sú na Slovensku v mnohých horských dolinách, najmä na *Liptove*, *Orave* a *Podpoľaní*. V *Detve* a okolí sa dodnes udržiava pastierska tradícia, ktorú každé leto pripomínajú Folklórne slávnosti pod Poľanou. V obci *Turecká* pri Banskej Bystrici sa každý rok konajú majstrovstvá vo varení a jedení bryndzových halušiek. V *Kazachstane* a *Kirgizsku* sa kumys predáva na trhoch aj pri cestách a v *Mongolsku* ho v lete ponúkajú v každej jurte.
+  Salaše, kde sa dá ochutnať čerstvá bryndza, žinčica a oštiepky, sú na Slovensku v mnohých horských dolinách, najmä na *Liptove*, *Orave* a~*Podpoľaní*. V~*Detve* a okolí sa dodnes udržiava pastierska tradícia, ktorú každé leto pripomínajú Folklórne slávnosti pod Poľanou. V obci *Turecká* pri Banskej Bystrici sa každý rok konajú majstrovstvá vo varení a jedení bryndzových halušiek. V~*Kazachstane* a~*Kirgizsku* sa kumys predáva na trhoch aj pri cestách a v~*Mongolsku* ho v lete ponúkajú v každej jurte.
 ]
 
 Mlieko nie je rastlina, ktorú by ľudia museli vyšľachtiť, ani zviera, ktoré by museli zabiť. Je to dar, ktorý zviera dáva svojmu mláďaťu a ktorý si človek privlastnil. Aby ho mohol využiť, musel sa najprv naučiť ho premeniť na syr, jogurt a kumys, a potom sa po tisícročiach hladu a chorôb zmenilo aj jeho vlastné telo. Na začiatku knihy sme videli, že oheň možno zmenil ľudské črevo a čeľusť. Mlieko zmenilo dedičný materiál celých národov. Človek teda nielen domestikoval rastliny a zvieratá, ale v istom zmysle domestikovali aj ony jeho. Tým sa končí prvá časť knihy, ktorá rozprávala o tom, ako ľudia na rôznych miestach sveta nezávisle prišli k poľu a stádu. V druhej časti sa presunieme do miest, ktoré z tých polí vyrástli, a začneme tam, kde sa z obilia okrem kaše a chleba varilo aj pivo.
@@ -112,8 +112,8 @@ Mlieko nie je rastlina, ktorú by ľudia museli vyšľachtiť, ani zviera, ktor�
 ]
 
 #zhrnutie[
-  - *Kozy, ovce, dobytok a prasatá* domestikovali na Blízkom východe pred asi 10~500 až 10~000 rokmi. Celý blízkovýchodný a európsky dobytok pochádza asi z *osemdesiatich praturích kráv*, prasa domestikovali aj v Číne. Prvé ovce nemali vlnu.
-  - Ľudia dojili dobytok už v *7. tisícročí pred~n.~l.* v Anatólii, ako ukázali tuky z mlieka vsiaknuté do hrncov, a v Sahare asi pred 7000 rokmi.
+  - *Kozy, ovce, dobytok a prasatá* domestikovali na Blízkom východe pred asi 10~500 až 10~000 rokmi. Celý blízkovýchodný a európsky dobytok pochádza asi z~*osemdesiatich praturích kráv*, prasa domestikovali aj v Číne. Prvé ovce nemali vlnu.
+  - Ľudia dojili dobytok už v~*7. tisícročí pred~n.~l.* v Anatólii, ako ukázali tuky z mlieka vsiaknuté do hrncov, a v Sahare asi pred 7000 rokmi.
   - Väčšina dospelých na svete netvorí *laktázu* a mlieko netrávi. Mutácia, ktorá to umožňuje, sa v Európe rozšírila až v posledných tisícročiach, podľa jednej novej hypotézy vďaka *hladu a epidémiám*. Vo východnej Afrike vznikli iné mutácie nezávisle.
   - *Syr, jogurt a kyslé mlieko* obsahujú málo laktózy a dajú sa uschovať. Najstaršie *syrové sitká* sú z Poľska (asi 7000 rokov).
   - Na stepi ľudia dojili aj kobyly (*Botai*, asi 3500 pred~n.~l.) a pastieri *jamovej kultúry* pili mlieko vo veľkom. Z kobylieho mlieka sa robí *kumys* s nízkym obsahom alkoholu, ktorý zrejme opísal už *Herodotos*.

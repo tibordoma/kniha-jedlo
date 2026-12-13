@@ -102,7 +102,7 @@ Na severnom okraji ríše, tam, kde jej hranicu tvoril stredný Dunaj, sa Rimani
 ]
 
 #vedeli-ste[
-  Slovo _olej_ prišlo do slovenčiny cez latinčinu, kde sa olej nazýval _oleum_ a oliva _oliva_, a tie pochádzajú z gréckych slov _elaion_ a _elaia_. Olej teda bol pôvodne jednoducho olivový a spojenie _olivový olej_ je vlastne dvakrát to isté.
+  Slovo _olej_ prišlo do slovenčiny cez latinčinu, kde sa olej nazýval _oleum_ a oliva _oliva_, a tie pochádzajú z gréckych slov _elaion_ a~_elaia_. Olej teda bol pôvodne jednoducho olivový a spojenie _olivový olej_ je vlastne dvakrát to isté.
 ]
 
 Scaurov dom s mozaikou zasypal popol, no jeho omáčka ho prežila. Garum sa vyrábalo ešte stáročia po zániku Pompejí a cesta, ktorú prešlo, ukazuje, ako ďaleko sa jedlo dostalo od prvých polí. Robotník v Dér el-Medíne žil z obilia, ktoré mu dovážali z kráľovských sýpok neďaleko od domu. Legionár v Gerulate si svietil olejom z Hispánie a jedol s rybacou omáčkou z ďalekého pobrežia. Obilie, víno a olej, ktoré sa v Stredomorí dorábali od nepamäti, sa stali tovarom, ktorý cudzí ľudia vozili cez more zákazníkom, ktorých nikdy nevideli. Kto ten obchod ovládal, zbohatol ako Scaurus. Kto ho nedokázal udržať, mohol skončiť ako Ramesse~III., s prázdnymi sýpkami a hladnými robotníkmi za chrámom.
@@ -110,7 +110,7 @@ Scaurov dom s mozaikou zasypal popol, no jeho omáčka ho prežila. Garum sa vyr
 Z juhu sa však nedalo dovážať všetko. Jedna surovina bola pre rímsku kuchyňu taká dôležitá, že bez nej by nebolo gara, nasolených rýb, syrov ani šunky, a vojaci na Dunaji ju potrebovali každý deň. Rimania ju mali pri mori v hojnosti, no vo vnútrozemí Európy sa po nej kopalo v horách už vyše tisíc rokov pred nimi. Bola to soľ.
 
 #na-cestach[
-  V *Pompejách* sa dá navštíviť Scaurov dom aj dielne, v ktorých sa vyrábalo garum. Kopec *Monte Testaccio* v Ríme je prístupný so sprievodcom a okolo neho dnes stoja reštaurácie a vinárne vybudované priamo do jeho úpätia. V *Bratislave-Rusovciach* je múzeum a archeologický park Antická Gerulata so zvyškami tábora, v *Iži* pri Komárne zvyšky pevnosti Kelemantia a v *Trenčíne* sa dá pod hradom pozrieť na rímsky nápis z roku 179.
+  V~*Pompejách* sa dá navštíviť Scaurov dom aj dielne, v ktorých sa vyrábalo garum. Kopec *Monte Testaccio* v Ríme je prístupný so sprievodcom a okolo neho dnes stoja reštaurácie a vinárne vybudované priamo do jeho úpätia. V~*Bratislave-Rusovciach* je múzeum a archeologický park Antická Gerulata so zvyškami tábora, v~*Iži* pri Komárne zvyšky pevnosti Kelemantia a v~*Trenčíne* sa dá pod hradom pozrieť na rímsky nápis z roku 179.
 ]
 
 #na-zamyslenie[
@@ -118,9 +118,9 @@ Z juhu sa však nedalo dovážať všetko. Jedna surovina bola pre rímsku kuchy
 ]
 
 #zhrnutie[
-  - Rímska kuchyňa stála na troch tekutinách: *víne*, *olivovom oleji* a rybacej omáčke *garum*. Všetky sa prevážali v *amforách*.
+  - Rímska kuchyňa stála na troch tekutinách: *víne*, *olivovom oleji* a rybacej omáčke *garum*. Všetky sa prevážali v~*amforách*.
   - *Olivovník* pestovali v Jordánskom údolí už pred 7000 rokmi. Olej slúžil na jedlo, svietenie, telo aj obrady. Olivy sa drvili v mlyne *trapetum* a lisovali trámom.
   - Garum vznikalo rozkladom rýb v soli, ktorý robia enzýmy z rybích vnútorností, a dodávalo jedlu plnú chuť. Najväčším výrobcom v Pompejách bol *Aulus Umbricius Scaurus*.
   - Zásobovanie Ríma mal na starosti štátny úrad *annona*. Z rozbitých amfor od oleja z Baetiky vyrástol kopec *Monte Testaccio* z črepov desiatok miliónov amfor.
-  - Na Slovensku stáli rímske tábory *Gerulata* a *Kelemantia*. Olej do lámp sem vozili z juhu.
+  - Na Slovensku stáli rímske tábory *Gerulata* a~*Kelemantia*. Olej do lámp sem vozili z juhu.
 ]

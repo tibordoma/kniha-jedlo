@@ -112,7 +112,7 @@ Pre ľudí v Mezopotámii a Egypte neboli chlieb a pivo len potravou. Boli znako
 V Egypte aj v Mezopotámii pil pivo každý, od faraóna po nádenníka, ženy aj deti. Pri hostinách v palácoch a chrámoch sa však nalieval aj iný nápoj, ktorý pre obyčajných ľudí nebol a ktorý si kráľ Tutanchamon vzal so sebou aj do hrobu. Rastlina, z ktorej sa robil, nepochádzala z údolí veľkých riek, ale z hôr Kaukazu.
 
 #na-cestach[
-  Chammurapiho zákonník na čadičovej stéle vystavuje *Louvre* v Paríži. Veľké egyptské múzeum v *Gíze*, ktoré sa celé otvorilo v roku 2025, stojí neďaleko pyramíd, pri ktorých ležia aj mestečko a cintorín ich stavebníkov. Pri *Luxore* na západnom brehu Nílu sa dá navštíviť robotnícka osada Dér el-Medína s hrobkami remeselníkov a kúsok od nej chrám Ramesseho~III. v Medinet Habu. Turínsky papyrus o štrajku patrí Egyptskému múzeu v *Turíne* a model Meketreho pekárne a pivovaru Metropolitnému múzeu umenia v *New Yorku*.
+  Chammurapiho zákonník na čadičovej stéle vystavuje *Louvre* v Paríži. Veľké egyptské múzeum v~*Gíze*, ktoré sa celé otvorilo v roku 2025, stojí neďaleko pyramíd, pri ktorých ležia aj mestečko a cintorín ich stavebníkov. Pri *Luxore* na západnom brehu Nílu sa dá navštíviť robotnícka osada Dér el-Medína s hrobkami remeselníkov a kúsok od nej chrám Ramesseho~III. v Medinet Habu. Turínsky papyrus o štrajku patrí Egyptskému múzeu v~*Turíne* a model Meketreho pekárne a pivovaru Metropolitnému múzeu umenia v~*New Yorku*.
 ]
 
 #na-zamyslenie[
@@ -121,10 +121,10 @@ V Egypte aj v Mezopotámii pil pivo každý, od faraóna po nádenníka, ženy a
 
 #zhrnutie[
   - V Mezopotámii a Egypte boli *chlieb a pivo* mzdou aj obetou. Robotník v Dér el-Medíne dostával mesačne štyri vrecia dvojzrnky a poldruha vreca jačmeňa. Keď prídely neprišli, asi v roku 1157 pred~n.~l. vyhlásili prvý zaznamenaný *štrajk*.
-  - Mezopotámske písmo vzniklo v *Uruku* najmä na účtovanie. Tabuľka s menom *Kušim* zaznamenáva asi 135~000 litrov jačmeňa, zrejme na pivo.
+  - Mezopotámske písmo vzniklo v~*Uruku* najmä na účtovanie. Tabuľka s menom *Kušim* zaznamenáva asi 135~000 litrov jačmeňa, zrejme na pivo.
   - Mezopotámske pivo bolo husté a kalné a pilo sa *slamkou*. *Hymnus na Ninkasi* opisuje jeho varenie. *Chammurapiho zákonník* strážil ceny v krčmách.
   - Pri klíčení zrno vytvorí enzýmy, ktoré menia škrob na cukor. Tak vzniká *slad* a z cukru potom kvasinky robia alkohol.
-  - Egypťania piekli *kysnutý chlieb* z dvojzrnky a pivo varili zo sladu a uvareného zrna, nie z chleba. Najstaršie pivovary sú z *Hierakonpola* (asi 3600 pred~n.~l.) a *Abydosu*.
+  - Egypťania piekli *kysnutý chlieb* z dvojzrnky a pivo varili zo sladu a uvareného zrna, nie z chleba. Najstaršie pivovary sú z~*Hierakonpola* (asi 3600 pred~n.~l.) a~*Abydosu*.
   - Pyramídy nestavali otroci, ale remeselníci a roľníci povinní pracovať pre kráľa, ktorých platili chlebom, pivom a mäsom.
-  - V *Epose o Gilgamešovi* sa divoký Enkidu napokon stane človekom, keď zje chlieb a vypije pivo.
+  - V~*Epose o Gilgamešovi* sa divoký Enkidu napokon stane človekom, keď zje chlieb a vypije pivo.
 ]
