@@ -1,0 +1,19 @@
+Svalbard Global Seed Vault – vstupný portál do Platåberget pri Longyearbyene (Špicbergy), svetelná inštalácia „Perpetual Repercussion“ (Dyveke Sanne) nad dverami, nápis „Svalbard Global Seed Vault“. Snímka 20. 5. 2013 (pred prestavbou prístupového tunela 2017 – 2019; samotný portál sa nemenil, servisná budova vedľa pribudla až 2019).
+Wikimedia Commons: File:Global Seed Vault (cropped).jpg – https://commons.wikimedia.org/wiki/File:Global_Seed_Vault_(cropped).jpg
+Autor: Miksu (https://commons.wikimedia.org/wiki/User:Miksu), vlastné dielo; výrez zo súboru File:Global Seed Vault.JPG.
+Licencia: Creative Commons Attribution-Share Alike 3.0 Unported (CC BY-SA 3.0), https://creativecommons.org/licenses/by-sa/3.0/ – v knihe uviesť autora a licenciu (napr. „Foto: Miksu, Wikimedia Commons, CC BY-SA 3.0“).
+Wikitext (action=raw, stiahnuté 2026-12-13):
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=The Svalbard Global Seed Vault}}
+|date={{taken on|2013-05-20 12:52:56}}
+|source={{own}}
+|author=[[User:Miksu|Miksu]]
+|permission=
+|other_versions={{Extracted from|Global Seed Vault.JPG}}
+|other_fields=
+}}
+=={{int:license-header}}==
+{{self|cc-by-sa-3.0}}
+Originál 1 710 × 966 px; stiahnuté cez Special:FilePath?width=960 → 960 × 542 px, JPEG, bez ďalších úprav, 2026-12-13.
+Náhrada (ak by sa autor rozhodol inak): File:Svalbard Global Seed Vault is well guarded.jpg – deň otvorenia 26. 2. 2008, ozbrojený strážca a polárny medveď z ľadu pri vchode; autor Dag Terje Filip Endresen, CC BY 3.0 (overené cez stránku súboru, nestiahnuté). Alebo File:Svalbard Global Seed Vault april2017.jpg (Tiq, CC BY-SA 4.0, na výšku 1 633 × 2 449).
