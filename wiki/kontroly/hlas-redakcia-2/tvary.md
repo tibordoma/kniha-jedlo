@@ -60,3 +60,10 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „V starých prameňoch pritom chýba práve mesto, ktoré sa dnes pokladá za domov bibimbapu: Čondžu.“ (verdikt vpredu, meno za dvojbodkou ako pointa namiesto „N, ktoré dnes A, nenájdeme“)
 - „Libanonci preto preniesli boj na váhu.“ (konkrétny obraz z látky namiesto „siahli po inej zbrani“)
 - Bod 4 bez zásahu (otázky r. 124, 142, 148). Ponechané: „Kari, ktoré Angličania poznali, už vtedy bolo…“ (r. 90, jediné), „Palestínčania to vidia inak.“ (r. 142), „o inej strate ako o ušlom zisku“ (r. 146, kolo 2), záver r. 170.
+
+## Kap. 32
+- „Milión mŕtvych, ktorý sa dnes uvádza, bolo preto treba vypočítať.“ (kladná veta s „bolo treba“, protiklad nesie úvodná veta odseku „Zoznam mŕtvych … neexistuje“, namiesto „číslo vypočítané, nie spočítané“)
+- „Tlak im jednoducho určil kompresor, ktorý mali v laboratóriu. Viac z neho nedostali.“ (príčina povedaná rovno podľa prameňa, suchá krátka veta za ňou, namiesto „Nebolo to číslo z teórie.“)
+- Pánt „Počty obetí sa v prameňoch rozchádzajú.“ vypustený; rozdiel nesie sama veta „Friedrich píše o …, iní uvádzajú menej aj viac“ (ch31:167 má „Počty mŕtvych sa rozchádzajú…“).
+- Bod 4: „Odkiaľ však klon plesne prišiel do Ameriky?“ (priama otázka na začiatku odseku hneď za vyriešenou detektívkou, bez „historici sa prú“; odpoveď: dve stopy, chýbajúce vzorky, hypotéza o lodiach s guánom)
+- Ponechané: „Listy povedali niečo iné.“ (r. 40, jediné, ako v E3), „…obchodu, ktorý mal európske polia urobiť úrodnejšími“ (r. 42, jediné „N, ktorý mal A“), verdikty záporom v časti o genocíde a Blairovi (r. 108 – 112, obsah podľa autora).
