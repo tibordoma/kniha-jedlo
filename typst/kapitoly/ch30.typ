@@ -117,7 +117,7 @@ Z čoho sa na svete páli, ukazuje tabuľka~@tab:palenky. Pravidlo, ktoré plat�
   )),
   kind: table,
   placement: auto,
-  caption: [Z čoho sa páli. Kvasinky menia na alkohol len cukor. Škrob z obilia, zemiakov a ryže treba najprv rozložiť na cukor sladom alebo plesňou @eu2019-787 @cfr27-5143 @ye2021 @encykorea-soju @awamori-wiki @socu-wiki @arrack-wiki @tequila-wiki @mezcal-wiki @borovicka-sk-wiki @scotch-wiki @cognac-wiki @pisco-wiki @cachaca-wiki @calvados-wiki @kirsch-wiki @akvavit-wiki @slivovica-sk-wiki],
+  caption: [Z čoho sa páli. Kvasinky menia na alkohol len cukor. Škrob z obilia, zemiakov a ryže treba najprv rozložiť na cukor sladom alebo plesňou @eu2019-787 @cfr27-5143 @scotch-wiki @cognac-wiki],
 ) <tab:palenky>
 
 == Vodka a štát: krčma, ktorá živila cárov
