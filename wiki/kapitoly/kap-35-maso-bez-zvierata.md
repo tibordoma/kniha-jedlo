@@ -1,7 +1,7 @@
 # Kapitola 35: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso
 
 - Časť: VI. Stôl moderného sveta
-- Stav: plán schválený (2026-12-13), rešerš
+- Stav: napísaná (2026-12-13), odoslaná autorovi; čaká sa na obrázok 35-05 od autora (Commons blokuje); nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch35.typ`
 - Predchádzajúca: [[kapitoly/kap-34-michelin-a-instagram]] · Nasledujúca: [[kapitoly/kap-36-semena-buducnosti]]
 
@@ -30,3 +30,13 @@ napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, dnešné ra
 
 ## Otvorené otázky
 —
+
+## Stav po napísaní (2026-12-13)
+- Rozsah: asi 6900 slov bežného textu + scéna; v knihe 20 strán.
+- Podkapitoly (6): Kačica z lepku: napodobeniny mäsa v budhistickej Číne · Orechové mäso a sanatórium: vegetariáni na Západe · Seitan, sója a pleseň: náhrady 20. storočia · Mlieko bez kravy: rastlinné nápoje a spor o jedno slovo · Burger, ktorý krváca: Impossible, Beyond a spor o zdravie · Mäso z bioreaktora: bunky, sérum a zákazy.
+- Tabuľky: `<tab:mlieka>` (výživa na 100 ml, vápnik obohatený/prirodzený) a `<tab:mlieka-prostredie>` (emisie, pôda, voda na liter, výhody a nevýhody) – na želanie autora.
+- Rámčeky: Z prameňa (Meng-liang lu 1274), Mýtus (seitan), U nás (Lunter 1991, Makovický, česká línia), Ako to funguje (hem, Maillard, tuk, extrúzia), Na cestách (The Henry Ford, Battle Creek), Na zamyslenie (päť jedál – čo je ešte mäso), Zhrnutie.
+- Obrázky: 35-01 AI, 35-02 Battle Creek (LoC), 35-02b Protose 1900 (LoC), 35-04 graf stopy bielkovín; 35-05 bunkový burger – čaká na autora (File:First_cultured_hamburger_fried.png, CC BY).
+- Most dnu: kap. 34 sa končí obrazom Diderota. Spätne: tofu (19), šódžin (20), India (14), pôst a mandľové mlieko (16), laktáza (6), leghemoglobín (32). Most von: zrkadlo zákazov (cisár Wu 517 a dnešné zákazy bunkového mäsa), bez prezradenia kap. 36.
+- Na rozhodnutie: názov kapitoly („od budhistického tofu“) – sungské napodobeniny boli z lepku.
+- Protokol: [[kontroly/kap-35-pisanie]]. Pramene: [[pramene/maso-bez-zvierata-historia]], [[pramene/rastlinne-mlieka-u-nas]], [[pramene/maso-bez-zvierata-moderne]].

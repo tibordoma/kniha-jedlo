@@ -168,7 +168,7 @@
 #include "kapitoly/ch32.typ"  // 32. Hladomor a hnojivá: Írsko, guáno, Haber – Bosch
 #include "kapitoly/ch33.typ"  // 33. Guláš, kari a pizza: jedlo ako identita
 #include "kapitoly/ch34.typ"  // 34. Michelin a Instagram: jedlo ako cieľ cesty
-// #include "kapitoly/ch35.typ"  // 35. Mäso bez zvieraťa: od budhistického tofu po bunkové mäso
+#include "kapitoly/ch35.typ"  // 35. Mäso bez zvieraťa: od budhistického tofu po bunkové mäso
 // #include "kapitoly/ch36.typ"  // 36. Semená budúcnosti: od Vavilova po Borlauga
 
 #show: appendix

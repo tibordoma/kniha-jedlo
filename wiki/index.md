@@ -26,6 +26,7 @@
 - [[kontroly/kap-32-pisanie]] – protokol pisateľa kap. 32 (2026-12-12).
 - [[kontroly/kap-33-pisanie]] – protokol pisateľa kap. 33 (2026-12-12).
 - [[kontroly/kap-34-pisanie]] – protokol pisateľa kap. 34 (2026-12-13).
+- [[kontroly/kap-35-pisanie]] – protokol pisateľa kap. 35 (2026-12-13).
 
 ## Kapitoly
 - [[kapitoly/kap-01-ohen]] – kap. 1: Oheň: prečo človek varí (napísaná, po kontrole časti I)
@@ -62,7 +63,7 @@
 - [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (napísaná)
 - [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (napísaná)
 - [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (napísaná)
-- [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso (osnova)
+- [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso (napísaná)
 - [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (osnova)
 
 ## Obrázky
@@ -218,6 +219,7 @@
 - Kap. 32: [[pramene/hladomor-irsko]], [[pramene/hnojiva-guano-haber]], [[pramene/hladomor-u-nas]].
 - Kap. 33: [[pramene/identita-hummus-unesco]], [[pramene/identita-gulas-pizza-kari]], [[pramene/identita-bibimbap]], [[pramene/identita-u-nas]].
 - Kap. 34: [[pramene/restauracia-michelin]], [[pramene/gastroturistika-instagram]], [[pramene/restauracie-u-nas]].
+- Kap. 35: [[pramene/maso-bez-zvierata-historia]], [[pramene/rastlinne-mlieka-u-nas]], [[pramene/maso-bez-zvierata-moderne]].
 - Kap. 15: [[pramene/bagdad-cukor-alembik]].
 - Kap. 7: [[pramene/turinsky-papyrus]], [[pramene/ninkasi-gilgames]], [[pramene/pivo-chlieb-egypt-mezopotamia]].
 - Kap. 6: [[pramene/stado]], [[pramene/mlieko-afrika]], [[pramene/mlieko-archeologia]], [[pramene/laktaza]], [[pramene/herodotos-skyti]], [[pramene/bryndza]].
