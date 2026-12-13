@@ -68,3 +68,9 @@ Ide o prípustné tvary alebo zámer:
   - V knihe je to časté (len v kap. 31 – 36 asi 15 – 20 miest) a pôsobí to ako zámerná intonačná čiarka.
   - Možnosti sú nechať, alebo čiarky vypustiť v celej knihe.
 - **K5 – epilóg, Sandgruber:** prameň uvádza len priezvisko a čitateľ nevie, kto to je. Krstné meno a funkcia (rakúsky hospodársky historik Roman Sandgruber?) nie sú v prameni doložené. Doplniť po overení, alebo nechať.
+
+## Rozhodnutia autora (2026-12-13)
+
+- K1: predhovor má teraz „robia z dejín jedla živé dejiny“.
+- K2: „mieštik“ je nahradené slovom „mieško“ v kap. 24 (5 miest v texte, vrátane karty a popisov) a v schéme 24-05.
+- K3 – K5: ostávajú bez zmeny.

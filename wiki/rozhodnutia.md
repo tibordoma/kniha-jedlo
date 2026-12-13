@@ -76,6 +76,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-11 – Ženské mená z východnej Ázie sa neprechyľujú; mená vedcov v texte ostávajú. Slovenské názvoslovie solí: glutaman sodný, inozinan (jazyk.md). – Autor (cast-4 A7, A11).
 - 2026-12-12 – Pchin-jin v zátvorke pri prvej zmienke: kurzívou a bez tónov (rozhodnutie Clauda na pokyn autora „ako v kvalitnej literatúre“). Kórejské „gočudžang“ ostáva, pri prvej zmienke v zátvorke medzinárodný zápis (_gochujang_). Nancy Qian sa neprechyľuje. – Autor (A5).
 - 2026-12-13 – Čísla: štvorciferné bez medzery (6187, 5000), päť- a viacciferné s nezlomiteľnou medzerou (14 363, 1 417 799); platí aj v schémach. – Autor (kontrola VI, A2).
+- 2026-12-13 – Záverečná korektúra: arillus muškátu je „mieško“ (nie „mieštik“); predhovor „robia z dejín jedla živé dejiny“; názov kap. 32 s „Haber – Bosch“ ostáva; intonačná čiarka pred „a“ medzi hlavnými vetami s rôznym podmetom ostáva; Sandgruber v epilógu ostáva len priezviskom. – Autor (korektúra K1 – K5).
 
 ## 8. Obrázky, schémy a sadzba
 
