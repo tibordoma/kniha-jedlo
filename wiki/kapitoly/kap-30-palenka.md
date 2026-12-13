@@ -41,5 +41,5 @@ destiláty ako priemyselný tovar, gin v Londýne, prohibícia.
 - Tabuľka 30.1 `<tab:palenky>`: 18 riadkov, plodina – čo kvasí – destilát – zvláštnosť prípravy.
 - Obrázky: 30-01 AI (St Giles 1734; šaty na nej kupuje muž, popis je preto všeobecný), 30-02 Hogarth Gin Lane, 30-03 SVG kotol a kolóna, 30-04 SVG časová os prohibícií, 30-06 foto LoC (Leach, asi 1921). 30-05 Köhler vynechaný (len 468 × 592 px).
 - Most dnu: zákon 1690 a obilie; spätne alembik (kap. 15), čchü (kap. 19), zemiaky (kap. 25), arak a punč (kap. 24), Li Š'-čen (kap. 19).
-- Most von: kapitola sa končí Dňom piva na Islande (1. 3. 1989), bez prezradenia kap. 31.
+- Most von: kapitola sa končí vážením ceny prohibície („Cenu však platili konkrétni ľudia…“; kontrola VI, kolo 2 – severské prohibície a Deň piva presunuté pred spor), bez prezradenia kap. 31. Po kontrole VI pribudla slivovica (Bošáca, Vizovice, Jelínek) v podkapitole Panská krčma.
 - Protokol pisateľa: [[kontroly/kap-30-pisanie]].

@@ -69,3 +69,20 @@ Variant: bez poslednej vety (koniec Haberom).
 ### Pred tlačou overiť
 
 Rozsudok vo veci Veeraswamy (po 5. 11. 2026); počet trojhviezdičkových reštaurácií v Kjóte a Osake; Pohlov citát o Attemsovi (Pohl 2007, s. 155); Sandgruber (Roman?); krstné meno M. Ušakovej; druhé ohnisko TR4 v Ekvádore (júl 2026).
+
+## Kolo 2 – rozhodnutia autora (2026-12-13)
+
+Autor rozhodol o A1 – A34 (zapísané v rozhodnutia.md, odd. 7 a 9). Zapracovali to opravári kapitol 30 – 36 (časť „Kolo 2“ v protokoloch opravy-chNN.md); predhovor (A4), epilóg (A6) a čísla v celej knihe (A2) som urobil sám.
+- A1 aktuálne správy bez presného dňa (všetky kapitoly); A2 štvorciferné čísla bez medzery v celej knihe vrátane schém; A3 Na cestách v kap. 30 – 36 na 2 – 4 miesta s dôvodom.
+- Kap. 30: slivovica (Bošáca, Vizovice, Jelínek, lavórovice), preriedené mená, severské prohibície pred sporom, Rusko 1914 – 1925 podľa Herlihyho a Černych – Ševčenko, nativizmus a protinemecká nálada (Okrent).
+- Kap. 31: Alfhem (FRUS, Perutka 2013, Široký v Prahe; „zo Škodovky“ sa nepotvrdilo), U nás začína Slovenskom, skrátený Franklin a africký banán.
+- Kap. 32: vysočina – vyháňanie a vyše 16 000 vysťahovaných (Devine; overiť v knihe).
+- Kap. 33: UNESCO – čínska kuchyňa (12/2026), Sabra, Tsabar, Kassisová, Zacharovová a boršč; skrátené UNESCO, kórejské mená, Mýtus; Siuidžonso.
+- Kap. 34: Pascal Rémy a odpoveď Michelinu; tabuľka 34.1 kuchárov zo scény; nové Na zamyslenie (pokus pri stole).
+- Kap. 35: tabuľka 35.3 Beyond Meat, FDA zhustené, nová AI ilustrácia 35-01 od autora; scéna a mliečna časť bez zmeny.
+- Kap. 36: nadpisy podkapitol, Mesiac skrátený, ISS vypustená; Zlatá ryža (Nobelisti 2016, Greenpeace), 75 % z FAO 1993, odpoveď AGRA (Cox 2020), kupola Izákovho chrámu zatretá v júli 1941.
+- Neurobené pre chýbajúci prameň: tretie miesto Na cestách v kap. 35 (Nanking), Škodovka pri Alfheme, vlastníctvo Tsabaru, rozsudok vo veci Rémy.
+- Z literatúry vyradených 21 nepoužívaných záznamov; kniha 577 strán, bez chýb.
+
+### Pred tlačou overiť (doplnené)
+Frink a kol. 1999 – hodnoty 1930 a 1950 v grafe 32.7; Devine 1988/1995, s. 197 – 210 – 16 000 vysťahovaných; Herlihy 2002/2017 a Okrent 2010 v plnom texte; Pohl 2007, s. 155; Sandgruber; M. Ušaková; TR4 v El Oro (júl 2026).
