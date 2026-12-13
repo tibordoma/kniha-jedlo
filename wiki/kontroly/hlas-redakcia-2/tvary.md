@@ -10,3 +10,29 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „Práve tým, čo X potešilo, sa … odlišoval…“ (odkaz dozadu namiesto katafory)
 - „Tak sa aj trh … dostal na tú istú mapu…“
 - Ponechané: jedno „niečo iné“ (r. 162).
+
+## Kap. 25
+- „Kým nikto nevedel zmerať, čo v plode je, bola nedôvera k nemu rozumná, nech sa nám dnes zdá akokoľvek smiešna.“ (časová veta vpredu + prípustka „nech sa … akokoľvek“ namiesto „N, ktorá dnes A, bola B“)
+- „Kolonisti sa pšeničného chleba nechceli vzdať, no na Hispaniole si ho mohol dovoliť len málokto.“ (dve priradené vety s „no“ namiesto vzťažnej vety v podmete)
+- Ponechané: jedno „N, ktorých…, sú B“ (r. 28, Jazdci… výsledkom kolumbovskej výmeny), záver r. 132; „štatistický odhad, nie spočítané hlavy“ (r. 120, jediné „A, nie B“).
+- Bod 4 bez zásahu (otázky r. 38, 52, 88).
+
+## Kap. 28
+- „Ľudí teda na kakau možno najprv zaujala sladká dužina…, a na horkú chuť semien si zvykli až oveľa neskôr.“ (časová postupnosť „najprv … až neskôr“ namiesto „nie A, ale B“)
+- „Slúžili však na to isté ako dnes instantná káva: rozpustiť vo vode a vypiť.“ (prirovnanie vpredu + dvojbodka s infinitívmi namiesto „neboli na A, ale na B“)
+- „Stáročná skúsenosť Mezoameriky sa za oceánom nerátala: pred … sa kakao muselo obhajovať odznova, akoby ho nikto nikdy nepil.“ (podmetom skúsenosť, „akoby“ s iróniou namiesto „N, ktoré malo A, muselo B“)
+- Ponechané: „pochopili ich cenu skôr ako ich chuť“ (r. 62, jediné „skôr A ako B“ v kap. 27 – 29); „Z horkého nápoja … sa stal sladký…“ (r. 72).
+- Bod 4 bez zásahu (otázky r. 10, 74).
+
+## Kap. 26
+- „Jesť ho začali najprv tam, kde ľuďom niečo chýbalo, a čo to bolo, prezrádza kronika…“ (nepriama otázka, ktorú rozuzlí citát, namiesto kataforického „niečo iné“)
+- „Fuchs … kreslil papriku ako záhradnú kuriozitu a Dodoens o nej tvrdil, že zabíja psov. Prvý raz sa čistý vitamín C dal vo veľkom vyrobiť práve z nej.“ (vtedajší pohľad + pointa na konci vety namiesto „N, ktorý A, sa stal B“)
+- Bod 4 bez zásahu (tri otázky rozprávača: r. 33, 77, 101).
+- Ponechané: „každá verí inému druhu dôkazu“ (r. 75), „nie preto…, ale preto…“ (r. 77), „Našiel iné“ v závere (r. 131), „niečo iné“ v Mýte.
+
+## Kap. 29
+- „Ópium dáva až nezrelá makovica.“ (pánt namiesto „X je niečo iné“: veta povie rovno, odkiaľ vec je; protiklad nesie „až“)
+- „V januári 1839, v tom istom roku, keď…, sa v Londýne takmer nepovšimnuto vydražil…“ (katafora „udialo sa niečo, čo si nik nevšimol“ zlúčená do jednej vety s príslovkou)
+- „V Chuej-čou sa Fortune prizeral aj tomu, ako … dostáva svoju farbu.“ (namiesto „videl niečo, čo by nikto nečakal“ – ohlásiť dej, prekvapenie nechať na látku)
+- „Najcennejšie, čo z Číny odišlo, však napokon cestovalo vedľa skriniek, v rukách a hlavách šiestich majstrov…“ (verdikt obrazom z vlastného odseku kapitoly namiesto „nebol A, ale B“)
+- Bod 4 bez zásahu (otázky r. 91, 125). Ponechané: jedno „ešte niečo: plantáž“ (r. 133, schválený záver časti V).
