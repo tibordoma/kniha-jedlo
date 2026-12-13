@@ -1,7 +1,7 @@
 # Epilóg (nečíslovaný)
 
 - Časť: za kap. 36, pred prílohami
-- Stav: napísaný (2026-12-13), odoslaný autorovi; nezávislá kontrola (časť VI) ešte neprebehla
+- Stav: napísaný (2026-12-13), odoslaný autorovi; nezávislá kontrola časti VI prebehla 2026-12-13 ([[kontroly/cast-6]])
 - Súbor: `typst/kapitoly/epilog.typ`
 - Predchádzajúca: [[kapitoly/kap-36-semena-buducnosti]]
 

@@ -1,7 +1,7 @@
 # Kapitola 34: Michelin a Instagram: jedlo ako cieľ cesty
 
 - Časť: VI. Stôl moderného sveta
-- Stav: napísaná (2026-12-13), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
+- Stav: napísaná (2026-12-13), odoslaná autorovi; nezávislá kontrola časti VI prebehla 2026-12-13 ([[kontroly/cast-6]])
 - Súbor: `typst/kapitoly/ch34.typ`
 - Predchádzajúca: [[kapitoly/kap-33-gulas-kari-a-pizza]] · Nasledujúca: [[kapitoly/kap-35-maso-bez-zvierata]]
 

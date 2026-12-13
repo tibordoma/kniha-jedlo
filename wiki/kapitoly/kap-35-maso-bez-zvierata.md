@@ -1,7 +1,7 @@
 # Kapitola 35: Mäso bez zvieraťa: od kačice z lepku po bunkové mäso
 
 - Časť: VI. Stôl moderného sveta
-- Stav: napísaná (2026-12-13), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
+- Stav: napísaná (2026-12-13), odoslaná autorovi; nezávislá kontrola časti VI prebehla 2026-12-13 ([[kontroly/cast-6]])
 - Súbor: `typst/kapitoly/ch35.typ`
 - Predchádzajúca: [[kapitoly/kap-34-michelin-a-instagram]] · Nasledujúca: [[kapitoly/kap-36-semena-buducnosti]]
 

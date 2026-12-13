@@ -1,7 +1,7 @@
 # Kapitola 33: Guláš, kari a pizza: jedlo ako identita
 
 - Časť: VI. Stôl moderného sveta
-- Stav: napísaná (2026-12-12), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
+- Stav: napísaná (2026-12-12), odoslaná autorovi; nezávislá kontrola časti VI prebehla 2026-12-13 ([[kontroly/cast-6]])
 - Súbor: `typst/kapitoly/ch33.typ`
 - Predchádzajúca: [[kapitoly/kap-32-hladomor-a-hnojiva]] · Nasledujúca: [[kapitoly/kap-34-michelin-a-instagram]]
 
