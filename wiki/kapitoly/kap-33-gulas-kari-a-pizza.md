@@ -32,7 +32,7 @@ národné jedlá, ktoré vznikli nedávno; spor Libanonu a Izraela o hummus (cí
 
 ## Stav po napísaní (2026-12-12)
 - Rozsah: asi 6500 slov bežného textu, s rámčekmi asi 7800; v knihe 19 strán.
-- Podkapitoly (6): Pastierov kotlík: ako sa guláš stal maďarským · Pizza pre kráľovnú: z neapolských ulíc do sveta · Kari na anglickom stole: ako Británia našla národné jedlo · Päť farieb v miske: bibimbap a jin a jang · Vojna o hummus: komu patrí jedlo celého kraja · Tradícia s pečiatkou: chránené názvy a zoznamy UNESCO.
+- Podkapitoly (6): Pastierov kotlík: ako sa guláš stal maďarským · Pizza pre kráľovnú: z neapolských ulíc do sveta · Kari na anglickom stole: ako Británia našla národné jedlo · Päť farieb v miske: bibimbap a učenie o piatich prvkoch · Vojna o hummus: komu patrí jedlo celého kraja · Tradícia s pečiatkou: chránené názvy a zoznamy UNESCO.
 - Scéna: Abú Goš 8. 1. 2010 (4 090 kg, satelitná anténa, Brockbank, „tretia libanonská vojna“).
 - Opravy oproti plánu podľa rešerše: guláš symbolom už v 90. rokoch 18. stor. (Hoffmannsegg 1794, Kisbán), nie okolo 1848; pizza pre kráľovnú už 1880, list 1889 podľa Nowaka zrejme z 30. rokov; New York 1894, nie Lombardi 1905; bibimbap a päť farieb – výklad 2007 – 2015 (Hankook Ilbo 2010 ako odpoveď Kurodovi).
 - Rámčeky: Mýtus (segedínsky guláš – Székely, dve verzie legendy, „župný archivár“), Z prameňa (Serao 1884), Recept z prameňa (Glasse 1747, s. 52, + dnes), U nás (Skalický trdelník – CHZO 2007, Gvadányi ústne podanie, Praha, kürtőskalács), Na cestách, Na zamyslenie (čitateľ vo výbore UNESCO a žiadosť o hummus), Zhrnutie.
