@@ -295,3 +295,4 @@
 - 2026-12-12 · Kap. 33: plán schválený (5 podkapitol), AI obrázok 33-01 uložený, rešerš.
 - 2026-12-12 · Kap. 33: autor doplnil podkapitolu o bibimbape (päť farieb, jin a jang) – 6 podkapitol; rešerš bibimbapu.
 - 2026-12-12 · Kap. 33 Guláš, kari a pizza napísaná (scéna Abú Goš 2010, 6 podkapitol vrátane bibimbapu na návrh autora, časová os a schéma piatich farieb); kap. 22: Ibn al-Adím „v 13. storočí“ (zjednotené s kap. 33); z literatúry vyradených 31 nepoužitých záznamov.
+- 2026-12-13 · Kap. 34: plán schválený (6 podkapitol), AI obrázok 34-01 uložený, rešerš.
