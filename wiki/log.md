@@ -299,3 +299,4 @@
 - 2026-12-13 · Kap. 34 Michelin a Instagram napísaná (scéna posledný deň elBulli 2011, 6 podkapitol, graf trojhviezdičkových reštaurácií podľa krajín, obrázky Michelin 1900, Bibendum, Grimodova porota); z literatúry vyradených 35 nepoužitých záznamov.
 - 2026-12-13 · Kap. 35: plán schválený (6 podkapitol, tabuľka rastlinných mliek – autor), AI obrázok 35-01 uložený, rešerš.
 - 2026-12-13 · Kap. 35 Mäso bez zvieraťa napísaná (scéna Londýn 2013, 6 podkapitol, dve tabuľky rastlinných mliek, graf stopy bielkovín; 35-05 čaká na autora); z literatúry vyradených 15 nepoužitých záznamov.
+- 2026-12-13 · Kap. 35: názov „od kačice z lepku po bunkové mäso“ (autor), obrázok 35-05 bunkový burger (stiahol autor), vrátené vety o Impossible Whopper a Beyond Meat; rozhodnutie: dĺžka kapitol bez pevného limitu.

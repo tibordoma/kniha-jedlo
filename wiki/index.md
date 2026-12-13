@@ -63,7 +63,7 @@
 - [[kapitoly/kap-32-hladomor-a-hnojiva]] – kap. 32: Hladomor a hnojivá: Írsko, guáno, Haber – Bosch (napísaná)
 - [[kapitoly/kap-33-gulas-kari-a-pizza]] – kap. 33: Guláš, kari a pizza: jedlo ako identita (napísaná)
 - [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (napísaná)
-- [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od budhistického tofu po bunkové mäso (napísaná)
+- [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od kačice z lepku po bunkové mäso (napísaná)
 - [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (osnova)
 
 ## Obrázky

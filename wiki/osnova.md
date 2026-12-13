@@ -49,7 +49,7 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 32. **Hladomor a hnojivá: Írsko, guáno, Haber – Bosch** – hlad, guánové ostrovy, chlieb zo vzduchu.
 33. **Guláš, kari a pizza: jedlo ako identita** – národné jedlá, ktoré vznikli nedávno; spor Libanonu a Izraela o hummus (cícer len spätne na kap. 2).
 34. **Michelin a Instagram: jedlo ako cieľ cesty** – od prvej reštaurácie cez sprievodcu, ktorý mal pneumatikárom predávať cesty autom, po gastroturistiku a jedlo fotené pre sociálne siete. *(téma autora, 2026-12-04)*
-35. **Mäso bez zvieraťa: od budhistického tofu po bunkové mäso** – napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, dnešné rastlinné mlieka (sójové, ovsené, mandľové), Beyond a Impossible, mäso z bioreaktora. Tofu (19) a mandľové mlieko (16) len spätne. Vegetariánstvo Indie (14) a budhistické zákazy (20) sa len pripomenú. *(téma autora, 2026-12-04)*
+35. **Mäso bez zvieraťa: od kačice z lepku po bunkové mäso** – napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, dnešné rastlinné mlieka (sójové, ovsené, mandľové), Beyond a Impossible, mäso z bioreaktora. Tofu (19) a mandľové mlieko (16) len spätne. Vegetariánstvo Indie (14) a budhistické zákazy (20) sa len pripomenú. *(téma autora, 2026-12-04)*
 36. **Semená budúcnosti: od Vavilova po Borlauga** – banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 
 ## Posudok redaktora (2026-12-04) – stručne
