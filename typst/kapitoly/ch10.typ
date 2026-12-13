@@ -55,7 +55,7 @@ Garum sa vyrábalo v dielňach pri mori, od Kampánie a Sicílie po južné pobr
 
 Čo sa v kadi vlastne deje? Ryba má v črevách enzýmy, ktoré zaživa trávili jej potravu. Keď zahynie, enzýmy nezmiznú, len sa pustia do toho, čo majú najbližšie, do jej vlastného tela. Za bežných okolností by ich predbehli baktérie a ryba by za pár dní zhnila. Soľ však poradie obráti. V presolenej kadi sa baktérie nemnožia, no enzýmy pracujú ďalej, len pomalšie, a v letnom teple za dva až tri mesiace premenia mäso aj vnútornosti na hustú tekutinu. Podobá sa to kvaseniu, no prácu tu nerobia kvasinky ani baktérie, ale najmä ryba sama. Bielkoviny sa pritom rozpadnú na aminokyseliny a medzi nimi je aj kyselina glutámová, ktorá dáva jedlu plnú, mäsitú chuť, akej Japonci o dvetisíc rokov neskôr dali meno umami. Garum preto jedlu nedodávalo len slanosť, ale aj bohatú chuť, a Rimania ho liali do omáčok, na mäso, na zeleninu aj do sladkých jedál.
 
-#recept-z-pramena(dnes: [Hrušky treba uvariť domäkka, rozmixovať s čiernym korením, rascou, lyžicou medu, trochou sladkého vína, rybacej omáčky a oleja, primiešať tri až štyri vajcia a zapiecť ako nákyp. Ako garum poslúži vietnamská alebo thajská rybacia omáčka. Chuť je prekvapivo jemná a rybu v nej takmer nepoznať.])[Apicius, O kuchárstve IV, Nákyp z hrušiek, vlastný preklad z latinčiny, porovnaj @apicius-vehling][
+#recept-z-pramena(dnes: [Hrušky treba uvariť domäkka, rozmixovať s čiernym korením, rascou, lyžicou medu, trochou sladkého vína, rybacej omáčky a oleja, primiešať tri až štyri vajcia a zapiecť ako nákyp. Ako garum poslúži vietnamská alebo thajská rybacia omáčka. Chuť je prekvapivo jemná a rybu v nej takmer nepoznať.])[Apicius, _O kuchárstve_ IV, Nákyp z hrušiek, vlastný preklad z latinčiny, porovnaj @apicius-vehling][
   Uvarené hrušky, z ktorých vyberieš jadrovník, rozotrieš s čiernym korením, rascou, medom, hrozienkovým vínom, rybacou omáčkou a trochou oleja. Pridáš vajcia, urobíš nákyp, posypeš korením a podávaš.
 ]
 
@@ -68,7 +68,7 @@ Recept pochádza zo zbierky, ktorá sa pripisuje gurmánovi Apiciovi. Ten žil v
 #figure(
   image("../obrazky/ch10/10-02-scaurova-mozaika.jpg", width: 48%),
   placement: auto,
-  caption: [Mozaika džbánu s garom v átriu Scaurovho domu v Pompejách. Nápis znie G(ari) F(los) SCOM(bri) SCAURI EX OFFI(CI)NA SCAURI, čiže „kvet gara z makrel, Scaurov, zo Scaurovej dielne“. Foto: Claus Ableiter (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Mozaika džbánu s garom v átriu Scaurovho domu v Pompejách. Nápis znie G(ari) F(los) SCOM(bri) SCAURI EX OFFI(CI)NA SCAURI, čiže „kvet gara z makrel, Scaurov, zo Scaurovej dielne“. Foto: Claus Ableiter (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:mozaika>
 
 == Hora z črepov: Monte Testaccio
@@ -82,7 +82,7 @@ Olej z Baetiky prichádzal v guľatých amforách s krátkym hrdlom, do ktorých
 #figure(
   image("../obrazky/ch10/10-03-testaccio.jpg", width: 80%),
   placement: auto,
-  caption: [Vrstvy črepov z amfor od oleja v kopci Monte Testaccio v Ríme. Foto: Flazaza (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Vrstvy črepov z amfor od oleja v kopci Monte Testaccio v Ríme. Foto: Flazaza (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:testaccio>
 
 Monte Testaccio je len to, čo ostalo na suchu. Na dne Stredozemného mora ležia stovky rímskych lodí, ktoré sa potopili aj s nákladom amfor. Jedna z najväčších, potopená v 1.~storočí pred~n.~l. pri polostrove Giens na juhu Francúzska, viezla asi šesťtisíc amfor vína. Zo všetkých týchto vrakov, črepov a nápisov sa dá vyčítať, že Rímska ríša vytvorila prvú veľkú sieť obchodu s potravinami v dejinách Európy. Hispánsky olej horel v lampách pri Dunaji, africké obilie sa pieklo v Ríme a garum z Pompejí sa lialo na jedlo v Galii.

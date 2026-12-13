@@ -53,7 +53,7 @@ Rezance z La-ťia však vyvolali spor, ktorý sa dodnes neskončil. Z pšeničn�
 
 Proso bolo po tisícročia hlavnou potravinou severu, potravinou sedliakov, z ktorej sa varila kaša, piekli placky a neskôr aj kvasili nápoje. Kde bolo proso, tam boli aj tí, čo ho zjedli bez práce. Najstaršia zbierka čínskej poézie, _Kniha piesní_ (Š'-ťing, _Shijing_), ktorej básne vznikali asi od 11. do 7. storočia pred~n.~l., obsahuje pieseň, ktorú si čínski čitatelia pamätajú dodnes.
 
-#z-pramena[Kniha piesní (Š'-ťing), báseň Veľký potkan, vlastný preklad][
+#z-pramena[_Kniha piesní_ (_Š'-ťing_), báseň Veľký potkan, vlastný preklad][
   Veľký potkan, veľký potkan, nežer naše proso! Tri roky sme ťa živili, a ty si si nás ani nevšimol. Odídeme od teba preč do šťastnej krajiny. Šťastná krajina, šťastná krajina, tam nájdeme svoj domov.
 ]
 
@@ -82,7 +82,7 @@ O niekoľko storočí neskôr, asi pred siedmimi tisícročiami, žili neďaleko
 Ryža má jednu zvláštnosť, ktorá z nej urobila najdôležitejšiu obilninu ľudskej výživy. Vydrží s koreňmi pod vodou. Väčšina rastlín by v zaplavenej pôde zahynula, lebo ich korene potrebujú kyslík a vo vode a v nasiaknutom bahne je ho veľmi málo. Ryža to rieši vlastným vetraním. V jej stonke a koreňoch sú veľké vzduchové kanáliky, ktorými kyslík z listov putuje dolu ku koreňom. Botanici tomuto pletivu hovoria aerenchým. Ryža teda dýcha nad vodou a korene sú zásobované ako potápač hadicou.
 
 #ako-to-funguje[
-  *Mokré pole.* Ryžové pole je plytký bazén. Okolo neho je nízka hrádzka z udupanej hliny a pod bahnom je ušliapaná, takmer nepriepustná vrstva, ktorá drží vodu. Na jar sa pole zaplaví a do bahna sa zasadia mladé rastlinky. Hladina sa potom udržiava na niekoľkých centimetroch až do času, keď ryža začne dozrievať. Vtedy sa voda vypustí a pole vyschne. Zaplavenie má niekoľko výhod naraz. Väčšina burín, ktoré by inak ryži konkurovali, pod vodou neprežije. Vo vode žijú sinice, ktoré viažu dusík zo vzduchu a pôdu tak hnoja, a voda privádza z hôr aj rozpustené živiny. Preto mokré polia v Ázii dávajú úrodu rok čo rok, niekde aj dvakrát do roka, po stáročia, bez toho, aby sa pôda vyčerpala, čo sa o poliach so pšenicou povedať nedá. V horských krajoch ľudia vytvorili z celých svahov schody terás. Voda sa privádza kanálom na najvyššiu terasu a cez priechody v hrádzkach preteká z jednej na druhú až dole do údolia (obrázok~@fig:pole). Takéto pole si však vyžaduje obrovské množstvo práce. Hrádzky treba udržiavať, kanály čistiť a o vode, ktorej je raz priveľa, inokedy primálo, sa musia dohodnúť všetci, ktorých polia ležia na tom istom svahu.
+  *Mokré pole.* Ryžové pole je plytký bazén. Okolo neho je nízka hrádzka z udupanej hliny a pod bahnom je ušliapaná, takmer nepriepustná vrstva, ktorá drží vodu. Na jar sa pole zaplaví a do bahna sa zasadia mladé rastlinky. Hladina sa potom udržiava na niekoľkých centimetroch až do času, keď ryža začne dozrievať. Vtedy sa voda vypustí a pole vyschne. Zaplavenie má niekoľko výhod naraz. Väčšina burín, ktoré by inak ryži konkurovali, pod vodou neprežije. Vo vode žijú sinice, ktoré viažu dusík zo vzduchu a pôdu tak hnoja, a voda privádza z hôr aj rozpustené živiny. Preto mokré polia v Ázii dávajú úrodu rok čo rok, niekde aj dvakrát do roka, po stáročia, bez toho, aby sa pôda vyčerpala, čo sa o poliach so pšenicou povedať nedá. V horských krajoch ľudia vytvorili z celých svahov schody terás (obrázok~@fig:chani). Voda sa privádza kanálom na najvyššiu terasu a cez priechody v hrádzkach preteká z jednej na druhú až dole do údolia (obrázok~@fig:pole). Takéto pole si však vyžaduje obrovské množstvo práce. Hrádzky treba udržiavať, kanály čistiť a o vode, ktorej je raz priveľa, inokedy primálo, sa musia dohodnúť všetci, ktorých polia ležia na tom istom svahu.
 ]
 
 #figure(
@@ -96,7 +96,7 @@ Zaplavené polia majú aj svoju odvrátenú stránku, ktorú si ľudia uvedomili
 #figure(
   image("../obrazky/ch03/03-04-terasy-chani.jpg", width: 100%),
   placement: auto,
-  caption: [Ryžové terasy národa Cha-ni v okrese Jüan-jang v provincii Jün-nan na juhu Číny. Terasy sa na strmých svahoch budujú a udržiavajú asi tisícdvesto rokov a od roku 2013 sú zapísané v zozname svetového dedičstva UNESCO. Foto: Xiquinho Silva (CC BY 2.0), Wikimedia Commons],
+  caption: [Ryžové terasy národa Cha-ni v okrese Jüan-jang v provincii Jün-nan na juhu Číny. Terasy sa na strmých svahoch budujú a udržiavajú asi tisícdvesto rokov a od roku 2013 sú zapísané v zozname svetového dedičstva UNESCO. Foto: Xiquinho Silva (CC~BY~2.0), Wikimedia Commons],
 ) <fig:chani>
 
 == Najstarší doložený alkohol: Ťia-chu

@@ -85,7 +85,7 @@ Colmenerov recept, ktorý vyšiel v Madride v roku 1631 a do roku 1644 aj v angl
   caption: [Muž melie kakao na kamennej doske metate. Pred ním ležia hotové tabuľky na rozpúšťanie. Neznámy španielsky maliar, asi 1680 – 1780, Los Angeles County Museum of Art. Voľné dielo, Wikimedia Commons],
 ) <fig:metate>
 
-Do Anglicka prišla čokoláda okolo roku 1657, zhruba v tom istom čase ako čaj a káva, a kakao preň dodávala Jamajka, ktorú Angličania dva roky predtým dobyli. Podávala sa v kaviarňach každému, kto zaplatil @history-chocolate-wiki. Vo Francúzsku sa z nej stal nápoj dám, aj keď lekári pochybovali. Markíza de Sévigné v liste dcére z roku 1671 spomenula, že istá markíza vypila v tehotenstve toľko čokolády, že porodila chlapca „čierneho ako diabol“ @history-chocolate-wiki. Stáročná skúsenosť Mezoameriky sa za oceánom nerátala: pred lekármi, kňazmi aj matkami sa kakao muselo obhajovať odznova, akoby ho nikto nikdy nepil.
+Do Anglicka prišla čokoláda okolo roku 1657, zhruba v tom istom čase ako čaj a káva, a kakao preň dodávala Jamajka, ktorú Angličania dva roky predtým dobyli. Podávala sa v kaviarňach každému, kto zaplatil @history-chocolate-wiki. Vo Francúzsku sa z nej stal nápoj dám, aj keď lekári pochybovali. Markíza de Sévigné v liste dcére z roku 1671 spomenula, že istá markíza vypila v tehotenstve toľko čokolády, že porodila chlapca „čierneho ako diabol“ @history-chocolate-wiki. Stáročná skúsenosť Mezoameriky za oceánom nestačila: pred lekármi, kňazmi aj matkami sa kakao muselo obhajovať odznova.
 
 == Z nápoja tabuľka
 

@@ -79,7 +79,7 @@ Najslávnejším kvaseným nápojom stepi je kumys, kvasené kobylie mlieko. Kob
 
 Starovekí Gréci, ktorí víno riedili vodou a pitie čerstvého mlieka považovali za zvyk kočovníkov, sa na stepných pastierov pozerali s úžasom aj s odporom. Grécky dejepisec Herodotos v 5. storočí pred~n.~l. opísal Skýtov, kočovníkov zo stepí severne od Čierneho mora, a spôsob, akým spracúvali kobylie mlieko.
 
-#z-pramena[Herodotos, Dejiny IV, 2, vlastný preklad, porovnaj @herodotos1920][
+#z-pramena[Herodotos, _Dejiny_ IV, 2, vlastný preklad, porovnaj @herodotos1920][
   Všetkých svojich otrokov Skýti oslepujú kvôli mlieku, ktoré pijú. Robia to takto. Vezmú kostené trubice veľmi podobné píšťalám, vsunú ich kobylám do pohlavia a fúkajú do nich ústami, a kým jedni fúkajú, druhí dojia. Mlieko potom nalejú do hlbokých drevených nádob, okolo ktorých postavia slepých otrokov, a tí mlieko miešajú. Čo vystúpi navrch, zoberú, lebo si to cenia viac. Čo je naspodku, považujú za horšie.
 ]
 
@@ -92,13 +92,13 @@ Z východných Karpát, z dnešného Rumunska a Ukrajiny, sa od 14. storočia po
 Na salaši sa ovčie mlieko hneď po podojení zrazí syridlom a zrazenina sa v plátne zavesí, aby odkvapkala. Tak vznikne ovčí hrudkový syr. Hrudky sa nechajú niekoľko dní zrieť a potom sa pomelú a osolia na jemnú roztierateľnú hmotu, bryndzu. Srvátka, ktorá pri tom ostane, sa varí a skysne na žinčicu. Kedysi to všetko robili bačovia a valasi priamo na salaši, no od konca 18. storočia sa bryndza začala vyrábať aj v bryndziarňach, ktoré hrudky od salašníkov vykupovali. Podľa tradície prvú založil v roku 1787 v Detve Ján Vagač a najstaršia, ktorá vyrába nepretržite dodnes, stojí vo Zvolenskej Slatine od roku 1797. Odtiaľ sa bryndza vyvážala po celom Uhorsku a ďaleko za jeho hranice.
 
 #u-nas[
-  Bryndza je dnes symbolom slovenskej kuchyne. Bryndzové halušky, malé zemiakové halušky premiešané s bryndzou a posypané opečenou slaninou, sa považujú za slovenské národné jedlo, a pri bryndzi a haluškách sa stretáva celá kniha: zemiaky prišli z Ánd, múka z pšenice z Úrodného polmesiaca, bryndza od valachov z Karpát a slanina zo zvieraťa, ktoré domestikovali na Blízkom východe a nezávisle aj v Číne. Od roku 2008 je Slovenská bryndza chránená v Európskej únii ako zemepisné označenie @eu676-2008. Pod týmto menom sa smie predávať len bryndza vyrobená na Slovensku, ktorá obsahuje aspoň polovicu ovčieho hrudkového syra. Zvyšok môže byť kravský hrudkový syr, lebo ovčieho mlieka nie je dosť a ovce sa dojia len od jari do jesene.
+  Bryndza je dnes symbolom slovenskej kuchyne. Bryndzové halušky, malé zemiakové halušky premiešané s bryndzou a posypané opečenou slaninou (obrázok~@fig:halusky), sa považujú za slovenské národné jedlo, a pri bryndzi a haluškách sa stretáva celá kniha: zemiaky prišli z Ánd, múka z pšenice z Úrodného polmesiaca, bryndza od valachov z Karpát a slanina zo zvieraťa, ktoré domestikovali na Blízkom východe a nezávisle aj v Číne. Od roku 2008 je Slovenská bryndza chránená v Európskej únii ako zemepisné označenie @eu676-2008. Pod týmto menom sa smie predávať len bryndza vyrobená na Slovensku, ktorá obsahuje aspoň polovicu ovčieho hrudkového syra. Zvyšok môže byť kravský hrudkový syr, lebo ovčieho mlieka nie je dosť a ovce sa dojia len od jari do jesene.
 ]
 
 #figure(
   image("../obrazky/ch06/06-04-halusky.jpg", width: 75%),
   placement: auto,
-  caption: [Bryndzové halušky so slaninou, slovenské národné jedlo, v ktorom sa stretávajú zemiaky z Ánd, pšeničná múka a ovčia bryndza. Foto: Oldsoft (voľné dielo), Wikimedia Commons],
+  caption: [Bryndzové halušky so slaninou, pokladané za slovenské národné jedlo, v ktorom sa stretávajú zemiaky z Ánd, pšeničná múka a ovčia bryndza. Foto: Oldsoft (voľné dielo), Wikimedia Commons],
 ) <fig:halusky>
 
 #na-cestach[

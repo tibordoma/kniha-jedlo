@@ -23,7 +23,7 @@ Nijaké zviera si jedlo nevarí. Šimpanz žuje surové ovocie, lev trhá surov�
 
 Charles Darwin si význam ohňa uvedomoval. V knihe _Pôvod človeka_, ktorú vydal v roku 1871, vymenúva, čím sa človek povzniesol nad ostatných tvorov: rečou, zbraňami, nástrojmi, pltami na rybolov. A potom pridáva oheň.
 
-#z-pramena[Charles Darwin, Pôvod človeka (1871), zv. 1, kap. IV, vlastný preklad, porovnaj @darwin1871][
+#z-pramena[Charles Darwin, _Pôvod človeka_ (1871), zv. 1, kap. IV, vlastný preklad, porovnaj @darwin1871][
   Objavil umenie zakladať oheň, ktorým sa dajú tvrdé a vláknité korene urobiť stráviteľnými a jedovaté korene či byliny neškodnými. Tento posledný objav, pravdepodobne najväčší, aký kedy človek okrem reči urobil, siaha do čias pred úsvitom dejín.
 ]
 
@@ -112,7 +112,7 @@ Na úpätí Pavlovských vrchov na južnej Morave, pri dnešnej obci Dolné Věs
 #figure(
   image("../obrazky/ch01/01-06-venusa.jpg", width: 34%),
   placement: auto,
-  caption: [Věstonická Venuša, soška z pálenej hliny vysoká 11~cm, stará asi 29~000 rokov. Patrí Moravskému zemskému múzeu v Brne, snímka je z výstavy v Národnom múzeu v Prahe. Foto: che (CC BY-SA 2.5), Wikimedia Commons],
+  caption: [Věstonická Venuša, soška z pálenej hliny vysoká 11~cm, stará asi 29~000 rokov. Patrí Moravskému zemskému múzeu v Brne, snímka je z výstavy v Národnom múzeu v Prahe. Foto: che (CC~BY-SA~2.5), Wikimedia Commons],
 ) <fig:venusa>
 
 O to väčšie prekvapenie prinieslo datovanie črepov z jaskyne Sien-žen-tung (_Xianrendong_) v provincii Ťiang-si na juhu Číny. Archeológovia tu kopali už v šesťdesiatych rokoch, no nevedeli presne určiť, aké staré sú najstaršie zlomky hrubých hlinených nádob. V roku 2012 zverejnil tím pekinskej archeologičky Wu Siao-chung (_Wu Xiaohong_) a jej amerických kolegov výsledky rádiouhlíkového datovania kostí a uhlíkov z vrstiev, v ktorých črepy ležali: boli staré dvadsaťtisíc až devätnásťtisíc rokov @wu2012. Hrnce teda vyrobili ľudia, ktorí nemali polia ani domáce zvieratá. Boli to lovci a zberači a žili v najchladnejšom období poslednej doby ľadovej, keď bolo jedla v prírode málo a každá kalória mala cenu. Na niektorých črepoch zostali stopy po ohni. Autori výskumu sa domnievajú, že nádoby slúžili na varenie, a ak majú pravdu, ľudia v nich mohli vyvárať z kostí tuk a dreň alebo variť škrobovité hľuzy a semená, ktoré sa surové sotva dajú jesť. Niektorí archeológovia síce upozorňujú, že vrstvy v jaskyni sú pomiešané a datovanie nemusí byť také isté, ako sa zdá, no aj podľa opatrnejších odhadov sú najstaršie hrnce sveta východoázijské a staršie ako poľnohospodárstvo kdekoľvek na svete.
@@ -122,7 +122,7 @@ O to väčšie prekvapenie prinieslo datovanie črepov z jaskyne Sien-žen-tung 
 #figure(
   image("../obrazky/ch01/01-05-dzomon-misy.jpg", width: 85%),
   placement: auto,
-  caption: [Hlboké misy z raného obdobia kultúry Džómon z náleziska Hinamijama v Jokohame. Na povrchu vidieť vtlačené a ryté pásy. Tokijské národné múzeum. Foto: Ismoon (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Hlboké misy z raného obdobia kultúry Džómon z náleziska Hinamijama v Jokohame. Na povrchu vidieť vtlačené a ryté pásy. Tokijské národné múzeum. Foto: Ismoon (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:dzomon>
 
 Hrniec zmenil varenie možno viac ako čokoľvek po objavení ohňa. Vo vode sa dajú variť semená, ktoré by na pahrebe zhoreli, a polievku či kašu možno dať aj dieťaťu bez zubov a starcovi, ktorý už zuby stratil. Z kostí sa dá vyvariť tuk a z rýb olej. Vo vode sa jedlo nespáli a dá sa doň pridať, čo práve je poruke. Varenie vo vode však malo ešte jeden dôsledok, ktorý sa naplno prejavil až o mnoho tisíc rokov neskôr: v nádobe sa jedlo dalo aj uskladniť, nechať kvasiť a odložiť na horšie časy. Pivo a víno, ku ktorým sa ešte dostaneme, by sa bez nádob sotva zrodili.

@@ -61,7 +61,7 @@ Tri sestry sa dopĺňajú aj na tanieri. V bielkovinách kukurice je málo dvoch
 
 Pre národy Mezoameriky nebola kukurica len potravinou. Bola látkou, z ktorej boli sami stvorení. Kniha Popol Vuh, posvätný text Mayov K'iče z dnešnej Guatemaly, ktorý v 16. storočí zapísali latinkou, rozpráva, ako sa bohovia niekoľkokrát pokúsili stvoriť ľudí. Ľudia z hliny sa rozpadli, ľudia z dreva nemali rozum ani srdce a nepamätali si svojich stvoriteľov. Až potom prišla kukurica.
 
-#z-pramena[Popol Vuh, vlastný preklad podľa španielskeho prekladu A. Recinosa][
+#z-pramena[_Popol Vuh_, vlastný preklad podľa španielskeho prekladu A. Recinosa][
   Zo žltej a bielej kukurice bolo ich telo, z kukuričného cesta im urobili ruky a nohy. Do tela našich otcov, prvých štyroch ľudí, ktorí boli stvorení, vošlo len kukuričné cesto.
 ]
 
@@ -85,7 +85,7 @@ Nikto v starovekom Mexiku nevedel nič o vitamínoch. Ľudia len zistili, že s 
 
 Následky na seba nenechali dlho čakať. Španielsky lekár Gaspar Casal opísal v roku 1735 v Astúrii, kraji na severe Španielska, kde chudobní sedliaci jedli takmer len kukuricu, zvláštnu chorobu, ktorú miestni volali _mal de la rosa_, ružová choroba @casal1762. Chorým na rukách a krku, všade tam, kde na nich svietilo slnko, sčervenala a zhrubla koža, trpeli hnačkami a postupne strácali rozum. Jeho kniha vyšla až po jeho smrti. Taliani chorobu nazvali pelagra, drsná koža, a v 19. storočí ňou trpeli desaťtisíce sedliakov v Lombardii a Benátsku a neskôr v Rumunsku. Lekári sa nevedeli zhodnúť, čo ju spôsobuje. Taliansky psychiater Cesare Lombroso bol presvedčený, že je to jed v pokazenej kukurici, iní hľadali choroboplodný zárodok.
 
-Na začiatku 20. storočia sa pelagra objavila aj na juhu USA. Chudobní sedliaci, čierni aj bieli, a robotníci v textilných továrňach tam žili na jednotvárnej strave z kukuričnej múky, slaniny a melasy a v roku 1916 bolo v trinástich južných štátoch hlásených asi stotisíc prípadov. Tisíce ľudí zomreli. Mnohí lekári sa obávali, že ide o nákazu, ktorá sa šíri ako tuberkulóza, a ľudia sa chorým vyhýbali. Americká vláda poslala na Juh lekára, ktorý mal s nákazami bohaté skúsenosti, Josepha Goldbergera.
+Na začiatku 20. storočia sa pelagra objavila aj na juhu Spojených štátov. Chudobní sedliaci, čierni aj bieli, a robotníci v textilných továrňach tam žili na jednotvárnej strave z kukuričnej múky, slaniny a melasy a v roku 1916 bolo v trinástich južných štátoch hlásených asi stotisíc prípadov. Tisíce ľudí zomreli. Mnohí lekári sa obávali, že ide o nákazu, ktorá sa šíri ako tuberkulóza, a ľudia sa chorým vyhýbali. Americká vláda poslala na Juh lekára, ktorý mal s nákazami bohaté skúsenosti, Josepha Goldbergera.
 
 #osobnost("Joseph Goldberger (1874 – 1929)")[
   Narodil sa v chudobnej židovskej rodine pri Girálte v Šarišskej župe, v dnešných Giraltovciach na východnom Slovensku. Keď mal sedem rokov, rodina sa vysťahovala do New Yorku. Goldberger tam vyštudoval medicínu a v roku 1899 nastúpil do americkej verejnej zdravotnej služby, ktorá ho posielala všade, kde vypukla epidémia. Bojoval so žltou zimnicou, týfusom aj horúčkou dengue a všetky tri choroby pri tom sám prekonal. Pelagra bola jeho najväčšou úlohou a zamestnávala ho do konca života.

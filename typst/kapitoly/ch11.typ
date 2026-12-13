@@ -73,7 +73,7 @@ Monopol sa platil soľou, ktorú bolo treba niekde vziať, a Čína bola aj kraj
 
 Inde sa soľ vozila tisíce kilometrov. Ibn Battúta, cestovateľ z Tangeru, ktorého cesta nás už raz zaviedla do Walaty, sa v roku 1352 vydal s karavánou cez Saharu. Po dvadsiatich piatich dňoch púšte prišiel do Taghazy, dediny bez jediného stromu, kde ľudia kopali soľ v hrubých doskách a stavali si z nej domy aj mešitu. Odtiaľ vozili karavány soľ na juh, do krajín pri Nigeri. Tam soľ nebola, no bolo tam zlato, a tak sa za soľ platilo zlatom.
 
-#z-pramena[Ibn Battúta, Cesty, vlastný preklad podľa francúzskeho prekladu C. Defrémeryho a B. R. Sanguinettiho, porovnaj @ibnbattuta-defremery][
+#z-pramena[Ibn Battúta, _Cesty_, vlastný preklad podľa francúzskeho prekladu C. Defrémeryho a B. R. Sanguinettiho, porovnaj @ibnbattuta-defremery][
   Po dvadsiatich piatich dňoch cesty sme prišli do Taghazy, čo je dedina bez polí a s malými zdrojmi. Jednou z čudesných vecí, ktoré tu možno vidieť, je, že jej domy a mešita sú postavené z kameňov soli a strechy majú z ťavích koží. Nie je tu nijaký strom, len piesok, v ktorom je soľná baňa. Kope sa do zeme a nachádzajú sa veľké dosky soli, uložené jedna na druhej, akoby ich niekto otesal a uložil do zeme. Ťava unesie len dve také dosky. V Taghaze žijú len otroci Messúfov, ktorí soľ ťažia. Ťaví náklad soli sa predáva vo Walate za osem až desať zlatých dinárov a v meste Mali za dvadsať až tridsať, niekedy aj štyridsať. Ľudia z krajín na juh od púšte používajú soľ ako peniaze, tak ako sa inde používa zlato a striebro.
 ]
 
@@ -92,7 +92,7 @@ Poliaci dodnes rozprávajú, že soľ im priniesla uhorská princezná. Kinga, d
 #figure(
   image("../obrazky/ch11/11-03-wieliczka-kinga.jpg", width: 80%),
   placement: auto,
-  caption: [Kaplnka svätej Kingy v soľnej bani Wieliczka, asi sto metrov pod zemou. Steny, sochy aj lustre sú zo soli, tesali ich baníci v rokoch 1896 – 1963. Foto: Antony Stanley (CC BY-SA 2.0, zosvetlené), Wikimedia Commons],
+  caption: [Kaplnka svätej Kingy v soľnej bani Wieliczka, asi sto metrov pod zemou. Steny, sochy aj lustre sú zo soli, tesali ich baníci v rokoch 1896 – 1963. Foto: Antony Stanley (CC~BY-SA~2.0, zosvetlené), Wikimedia Commons],
 ) <fig:kinga>
 
 Uhorsko, ku ktorému patrilo aj Slovensko, malo svoju soľ hlavne v Sedmohradsku a v Marmarošskej župe a uhorskí králi si ju strážili ako výsadu koruny. Soľ smel predávať len kráľ, cez soľné úrady a sklady rozmiestnené po krajine, a príjmy z nej patrili k najväčším, aké kráľovská pokladnica mala. Jediné soľné ložisko, ktoré sa na území dnešného Slovenska ťažilo, leží pri Prešove a obec, ktorá na ňom vyrástla, nesie meno, ktoré netreba vysvetľovať: Solivar. Slané pramene tu ľudia využívali už v stredoveku, no v roku 1571 začali kopať šachtu, ktorá dostala meno Leopold, a o rok neskôr sa začala ťažba kamennej soli v hĺbke @solivar.

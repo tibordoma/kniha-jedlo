@@ -94,7 +94,7 @@ Bola to vojna o ópium? Britská vláda tvrdila, že ide o slobodný obchod a o 
 
 == Čajovník z Ásamu: čaj Singphov
 
-V januári 1839, v tom istom roku, keď Lin dal ópium vypustiť do mora, sa v Londýne takmer nepovšimnuto vydražil prvý čaj z Indie. Pochádzal z Ásamu, z údolia rieky Brahmaputry na severovýchode Indie, a jeho príbeh sa začal o šestnásť rokov skôr @assam-tea-wiki.
+V januári 1839, v tom istom roku, keď Lin dal ópium vypustiť do mora, sa v Londýne vydražil prvý čaj z Indie. Pochádzal z Ásamu, z údolia rieky Brahmaputry na severovýchode Indie, a jeho príbeh sa začal o šestnásť rokov skôr @assam-tea-wiki.
 
 V roku 1823 sa do Ásamu dostal škótsky dobrodruh a obchodník Robert Bruce. Miestny šľachtic Maniram Dewan ho zaviedol k Bessovi Gamovi, náčelníkovi Singphov, národa z hôr na pomedzí Ásamu a Barmy, a Bruce videl, že Singphovia varia nápoj z listov kra, ktorý rástol v lesoch, a jedia ich aj ako jedlo. Vzorky poslal po bratovi Charlesovi do Kalkaty botanikovi Nathanielovi Wallichovi a ten rozhodol, že ide o inú kaméliu, nie o čajovník. Trvalo vyše desať rokov, kým sa ukázalo, že sa mýlil. Keď čajová komisia Východoindickej spoločnosti hľadala miesto, kde by sa dal pestovať čaj mimo Číny, jej ľudia v Ásame zistili, že rastlina Singphov je ten istý druh ako čínsky čajovník @assam-tea-wiki. Rástol v Indii divo celý čas, kým spoločnosť posielala striebro do Kantonu.
 

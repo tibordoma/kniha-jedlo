@@ -115,7 +115,7 @@ Potom to išlo rýchlo. Paprika sa stala lacnou náhradou čierneho korenia, a k
 #figure(
   image("../obrazky/ch26/26-05-kaloca.jpg", width: 100%),
   placement: auto,
-  caption: [Šnúry sušenej koreninovej papriky v Múzeu papriky v Kaloči. Takto sa paprika sušila pod strechami domov, kým ju nezomleli. Foto: János Korom (CC~BY-SA~2.0), Wikimedia Commons],
+  caption: [Šnúry sušenej koreninovej papriky v Múzeu papriky v Kaloči. Takto sa paprika sušila pod strechami domov, kým ju nezomleli. Foto: János Korom (CC~BY-SA~2.0, orezané), Wikimedia Commons],
 ) <fig:kaloca>
 
 #u-nas[

@@ -45,7 +45,7 @@ Mezopotámske pivo sa nepodobalo na to, ktoré poznáme dnes. Pisári rozlišova
 
 Varenie piva malo v Mezopotámii vlastnú bohyňu. Volala sa Ninkasi a starobabylonská pieseň na jej počesť, ktorú pisári opisovali okolo roku 1800 pred~n.~l., sa číta ako návod, ako sa pivo varí, hoci nie je isté, či ju tak chápali aj samotní pisári @civil1964. Spievajúci v nej oslovuje bohyňu a opisuje jej prácu krok za krokom, od pečenia pivného chleba až po čapovanie.
 
-#recept-z-pramena(dnes: [Pieseň nehovorí o množstvách ani o čase, no postup je zreteľný: naklíčený jačmeň (slad), pivný chlieb z jačmennej múky, kaša s teplou vodou, chladnutie, kvasenie v nádobe a precedenie. Viacerí pivovarníci sa podľa nej pokúsili pivo znova uvariť a vždy im vznikol kalný, slabý a kyslastý nápoj.])[Hymnus na Ninkasi, výber, vlastný preklad podľa anglického prekladu, porovnaj @etcsl-ninkasi][
+#recept-z-pramena(dnes: [Pieseň nehovorí o množstvách ani o čase, no postup je zreteľný: naklíčený jačmeň (slad), pivný chlieb z jačmennej múky, kaša s teplou vodou, chladnutie, kvasenie v nádobe a precedenie. Viacerí pivovarníci sa podľa nej pokúsili pivo znova uvariť a vždy im vznikol kalný, slabý a kyslastý nápoj.])[_Hymnus na Ninkasi_, výber, vlastný preklad podľa anglického prekladu, porovnaj @etcsl-ninkasi][
   Ty si tá, čo pečie pivný chlieb vo veľkej peci a čo kopí hromady olúpaného zrna. Ty si tá, čo polieva slad prikrytý zemou. Ty si tá, čo máča slad v džbáne: vlny stúpajú, vlny klesajú. Ty si tá, čo rozprestiera uvarenú kašu na veľké trstinové rohože, aby vychladla. Ty kladieš kvasnú kaďu, ktorá príjemne zvučí, na veľkú zbernú kaďu. Ty si tá, čo nalieva precedené pivo zo zbernej kade: je ako nápor Tigrisu a Eufratu.
 ]
 
@@ -101,7 +101,7 @@ O trinásť storočí neskôr, v čase štrajku v Dér el-Medíne, sa platilo st
 
 Pre ľudí v Mezopotámii a Egypte neboli chlieb a pivo len potravou. Boli znakom toho, že človek žije ako človek. Najkrajšie to vyrozprával Epos o Gilgamešovi. Enkidu, divoký muž, ktorého bohovia stvorili v stepi, žije medzi zvieratami, pije s gazelami z napájadla a nepozná ľudí, kým ho nevyhľadá neviestka Šamchat. Šesť dní a sedem nocí s ňou ho od zvierat oddelí, gazely pred ním odrazu utekajú a epos hovorí, že sa jeho myseľ rozšírila. Privedie ho medzi pastierov a tí pred neho položia jedlo, aké jedia ľudia.
 
-#z-pramena[Epos o Gilgamešovi, tabuľka II, vlastný preklad podľa anglického prekladu M. G. Kovacsovej, porovnaj @kovacs1989][
+#z-pramena[_Epos o Gilgamešovi_, tabuľka II, vlastný preklad podľa anglického prekladu M. G. Kovacsovej, porovnaj @kovacs1989][
   Pastieri pred neho položili jedlo, položili pred neho pivo. Enkidu nevedel nič o tom, ako sa je chlieb, nikto ho nenaučil piť pivo. Šamchat otvorila ústa a povedala Enkiduovi: „Jedz, Enkidu, tak sa žije. Pi pivo, ako je zvykom v krajine.“ Enkidu jedol, kým sa nenasýtil, vypil pivo, sedem džbánov, a srdce sa mu rozjarilo a spieval od radosti a tvár mu žiarila. Umyl si chlpaté telo vodou, natrel sa olejom a stal sa človekom.
 ]
 

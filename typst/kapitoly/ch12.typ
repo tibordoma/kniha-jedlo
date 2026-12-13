@@ -20,7 +20,7 @@ Reliéfy v Dér el-Bahrí na západnom brehu Nílu sú dodnes jedným z najživ�
 #figure(
   image("../obrazky/ch12/12-02-punt-relief.jpg", width: 80%),
   placement: auto,
-  caption: [Egypťania nesú na žrdiach stromčeky s koreňmi v košoch. Reliéf výpravy do Puntu v zádušnom chráme kráľovnej Hatšepsut v Dér el-Bahrí, asi 1470~pred~n.~l. Foto: Ismoon (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Egypťania nesú na žrdiach stromčeky s koreňmi v košoch. Reliéf výpravy do Puntu v zádušnom chráme kráľovnej Hatšepsut v Dér el-Bahrí, asi 1470~pred~n.~l. Foto: Ismoon (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:punt-relief>
 
 == Slzy stromu
@@ -30,7 +30,7 @@ V Dhofare na juhu Ománu chodia zberači v zime od stromu k stromu a do kôry ro
 #figure(
   image("../obrazky/ch12/12-03-kadidlovnik.jpg", width: 70%),
   placement: auto,
-  caption: [Kadidlovník posvätný v údolí Wadi Dawkah v Dhofare, kde sa kadidlo zbiera dodnes. Foto: Mauro Raffaelli (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Kadidlovník posvätný v údolí Wadi Dawkah v Dhofare, kde sa kadidlo zbiera dodnes. Foto: Mauro Raffaelli (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:kadidlovnik>
 
 #karta-plodiny("Kadidlovník posvätný", "Boswellia sacra", (
@@ -65,7 +65,7 @@ Biblia rozpráva, že za kráľom Šalamúnom prišla kráľovná zo Sáby s ťa
 
 Ako tá cesta fungovala, opísal najpodrobnejšie Plínius Starší, ktorého sme už počuli pri oleji. Kráľovstvá južnej Arábie z nej nežili len preto, že kadidlo pestovali, ale aj preto, že ním nikoho nenechali prejsť zadarmo.
 
-#z-pramena[Plínius Starší, Prírodopis XII 63 – 65, vlastný preklad podľa anglického prekladu H. Rackhama, porovnaj @plinius-xii][
+#z-pramena[Plínius Starší, _Prírodopis_ XII 63 – 65, vlastný preklad podľa anglického prekladu H. Rackhama, porovnaj @plinius-xii][
   Zozbierané kadidlo sa na ťavách dopraví do Saboty [Šabvy], kde sa mu otvorí jedna z mestských brán. Králi ustanovili trest smrti pre toho, kto by s takto naloženou ťavou zišiel z hlavnej cesty. V Sabote berú kňazi pre boha, ktorého volajú Sabis, desiatok, odmeraný mierou, nie váhou, a kadidlo sa nesmie predať, kým sa to nestane. Vyvážať sa smie len cez krajinu Gebbanitov [Katabáncov], a preto sa platí daň aj ich kráľovi. Ich hlavné mesto Thomna [Timna] je vzdialené od mesta Gaza v Judei na pobreží nášho mora 1487 míľ a cesta je rozdelená na šesťdesiatpäť zastávok pre ťavy. Svoje podiely dostávajú aj kňazi a kráľovi pisári, no okrem nich si berú aj strážcovia a ich pomocníci, vrátnici a sluhovia. Po celej ceste sa platí, tu za vodu, inde za krmivo, za nocľah v staniciach a rozličné dane, takže kým ťava dorazí k nášmu moru, náklady narastú na 688 denárov. A potom sa ešte platí colníkom našej ríše.
 ]
 
@@ -87,7 +87,7 @@ Kto chcel na kadidle zbohatnúť bez toho, aby ho pestoval, musel ovládnuť ces
 
 Nabatejci postavili stanice aj ďalej na západ, cez púšť Negev ku Gaze, a z niektorých sa stali mestá, ako Avdat, pomenovaný podľa nabatejského kráľa Obodasa. V roku 106 pripojil cisár Traján Nabatejské kráľovstvo k rímskej ríši a Petra sa stala rímskym mestom. Obchod sa medzitým začal presúvať inam, na more, a mesto pomaly upadalo. Nezaniklo, miestni beduíni ho poznali a bývali v jeho hrobkách, no Európa naň zabudla.
 
-V roku 1812 doň prenikol švajčiarsky cestovateľ Johann Ludwig Burckhardt, ktorý cestoval po Blízkom východe prezlečený za moslimského učenca pod menom šejk Ibrahím. Svojim sprievodcom povedal, že chce obetovať kozu na hrobe proroka Árona na hore nad mestom, a tak ho previedli roklinou do Petry @burckhardt. Pozrieť sa poriadne neodvážil, aby sa neprezradil, no to, čo stihol vidieť, stačilo, aby sa o meste opäť dozvedela Európa.
+V roku 1812 doň prenikol švajčiarsky cestovateľ Johann Ludwig Burckhardt, ktorý cestoval po Blízkom východe prezlečený za moslimského učenca pod menom šejk Ibráhím. Svojim sprievodcom povedal, že chce obetovať kozu na hrobe proroka Árona na hore nad mestom, a tak ho previedli roklinou do Petry @burckhardt. Pozrieť sa poriadne neodvážil, aby sa neprezradil, no to, čo stihol vidieť, stačilo, aby sa o meste opäť dozvedela Európa.
 
 == Dym pre bohov a cisárov
 

@@ -87,7 +87,7 @@ Jedna z chutí na indickom tanieri mala celkom zvláštny pôvod. Sladkosť pozn
 #figure(
   image("../obrazky/ch14/14-03-gur.jpg", width: 75%),
   placement: auto,
-  caption: [Varenie guru pri ceste z Bengalúru do Majsúru na juhu Indie: šťava z trstiny sa varí v širokom kotli nad pecou, do ktorej sa prikladá vylisovaná trstina. Foto: The.lawrd (GFDL, CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Varenie guru pri ceste z Bengalúru do Majsúru na juhu Indie: šťava z trstiny sa varí v širokom kotli nad pecou, do ktorej sa prikladá vylisovaná trstina. Foto: The.lawrd (GFDL, CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:gur>
 
 #ako-to-funguje[
@@ -113,7 +113,7 @@ Ašokova ríša sa po jeho smrti rozpadla, no myšlienka, ktorú dal vytesať do
 #figure(
   image("../obrazky/ch14/14-02-sarnath.jpg", width: 45%),
   placement: auto,
-  caption: [Levia hlavica z Ašokovho stĺpa v Sárnáthe, asi 250~pred~n.~l., dnes štátny znak Indie. Archeologické múzeum v Sárnáthe. Foto: Chrisi1964 (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Levia hlavica z Ašokovho stĺpa v Sárnáthe, asi 250~pred~n.~l., dnes štátny znak Indie. Archeologické múzeum v Sárnáthe. Foto: Chrisi1964 (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:sarnath>
 
 Trstina a umenie variť cukor sa však nezastavili na hraniciach Indie. Putovali na západ, k Peržanom a od nich k Arabom, ktorí z cukru urobili prepych palácov od Bagdadu po Andalúziu. A v tom istom svete, kde cukor rafinovali do biela, prišli učenci aj na ďalšiu vec: ako z kvaseného nápoja vyvariť jeho podstatu.

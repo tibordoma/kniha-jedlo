@@ -26,7 +26,7 @@ Treska z Lofot sa sušila vetrom. Každú zimu, od januára do apríla, pripláv
 #figure(
   image("../obrazky/ch17/17-03-stojany-reine.jpg", width: 100%),
   placement: auto,
-  caption: [Drevené stojany s treskou v Reine na Lofotoch v marci 2019. Ryby na nich visia od zimy do jari a vysušia sa bez soli, len na vetre a mraze. Foto: Christoph Strässler (CC BY-SA 2.0), Wikimedia Commons],
+  caption: [Drevené stojany s treskou v Reine na Lofotoch v marci 2019. Ryby na nich visia od zimy do jari a vysušia sa bez soli, len na vetre a mraze. Foto: Christoph Strässler (CC~BY-SA~2.0), Wikimedia Commons],
 ) <fig:stojany>
 
 #ako-to-funguje[

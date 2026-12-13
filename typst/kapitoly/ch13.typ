@@ -71,7 +71,7 @@ Potom rieka zmenila koryto a Muziris zanikol, tak dôkladne, že dlho nikto neve
 #figure(
   image("../obrazky/ch13/13-03-mince-pudukottai.jpg", width: 85%),
   placement: auto,
-  caption: [Rímske zlaté mince z pokladu v Pudukottai v južnej Indii, jedna z čias Caligulu a dve z čias Nera. Britské múzeum, Londýn. Foto: Uploadalt (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Rímske zlaté mince z pokladu v Pudukottai v južnej Indii, jedna z čias Caligulu a dve z čias Nera. Britské múzeum, Londýn. Foto: Uploadalt (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:mince>
 
 Ako veľký bol ten obchod, prezradil v roku 1985 kus papyrusu z nenápadnej zbierky Rakúskej národnej knižnice vo Viedni @muziris-papyrus. Na jednej strane je zlomok úverovej zmluvy z polovice 2.~storočia. Kupec si v nej požičiava peniaze na výpravu do Muzirisu a zaväzuje sa, že tovar, ktorý z Indie dovezie, dopraví púšťou do Koptu a odtiaľ po Níle do Alexandrie, kde ho bude veriteľ držať ako záruku, kým mu kupec nesplatí dlh. Na druhej strane je výpočet cla z nákladu jednej lode. Volala sa Hermapollon a z jej nákladu poznáme slušnú časť, hoci papyrus je na tom mieste poškodený a bádatelia ho dopĺňajú: slonovina, vzácne látky, vonný nard z povodia Gangy a korenie, ktorého bolo podľa výpočtov talianskeho historika Federica De Romanisa čo do hodnoty najviac. Nie všetci bádatelia čítajú papyrus rovnako, no aj pri opatrnom počítaní vychádza, že náklad jedinej lode mal cenu niekoľkých miliónov sesterciov. Rímsky senátor musel mať majetok aspoň milión sesterciov, aby smel zasadnúť v senáte. Na korení sa dalo zbohatnúť, ak loď neroztrhla búrka a neolúpili ju piráti.
@@ -82,7 +82,7 @@ V Ríme sa korenie stalo tým, čím je dnes soľ: samozrejmou súčasťou takme
 
 Bolo drahé, no nie nedostupné. Podľa Plínia stála libra dlhého korenia v Ríme pätnásť denárov, bieleho sedem a čierneho štyri @plinius-xii. Libra čierneho korenia teda stála asi týždenný plat legionára, menej ako najlepšie kadidlo, kým dlhé korenie vyše troch týždňov. Čo si o tom myslel Plínius, prezrádza jeho povzdych, ktorý patrí k najslávnejším vetám o jedle v celom starovekom písomníctve.
 
-#z-pramena[Plínius Starší, Prírodopis XII 29, vlastný preklad podľa anglického prekladu H. Rackhama, porovnaj @plinius-xii][
+#z-pramena[Plínius Starší, _Prírodopis_ XII 29, vlastný preklad podľa anglického prekladu H. Rackhama, porovnaj @plinius-xii][
   Je pozoruhodné, ako veľmi sa korenie ujalo. Pri niektorých veciach nás láka sladká chuť, pri iných vzhľad, no korenie nemá nijakú prednosť ani ako plod, ani ako bobuľa. Jeho jedinou príjemnou vlastnosťou je štipľavosť, a kvôli nej chodíme až do Indie! Kto bol prvý, kto ho chcel skúsiť pridať do jedla, alebo kto vo svojej žravosti nemal dosť na tom, že je hladný? Korenie aj zázvor rastú vo svojich krajinách divo, a predsa sa kupujú na váhu ako zlato alebo striebro.
 ]
 

@@ -35,7 +35,7 @@ Keď sa podnebie asi pred päťtisíc rokmi znovu vysušilo, jazerá zmizli a pa
 
 == Sorgo, perlové proso a fonio: zrná Sahelu
 
-Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou metlinou plnou okrúhlych zŕn, ktorá môže dorásť do výšky niekoľkých metrov. Divé sorgo rastie v savanách od Sudánu po Etiópiu a ľudia ho zbierali odnepamäti. Kedy ho začali pestovať, dlho nikto nevedel, lebo zuhoľnatené zrná sorga sú v Afrike vzácne. Pomohli hrnce. Hrnčiari kultúry, ktorú archeológovia nazývajú podľa náhornej plošiny Butana vo východnom Sudáne, primiešavali do hliny plevy a kúsky klasov, ktoré im zostali po mlátení, a tie v keramike zanechali odtlačky. Keď ich archeobotanici preskúmali pod mikroskopom, našli medzi nimi aj klásky sorga, ktoré sa samy neodlomili. Ľudia teda pestovali sorgo vo východnom Sudáne už najneskôr v štvrtom tisícročí pred~n.~l. a aj tu sa rastlina menila pomaly, celé tisícročia @winchell2017.
+Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou metlinou plnou okrúhlych zŕn, ktorá môže dorásť do výšky niekoľkých metrov (obrázok~@fig:sorgo). Divé sorgo rastie v savanách od Sudánu po Etiópiu a ľudia ho zbierali odnepamäti. Kedy ho začali pestovať, dlho nikto nevedel, lebo zuhoľnatené zrná sorga sú v Afrike vzácne. Pomohli hrnce. Hrnčiari kultúry, ktorú archeológovia nazývajú podľa náhornej plošiny Butana vo východnom Sudáne, primiešavali do hliny plevy a kúsky klasov, ktoré im zostali po mlátení, a tie v keramike zanechali odtlačky. Keď ich archeobotanici preskúmali pod mikroskopom, našli medzi nimi aj klásky sorga, ktoré sa samy neodlomili. Ľudia teda pestovali sorgo vo východnom Sudáne už najneskôr v štvrtom tisícročí pred~n.~l. a aj tu sa rastlina menila pomaly, celé tisícročia @winchell2017.
 
 #karta-plodiny("Cirok dvojfarebný (sorgo)", "Sorghum bicolor", (
   ([Čeľaď], [lipnicovité (_Poaceae_)]),
@@ -58,7 +58,7 @@ Na západ od Nílu, v suchom Saheli na území dnešného Mali, si ľudia domest
 
 Ako sa z týchto zŕn jedlo, zažil v roku 1352 marocký cestovateľ Ibn Battúta, ktorý prekročil Saharu s karavánou a v meste Walata na južnom okraji púšte dostal od miestneho správcu pohostenie na privítanie.
 
-#z-pramena[Ibn Battúta, Cesty (spísané 1355), vlastný preklad z anglického prekladu, porovnaj @ibnbattuta1929][
+#z-pramena[Ibn Battúta, _Cesty_ (spísané 1355), vlastný preklad z anglického prekladu, porovnaj @ibnbattuta1929][
   Podávali jedlo: trochu rozdrveného prosa, zmiešaného s trochou medu a mlieka, v polovici tekvice, ktorá mala tvar veľkej misy. Pýtal som sa: Kvôli tomuto nás ten černoch pozval? Odpovedali: Áno, a podľa nich je to najvyššia forma pohostinnosti.
 ]
 
@@ -91,27 +91,27 @@ V posledných päťsto rokoch africkú ryžu vytlačila ázijská, ktorú do zá
 #figure(
   image("../obrazky/ch04/04-05-dzenne-mesita.jpg", width: 100%),
   placement: auto,
-  caption: [Veľká mešita v Djenné, najväčšia stavba z nepálenej hliny na svete. Dnešná budova je z roku 1907. Foto: BluesyPete (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Veľká mešita v Djenné, najväčšia stavba z nepálenej hliny na svete. Dnešná budova je z roku 1907. Foto: BluesyPete (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:dzenne>
 
 #na-cestach[
-  Mesto *Djenné* v Mali s Veľkou mešitou, najväčšou stavbou z nepálenej hliny na svete, je od roku 1988 zapísané v zozname svetového dedičstva UNESCO spolu s archeologickým náleziskom Djenné-Djeno. Hlinenú omietku mešity každý rok na jar obnovujú obyvatelia mesta pri veľkej slávnosti a pred mešitou sa každý pondelok koná trh, kam ľudia z delty privážajú ryžu, ryby a zeleninu. Pre bezpečnostnú situáciu v Mali však treba pred cestou sledovať odporúčania ministerstva zahraničných vecí, ktoré cesty do tejto oblasti v posledných rokoch neodporúča. Nálezy z Djenné-Djeno vystavuje Národné múzeum v~*Bamaku*.
+  Mesto *Djenné* v Mali s Veľkou mešitou (obrázok~@fig:dzenne), najväčšou stavbou z nepálenej hliny na svete, je od roku 1988 zapísané v zozname svetového dedičstva UNESCO spolu s archeologickým náleziskom Djenné-Djeno. Hlinenú omietku mešity každý rok na jar obnovujú obyvatelia mesta pri veľkej slávnosti a pred mešitou sa každý pondelok koná trh, kam ľudia z delty privážajú ryžu, ryby a zeleninu. Pre bezpečnostnú situáciu v Mali však treba pred cestou sledovať odporúčania ministerstva zahraničných vecí, ktoré cesty do tejto oblasti v posledných rokoch neodporúča. Nálezy z Djenné-Djeno vystavuje Národné múzeum v~*Bamaku*.
 ]
 
 == Jam a palma olejná: plodiny lesa
 
-Na juh od savany, v pásme dažďových lesov pozdĺž Guinejského zálivu, sa obilie nedarí. Je tu priveľa dažďa, pôda je chudobná a zrno by na poli zhnilo. Ľudia tu preto domestikovali iné rastliny. Najdôležitejšou z nich je jam, popínavá rastlina, ktorá v zemi tvorí obrovské škrobovité hľuzy. Niektoré vážia desiatky kilogramov a dajú sa uskladniť štyri až šesť mesiacov, čo je v tropickom podnebí, kde sa väčšina potravín pokazí za pár dní, nesmierna výhoda. Genetici zistili, že pestovaný jam pochádza z druhu, ktorý rastie v lese, a že jeho pestovanie sa šírilo z povodia Nigeru @scarcelli2019. Z okolia Nigeru tak pochádza africká ryža, perlové proso aj jam a táto rieka bola jednou z veľkých kolísok poľnohospodárstva na svete. Západná Afrika dnes dopestuje vyše deväť desatín všetkého jamu na svete a v mnohých krajoch sa každý rok slávi sviatok nového jamu, pri ktorom sa prvé hľuzy novej úrody obetujú predkom a až potom sa smú jesť.
+Na juh od savany, v pásme dažďových lesov pozdĺž Guinejského zálivu, sa obilie nedarí. Je tu priveľa dažďa, pôda je chudobná a zrno by na poli zhnilo. Ľudia tu preto domestikovali iné rastliny. Najdôležitejšou z nich je jam, popínavá rastlina, ktorá v zemi tvorí obrovské škrobovité hľuzy (obrázok~@fig:jam). Niektoré vážia desiatky kilogramov a dajú sa uskladniť štyri až šesť mesiacov, čo je v tropickom podnebí, kde sa väčšina potravín pokazí za pár dní, nesmierna výhoda. Genetici zistili, že pestovaný jam pochádza z druhu, ktorý rastie v lese, a že jeho pestovanie sa šírilo z povodia Nigeru @scarcelli2019. Z okolia Nigeru tak pochádza africká ryža, perlové proso aj jam a táto rieka bola jednou z veľkých kolísok poľnohospodárstva na svete. Západná Afrika dnes dopestuje vyše deväť desatín všetkého jamu na svete a v mnohých krajoch sa každý rok slávi sviatok nového jamu, pri ktorom sa prvé hľuzy novej úrody obetujú predkom a až potom sa smú jesť.
 
 #figure(
   image("../obrazky/ch04/04-04-jam-trh.jpg", width: 70%),
   placement: auto,
-  caption: [Hľuzy jamu na predaj v meste Ilorin v Nigérii. Foto: Bukky658 (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Hľuzy jamu na predaj v meste Ilorin v Nigérii. Foto: Bukky658 (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:jam>
 
 Z lesov západnej Afriky pochádza aj palma olejná. Z dužiny jej plodov sa lisuje červenooranžový palmový olej, ktorý dáva západoafrickým polievkam a omáčkam typickú farbu a chuť, a z jadier olej svetlý. Z kmeňa palmy sa navyše dá získať sladká miazga, ktorá do niekoľkých hodín sama od seba skvasí na palmové víno, najrozšírenejší alkoholický nápoj lesných krajov Afriky. Palmový olej je dnes najvyrábanejším rastlinným olejom sveta. Väčšina z neho však už nepochádza z Afriky, ale z plantáží v Indonézii a Malajzii, ktoré vznikli v 20. storočí na mieste vyklčovaných pralesov. Ako plodiny cestovali z jedného konca sveta na druhý a čo to robilo s krajinou a ľuďmi, ešte uvidíme.
 
 #mytus[
-  *Afrika poľnohospodárstvo len prevzala.* Tento názor prežíval v Európe dlho a súvisel aj s presvedčením, že Afričania sami nič podstatné nevytvorili. Najlepšie ho vyvracia ovocie, ktoré v lete krája celý svet. Melón vodový, u nás dyňa, je africký. Genetici v roku 2021 zistili, že jeho najbližším divým príbuzným je sladký kordofánsky melón zo Sudánu @renner2021, a podlhovasté pruhované melóny sa objavujú už na egyptských hrobových maľbách spred asi 4450 rokov. Z Afriky sa melón dostal do Indie, Číny aj Ameriky, rovnako ako sorgo, ktoré dnes živí stovky miliónov ľudí v Indii, alebo zrejme aj okra, bez ktorej by na juhu USA nebolo polievky gumbo. Aj jej meno pochádza z niektorého z bantuských jazykov.
+  *Afrika poľnohospodárstvo len prevzala.* Tento názor prežíval v Európe dlho a súvisel aj s presvedčením, že Afričania sami nič podstatné nevytvorili. Najlepšie ho vyvracia ovocie, ktoré v lete krája celý svet. Melón vodový, u nás dyňa, je africký. Genetici v roku 2021 zistili, že jeho najbližším divým príbuzným je sladký kordofánsky melón zo Sudánu @renner2021, a podlhovasté pruhované melóny sa objavujú už na egyptských hrobových maľbách spred asi 4450 rokov. Z Afriky sa melón dostal do Indie, Číny aj Ameriky, rovnako ako sorgo, ktoré dnes živí stovky miliónov ľudí v Indii, alebo zrejme aj okra, bez ktorej by na juhu Spojených štátov nebolo polievky gumbo. Aj jej meno pochádza z niektorého z bantuských jazykov.
 ]
 
 == Ryža, ktorú priviezli otroci?

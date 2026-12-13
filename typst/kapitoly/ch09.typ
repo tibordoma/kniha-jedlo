@@ -56,7 +56,7 @@ Izraeliti v tom neboli sami. Herodotos, ktorého sme už stretli pri pyramídach
 #figure(
   image("../obrazky/ch09/09-02-obeta-prasata.jpg", width: 62%),
   placement: auto,
-  caption: [Obeta mladého diviaka alebo prasaťa pri oltári. Vnútro aténskej misky kylix, asi 510 – 500 pred~n.~l. Louvre, Paríž. Foto: Marie-Lan Nguyen (CC BY 2.5), Wikimedia Commons],
+  caption: [Obeta mladého diviaka alebo prasaťa pri oltári. Vnútro aténskej misky kylix, asi 510 – 500 pred~n.~l. Louvre, Paríž. Foto: Marie-Lan Nguyen (CC~BY~2.5), Wikimedia Commons],
 ) <fig:obeta>
 
 Pre veriacich Židov aj moslimov zákaz nijaké vysvetlenie nepotrebuje. Je to Boží príkaz a dodržiava sa preto, že ho dal Boh, nie preto, že by sa niekto dopátral jeho rozumného dôvodu. Rabíni ho rátali medzi ustanovenia, ktorých zmysel človek nemusí poznať, a jeden starý výklad Levitika radí, aby Žid nehovoril „bravčové mi nechutí“, ale „chutilo by mi, no môj Otec v nebesiach to zakázal“. Na dôvod sa však ľudia pýtali odjakživa. Už v 1.~storočí vykladal židovský filozof Filón Alexandrijský zákony o jedle ako výchovu k sebaovládaniu: Boh podľa neho zakázal práve najchutnejšie mäso, aby sa človek naučil krotiť svoje chúťky. O vyše tisíc rokov neskôr napísal filozof a lekár Mojžiš Maimonides, ktorý pôsobil na sultánskom dvore v Káhire, že bravčové je pre ľudské telo príliš tučné a vlhké a že prasa žije v špine a žerie výkaly, a preto ho Boh zakázal.

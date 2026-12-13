@@ -70,7 +70,7 @@ Spôsob, ktorý sa tomu najstaršiemu asi najviac podobá, si zachovali Gruzínc
 #figure(
   image("../obrazky/ch08/08-03-kvevri.jpg", width: 70%),
   placement: auto,
-  caption: [Hrdlá kvevri zakopaných do podlahy vínnej pivnice v Kachetii na východe Gruzínska. Foto: Tomasz Przechlewski (CC BY 2.0), Wikimedia Commons],
+  caption: [Hrdlá kvevri zakopaných do podlahy vínnej pivnice v Kachetii na východe Gruzínska. Foto: Tomasz Przechlewski (CC~BY~2.0), Wikimedia Commons],
 ) <fig:kvevri>
 
 == Víno kráľov: Egypt, Feničania a amfory
@@ -95,7 +95,7 @@ Grécky symposion sa odohrával v najlepšej miestnosti domu, v andróne, kam ma
 
 Symposion nebol obyčajnou pitkou. Mal svoj poriadok: na začiatku sa trochu nezmiešaného vína obetovalo bohom, potom sa spievalo, recitovali sa básne, dávali sa hádanky a viedli rozhovory, a keď sa hostia rozjarili, hrali sa. Najobľúbenejšou hrou bol kottabos. Hráč ležiac na pohovke zatočil miskou a vrhol zvyšok vína z jej dna na terč, napríklad na malú misku položenú na vrchole stojana, a snažil sa ju zhodiť (obrázok~@fig:kottabos). Pritom mohol vysloviť meno toho, koho miloval, a ak zasiahol, bolo to dobré znamenie. Patrónom tohto všetkého bol Dionýzos, boh vína, divadla a extázy, ktorý ľuďom priniesol radosť aj šialenstvo. A o tom, kde je medzi nimi hranica, mali Gréci celkom jasnú predstavu.
 
-#z-pramena[Eubulos podľa Athénaia, Hostina učencov II 36b – c, vlastný preklad podľa anglického prekladu, porovnaj @athenaios1927][
+#z-pramena[Eubulos podľa Athénaia, _Hostina učencov_ II 36b – c, vlastný preklad podľa anglického prekladu, porovnaj @athenaios1927][
   Rozumným miešam len tri kratery. Prvý pre zdravie, ten vypijú ako prvý. Druhý pre lásku a potešenie. Tretí pre spánok, a keď ho dopijú, múdri hostia idú domov. Štvrtý už nie je náš, ale patrí násiliu. Piaty kriku, šiesty bujarej pitke, siedmy modrinám pod okom. Ôsmy patrí strážnikovi, deviaty žlči a desiaty šialenstvu a hádzaniu nábytku.
 ]
 
