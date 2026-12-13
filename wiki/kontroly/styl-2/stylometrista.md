@@ -408,3 +408,27 @@ Kapitoly 24 – 36, ktoré sa hlasom najviac blížia začiatku knihy: 26 (neist
 8. **Epilóg** má zámerne inú formu (bez scény a otázok, najmenej neistoty, dlhé vymenúvacie vety), no slovníkom a profilom funkčných slov leží na strane D (PC1 +3,1).
 
 **Záver k otázke „divergujeme?“:** Vo vetnej skladbe nie. Hlas rozprávača od styl-1 ďalej neustúpil, ale ani sa nevrátil. Posledné kapitoly sa od začiatku knihy ďalej vzďaľujú tým, koľko v nich hovoria pramene a postavy namiesto rozprávača (citáty, citácie, roky, dlhé odseky a scény). D je od A merateľne ďalej ako ktorákoľvek iná časť knihy.
+
+## Premeranie po jemnej redakcii č. 2
+
+Kap. 24 – 36 pred redakciou (stav cda408a, `/tmp/claude-0/s/969253563341/scratchpad/redakcia2/chNN-pred.typ`) a po nej (dnešné súbory). Merané tými istými skriptmi (`premeranie.py`, výsledky `cast10.md`, `premeranie.json`). Tiky sa počítajú len mimo citátov, tvary označené „približne“ sú povrchové vzory. Vzdialenosť sa počíta v pevnom priestore z-skóre zo stavu pred redakciou, k dnešným kap. 1 – 4, ktoré sa nemenili. Úseková hodnota preto nie je číselne totožná s tabuľkou v oddiele 6, porovnanie pred a po je však presné.
+
+| metrika | C 26–28 pred | C po | D 34–36 pred | D po | 24–36 pred | 24–36 po |
+|---|---|---|---|---|---|---|
+| dĺžka vety (priemer) | 17,6 | 17,6 | 17,5 | 17,5 | 17,8 | 17,8 |
+| medián dĺžky vety | 16,7 | 16,7 | 16,0 | 16,0 | 16,8 | 16,8 |
+| dĺžka odseku (slov) | 124 | 115 | 144 | 126 | 134 | 122 |
+| % odsekov nad 200 slov | 7,4 | 1,3 | 18,0 | 3,7 | 11,4 | 1,8 |
+| % odsekov končiacich citáciou | 35 | 36 | 65 | 66 | 61 | 61 |
+| citácia v poslednej vete / v priemernej vete | 1,32 | 1,38 | 1,98 | 1,99 | 1,89 | 1,89 |
+| otázky rozprávača / 100 viet | 1,01 | 1,22 | 0,45 | 0,53 | 0,65 | 0,79 |
+| otázky rozprávača (počet) | 5 | 6 | 5 | 6 | 20 | 25 |
+| „X nebolo A. Bolo B.“ / otázka s „teda“ | 0 / 1 | 0 / 1 | 0 / 0 | 0 / 0 | 2 / 2 | 2 / 2 |
+| „obe strany, majú pravdu“ / „…, sa nedá, nevieme“ | 2 / 4 | 2 / 4 | 1 / 3 | 1 / 3 | 6 / 9 | 6 / 9 |
+| „niečo iné“, „niečo, čo“ (približne) | 3 | 2 | 7 | 4 | 16 | 8 |
+| „A, nie B“ / „nie A, ale B“ (približne) | 0 / 4 | 0 / 4 | 6 / 1 | 5 / 1 | 18 / 8 | 15 / 8 |
+| „N, ktorý …, … dnes …“ (približne) | 3 | 3 | 7 | 5 | 24 | 19 |
+| cos-Delta FW k ⌀A, celé kapitoly | 1,076 | 1,071 | 1,242 | 1,246 | 1,160 | 1,158 |
+| cos-Delta FW k A, úseky po 1500 slovách | 1,039 | 1,035 | 1,069 | 1,069 | 1,051 | 1,049 |
+
+Delenie odsekov je jediná veľká merateľná zmena. Odsekov nad 200 slov ubudlo z 11 % na 2 % (v D z 18 % na 4 %) a priemerný odsek D sa skrátil zo 144 na 126 slov, teda bližšie k A (116). Dĺžka vety, medián, hustota citácií aj podiel odsekov končiacich odkazom (D 65 → 66 %, pomer k hustote 2,0) sa nezmenili. Presun citácií k dokladanej vete teda chvost odseku neodľahčil: posledná veta odseku ostáva miestom, kde odkaz väčšinou stojí. Otázok rozprávača pribudlo päť (po jednej v kap. 27, 30, 31, 32, 35; na 100 viet 0,65 → 0,79), čo je stále približne polovica hustoty A (1,52). Kataforické „niečo iné/niečo, čo“ kleslo na polovicu (16 → 8) a tvary „N, ktorý…, dnes…“ a „A, nie B“ mierne. Tiky sledované v oddiele 5f sa nezmenili, ostali na úrovni pred redakciou. Profil funkčných slov sa nepohol (D 1,069 → 1,069 na úsekoch, celé kapitoly 1,242 → 1,246): vzdialenosť D od A je vlastnosť slovníka a látky celého textu, nie tých niekoľkých viet, ktorých sa redakcia dotkla.

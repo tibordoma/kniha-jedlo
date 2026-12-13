@@ -315,3 +315,4 @@
 - 2026-12-13 · Porovnanie štýlu č. 2 hotové (styl-2.md): veta nediverguje; rozprávač ostáva overovateľ (posun zo styl-1 sa zastavil, nevrátil); nový posun – cudzie hlasy a odkaz na konci odseku, dlhšie odseky a scény; noví kandidáti na tik na mieste verdiktu. Bez rozhodnutí.
 - 2026-12-13 · Autor schválil jemnú redakciu hlasu č. 2 (kap. 24 – 36, body 1 – 4, scény bez zmeny); spustený pilot na kap. 34 (protokoly vo wiki/kontroly/hlas-redakcia-2/).
 - 2026-12-13 · Pilot kap. 34 schválený; jemná redakcia č. 2 spustená na kap. 24 – 29 (1. vlna), potom 30 – 33, 35, 36; register tvarov wiki/kontroly/hlas-redakcia-2/tvary.md.
+- 2026-12-13 · Jemná redakcia hlasu č. 2 hotová (kap. 24 – 36): ~55 rozdelených odsekov, ~40 obmenených tikov, ~30 presunutých citácií, 5 otázok; premeranie: odseky kratšie, veta a profil funkčných slov bez zmeny. Kniha 581 strán.
