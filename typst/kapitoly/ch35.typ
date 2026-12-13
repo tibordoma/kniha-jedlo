@@ -20,7 +20,7 @@ Kto to celé zaplatil, sa novinári dozvedeli z filmu na začiatku. Peniaze dal 
 #figure(
   image("../obrazky/ch35/35-01-burger-ai.jpg", width: 100%),
   placement: auto,
-  caption: [Ochutnávka prvého burgera z mäsa vypestovaného z buniek v Riverside Studios v Hammersmithe 5.~augusta 2013, ako to mohlo vyzerať. Mäso bolo samo osebe bledé a doružova ho dofarbili šťavou z cvikle a šafranom. Kupola katedrály sv.~Pavla za oknom a misa mletého mäsa sú voľnosťou ilustrácie: z Hammersmithu katedrálu nevidno a burger bol len jeden. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ochutnávka prvého burgera z mäsa vypestovaného z buniek v Riverside Studios v Hammersmithe 5.~augusta 2013, ako to mohlo vyzerať. Mäso bolo samo osebe bledé a doružova ho dofarbili šťavou z cvikle a šafranom. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:burger-ai>
 
 #minitoc
