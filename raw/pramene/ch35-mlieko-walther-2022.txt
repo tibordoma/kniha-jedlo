@@ -1,0 +1,29 @@
+Prameň: Walther B., Guggisberg D., Badertscher R., Egger L., Portmann R., Dubois S., Haldimann M., Kopf-Bolanz K., Rhyn P., Zoller O., Veraguth R., Rezzi S. (2022). Comparison of nutritional composition between plant-based drinks and cow's milk. Frontiers in Nutrition 9: 988707. DOI 10.3389/fnut.2022.988707. Publikované 28. 10. 2022, open access (CC BY).
+URL: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.988707/full (PDF stiahnuté 2026-12-13)
+Pracovisko: Agroscope (švajčiarsky federálny výskum), Federálny úrad pre bezpečnosť potravín, BFH.
+
+Dizajn (s. 1 – 3): 27 rastlinných nápojov z 8 surovín + 2 vzorky kravského mlieka, kúpené v dvoch veľkých švajčiarskych reťazcoch; chemická analýza. Počty: mandle n = 4, kešu 2, kokos 3, konope 1, ovos 4, ryža 5, sója 7, špalda 1.
+
+Abstrakt (doslovne): „Milk contained more energy; fat; carbohydrate; vitamins C, B2, B12, and A; biotin; pantothenic acid; calcium; phosphorus; and iodine than most plant-based drinks. Soy drinks provided slightly more protein and markedly more vitamins B1 and B6, folic acid, and vitamins E and D2 (with supplemented vitamin D2) and K1, magnesium, manganese, iron, and copper than milk and the other plant-based drinks. However, with the exception of cow’s milk and soy drinks, which had > 3% protein, most milk alternatives contained ≤ 1% protein; therefore, they cannot be considered good protein sources. In regard to protein quality, milk was outstanding compared with all plant-based drinks and exhibited higher calculated DIAASs. Our results show that the analyzed plant-based drinks are not real alternatives to milk in terms of nutrient composition, even if the actual fortification is taken into account. Improved fortification is still an issue and can be optimized using the most bioavailable and soluble derivatives.“
+
+Obohacovanie (doslovne): „Nine samples were supplemented with one or more vitamins and calcium. In four samples, calcium was added in the form of red algae (Lithothamnium calcareum …).“
+
+Tabuľka 1 (g/kg; energia kcal/kg; priemer; v zátvorke min/max) – overené z PDF:
+  Hemp drink (n = 1): energia podľa etikety 310, vypočítaná 386; sušina 59.6; bielkoviny 7.2; tuk 32.6; sacharidy 16.0
+  Cashew drink (n = 2): energia etiketa 415 (340/490), vypočítaná 393 (322/464); sušina 69.0; bielkoviny 13.3 (12.1/14.5); tuk 27.6 (26.0/29.3); sacharidy 22.8 (9.9/35.6)
+  Soy drink (n = 7): 416 / 396; bielkoviny 37.8 (34.0/48.0); tuk 20.6; sacharidy 14.7
+  Oat drink (n = 4): 415 / 323; bielkoviny 4.6 (2.8/5.8); tuk 14.5; sacharidy 36.7
+  Almond drink (n = 4): 328 / 324; bielkoviny 10.2; tuk 25.6; sacharidy 13.0
+  Rice drink (n = 5): 546 / 313; bielkoviny 1.7; tuk 12.6; sacharidy 48.2
+  Coconut drink (n = 3): 230 / 215; bielkoviny 3.2; tuk 10.2; sacharidy 27.7
+  Cow's milk (n = 2): 655 / 649; bielkoviny 32.6; tuk 35.4; sacharidy 50.3
+  [všetky čísla overené v texte PDF (pdftotext), rotovaná tabuľka]
+Tabuľka 5 – vápnik (mg/kg): konope 45; kešu 64 (60/70); sója 842 (80/1670)*; ovos 499 (20/1330)*; mandle 656 (50/1250)*; kokos 471 (30/1330)*; ryža 544 (50/1040)*; kravské mlieko 1121 (1090/1150). * obsahuje obohatené výrobky.
+Tabuľka 3 – sacharóza (g/kg): konope 1.35; kešu 3.6.
+
+Kvalita bielkovín (doslovne, s. 5): „The DIAAS of milk for children aged > 3 years, adolescents, and adults are > 100% for all essential amino acids. Of the plant-based drinks evaluated, only the soy drinks had a DIAAS of > 100% for these age groups. All the other drinks had DIAASs between 39.0% (almond) and 78.8% (cashew).“
+„All plant-based proteins were inadequate in 2 (soy) to 8 (almond, rice, coconut, and hemp) IAAs and therefore of much lower quality than milk for young children. For this age group, soy drinks had the highest DIAASs amongst all plant-based drinks (91.9%) …“
+Diskusia (doslovne): „Whereas our DIAASs data for milk (1.24), soy drinks (0.92), and oat drinks (0.50) are congruent with literature for the same age group (0.5-to 3.0 year-old children), values for rice (0.36), almond (0.33), and hemp drinks (0.47) appeared lower than the ones previously reported (48–50).“ Literatúra: „DIAASs from cow’s milk protein (1.18/1.16), soy (0.90/0.91/0.89), rice (0.59/0.49), oat (0.54/0.57), hemp (0.54), and almond proteins (0.40) were published“.
+Mastné kyseliny (doslovne): „The coconut drinks contained the highest amount of SFA, followed by milk. … omega-3 was detected only in substantial amounts in soy drinks and milk.“
+Vitamíny: „Among the plant-based drinks, the hemp-based beverage was highest in biotin and pantothenic acid contents.“
+Záver (doslovne): „the plant-based beverages cannot, as they stand, be considered nutritionally equivalent to cow’s milk and that their long-term consumption may require dietary adjustments to fully meet nutritional needs. In the case of fortified drinks, the question arises as to how the bioavailability of these added minerals and vitamins compares with milk.“

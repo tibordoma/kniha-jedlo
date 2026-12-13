@@ -1,0 +1,141 @@
+Pôvod mena Cavendish: Chatsworth, Paxton, Musa cavendishii
+Stiahnuté: 2026-12-12
+
+A) Chatsworth House (oficiálny web panstva): The Chatsworth Banana, 31. 7. 2022
+URL: https://chatsworth.org/news-media/news-blogs-press-releases/the-chatsworth-banana
+POZOR: populárny text panstva; letopočty sa s inými prameňmi rozchádzajú.
+Doslovne:
+ Almost every banana consumed in the Western world is descended from a plant grown at Chatsworth over 180 years ago.
+ 31 July 2022
+Bananas have been grown at Chatsworth since 1830 when Joseph Paxton, head gardener to the 6th Duke, obtained a specimen imported from Mauritius.
+Chatsworth legend has it that Paxton was inspired to grow a banana after seeing one depicted on Chinese wallpaper in a bedroom at Chatsworth.
+For nearly a hundred years the story was thought to be a myth, as nobody could find the painted banana. Then, in the 1920s, Duchess Evelyn moved a large four-poster bed and the banana was revealed.
+However, research conducted for an exhibition in 2013 once again threw doubt on this theory as the banana on the painted wallpaper was identified by a botanist at the Royal Botanic Gardens in Edinburgh as Musa coccinea; a decorative banana species that does not produce edible fruits.
+A much more likely theory as to it's origin is that Paxton had a passionate interest in new and exotic plants and was well connected enough to know when the banana plants arrived in England.
+Paxton filled a pit with "plenty of water, rich loam soil and well rotted dung" with a temperature maintained between 18C and 30C. He named the fruit Musa Cavendishii (Dwarf Cavendish) after his employers and in 1835 it finally flowered, producing a crop of bananas in the following May, one of which won a medal at that year's Horticultural Society show.
+A few years later, the 6th Duke supplied two cases to a missionary to take to Samoa. One case survived the journey and launched the banana industry in Samoa and other South Sea islands.
+The Cavendish bananas were also transported to the Pacific and the Canary Islands. 
+Chatsworth's plants continue to be grown in the Display House and produce between 30 to 100 bananas each year. The variety is a denser, less sweet variety than those sold in the supermarkets but they are used for cooking in the house.
+Learn more about Joseph Paxton and his impact on Chatsworth here. 
+
+B) IPNI (International Plant Names Index), dotaz „Musa cavendishii“ cez API https://www.ipni.org/api/1/search?q=Musa%20cavendishii
+- Musa cavendishii Lamb. ex Paxton, Paxton's Mag. Bot. 3: 51 (1837) – https://www.ipni.org/n/77243413-1
+- Musa cavendishii Lambert ex Paxton, Paxton's Mag. Bot. 3(27): 51 (Apr 1836) – https://www.ipni.org/n/797547-1
+→ Dva záznamy: zošit č. 27 vyšiel v apríli 1836, zväzok 3 je datovaný 1837. „Lamb.“ = Aylmer Bourke Lambert (botanik, ktorý meno navrhol). Pre knihu: „opísal 1836 (zväzok 1837) v Paxtonovom Magazine of Botany“.
+
+C) ProMusa (Bioversity/CGIAR): Cavendish subgroup, https://www.promusa.org/Cavendish+subgroup
+Doslovne:
+The Cavendish subgroup includes the cultivars that dominate the international trade (e.g. Grande Naine, Williams and Valery) and as such have set the standards in terms of taste, yield and post-harvest characteristics expected of an export banana.  Their domination of the international trade started in the late 1950s because of their resistance to the race 1 strains of the fungus that cause Fusarium wilt in Gros Michel, and that put a stop to its cultivation for the export market.
+Because of the spread of race 1 strains, to which other dessert types are also susceptible, more Cavendish cultivars are now grown for domestic markets than for the export trade.1
+ They are estimated to account for 57% of the global production of bananas for the year 2018.2
+ Most of that production was destined for domestic markets since the export trade in Cavendish cultivars represented about 16% of global production that year2
+.
+Host reaction to pests and diseases
+Cultivars
+The cultivars in this subgroup are difficult to tell apart and exhibit a gradation in height from the shortest (Dwarf Cavendish) to the tallest (Lacatan). The fruits are long and slightly curved. A persistent floral relict is attached to the fruit apex, which is moderately tapered. The bunch is cylindrical, with 10 or more hands.
+## Relationship to Gros Michel
+(odkazy ProMusa: Lescot, T. 2020. Banana genetic diversity: Estimated world production by type of banana. FruiTrop 269: 98–102; Musa cavendishii, Paxton's Magazine of Botany and Register of Flowering Plants 3: 51–52, 1837)
+
+D) Dobové texty citované na blogu Researching Food History (6. 8. 2018), https://researchingfoodhistory.blogspot.com/2018/08/cavendish-bananas-duke-of-devonshire.html – citáty prepísané z dobových kníh, NEOVERENÉ proti originálu:
+John Claudius Loudon, The Suburban Horticulturist, London 1842 (blog píše „Loudin“):
+„There are several species or varieties, but those best worth cultivating in Britain are the M. s. [Musa sapientum] Cavendishii… the Duke of Devonshire's Banana, is valuable on account of its fruiting at a small size, and within a year from the time the suckers are taken off. … Twenty plants of Musa s. Cavendishii, may be fruited within the year, in a pit thirty feet by fifteen feet, and the weight of fruit produced may be from 400 lbs. to 500 lbs. … Every plant throws up a single flower-stem, which flowers and fruits; after which the plant dies, and is succeeded by a sucker. The fruit of none of the varieties contains seed, and hence these suckers are the only means of propagation.“
+The Literary Gazette, London, 24. 12. 1842:
+„The culture of the banana for the dessert was first commenced by Mr. Paxton in 1836, who, after two years' trial at Chatsworth, said that he “might recommend it advantageously for a suburban garden;' … the Duke of Devonshire's variety, Cavendeshii, is grown in abundance for the table of the King of the French at Versailles and Meudon.“
+Ten istý blog: „imported from Mauritius (found in China a couple years earlier) in 1829“ – bez zdroja.
+
+E) en.wikipedia „Cavendish banana“ (rev. 1390514627, 9. 12. 2026): „in around 1834 Cavendish received a shipment of bananas (from Mauritius) courtesy of the chaplain of Alton Towers (then the seat of the Earls of Shrewsbury). His head gardener and friend, Sir Joseph Paxton, cultivated them in the greenhouses of Chatsworth House. The plants were botanically described by Paxton as Musa cavendishii, after the Duke. For his work, Paxton won a medal at the 1835 Royal Horticultural Society show.“ „The Chatsworth bananas were shipped off to various places in the Pacific around the 1850s.“ „In 1888, bananas from the Canary Islands were imported into England by Thomas Fyffe.“
+
+ROZPORY: rok príchodu rastliny (1829 / 1830 / 1834), kvitnutie 1835 a plody v máji 1836 (Chatsworth) vs. medaila 1835 (en.wiki). Misionár na Samoe: Chatsworth meno neuvádza; tradične John Williams (London Missionary Society) – ten však zahynul 20. 11. 1839 na Erromangu; prepojenie s Williamsom je len v populárnych textoch (Tenerife Weekly) – NEOVERENÉ.
+
+F) PRIMÁRNY PRAMEŇ – Joseph Paxton (ed.): Musa Cavendishii (The Cavendish Plantain). Paxton's Magazine of Botany, and Register of Flowering Plants, vol. 3, London 1837 (zošit č. 27, apríl 1836), s. 51–52, farebná tabuľa.
+URL: https://archive.org/details/paxtonsmagazineo31837paxt (OCR: https://archive.org/download/paxtonsmagazineo31837paxt/paxtonsmagazineo31837paxt_djvu.txt)
+OCR (chyby: „Tus“ = This, „Cuaracter“ = Character, „HW. Cuvendishit“ = M. Cavendishii, „Linnzan“ = Linnaean; obrázok rozbil text okolo „Fig. 1“):
+MUSA CAVENDISHII. 
+(THE CAVENDISH PLANTAIN.) 
+CLASS. ORDER, 
+HEXANDRIA. MONOGYNIA. 
+NATURAL ORDER. 
+MUSACEA. 
+Generic Cuaracter.—Corolla in two divisions, upper erect, terminated with five teeth, lower half the 
+length of the upper, and conical shaped. F'rutt oblong three-cornered, many-seeded. 
+Speciric Cuaracter.— Plant four to five feet high. Stem composed of small cells, retaining moisture. 
+Leaves oblong, lanceolate, obtuse, with parallel veins, midrib protuberant on the under side, upper 
+grooved. Spadix spathaceous, nodding, springing from the centre of the leaves, spathes brown red, 
+freckled with white spots. Corolla pale yellow, consisting of two petals, upper fringed and reflexed, 
+under short and entire. Stamens erect, fertile. Pistid erect, nearly as long as the stamens. 
+Stigma globose. 
+Tus highly interesting and most valuable plant is a native of China; it was 
+sent from the Mauritius in 1829-by the late Charles Telfair, Esq., to his friend the 
+late Mr. Barclay of Burryhill. Mr. Cameron, Curator of the Birmingham Botanic 
+Gardens, has kindly furnished us with the following particulars respecting its 
+history :— 
+“The only plants of the Chinese Musa, that I ever heard of, were two imported 
+ones received under that name at Burryhill in 1829. They were sent from the 
+Mauritius by the late Charles Telfair, Esq., who stated in his letter, that he had 
+Obtained the species two or three years previously from China, that he had been at 
+much pains in collecting together all the species and varieties of Musa he could 
+obtain, and that he considered the one sent to be the most valuable, as it fruited 
+profusely, and, only growing three feet high, would render it a great acquisition to 
+the stoves of this country. As I had left Burryhill, I do not know what became of 
+either plants.” 
+Messrs. Young, of Epsom, purchased both plants at Mr. Barclay’s sale, one for 
+the Duke of Devonshire, and the other to go to the continent. 
+A confirmation of its being a Chinese species, is an old Chinese drawing of the 
+present kind, in the possession of Aylmer Bourke Lambert, Esq., one of the vice- 
+presidents of the Linnzan Society. Ina communication which we had with Mr. 
+Lambert in July last, before our plant flowered, he informed us that he possessed a 
+drawing on old Chinese paper which he believed identical with our plant. Mr. 
+Lambert had a full sized copy made, and exhibited it at the Linnaan Society in 
+b 
+o2 MUSA CAVENDISHH. 
+November last, at the same time giving it its present name, HW. Cuvendishit. For 
+an idea of the whole plant, see (fig. 1.) 
+Our plant showed indications of A ys 
+flowering in September last by put- 
+‘ 
+ting up a small imperfect leaf; this 
+was shortly followed by the spike W Za a Bw 
+Z Ie ye \ S > Ze 
+(spatha) of flowers. Owing to the <i ‘ << > 
+lateness of the season, the flowers de- i US Ao 
+veloped themselves but slowly: the a S SS lili 
+first week in November it commenced s £ i 2 
+eS iif = 
+flowering, and has continued witheut ae Wi lies 
+vie ) if lie 
+intermission ever since ; on the flower- (" 
+stalk there are 100 fine fruit swelling (4 
+off; unfortunately it had been kept in 
+rather a small pot, or there is no doubt 
+but it would have perfected a greater number. Fig. 1. 
+The plant before us differs widely from any of the known species of this genus, 
+and particularly from the common dwarf kinds, the leaves being very short and 
+thick, with short petioles or leaf-stalks. With respect to the fruit, which is its 
+most valuable quality, an extract from a letter addressed to our friend, Mr- 
+Cooper of Wentworth, dated March Ist, 1835, from Mr Newman, superintendent 
+of the Royal Gardens at Mauritius, will at once explain. “ Returning again to my | 
+experimental garden, I have a dwarf sort of Banana which has fruit of an exqui- | 
+site flavour, and I think would do well in England with very little care in the 
+hothouse. I have gathered 240 fruit from a single raceme, and in less than a year 
+after planting : if you like to havea few plants, I will with pleasure send them; I feel 
+confidant that ere long this and several other varieties of Musa will be cultivated 
+for the tables of the great in England.” 
+The plant is not more than four feet six inches high; had it flowered at a more 
+favourable season, we have every reason to believe it would have swelled off more 
+than double the quantity of fruit it is now doing. 
+We have a very healthy plant, which we intend to grow with every possible 
+care, and there is no doubt but a great crop of fruit will be gathered. If our anti- 
+cipations should prove correct, what a valuable addition this will be to our exotic fruits ! 
+A pit forty feet long, fifteen broad, and five high, will produce several hundred- 
+weight of fruit in a year, with no other care or attention than that of giving plenty 
+of manure to grow in, and a good supply of heat and water. It will fruit at all sea- 
+
+
+KĽÚČOVÉ ZISTENIA Z PAXTONA (silnejšie ako populárne verzie):
+- „a native of China; it was sent from the Mauritius in 1829 by the late Charles Telfair, Esq., to his friend the late Mr. Barclay of Burryhill.“ Telfair ju podľa listu získal „two or three years previously from China“.
+- Po smrti Barclaya: „Messrs. Young, of Epsom, purchased both plants at Mr. Barclay’s sale, one for the Duke of Devonshire, and the other to go to the continent.“ → Na Chatsworth prišla cez dražbu (záhradníctvo Young z Epsomu), nie od kaplána z Alton Towers (verzia en.wiki – neoverená, v primárnom prameni nie je).
+- Meno dal Aylmer Bourke Lambert na zasadnutí Linnean Society „in November last“ (= november 1835) podľa starej čínskej kresby.
+- Kvitnutie: náznaky v septembri, kvitne od prvého novembrového týždňa (1835), „on the flower-stalk there are 100 fine fruit swelling off“. Rastlina „not more than four feet six inches high“ (asi 1,4 m) – trpasličí.
+- Paxton: „A pit forty feet long, fifteen broad, and five high, will produce several hundred-weight of fruit in a year … It will fruit at all seasons“.
+- List Newmana z Maurícia (1. 3. 1835): „I have gathered 240 fruit from a single raceme, and in less than a year after planting … I feel confidant that ere long this and several other varieties of Musa will be cultivated for the tables of the great in England.“
+- V tom istom zväzku „Prefatory remarks on the genus Musa“: meno rodu Musa podľa Linného „in honour of Antonius Musa“ (lekár cisára Augusta), iní z arabského „mauz“ (s. 52 n.).

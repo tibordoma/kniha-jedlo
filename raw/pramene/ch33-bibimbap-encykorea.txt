@@ -1,0 +1,124 @@
+Výťahy z Encyclopedia of Korean Culture (한국민족문화대백과사전), Akadémia kórejských štúdií (한국학중앙연구원)
+Stiahnuté 2026-12-12 skriptom (UA kniha-jedlo-research/1.0). Encyklopédia je verejné dielo (공공누리); citovať „[출처 : 항목명 - 한국민족문화대백과사전]“.
+Preklady do slovenčiny: rešeršista (pracovné, nie na tlač bez úpravy).
+
+======================================================================
+1. 비빔밥 (bibimbap) – https://encykorea.aks.ac.kr/Article/E0025157
+   Autor hesla: 황혜성 Hwang Hje-song (전 성균관대학교, 조리학), napísané 1995, posledná úprava 7. 2. 2023.
+   Literatúra hesla: 『한국요리문화사』(이성우, 교문사, 1985)
+======================================================================
+
+Definícia:
+„흰밥에 고기볶음·나물·튀각 등의 여러 가지 반찬을 섞어 비벼 먹도록 만든 음식.“
+= „Jedlo, pri ktorom sa do bielej ryže primiešajú rôzne prílohy, napr. opražené mäso, namul (dusená/marinovaná zelenina) a tchwigak (vyprážané riasy), a všetko sa premieša.“
+
+„보편적인 일품요리로 골동반(骨董飯)이라고도 하였고, 궁중에서는 비빔이라고 하였다.“
+= „Bežné jedlo v jednej miske; hovorilo sa mu aj koldongban (骨董飯), na kráľovskom dvore ‚pibim‘.“
+
+„비빔밥은 1800년대 말엽의 『시의전서(是議全書)』에 비로소 등장한다. 여기에는 “밥을 정히 짓고 고기는 재워 볶고 간납은 부쳐 썬다. 각색 남새를 볶아 놓고 좋은 다시마로 튀각을 튀겨서 부숴 놓는다. 밥에 모든 재료를 다 섞고 깨소금·기름을 많이 넣어 비벼서 그릇에 담는다. 위에는 잡탕거리처럼 계란을 부쳐서 골패짝만큼씩 썰어 얹는다. 완자는 고기를 곱게 다져 잘 재워 구슬만큼씩 빚은 다음 밀가루를 약간 묻혀 계란을 씌워 부쳐 얹는다. 비빔밥 상에 장국은 잡탕국으로 해서 쓴다”고 쓰여 있다.“
+= „Bibimbap sa prvý raz objavuje v Siŭidžonso (是議全書) z konca 19. storočia. Píše sa tam: ‚Ryžu uvar starostlivo, mäso nalož a opraž, kannap [obradné placky z pečene/rýb] usmaž a nakrájaj. Opraž rozličnú zeleninu, z dobrej riasy dasima usmaž tchwigak a rozdrv. Do ryže primiešaj všetky prísady, pridaj veľa praženého sezamu so soľou a oleja, premiešaj a daj do misky. Navrch polož vajíčko usmažené ako na čaptchang a nakrájané na kúsky veľké ako kocky do hry kolpchä. Fašírky: mäso jemne nasekaj, dobre nalož, vyformuj guľôčky veľké ako korálky, obal v trošku múky a vo vajíčku, usmaž a polož navrch. K stolu s bibimbapom podávaj ako vývar čaptchangovú polievku.‘“
+POZNÁMKA: Encyklopédia text modernizuje a vynecháva „고초가로“ (mleté čili), ktoré je v origináli (pozri ch33-bibimbap-siuijeonseo-a-stare-zmienky.txt). O farbách ani o piatich prvkoch heslo nehovorí nič.
+
+„문헌으로는 1800년대 말엽에 나타나지만 그 역사는 짧지 않은 것으로 추정된다. 예로부터 내려오는 산신제·동제 등은 집에서 먼 곳에서 지내므로 식기가 제대로 갖추어져 있지 않았다. 또 제물은 신인공식(神人共食)을 해야 한다는 생각을 지니고 있었기에 그릇 하나에 이것저것 받아 섞어서 먹었을 것이다. 조상에 올리는 제사의 경우도 제물을 빠짐없이 음복하기 위하여 밥에다 가지가지 제찬을 고루 섞어 비벼 먹었을 것이다. 따라서 비빔밥은 제삿밥에서 발달한 것으로 여겨진다.“
+= „V prameňoch sa objavuje až koncom 19. storočia, no jeho dejiny sa pokladajú za dlhšie. Obrady duchu hory či dedinskému božstvu sa odbavovali ďaleko od domu, takže nebolo dosť riadu. A keďže sa verilo, že obetné jedlo majú jesť spolu bohovia a ľudia, zrejme si každý vzal z toho i onoho do jednej misky a premiešal to. Aj pri obradoch predkom sa zrejme všetky obetné jedlá premiešali s ryžou, aby sa z obety ochutnalo všetko. Preto sa usudzuje, že bibimbap sa vyvinul z obradného jedla (čhesatpap).“
+→ Teória pôvodu z obradov – formulovaná podmieňovacím spôsobom („였을 것이다“ = „zrejme“), nie doložená.
+
+„지금도 제사를 지내는 집에서는 자시에 음복례를 지내고 젯메와 제상에 올린 적·숙채·간납 등을 넣고 밥을 비벼서 나누어 먹는 풍속이 있다.“
+= „Aj dnes je v domoch, kde sa konajú obrady predkom, zvykom o polnoci (hodina myši) ochutnať obetu: obetnú ryžu premiešajú s pečeným mäsom, varenou zeleninou a plackami z oltára a rozdelia sa.“
+
+„섣달 그믐날에는 부엌 찬간에 있는 먹다 남은 반찬이 그대로 해를 넘기는 것을 꺼려하였다. 그래서 남은 밥에 반찬을 모두 넣고 비벼서 밤참으로 나누어 먹는 풍습이 있다.“
+= „Na posledný deň roka sa ľudia vyhýbali tomu, aby zvyšky príloh v kuchyni prešli do nového roka. Preto zvyknú všetky prílohy primiešať do zvyšnej ryže a zjesť ako neskorú večeru.“
+
+„시골에서는 농사철이면 아낙네들이 들밥을 이고 나가는데, 밥은 큰 그릇에 푸고 나물들은 바가지에 듬뿍 담아 나가고 그릇으로는 자그마한 바가지를 많이 가지고 나간다. 그러면 먹는 사람들은 바가지에 먹을 만큼 밥을 덜고, 나물과 고추장을 덜어넣고 잘 비벼 먹는다.“
+= „Na vidieku v čase poľných prác nosia ženy jedlo na pole na hlave: ryžu vo veľkej nádobe, zeleninu plnými tekvicovými naberačkami a k tomu veľa malých tekvicových misiek. Kto je, naberie si do misky ryže, koľko zje, pridá zeleninu a gočudžang a dobre premieša.“
+
+„우리나라에서는 어느 고장에서나 비빔밥을 잘 만들어 먹는다. 비빔밥 중에서는 특히 전주비빔밥·진주비빔밥 등이 유명하다. 진주에서는 비빔밥을 헛제삿밥이라 한다. 또한 밤중에 음식을 파는 집을 헛제삿집이라고 한다. 이러한 말은 밤참을 먹는 것이 마치 제례 후에 음복을 하고 종부가 비벼주는 밥을 먹는 듯하다는 뜻에서 붙여진 것이다.“
+= „Bibimbap sa u nás robí v každom kraji; najznámejšie sú čondžuský a čindžuský. V Čindžu sa bibimbapu hovorí ‚falošná obradná ryža‘ (hotčesatpap) a domu, kde sa v noci predáva jedlo, ‚falošný obradný dom‘ – lebo jesť neskorú večeru je, akoby človek po obrade ochutnával obetu a jedol ryžu, ktorú premiešala nevesta najstaršieho rodu.“
+
+======================================================================
+2. 전주비빔밥 (čondžuský bibimbap) – https://encykorea.aks.ac.kr/Article/E0049662
+   Autor: 서혜경 So Hje-gjong (전주대학교, 조리학), 1995, úprava 7. 2. 2023.
+   Literatúra: 황혜성, 『한국요리백과사전』(1976); 황혜성, 『궁중음식 향토음식』(1980); 장재철, 「전주 콩나물비빔밥에 관한 조사」(1981)
+======================================================================
+
+„콩나물비빔밥이라고도 한다. 전주비빔밥의 역사와 유래는 확실하지 않으나, 비빔밥의 유래에 관한 여러 가지 설 중에서 궁중음식에서 비롯되어 서민음식화되었다는 설이 가장 타당한 것 같다.“
+= „Hovorí sa mu aj bibimbap so sójovými klíčkami. Dejiny a pôvod čondžuského bibimbapu nie sú isté, no z rôznych teórií sa zdá najpravdepodobnejšia tá, že vznikol z dvorskej kuchyne a stal sa jedlom ľudu.“
+
+„전주비빔밥의 재료는 30여 가지나 된다. … 주재료는 쌀·콩나물·황포묵·고추장·쇠고기육회(또는 쇠고기볶음)·접장·참기름·달걀 등이며, 부재료는 깨소금·마늘·후추·시금치·고사리·송이버섯·표고버섯·숙주나물·무생채·애호박볶음·오이채·당근채·파·쑥갓·상추·부추·호도·은행·밤채·실백·김 등이다.“
+= „Čondžuský bibimbap má vyše tridsať prísad. … Hlavné sú ryža, sójové klíčky, žltý rôsol hwangpcho-muk, gočudžang, surové hovädzie jukhoe (alebo opražené hovädzie), sójová omáčka čopčang, sezamový olej a vajíčko; vedľajšie praženy sezam, cesnak, čierne korenie, špenát, papraď (kosari), huby song-i a pchjogo (šiitake), klíčky fazule mungo, surová reďkev, opražená cuketa, uhorka, mrkva, cibuľka, chryzantémové listy, šalát, pažítka, orechy, ginkgo, gaštany, píniové oriešky a riasy kim.“
+
+„원래는 부엌에서 여러 가지 나물과 고추장·육회·깨소금·참기름으로 맛있게 비비고 황포묵을 얹어 내는 것이었다. 요즘은 밥을 그릇에 푼 다음 그 위에 여러 가지 나물을 화사하게 얹고 고추장·육회·황포묵·달걀을 얹어 내어 먹는 사람이 비벼서 먹도록 한다.“
+= „Pôvodne sa všetko chutne premiešalo v kuchyni – zelenina, gočudžang, jukhoe, sezam a sezamový olej – a navrch sa dal hwangpcho-muk. Dnes sa ryža dá do misky, navrch sa pestro (화사하게) rozloží zelenina, gočudžang, jukhoe, rôsol a vajíčko a premieša si to až ten, kto je.“
+→ Dôležité: premiešanie v kuchyni → aranžmán na ryži je zmena 20. storočia (porov. Čo a I 2011, Ču Jong-ha 2010).
+
+„황포묵은 녹두녹말로 만든 청포묵에 치잣물을 들여 만든 노란색의 묵이다.“
+= „Hwangpcho-muk je rôsol zo škrobu fazule mungo, zafarbený na žlto odvarom z plodov gardénie.“
+
+======================================================================
+3. 진주비빔밥 (čindžuský bibimbap) – https://encykorea.aks.ac.kr/Article/E0054898
+   Autor: 박재옥 Pak Če-ok (경상대학교, 가정학), 1995.
+======================================================================
+„제사를 지낸 뒤에는 빠짐없이 음복례(飮福禮)를 행한다. 보통 제상에 올린 젯메를 큰 그릇에 쏟고 각색 나물을 넣고 비벼서 한 대접씩 담고 제탕을 한 탕기씩 떠서 먹는다. … 이 풍습이 비빔밥의 유래 중 가장 큰 것으로 알려져 있다.“
+= „Po obrade sa vždy ochutnáva obeta. Obetná ryža sa vysype do veľkej misy, primieša sa rozličná zelenina, každý dostane misku a k tomu misku obetnej polievky. … Tento zvyk sa pokladá za najvýznamnejší z pôvodov bibimbapu.“
+Čindžu: zelenina „까부라지게“ (vymačkaná do mäkka), polievka 보탕국 z mušlí, surové hovädzie jukhoe, zvláštny gočudžang „엿꼬장“. O farbách nič.
+
+======================================================================
+4. 고명 (komjong – ozdoby na jedle) – https://encykorea.aks.ac.kr/Article/E0003552
+   Autor: 황혜성 Hwang Hje-song (ten istý ako pri hesle bibimbap!), 1995, úprava 7. 2. 2023.
+   Literatúra: 윤서석, 『한국음식 역사와 조리』(수학사, 1983)
+======================================================================
+Definícia: „식욕을 돋우기 위하여 음식 위에 뿌리거나 얹는 식품.“ = „Potraviny, ktoré sa sypú alebo kladú na jedlo, aby povzbudili chuť.“
+
+„고명과 양념은 모두 음식을 맛있게 만드는 중요한 요소이나, 고명은 시각적 효과에 중점을 두는 것이고, 양념은 음식에 단맛·짠맛·신맛·매운맛을 가미하여 식품의 맛을 좋게 하는 것이다.“
+= „Komjong aj korenie robia jedlo chutným, no komjong sa sústreďuje na vzhľad, kým korenie pridáva sladkú, slanú, kyslú a štipľavú chuť.“
+
+„고명은 원칙적으로 식품들이 가지고 있는 자연의 색조를 이용하는데, 예로부터 음양오행설(陰陽五行說)에 관련되는 흰색·노란색·파란색·빨간색·검정색의 다섯 가지 색을 이용하였다. 오색을 모두 갖추는 것이 좋으나 때로는 한두 가지만을 쓰는 경우도 있다.“
+= „Komjong v zásade využíva prirodzené farby potravín; odpradávna sa používalo päť farieb spojených s učením o jin-jang a piatich prvkoch: biela, žltá, modrozelená, červená a čierna. Je dobré mať všetkých päť, ale niekedy sa použije len jedna či dve.“
+
+„흰색으로는 달걀 흰자로 만든 지단, 껍질을 벗겨 하얗게 볶은 실깨와 실백·흰 파 등이 쓰이고, 노란색으로는 달걀노른자로 만든 지단이 쓰인다. 파란색은 미나리·호박·오이채 등의 채소가 쓰이고, 빨간색은 실고추·고춧가루 등이 쓰이고, 검정색은 석이·표고·목이 등이 쓰인다.“
+= „Na bielu sa používa omeleta z bielkov (čidan), olúpaný nabielo opražený sezam, píniové oriešky a biela časť cibuľky; na žltú omeleta zo žĺtkov. Na modrozelenú zelenina ako vodná petržlenovka (minari), cuketa či uhorka; na červenú čili nakrájané na nitky alebo mleté čili; na čiernu huby sogi (kamenná huba), pchjogo (šiitake) a mogi (ucho Judášovo).“
+
+„예를 들어, 흰 국수를 국수장국에 말아 반병두리에 담고, 황·백지단채, 호박채 나물이나 파채를 얹고, 실고추와 석이를 조금씩 얹어 상에 올리면 음식이 보다 먹음직스럽게 보인다. 이와 같이, 고명은 매우 한국적인 표현으로 음식상의 조화를 이루고자 하는 조리법이다.“
+= „Napríklad biele rezance vo vývare v miske, navrch prúžky žltej a bielej omelety, prúžky cukety alebo cibuľky, trochu nitiek čili a kamennej huby – a jedlo vyzerá chutnejšie. Komjong je teda veľmi kórejský spôsob, ako dosiahnuť na stole súlad.“
+→ KĽÚČOVÉ: Tá istá autorka v tom istom roku (1995) spája päť farieb s jin-jang a piatimi prvkami pri OZDOBÁCH (príklad: rezance), ale v hesle BIBIMBAP o piatich farbách nepíše nič. Výrok „예로부터“ (odpradávna) je bez historického dokladu; heslo odkazuje na Jun So-soka (1983).
+
+======================================================================
+5. 색 (farba) – https://encykorea.aks.ac.kr/Article/E0027476
+   Autor: 허균 Ho Kjun, 1995, úprava 17. 10. 2024.
+======================================================================
+„음양오행 사상이란 우주나 인간 사회의 모든 현상을 음과 양, 두 원리의 소장(消長)으로 설명하는 음양설과, 이를 바탕으로 만물의 생성과 소멸을 목 · 화 · 토 · 금 · 수의 변전(變轉)으로 설명하는 사상이다.“
+= „Učenie o jin-jang a piatich prvkoch spája učenie o jin a jang, ktoré vysvetľuje všetky javy vesmíru a ľudskej spoločnosti pribúdaním a ubúdaním dvoch princípov, a učenie, ktoré na tom základe vysvetľuje vznik a zánik všetkých vecí premenami dreva, ohňa, zeme, kovu a vody.“
+
+„오행상생이란 오행이 순환해서 서로 생(生)하여 주는 이치로 금생수(金生水) · 수생목(水生木) · 목생화(木生火) · 화생토(火生土) · 토생금(土生金)을 말하며, 오행상극이란 오행이 서로 이기는 이치로 토극수(土剋水) · 수극화(水剋火) · 화극금(火剋金) · 금극목(金剋木) · 목극토(木剋土)를 말한다.“
+= „Vzájomné rodenie: kov rodí vodu, voda drevo, drevo oheň, oheň zem, zem kov. Vzájomné premáhanie: zem premáha vodu, voda oheň, oheň kov, kov drevo, drevo zem.“
+
+„오행을 색으로 나타내면 목(木)은 청(靑), 화(火)는 적(赤), 토(土)는 황(黃), 금(金)은 백(白), 수(水)는 흑(黑)이 되고, 방향으로 나타내면 동(東)은 청, 서(西)는 백, 남(南)은 적, 북(北)은 흑, 중앙(中央)은 황이 된다. 과거 조선시대의 군대 깃발을 보면 이 원리를 철저하게 적용하고 있음을 알 수 있다.“
+= „Vo farbách: drevo je modrozelené (čchong), oheň červený (čok), zem žltá (hwang), kov biely (pek), voda čierna (hŭk); v smeroch: východ modrozelený, západ biely, juh červený, sever čierny, stred žltý. Na vojenských zástavách dynastie Čoson je vidieť, ako dôsledne sa ten princíp uplatňoval.“
+
+„색동은 때에 따라 한두 가지 색을 가감하기도 하지만, 기본적으로는 청 · 적 · 황 · 백 · 흑의 오행색을 중심으로 배열한다. 그 배색은 상생(相生)을 택하고 상극(相剋)은 가급적 피하고 있다.“
+= „Pestré pásiky sektong na rukávoch niekedy pridajú alebo uberú farbu či dve, no v zásade sa radia okolo piatich farieb prvkov: modrozelenej, červenej, žltej, bielej a čiernej. Farby sa kladú vedľa seba podľa vzájomného rodenia a vzájomnému premáhaniu sa podľa možnosti vyhýbajú.“
+
+„동양에서는 고래로 오색을 상서로움의 극치로 여겨왔다. 오색(五色)은 그 상서로운 기운으로 말미암아 잡귀가 근접하지 못한다고 믿은 것이다.“
+= „Na Východe sa päť farieb odpradávna pokladalo za vrchol šťastného znamenia; verilo sa, že pre ich priaznivú silu sa nepriblížia zlí duchovia.“
+Ďalej: päť farieb v maľbe tančchong na stavbách, na šamanských zástavách, svadobný odev hwarot, červená a modrá niť (čchongsil-hongsil) ako znak manželstva; žltá ako farba stredu = farba panovníka.
+O jedle heslo nehovorí.
+
+======================================================================
+6. 오행론 (učenie o piatich prvkoch) – https://encykorea.aks.ac.kr/Article/E0038603
+   Autor: 이은봉 I Ŭn-bong (덕성여자대학교, 철학), 1995, úprava 2023.
+======================================================================
+„음양오행 사상은 처음 제(齊)나라 추연(鄒衍)에 의해 체계적으로 성립되었다. 이른바 오덕종시설(五德終始說)이 그것이다.“
+= „Učenie o jin-jang a piatich prvkoch prvý sústavne vybudoval Cou Jen (Zou Yan) zo štátu Čchi …“ (4.–3. stor. pred n. l.)
+„한나라 때 발전한 오행설은 … 계절·방위·색(色)·맛·음(音)에 이르기까지 오행을 배당하게 되었다.“
+= „Za dynastie Chan sa piatim prvkom začali priraďovať ročné obdobia, svetové strany, farby, chute a tóny.“
+V Kórei: štyri strážne bytosti svetových strán (modrý drak – východ, biely tiger – západ, červený vták – juh, čierna korytnačka – sever) na nástenných maľbách kogurjských hrobiek; kráľovná Sondok zo Silly (7. stor.): „그 색은 백색이요 백색은 서방이다“ = „jej farba je biela a biela je západ“.
+
+======================================================================
+7. 시의전서 (Siŭidžonso) – https://encykorea.aks.ac.kr/Article/E0032438
+======================================================================
+„상·하 2편 1책. 필사본. 1911년에 설립된 대구인쇄합자회사(大邱印刷合資會社)에서 인쇄한 상주군청의 편면괘지(片面罫紙)에 모필로 적어놓았다.“
+= „Dva diely v jednom zväzku, rukopis štetcom na linajkovom papieri úradu okresu Sangdžu, ktorý tlačila tlačiareň v Tegu založená 1911.“
+„이 책은 1919년에 심환진(沈晥鎭)이 상주군수로 부임하여 그곳의 반가에 소장되어 있던 조리책 하나를 빌려서 괘지에 필사해둔 것이 그의 며느리 홍정(洪貞)에게 전해진 것이다. 심환진의 필사연대는 1919년경이지만 원본은 1800년대 말엽의 것으로 추정된다.“
+= „Keď roku 1919 nastúpil Sim Hwan-džin za správcu okresu Sangdžu, požičal si kuchársku knihu z tamojšieho šľachtického domu a odpísal ju; odpis zdedila jeho nevesta Hong Džong. Odpis je asi z roku 1919, originál sa odhaduje na koniec 19. storočia.“
+„경상도 사투리가 현저하게 눈에 띄며 표기의 통일성도 없다.“ = „Výrazne v ňom vidno kjongsangské nárečie a pravopis nie je jednotný.“
+→ Pozor: „najstarší recept“ poznáme len z odpisu ~1919; datovanie originálu je odhad.

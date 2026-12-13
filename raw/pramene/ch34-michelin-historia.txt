@@ -1,0 +1,62 @@
+Dejiny sprievodcu Michelin 1900 – 2026: výťahy (stiahnuté 2026-12-13). Michelinove vlastné stránky guide.michelin.com sú pre skript neprístupné (JS ochrana); korporátne michelin.com sú prístupné. web.archive.org a Gallica neprístupné.
+
+=== (1) fr.wikipedia „Guide Michelin“ (wikitext) ===
+- „Le Guide Michelin est créé en 1900 par André Michelin et son frère Édouard. Publié au mois d'août à l'occasion de l'exposition universelle de 1900, c'est alors un guide publicitaire offert à chaque acheteur de pneumatiques. Il est tiré à 35000 exemplaires pour sa première édition en août 1900“ – prameň: Anne Parizot, Le Bibendum Michelin et ses Bibs, L'Harmattan 2014, s. 25.
+- „En 1904, pour la cinquième édition, apparaît la classification des hôtels et l'indication de leurs prix, qui incluent par exemple la fourniture d'une bougie“ (Mesplède 2004, s. 13) – POZOR: už vydanie 1900 má hotely s * / ** / *** podľa ceny a sviečku (ch34-michelin-1900-avant-propos.txt).
+- Do 1908 platená reklama; potom: „[…] tout comme la femme de César, Bibendum ne doit pas être soupçonné. Cette année, on ne trouvera dans notre guide aucune réclame payante […]“ (cez Alexandre – de L'Aulnoit, Des fourchettes dans les étoiles, Fayard 2010). = ... ako Cézarova žena, ani Bibendum nesmie byť podozrivý. Tento rok v našom sprievodcovi nenájdete nijakú platenú reklamu. [Rok 1908/1909 – overiť; en.wiki píše o odstránení reklám až 1920.]
+- „En 1909 le tirage grimpe à 76000 exemplaires.“ Od začiatku dotazníky čitateľov; 1909 sa spomínajú „visites effectuées par (ses) représentants“.
+- „À partir de 1920, le guide n'est plus donné, mais vendu, André Michelin ayant constaté, indigné, que « les guides envoyés à un stockiste servaient à caler les pieds d'un établi »“ – pramene: Pierre-Antoine Donnet, La saga Michelin, Seuil 2008, s. 20; a Michelin „Le guide MICHELIN, une longue histoire“ (guide.michelin.com/fr/fr/about-us). = sprievodcovia poslaní predajcovi slúžili na podloženie nôh pracovného stola.
+- „En 1926 les « étoiles de bonne table » pour désigner les meilleurs restaurants apparaissent dans le Guide rouge et le Guide régional Michelin (premier guide touristique Michelin, ancêtre du Guide vert) fait son entrée“ (Chabaud 2000, s. 114).
+- „en 1931 le Guide Michelin propose le classement des restaurants en 1, 2 et 3 étoiles ... qui récompense d'abord l'axe Paris-Lyon-Marseille (axe de la Nationale 6 et la Nationale 7)“ (Donnet 2008, s. 55). → N6 vedie cez Saulieu (Dumaine, neskôr Loiseau) a pri Viennu (Point).
+- „Le terme « macaron » est fréquemment utilisé, à tort, à la place de celui d'« étoile »“.
+- V 30. rokoch hustá sieť podnikov „tous les 10 kilomètres“.
+- 1940 nemecká armáda s mapami Michelin; 1944 spojenci dali pretlačiť sprievodcu 1939 (en.wiki).
+- Náklad: „vendue, selon son éditeur, à trente-cinq millions d'exemplaires entre 1900 et 2007“ (Donnet, s. 56); 1999: 600 000; storočné vydanie 2000 rekord 880 000; 2000s ~150 000 ročne; 2017 ~50 000.
+- Riaditelia: André Trichot (1968–1985), Bernard Naegellen (1985–2001), Derek Brown (2001–2003), Jean-Luc Naret (2003–2010, expanzia do Ázie a USA), Michael Ellis (2012–2018), Gwendal Poullennec (od 9/2018).
+- Kritika: Pascal Rémy, L'inspecteur se met à table (2004) – bývalý inšpektor (16 rokov); 2005 Ostend Queen dostal hodnotenie pred otvorením (Michelin stiahol Benelux); 2020 Bocusova Auberge du Pont de Collonges stratila 3. hviezdu (17. 1. 2020).
+- Aukcie: výtlačok 1900 za 15 000 € (Royat, 21. 7. 2012, Le Figaro); 1904 za takmer 60 000 € (2022).
+- Ostatné krajiny: Taliansko od 1956, Benelux 1959, Španielsko 1962, Nemecko 1964, Portugalsko 1973, Spojené kráľovstvo a Írsko 1974 (en.wiki: britský sprievodca už 1911 – „Michelin guide to the British Isles“ 1913 je aj na archive.org). Belgicko 1904 (en.wiki).
+- Tokio: „90000 exemplaires en auraient été vendus le premier jour de sa sortie. Déjà huit restaurants japonais y sont primés 3 étoiles, sur un total de 150 restaurants étoilés.“ (pozor: z ôsmich 3* bolo 5 japonských a 3 francúzske – pozri ch34-tokio-2007-japantimes.txt).
+
+=== (2) en.wikipedia „Michelin Guide“ (wikitext) ===
+- „In 1900, there were fewer than 3,000 cars on the roads of France.“ (Priceonomics 2016)
+- „Michelin distributed nearly 35,000 copies of this first, free edition.“
+- „After the war, revised editions of the guide continued to be given away until 1920. Then, when André Michelin visited a tyre merchant and noticed copies of the guide being used to prop up a workbench, he recalled the principle that 'man only truly respects what he pays for'. Michelin began to charge for the guide, 7 francs in 1922“ (prameň ViaMichelin 2009, dnes mŕtvy). → Spor: 1920 (fr.wiki/Donnet) vs. 7 frankov 1922 (en.wiki/ViaMichelin). V texte: „od roku 1920 sa predával“; cenu 7 frankov uvádzať opatrne. Anekdota o podloženom stole: šíri ju sám Michelin a Donnet; súdobý doklad nepoznám → „podľa firemnej tradície“.
+- Zmeny 1920: reštaurácie podľa kategórií, hotely v Paríži, bez reklám; tím anonymných inšpektorov.
+- „Following the usage in Murray's Handbooks for Travellers and the Baedeker Guides, Michelin's guide began to award stars for superior restaurants in 1926. Initially, Michelin awarded only one star to the best restaurants. In 1931, Michelin introduced a hierarchy of zero, one, two, and three stars for restaurants. In 1936, Michelin published the criteria for its restaurant rankings:
+ * : 'A very good restaurant in its category' (Une très bonne table dans sa catégorie)
+ ** : 'Excellent cooking, worth a detour' (Table excellente, mérite un détour)
+ *** : 'Exceptional cuisine, worth a special journey' (Une des meilleures tables, vaut le voyage).“ (prameň beyond.fr – sekundárny; originál 1936 nevidený)
+- Dnešné znenie: * „Cuisine de qualité, mérite une halte“ / ** „Cuisine excellente, mérite un détour“ / *** „Une des meilleures cuisines, vaut le voyage“.
+- „In 1931, Michelin changed the color of the cover from blue to red“.
+- Po vojne najviac dve hviezdy; 1950 francúzske vydanie 38 podnikov s dvoma hviezdami (Manchester Guardian 28. 3. 1950). 1954 cena 750 frankov.
+- „In 2005, Michelin published its first American guide, covering 500 restaurants in the five boroughs of New York City and 50 hotels in Manhattan. In 2007, a Tokyo guide was launched.“ 2008 Hongkong a Macao.
+- Platené vstupy krajín: Kórea 2016 (3,2 mld. wonov), Thajsko 2017 (144 mil. bahtov na 5 rokov); od 2020s platia aj Maďarsko, Slovinsko, Česko (Prague Morning 2023) → relevantné pre U nás (iný rešeršista).
+- Tlač skončila 2021 vo väčšine krajín; tlačené zostali Francúzsko, Taliansko, Japonsko, Španielsko.
+- Inšpektori: „Michelin inspectors (reviewers) visit restaurants anonymously“; „Inspectors' meals and expenses are paid for by Michelin, never by a restaurant being reviewed.“ Colapinto, New Yorker 23. 11. 2009: „Many of the company's top executives have never met an inspector; inspectors themselves are advised not to disclose their line of work, even to their parents ... Michelin has refused to allow its inspectors to speak to journalists.“
+- Bocuse: „Michelin is the only guide that counts.“ (Time Out KL 2012 – slabý prameň)
+- Zelená hviezda 2020; „In May 2026, Michelin announced that the Green Star would be gradually phased out by the end of 2026 and replaced by an editorial platform called 'Mindful Voices.'“ Bib Gourmand od 1997.
+
+=== (3) Michelin (korporátne), „Explore the MICHELIN Guide“, https://www.michelin.com/en/media/magazine/explore-guide-michelin ===
+- „Established by the Michelin brothers in 1900, the MICHELIN Guide quickly made a name for itself among motorists looking for practical information to accompany them while on the road. In order to offer higher quality restaurant and hotel recommendations, in 1933 the famous 'inspector' profession was created. Anonymity, independence, expertise and curiosity are an integral part of the inspectors' DNA.“ → povolanie inšpektora 1933 (podľa Michelinu).
+- „they assess restaurants according to 5 universal criteria: the quality of ingredients, the mastery of culinary techniques, the harmony of flavors, the chef's personality conveyed in dishes and consistency across different visits.“
+- „They dress as regular customers, use an alias to book a table and order and pay their own bill, in order to ensure an objective experience. An inspector is, above all, a professional with over a decade's worth of experience“.
+- „With their unique methodology, they ensure that an accolade has the same value in Tokyo, San Francisco and Paris.“
+- Iné Michelinove stránky (cez vyhľadávač, guide.michelin.com, nečítané priamo): inšpektor „chalks up more than 250 anonymous meals per year“; hviezdy udeľuje kolektív, nie jeden inšpektor. Počet inšpektorov Michelin nezverejňuje.
+- Kjóto–Osaka 2026 (tlačová správa 24. 4. 2026): „Even as we mark 100 years since the MICHELIN Stars were first introduced“ – rok 2026 = sté výročie hviezdy (1926).
+
+=== (4) Michelin, tlačová správa „The MICHELIN Guide introduces Mindful Voices“, 18. 5. 2026, https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-introduces-mindful-voices ===
+„This editorial series will be rolled out gradually and on a global scale. In parallel, the Green Star, which was limited to gastronomy, will come to an end.“ ... „In the meantime, the MICHELIN Green Star initiative, limited to gastronomy, will be gradually phased out.“ Spustenie 1. 6. 2026 na ceremónii Nordic Countries v Kodani. → Zelená hviezda (2020 – 2026) končí; v texte nepísať o nej v prítomnom čase.
+
+=== (5) Prvé tri hviezdy 1933 (fr.wikipedia „Liste des restaurants deux et trois étoiles du Guide Michelin“, sekcia Anciens trois étoiles – NEÚPLNÉ) ===
+1933: Larue (Paríž, Célestin Duplat, do 1939); La Mère Bourgeois (Marie Bourgeois, Priay, Ain, do 1937); La Pyramide (Fernand Point, Vienne, do 1955); La Mère Brazier (Eugénie Brazier, Lyon a Col de la Luère – dve trojhviezdičkové naraz, do 1968); Lapérouse (Paríž); La Tour d'Argent (Paríž, Terrail, do 1996). 1934 Pic (Valence); 1935 Alexandre Dumaine, La Côte d'Or (Saulieu). Vyhľadávač: zdroje uvádzajú, že tretia hviezda sa prvý raz udelila vo vydaní 1933 (systém od 1931). Počet trojhviezdičkových 1933 (údajne 23) NEOVERENÝ – pred použitím zaobstarať sprievodcu 1933.
+→ Pozoruhodné: medzi prvými trojhviezdičkovými boli dve ženy („mères lyonnaises“) – Brazier a Bourgeois.
+
+=== (6) fr.wikipedia „Bibendum“ ===
+- 1893 heslo „Le pneu Michelin boit l'obstacle !“ s latinským „Nunc est bibendum“.
+- 1894 Lyon, výstava: kopa pneumatík – Édouard André: „Regarde, avec des bras, cela ferait un bonhomme !“
+- O'Galop (Marius Rossillon) ukázal Andrému návrh odmietnutý pivovarom: tučný Gambrinus s krígľom a horáciovským „Nunc est bibendum!“ (Horatius, Carmina I,37 = Teraz treba piť).
+- „Une esquisse voit le jour en avril 1898 : le gros personnage est constitué de pneus, la chope est remplacée par une coupe remplie de débris de verre et de clous, la phrase latine a été conservée, on voit les autres convives qui se « dégonflent », et le slogan maison est repris : « Le pneu Michelin boit l'obstacle ».“ = postavička z pneumatík pije z čaše plnej črepín a klincov, ostatní hostia (konkurenčné pneumatiky) „splaskávajú“.
+- Meno: júl 1898, pretek Paríž–Amsterdam–Paríž, Léon Théry: „voilà Bibendum, vive Bibendum“.
+- 2000 Bibendum „meilleur logo du siècle“ (panel Financial Times).
+- Obrázok 34-03: plagát O'Galop 1898 (Commons „Michelin Poster 1898.jpg“) – voľné dielo (O'Galop †1946 → PD v EÚ od 2017).

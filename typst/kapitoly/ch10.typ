@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Olivy, garum a rímske amfory
+= Olivy, garum a amfory: ako sa najedol Rím
 
 #uvodna-scena[
   Na dvore dielne Aula Umbricia Scaura v Pompejách sa pracovalo od rána. Rybári priniesli košíky makrel a drobných rýb a robotníci, väčšinou otroci, ich ukladali do murovaných kadí vrstvu po vrstve: vrstva rýb, hrsť hrubej soli, ďalšia vrstva rýb. V kadiach, ktoré naplnili pred týždňami, už ryby stratili tvar a premieňali sa na hustú hnedastú kašu, ktorú jeden z robotníkov každý deň premiešaval dlhou palicou. Nad dvorom visel ťažký slaný pach. Na policiach pri stene čakali štíhle džbány, na ktoré pisár štetcom písal červenou farbou, čo v nich je a odkiaľ to pochádza: najlepšia omáčka z makrel, zo Scaurovej dielne.
@@ -19,6 +19,12 @@ Aulus Umbricius Scaurus bol skutočný človek a v Pompejách patril k najbohat�
 
 Ako mohla omáčka z rýb urobiť z niekoho boháča? Odpoveď je v tom, ako jedla Rímska ríša. Na jej stoloch od Británie po Egypt sa popri chlebe a kaši z obilia opakovali tri tekutiny, bez ktorých si zámožnejší Riman nevedel predstaviť kuchyňu: víno, ktoré už poznáme, olivový olej a rybacia omáčka garum. Všetky tri sa vyrábali len v niektorých krajoch a odtiaľ putovali po mori v hlinených amforách do celej ríše. Jedlo sa stalo tovarom, ktorý sa prevážal vo veľkom a na veľké vzdialenosti, a ríša, ktorá ho dokázala rozvážať, ho potrebovala rovnako ako svoje vojsko (mapa~@map:rim).
 
+#mapa(
+  image("../obrazky/ch10/10-04-mapa-rim.svg", width: 100%),
+  [Odkiaľ prichádzali do Ríma olej a garum a kade putovali na Dunaj. Šípky ukazujú hlavné smery obchodu, nie presné cesty. Natural Earth],
+  placement: auto,
+) <map:rim>
+
 == Strom na stáročia: olivovník
 
 Divý olivovník je tŕnistý ker alebo nízky strom s drobnými plodmi, ktorý rastie v krovinách okolo Stredozemného mora. Pestovaný olivovník sa od neho líši väčšími a mäsitejšími plodmi a tým, že sa nemnoží semenami, ale odrezkami a štepením, rovnako ako vinič. Kedy sa ho ľudia naučili pestovať, ukázali nedávno zuhoľnatené kúsky dreva z osady Tel Caf v Jordánskom údolí. Rozbor potvrdil, že je to drevo olivovníka staré asi sedemtisíc rokov, a to z kraja, kde divý olivovník nerastie @langgut2022. Niekto ho tam musel vysadiť a starať sa oň.
@@ -30,6 +36,12 @@ Divý olivovník je tŕnistý ker alebo nízky strom s drobnými plodmi, ktorý 
   ([Využitie], [olej na jedlo, svietenie a ošetrovanie tela, nakladané olivy, drevo]),
   ([U nás], [nerastie; olej sa na Slovensko vozil už v rímskych časoch]),
 ))
+
+#botanicka-tabula(
+  image("../obrazky/ch10/10-06-olivovnik-kohler.jpg"),
+  [Olivovník európsky na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Kvitnúca vetvička s úzkymi striebristými listami, podrobnosti kvetu, zrelá oliva, jej rez a kôstka. Voľné dielo, Wikimedia Commons],
+  sirka: 48%,
+) <fig:olivovnik>
 
 Olivovník bol stromom pre ľudí, ktorí sa nikam nesťahovali. Prvú poriadnu úrodu dá po piatich až siedmich rokoch, no potom rodí stáročia a niektoré stromy v Stredomorí sú staré vyše tisíc rokov. Kto ho vysadil, ten sadil pre svoje vnúčatá. Čerstvé olivy sú horké a nedajú sa jesť, kým sa celé týždne nemáčajú v slanej vode alebo v lúhu z popola. Oveľa dôležitejší bol však olej. V Stredomorí nahrádzal maslo a masť, horel v hlinených lampách, ktoré svietili v domoch, chrámoch aj baniach, atléti si ním natierali telo, lekári ho miešali do mastí a kňazi ním pomazávali kráľov. Rímsky učenec Plínius Starší to zhrnul jednou vetou: sú dve tekutiny, ktoré sú ľudskému telu najmilšie, víno vnútri a olej zvonku.
 
@@ -49,7 +61,7 @@ Garum sa vyrábalo v dielňach pri mori, od Kampánie a Sicílie po južné pobr
 
 Čo sa v kadi vlastne deje? Ryba má v črevách enzýmy, ktoré zaživa trávili jej potravu. Keď zahynie, enzýmy nezmiznú, len sa pustia do toho, čo majú najbližšie, do jej vlastného tela. Za bežných okolností by ich predbehli baktérie a ryba by za pár dní zhnila. Soľ však poradie obráti. V presolenej kadi sa baktérie nemnožia, no enzýmy pracujú ďalej, len pomalšie, a v letnom teple za dva až tri mesiace premenia mäso aj vnútornosti na hustú tekutinu. Podobá sa to kvaseniu, no prácu tu nerobia kvasinky ani baktérie, ale najmä ryba sama. Bielkoviny sa pritom rozpadnú na aminokyseliny a medzi nimi je aj kyselina glutámová, ktorá dáva jedlu plnú, mäsitú chuť, akej Japonci o dvetisíc rokov neskôr dali meno umami. Garum preto jedlu nedodávalo len slanosť, ale aj bohatú chuť, a Rimania ho liali do omáčok, na mäso, na zeleninu aj do sladkých jedál.
 
-#recept-z-pramena(dnes: [Hrušky treba uvariť domäkka, rozmixovať s čiernym korením, rascou, lyžicou medu, trochou sladkého vína, rybacej omáčky a oleja, primiešať tri až štyri vajcia a zapiecť ako nákyp. Ako garum poslúži vietnamská alebo thajská rybacia omáčka. Chuť je prekvapivo jemná a rybu v nej takmer nepoznať.])[Apicius, O kuchárstve IV, Nákyp z hrušiek, vlastný preklad z latinčiny, porovnaj @apicius-vehling][
+#recept-z-pramena(dnes: [Hrušky treba uvariť domäkka, rozmixovať s čiernym korením, rascou, lyžicou medu, trochou sladkého vína, rybacej omáčky a oleja, primiešať tri až štyri vajcia a zapiecť ako nákyp. Ako garum poslúži vietnamská alebo thajská rybacia omáčka. Chuť je prekvapivo jemná a rybu v nej takmer nepoznať.])[Apicius, _O kuchárstve_ IV, Nákyp z hrušiek, vlastný preklad z latinčiny, porovnaj @apicius-vehling][
   Uvarené hrušky, z ktorých vyberieš jadrovník, rozotrieš s čiernym korením, rascou, medom, hrozienkovým vínom, rybacou omáčkou a trochou oleja. Pridáš vajcia, urobíš nákyp, posypeš korením a podávaš.
 ]
 
@@ -62,7 +74,7 @@ Recept pochádza zo zbierky, ktorá sa pripisuje gurmánovi Apiciovi. Ten žil v
 #figure(
   image("../obrazky/ch10/10-02-scaurova-mozaika.jpg", width: 48%),
   placement: auto,
-  caption: [Mozaika džbánu s garom v átriu Scaurovho domu v Pompejách. Nápis znie G(ari) F(los) SCOM(bri) SCAURI EX OFFI(CI)NA SCAURI, čiže „kvet gara z makrel, Scaurov, zo Scaurovej dielne“. Foto: Claus Ableiter (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Mozaika džbánu s garom v átriu Scaurovho domu v Pompejách. Nápis znie G(ari) F(los) SCOM(bri) SCAURI EX OFFI(CI)NA SCAURI, čiže „kvet gara z makrel, Scaurov, zo Scaurovej dielne“. Foto: Claus Ableiter (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:mozaika>
 
 == Hora z črepov: Monte Testaccio
@@ -76,16 +88,10 @@ Olej z Baetiky prichádzal v guľatých amforách s krátkym hrdlom, do ktorých
 #figure(
   image("../obrazky/ch10/10-03-testaccio.jpg", width: 80%),
   placement: auto,
-  caption: [Vrstvy črepov z amfor od oleja v kopci Monte Testaccio v Ríme. Foto: Flazaza (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Vrstvy črepov z amfor od oleja v kopci Monte Testaccio v Ríme. Foto: Flazaza (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:testaccio>
 
 Monte Testaccio je len to, čo ostalo na suchu. Na dne Stredozemného mora ležia stovky rímskych lodí, ktoré sa potopili aj s nákladom amfor. Jedna z najväčších, potopená v 1.~storočí pred~n.~l. pri polostrove Giens na juhu Francúzska, viezla asi šesťtisíc amfor vína. Zo všetkých týchto vrakov, črepov a nápisov sa dá vyčítať, že Rímska ríša vytvorila prvú veľkú sieť obchodu s potravinami v dejinách Európy. Hispánsky olej horel v lampách pri Dunaji, africké obilie sa pieklo v Ríme a garum z Pompejí sa lialo na jedlo v Galii.
-
-#mapa(
-  image("../obrazky/ch10/10-04-mapa-rim.svg", width: 100%),
-  [Odkiaľ prichádzali do Ríma olej a garum a kade putovali na Dunaj. Šípky ukazujú hlavné smery obchodu, nie presné cesty. Natural Earth],
-  placement: auto,
-) <map:rim>
 
 == Rím pri Dunaji
 
@@ -96,7 +102,7 @@ Na severnom okraji ríše, tam, kde jej hranicu tvoril stredný Dunaj, sa Rimani
 ]
 
 #vedeli-ste[
-  Slovo _olej_ prišlo do slovenčiny cez latinčinu, kde sa olej nazýval _oleum_ a oliva _oliva_, a tie pochádzajú z gréckych slov _elaion_ a _elaia_. Olej teda bol pôvodne jednoducho olivový a spojenie _olivový olej_ je vlastne dvakrát to isté.
+  Slovo _olej_ prišlo do slovenčiny cez latinčinu, kde sa olej nazýval _oleum_ a oliva _oliva_, a tie pochádzajú z gréckych slov _elaion_ a~_elaia_. Olej teda bol pôvodne jednoducho olivový a spojenie _olivový olej_ je vlastne dvakrát to isté.
 ]
 
 Scaurov dom s mozaikou zasypal popol, no jeho omáčka ho prežila. Garum sa vyrábalo ešte stáročia po zániku Pompejí a cesta, ktorú prešlo, ukazuje, ako ďaleko sa jedlo dostalo od prvých polí. Robotník v Dér el-Medíne žil z obilia, ktoré mu dovážali z kráľovských sýpok neďaleko od domu. Legionár v Gerulate si svietil olejom z Hispánie a jedol s rybacou omáčkou z ďalekého pobrežia. Obilie, víno a olej, ktoré sa v Stredomorí dorábali od nepamäti, sa stali tovarom, ktorý cudzí ľudia vozili cez more zákazníkom, ktorých nikdy nevideli. Kto ten obchod ovládal, zbohatol ako Scaurus. Kto ho nedokázal udržať, mohol skončiť ako Ramesse~III., s prázdnymi sýpkami a hladnými robotníkmi za chrámom.
@@ -104,7 +110,7 @@ Scaurov dom s mozaikou zasypal popol, no jeho omáčka ho prežila. Garum sa vyr
 Z juhu sa však nedalo dovážať všetko. Jedna surovina bola pre rímsku kuchyňu taká dôležitá, že bez nej by nebolo gara, nasolených rýb, syrov ani šunky, a vojaci na Dunaji ju potrebovali každý deň. Rimania ju mali pri mori v hojnosti, no vo vnútrozemí Európy sa po nej kopalo v horách už vyše tisíc rokov pred nimi. Bola to soľ.
 
 #na-cestach[
-  V *Pompejách* sa dá navštíviť Scaurov dom aj dielne, v ktorých sa vyrábalo garum. Kopec *Monte Testaccio* v Ríme je prístupný so sprievodcom a okolo neho dnes stoja reštaurácie a vinárne vybudované priamo do jeho úpätia. V *Bratislave-Rusovciach* je múzeum a archeologický park Antická Gerulata so zvyškami tábora, v *Iži* pri Komárne zvyšky pevnosti Kelemantia a v *Trenčíne* sa dá pod hradom pozrieť na rímsky nápis z roku 179.
+  V~*Pompejách* sa dá navštíviť Scaurov dom aj dielne, v ktorých sa vyrábalo garum. Kopec *Monte Testaccio* v Ríme je prístupný so sprievodcom a okolo neho dnes stoja reštaurácie a vinárne vybudované priamo do jeho úpätia. V~*Bratislave-Rusovciach* je múzeum a archeologický park Antická Gerulata so zvyškami tábora, v~*Iži* pri Komárne zvyšky pevnosti Kelemantia a v~*Trenčíne* sa dá pod hradom pozrieť na rímsky nápis z roku 179.
 ]
 
 #na-zamyslenie[
@@ -112,9 +118,9 @@ Z juhu sa však nedalo dovážať všetko. Jedna surovina bola pre rímsku kuchy
 ]
 
 #zhrnutie[
-  - Rímska kuchyňa stála na troch tekutinách: *víne*, *olivovom oleji* a rybacej omáčke *garum*. Všetky sa prevážali v *amforách*.
+  - Rímska kuchyňa stála na troch tekutinách: *víne*, *olivovom oleji* a rybacej omáčke *garum*. Všetky sa prevážali v~*amforách*.
   - *Olivovník* pestovali v Jordánskom údolí už pred 7000 rokmi. Olej slúžil na jedlo, svietenie, telo aj obrady. Olivy sa drvili v mlyne *trapetum* a lisovali trámom.
   - Garum vznikalo rozkladom rýb v soli, ktorý robia enzýmy z rybích vnútorností, a dodávalo jedlu plnú chuť. Najväčším výrobcom v Pompejách bol *Aulus Umbricius Scaurus*.
   - Zásobovanie Ríma mal na starosti štátny úrad *annona*. Z rozbitých amfor od oleja z Baetiky vyrástol kopec *Monte Testaccio* z črepov desiatok miliónov amfor.
-  - Na Slovensku stáli rímske tábory *Gerulata* a *Kelemantia*. Olej do lámp sem vozili z juhu.
+  - Na Slovensku stáli rímske tábory *Gerulata* a~*Kelemantia*. Olej do lámp sem vozili z juhu.
 ]

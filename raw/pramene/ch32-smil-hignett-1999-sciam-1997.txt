@@ -1,0 +1,28 @@
+Vaclav Smil – dva ďalšie texty k podkap. 6.
+A) Vaclav Smil, Long-Range Perspectives on Inorganic Fertilizers in Global Agriculture (1999 Travis P. Hignett Lecture; Muscle Shoals, AL: International Fertilizer Development Center, 1999). PDF https://vaclavsmil.com/wp-content/uploads/2024/10/smil-article-1999-hignett-lecture.pdf , stiahnuté 2026-12-12. Strany podľa tlačených čísel.
+B) Vaclav Smil, „Global Population and the Nitrogen Cycle“, Scientific American 277 (1), júl 1997, s. 76 – 81. PDF https://vaclavsmil.com/wp-content/uploads/2024/10/Smil_SciAm_N2cycle.pdf , stiahnuté 2026-12-12 (OCR dvojstĺpcové, citáty overiť v PDF).
+C) Vaclav Smil, „Nitrogen and Food Production: Proteins for Human Diets“, Ambio 31 (2), 2002, s. 126 – 131. PDF https://vaclavsmil.com/wp-content/uploads/2024/10/smil-article-2002-nitrogen-and-food-production.pdf , stiahnuté 2026-12-12.
+Smilova kniha Enriching the Earth (MIT Press 2001) – NEČÍTANÁ (nedostupná); jej údaje poznám len cez tieto texty.
+
+== A. Hignett 1999 ==
+s. 1: „Certainly the most remarkable consequence of this dependence is the fact that about 40% of today's 6 billion people are alive thanks to the Haber-Bosch synthesis of ammonia.“
+s. 3 – 4 (rok 1900): „My reconstructions of harvests and nutrient inputs show that in 1900 the global crop harvest assimilated about 11 million tonnes (Mt) N, 2 Mt P, and 9 Mt K. … a combination of Chilean nitrates and recovery of ammonium sulfate from coke production supplied less than 0.4 Mt of inorganic N. … inorganic compounds supplied only between 1% and 2% of the three macronutrients assimilated by harvested crops …“
+s. 4: „In July 1909 Fritz Haber demonstrated … Only four years later—in September 1913—the BASF … began operation of the world's first ammonia plant at Oppau“; 1914 objavené fosfáty v Maroku.
+s. 5: „World War I actually accelerated the development of ammonia synthesis because the compound became the feedstock for the German production of nitrates used for explosives.“ Až po 1950 sa hnojivá stali nevyhnutnými: „In 1950 fewer than 50% of U.S. corn fields were receiving any inorganic nitrogen, but today the rate is above 99%. In 1950 China's use of inorganic nitrogen fertilizers provided less than 2% of the nutrient's total supply, but today it amounts to 75% of the total“.
+s. 6: „Compared to 1950 the recent global use of fertilizers is about 23 times higher in the case of nitrogen …“; ryžové polia v Hunane a Ťiang-su: 1950 bez hnojív a pod 2,5 t/ha, dnes vyše 400 kg N/ha a jedna úroda nad 6 t/ha.
+s. 8: „Because synthetic nitrogen fertilizers provided about half of the nutrient in harvested crops (the most likely range of my calculations is 44%-51%), roughly 40% (37%-43%) of the world's dietary protein supply in the mid-1990s originated in the Haber-Bosch synthesis of ammonia.“
+s. 10: chudobné krajiny – „This would be an equivalent of feeding no less than 2.2 billion people or roughly 40% of the world's 1996 total population: these people now depend on the Haber-Bosch synthesis for what is, on the average, a barely sufficient supply of their basic food needs, that is, for their very survival.“
+s. 11: „In 1900 the virtually fertilizer-free agriculture was able to sustain 1.625 billion people … on the total of about 850 Mha.“ Bez dusíkatých hnojív by sa dnes uživilo najviac 53 % ľudí pri chudobnej strave z roku 1900; pri dnešnej priemernej strave „only about 2.4 billion people or just 40% of today's total“.
+Energia (s. 17 – 18): najlepšie závody na zemný plyn pod 27 GJ/t NH3; stechiometrické minimum 20,9 GJ/t NH3; svetový priemer 40 – 45 GJ/t NH3, „roughly half of the level prevailing during the early 1950s“; „at least as costly per tonne as making steel from iron ore“; výroba hnojivového amoniaku asi 100 Mtoe ročne.
+
+== B. Scientific American 1997 ==
+„… global ammonia production remained below five million tons until the late 1940s. During the 1950s, the use of nitrogen fertilizer gradually rose to 10 million tons; then technical innovations introduced during the 1960s cut the use of electricity in the synthesis by more than 90 percent …“
+Začiatkom 60. rokov bohaté krajiny „over 90 percent of all fertilizer consumption“, 1980 pod 70 %; dnes rozvojové krajiny viac ako 60 %.
+„Yet the statement that one third of the protein nourishing humankind de[pends on synthetic fertilizer] …“ (kontext: v Európe a Severnej Amerike hnojivá nie sú nutné na prežitie, idú na mäso a mlieko – Smil sám upozorňuje, že globálny priemer je v bohatých krajinách nadhodnotený).
+Dusičnany vo vode: methemoglobinémia („blue baby“ disease), Mississippi, Chesapeake – eutrofizácia.
+Box „The Curious Fate of Fritz Haber“ (Smil): Spojenci chceli Habera po vojne súdiť ako vojnového zločinca; Nobelov výbor v 1919 „noted“ … (OCR neúplné – overiť).
+
+== C. Ambio 2002 ==
+„In 1900, the nearly fertilizer-free agriculture—less than 0.5 Mt N were applied to crops worldwide in Chilean nitrates and [ammonium sulfate] …“
+Spotreba N-hnojív „nearly 80 million tonnes (Mt) by the late 1980s and, after a period of stagnation, to just above 85 Mt N by the late 1990s“.
+„about 40% of the world's dietary protein now [comes from Haber-Bosch]“; s výnosmi z roku 1900 by sme uživili „only about 2400 million people, or just 40% of [the present population]“.

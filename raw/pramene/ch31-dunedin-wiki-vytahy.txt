@@ -1,0 +1,31 @@
+Výťahy z Wikipédie k lodi Dunedin a chladeným lodiam.
+Stiahnuté 2026-12-12 (action=raw): https://en.wikipedia.org/wiki/Dunedin_(1874_ship) ; https://en.wikipedia.org/wiki/Reefer_ship ; https://en.wikipedia.org/wiki/Thomas_Brydone ; https://en.wikipedia.org/wiki/William_Davidson_(agribusinessman) ; https://en.wikipedia.org/wiki/Oamaru (Totara Estate).
+
+== Dunedin (1874 ship) – výťahy ==
+- Postavená Robert Duncan and Co., Port Glasgow, spustená 3. 3. 1874, pre Albion Line; 1320 BRT, dĺžka 241 stôp (73,5 m); trojsťažňová plnoplachetnica so železným trupom, pôvodne pre 400 vysťahovalcov; cena £23 750.
+- „In 1881 … she was refitted by William Soltau Davidson with a Bell Coleman refrigeration machine.“ „Using 3 tons of coal a day, this steam-powered machine could chill the hold to 22 °C below surrounding air temperature“; „the most visible sign being a funnel for the refrigeration plant between her fore and main masts – sometimes leading her to be mistaken for a steamship.“ Do Port Chalmers prišla koncom novembra 1881.
+- „From 5 December 1881, a herd of 10,000 Merino/Lincoln and Leicester crossbreed sheep on NZALC's Totara Estate near Oamaru was slaughtered at a purpose-built slaughter works close to the railhead there. The carcasses were sent overnight by goods trains with a central block of ice … where they were sewn into calico bags and frozen.“
+- „After 7 days of loading, the crankshaft of the compressor broke … causing the loss of the 643 sheep carcasses stowed. It took a month for a local machinist to rebuild the crankshaft“ (rozpor: Davidson 1907 „about 1500“, ODT 1882 neuvádza).
+- „On 15 February 1882, the Dunedin sailed with 4331 mutton, 598 lamb and 22 pig carcasses, 250 kegs of butter, hare, pheasant, turkey, chicken and 2226 sheep tongues. Sparks from the compressor's boiler created a fire hazard. When the vessel became becalmed in the tropics, crew noticed that the cold air in the hold was not circulating properly. To save his historic cargo, Captain John Whitson crawled inside and sawed extra air holes, almost freezing to death in the process. Crew members managed to pull him out by a rope and resuscitated him.“ (odkaz na NZ History)
+- „The Dunedin arrived in London 98 days after setting sail. Carcasses were sold at the Smithfield market over two weeks by John Swan and Sons“; „Only one carcass was condemned.“ „After meeting all costs, NZALC's profit from the voyage was £4700.“
+- Citát z The Times v en.wiki: „…unimaginable, a very few days ago“ – v pretlači 1882 je „a very few years ago“ (pozri ch31-paperspast-dunedin-1882.txt).
+- Ďalej: sesterská loď Marlborough prestavaná hneď; za päť rokov 172 zásielok mrazeného mäsa z NZ do UK; Dunedin vykonal ešte 9 plavieb.
+- Zmiznutie: „sailing from Oamaru on 19 March 1890 with 34 crew including Captain Roberts“ (Arthur F. Roberts; jeho dcéra jediná cestujúca); od októbra 1890 nezvestná; predpoklad – ľadovec v Južnom oceáne alebo búrka; Marlborough zmizla v tom istom roku (vyplávala v januári 1890). Kapitán Whitson zomrel v Oamaru 4. 5. 1886.
+- Maľba lode: Frederick Tudgay, 1876, pôvodne vo vlastníctve kapitána Whitsona (Hocken Collections).
+
+== Reefer ship – výťahy ==
+- „The first attempt to ship refrigerated meat … was made when the Northam sailed from Australia to the UK in 1876. The refrigeration machinery broke down en route and the cargo was lost.“
+- Tellier 1876: kúpil loď Eboe (690 t), stroj na metyléter, premenovaná na Le Frigorifique; Paraguay 1877 so zariadením Ferdinanda Carrého „completed the first successful travel with its shipment of 5500 frozen muttons from Argentina arriving to France in excellent condition despite a collision that delayed the delivery for several months“.
+- 1879/1880 Strathleven (Bell-Coleman) Sydney/Melbourne – Londýn, 40 t mrazeného hovädzieho a baraniny.
+- Bell-Coleman: „This freezer unit worked by compressing air, then releasing it into the hold of the ship. The expanding air absorbed heat as it expanded“.
+- 1900: Británia doviezla vyše 360 000 t chladeného mäsa (220 000 z Argentíny, 95 000 z NZ, 45 000 z Austrálie).
+
+== Thomas Brydone (1837 – 1904) ==
+- Škótsky rodák, superintendent NZ and Australian Land Company na Novom Zélande; dohliadal na zabíjanie a nakladanie na Totare (podľa en.wiki; podrobnosti neoverené mimo wiki). Pamätník (cairn) na Totare odhalený 1907 (spomína Davidson v liste 1907).
+
+== William Soltau Davidson (1846 – 1924) ==
+- Generálny manažér NZ and Australian Land Company (Edinburgh); iniciátor zásielky (en.wiki; DNZB Palmer 1993).
+
+== Totara Estate ==
+- Statok NZALC pri Oamaru; dnes pamätné miesto Heritage New Zealand (kategória 1) s rekonštruovanými budovami bitúnku – Na cestách. Stránky heritage.org.nz a nzhistory.govt.nz sa nedali stiahnuť (blokovanie automatického prístupu).
+- Oamaru (en.wiki): „The historic Totara Estate is located 8 km south of Oamaru.“ Heritage New Zealand ho obnovila a sprístupnila.

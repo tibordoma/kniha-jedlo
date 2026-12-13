@@ -1,0 +1,50 @@
+Banán: produkcia a vývoz dnes (FAO)
+Stiahnuté: 2026-12-12
+
+A) FAOSTAT cez Our World in Data, „Banana production“ (položka Bananas 00000486 – BEZ plantajnov/varných banánov, tie sú zvlášť položka 489)
+URL: https://ourworldindata.org/grapher/banana-production (CSV: ...banana-production.csv; citácia: Food and Agriculture Organization of the United Nations (2025) – with major processing by Our World in Data; lastUpdated 2026-11-23)
+Svet (tony): 2022 – 134 842 110; 2023 – 136 676 240; 2024 – 139 413 680
+Najväčší producenti 2024 (tony):
+  India – 37614360
+  China – 11759700
+  Indonesia – 9260387
+  Ecuador – 7585653
+  Brazil – 7046345
+  Nigeria – 6907142
+  Philippines – 5641130
+  Angola – 5213106
+  Tanzania – 3269970
+  Guatemala – 2843487
+  Mexico – 2670291
+  Vietnam – 2640250
+India 2024: 37,6 mil. t = asi 27 % svetovej produkcie banánov (bez plantajnov). Ázia (FAO) 73,05 mil. t = 52 %.
+Slovensko: 0 t.
+
+B) en.wikipedia „Banana“ (rev. 1391076410, 12. 12. 2026), sekcia Production (podľa FAOSTAT): „In 2022, world production of bananas and plantains combined was 179 million tonnes, led by India and China with a combined total of 26% of global production. … As reported for 2013, total world exports were 20 million tonnes of bananas and 859,000 tonnes of plantains. Ecuador and the Philippines were the leading exporters with 5.4 and 3.3 million tonnes“ ; „As of 2018, bananas are exported in larger volume and to a larger value than any other fruit.“ „They are grown in 135 countries“.
+
+C) FAO, Markets and Trade – Commodities overview: Bananas
+URL: https://www.fao.org/markets-and-trade/commodities-overview/bananas-tropical-fruits/bananas/en
+Doslovne:
+Bananas are among the most produced, traded and consumed fruits globally. More than 1 000 varieties of bananas exist in the world, and they each provide vital nutrients to populations in producing and importing countries alike. The most traded variety is the Cavendish banana, which accounts for just under half of global production and has an estimated annual production volume of 50 million tonnes. Bananas are particularly significant in some of the least-developed, low-income, food-deficit countries, where they can contribute not only to household food security as a staple but also to income generation as a cash crop.
+World banana trade has recorded comparatively high levels of around 20 million tonnes per annum in recent years. Key drivers of trade include supply growth in both leading and emerging export countries, as well as ample global import demand. However, increasingly erratic and adverse weather conditions, rising costs of production, tight producer margins, and the spread of plant pests and diseases are causing severe concern to the industry.
+On average, more than 90 percent of bananas for export originate from Central and South America and the Philippines. The largest importers are the EU, the United States of America, China, the Russian Federation, and Japan. 
+
+D) FAO. 2025. Banana Market Review – Preliminary Results 2024. Rome. (CC BY 4.0)
+URL: https://openknowledge.fao.org/server/api/core/bitstreams/560972a9-e34d-44f5-9079-fc1551e0fd69/content
+Doslovné výťahy (s. 1–4, dvojstĺpcová sadzba prepísaná):
+- „Preliminary full-year estimates indicate that global export quantities will likely contract by approximately 1 percent from the 2023 level, to some 19.1 million tonnes in 2024.“
+- „shipments from Latin America and the Caribbean (LAC), the world’s leading exporting region, are expected to drop by an estimated 4.8 percent in 2024, to a total of approximately 13.8 million tonnes“
+- „Ecuador, the largest exporter of bananas globally, registered a drop of some 7 percent in shipments in the first eight months of 2024, meaning that over the full year, total exports from the country would fall to approximately 5.8 million tonnes.“
+- „Shipments from Guatemala, the second largest exporter from the LAC region and the leading exporter to the United States of America, are expected to contract by 1 percent in 2024, pointing to a full-year estimate of 2.6 million tonnes.“ „At an average export unit value of USD 381 per tonne, bananas from Guatemala continued to be among the cheapest bananas available in global markets.“
+- Kolumbia „expected to grow to some 2.3 million tonnes“; Kostarika „approximately 1.3 million tonnes, their lowest level recorded“ (pozor: FAO neskôr dostala nové dáta z Kostariky).
+- Filipíny: „out of the original 89 000 hectares of land available for banana cultivation in Mindanao, the key banana producing region of the Philippines, only 51 000 continue to be operational, with the remainder affected by the presence of TR4 fusarium in the soil.“ (podľa Pilipino Banana Growers and Exporters Association, sept. 2024); vývoz Filipín 2024 asi 2,3 mil. t.
+- Ázia spolu asi 4,6 mil. t vývozu 2024; Afrika asi 650 000 t.
+→ Ekvádor ≈ 30 % svetového vývozu (5,8 z 19,1 mil. t).
+
+E) Podiel Cavendisha:
+- FAO (C): „just under half of global production … 50 million tonnes“.
+- ProMusa podľa Lescot (FruiTrop 269, 2020): 57 % svetovej produkcie banánov v r. 2018; vývoz Cavendisha asi 16 % svetovej produkcie (raw ch31-cavendish-chatsworth-paxton.txt).
+- en.wiki Cavendish: 47 % produkcie 1998 – 2000; „around 99% of banana exports to developed countries“ (staršie FAO/INIBAP čísla).
+Pre knihu: „asi polovica všetkých banánov sveta a takmer všetky, ktoré sa vyvážajú“. Rozpor 47 % vs. 57 % je rozdiel zdrojov a rokov (Lescot ráta aj varné typy inak) – uviesť „okolo polovice“.
+
+F) Podiel vývozu na produkcii: 19–20 mil. t vývozu z asi 179 mil. t banánov a plantajnov (2022) → asi 11 %; „85% of banana production is for local consumption“ (en.wiki Panama disease).

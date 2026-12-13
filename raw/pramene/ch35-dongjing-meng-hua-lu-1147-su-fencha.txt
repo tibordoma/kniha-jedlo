@@ -1,0 +1,11 @@
+Meng Jüan-lao 孟元老, Tung-ťing meng chua lu 東京夢華錄 („Záznam sna o nádhere Východného hlavného mesta“), 10 zväzkov. Spomienky na Kchaj-feng (Pien-ťing 汴京), hlavné mesto Severných Sungov pred pádom r. 1126/27. Predslov datovaný 1147, prvá tlač 1187 (en.wikipedia „Dongjing Meng Hua Lu“, stiahnuté 2026-12-13).
+Text: Wikisource, „東京夢華錄/卷四“, https://zh.wikisource.org/wiki/東京夢華錄/卷四 (wikitext stiahnutý 2026-12-13), zv. 4, oddiel „食店“ (Jedálne).
+
+„大凡食店，大者謂之『分茶』，則有頭羹、石髓羹、白肉、胡餅、軟羊、...“ = Z jedální sa tie veľké volajú fen-čcha; majú polievky tou-keng, polievky š'-suej, biele [varené] mäso, „barbarské“ placky, mäkkú baraninu...
+„更有插肉、撥刀、炒羊、細物料、棋子、錕飩店。及有素分茶，如寺院齋食也。“
+= Sú aj jedálne s ... praženou baraninou, ..., rezancami „šachové figúrky“ a knedličkami chun-tchun. A sú aj bezmäsité jedálne (su fen-čcha 素分茶), ako pôstne jedlá v kláštoroch.
+→ Najstaršia mne známa zmienka o vegetariánskej jedálni ako o samostatnom druhu podniku (Kchaj-feng pred 1126, zapísané 1147). Menu neuvádza – podrobnosti až Meng-liang lu 1274 (Chang-čou). Zaujímavé: definícia „ako jedlo v kláštoroch“ – vzorom bola kláštorná kuchyňa.
+
+Vedľajšie (len pre zaujímavosť, nie pre kap. 35; kap. 21 o paličkách tento citát ani Sungov nemá – grep 2026-12-13): „舊只用匙，今皆用箸矣。“ = Kedysi sa [v jedálňach] jedlo len lyžicou, teraz všetci jedia paličkami.
+
+Ďalší sungský prameň (z druhej ruky, cez zh.wikipedia „面筋“ → ctext.org, NEOVERENÉ v origináli): Nai-te-weng 耐得翁, Tu-čcheng ťi-šeng 都城紀勝 (predslov 1235, o Lin-ane), oddiel 食店: „素食店賣素簽、頭羹、麵食、乳繭河鯤、脯𤊿、元魚，凡麩、筍、乳、蕈飲食，充齋素筵會之備。“ = Vegetariánske jedálne predávajú bezmäsité závitky, polievky, rezance, „mliečne kokóny“ a „riečnu rybu“, ..., „jüan-rybu“; všetky jedlá z lepku, bambusových výhonkov, mlieka a húb – na zásobenie pôstnych hostín.

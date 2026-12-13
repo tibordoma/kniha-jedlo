@@ -7,7 +7,7 @@
   Bolo to pred takmer osemstotisíc rokmi na severe Jordánskeho údolia, na brehu plytkého jazera, ktoré dnes poznáme pod menom Chula. Z rákosia sa dvíhal dym. Pri malom ohni, obloženom kameňmi z čiernej sopečnej horniny, ktorej je tu všade plno, čupelo niekoľko ľudí. Neboli to ľudia ako my. Mali zrejme mohutné nadočnicové oblúky, nižšie čelo a menší mozog, no stáli vzpriamene, chodili ako my a vyrábali si pästné kliny tak súmerné, že by ich nezahanbil ani zručný kamenár. Do ohňa prikladali konáre olivovníkov a divého viniča. Z jazera vytiahli niekoľko veľkých rýb z príbuzenstva kaprov a položili ich k pahrebe, nie do plameňov. Ryby sa piekli pomaly, kým mäso nezmäklo natoľko, že sa dalo odtrhnúť od kostí.
 ]
 
-Kto presne boli, ako sa dorozumievali a o čom pri ohni premýšľali, sa nikdy nedozvieme. Po rybách z toho večera však zostali drobné hltanové zuby, ktoré sa uložili v bahne na dne jazera. V roku 2022 ich izraelská archeozoologička Irit Zoharová s kolegami z Izraela, Nemecka a Británie vložila do röntgenového prístroja a zistili, že sa kryštály ich skloviny zmenili presne tak, ako sa menia pri teplote 200 až 500 stupňov. Ryby podľa jej tímu neboli spálené ani pohodené do ohňa. Boli upečené @zohar2022.
+Kto presne boli, ako sa dorozumievali a o čom pri ohni premýšľali, sa nikdy nedozvieme. Po rybách z toho večera však zostali drobné hltanové zuby, ktoré sa uložili v bahne na dne jazera. V roku 2022 ich izraelská archeozoologička Irit Zoharová s kolegami z Izraela, Nemecka a Británie vložila do röntgenového prístroja a zistila, že sa kryštály ich skloviny zmenili presne tak, ako sa menia pri teplote 200 až 500 stupňov. Ryby podľa jej tímu neboli spálené ani pohodené do ohňa. Boli upečené @zohar2022.
 
 #figure(
   image("../obrazky/ch01/01-01-chula-ai.jpg", width: 100%),
@@ -21,9 +21,9 @@ Nijaké zviera si jedlo nevarí. Šimpanz žuje surové ovocie, lev trhá surov�
 
 == Jediný druh, ktorý varí: Darwin, šimpanzy a Wranghamova hypotéza
 
-Charles Darwin si význam ohňa uvedomoval. V knihe _Pôvod človeka_, ktorú vydal v roku 1871, vymenúva, čím sa človek povzniesol nad ostatných tvorov: rečou, zbraňami, nástrojmi, pltami na rybolov. A potom pridáva oheň.
+Charles Darwin si význam ohňa uvedomoval. V knihe _Pôvod človeka_, ktorú vydal v roku 1871, vymenúva, čím sa človek povzniesol nad ostatné tvory: rečou, zbraňami, nástrojmi, pltami na rybolov. A potom pridáva oheň.
 
-#z-pramena[Charles Darwin, Pôvod človeka (1871), zv. 1, kap. IV, vlastný preklad, porovnaj @darwin1871][
+#z-pramena[Charles Darwin, _Pôvod človeka_ (1871), zv. 1, kap. IV, vlastný preklad, porovnaj @darwin1871][
   Objavil umenie zakladať oheň, ktorým sa dajú tvrdé a vláknité korene urobiť stráviteľnými a jedovaté korene či byliny neškodnými. Tento posledný objav, pravdepodobne najväčší, aký kedy človek okrem reči urobil, siaha do čias pred úsvitom dejín.
 ]
 
@@ -86,7 +86,7 @@ Podobné je to s bielkovinami. Ich molekuly sú dlhé reťazce, ktoré sú poskl
 Teplo má aj ďalšie účinky, ktoré si človek všimne, až keď mu chýbajú. Zabíja baktérie a parazity, ktorými sa hmýri surové mäso, najmä keď už leží niekoľko dní. Rozkladá niektoré jedy, ktorými sa rastliny bránia, aby ich nikto nezjedol. Surová fazuľa napríklad obsahuje bielkovinu, ktorá vyvoláva prudké zvracanie a hnačky, a dôkladné varenie ju zničí. Preto fazuľu nikto neje surovú a preto Darwin písal o jedovatých koreňoch, ktoré oheň robí neškodnými. A napokon varenie jedlo zmäkčí. Šimpanzy trávia žuvaním vláknitých plodov, listov a stoniek veľkú časť dňa. Človek, ktorý je varené, sa môže venovať niečomu inému, napríklad lovu, výrobe nástrojov alebo rozprávaniu pri ohni.
 
 #ako-to-funguje[
-  *Prečo pečené vonia.* Keď sa kôrka chleba, steak na panvici alebo kávové zrná zahrejú nad zhruba stoštyridsať stupňov, začnú cukry reagovať s aminokyselinami, stavebnými kameňmi bielkovín. Z tejto reakcie, ktorú v roku 1912 opísal francúzsky chemik Louis-Camille Maillard, vznikajú stovky nových látok. Niektoré sú hnedé a dávajú pečenému jeho farbu, iné voňajú a dávajú mu chuť, ktorú surové jedlo nemá. Preto má varené mäso inú chuť ako pečené. Vo vode sa jedlo nezohreje nad sto stupňov, a tak v nej Maillardova reakcia takmer neprebieha. Možno aj preto nám vôňa pečeného tak lahodí: mozog sa naučil, že čo takto vonia, je bezpečné a výživné. S Maillardovou reakciou sa v tejto knihe ešte stretneme pri chlebe, pri pražení kávy aj kakaa.
+  *Prečo pečené vonia.* Keď sa kôrka chleba, steak na panvici alebo kávové zrná zahrejú nad zhruba stoštyridsať stupňov, začnú cukry reagovať s aminokyselinami, stavebnými kameňmi bielkovín. Z tejto reakcie, ktorú v roku 1912 opísal francúzsky chemik Louis-Camille Maillard, vznikajú stovky nových látok. Niektoré sú hnedé a dávajú pečenému jeho farbu, iné voňajú a dávajú mu chuť, ktorú surové jedlo nemá. Preto má varené mäso inú chuť ako pečené. Vo vode sa jedlo nezohreje nad sto stupňov, a tak v nej Maillardova reakcia takmer neprebieha. Možno aj preto nám vôňa pečeného tak lahodí: mozog sa naučil, že čo takto vonia, je bezpečné a výživné. S Maillardovou reakciou sa v tejto knihe ešte stretneme pri indickom prepustenom masle, pri sójovej omáčke aj pri pražení kávy.
 ]
 
 == Drahý mozog a lacné črevo: varenie v evolúcii človeka
@@ -112,17 +112,17 @@ Na úpätí Pavlovských vrchov na južnej Morave, pri dnešnej obci Dolné Věs
 #figure(
   image("../obrazky/ch01/01-06-venusa.jpg", width: 34%),
   placement: auto,
-  caption: [Věstonická Venuša, soška z pálenej hliny vysoká 11~cm, stará asi 29~000 rokov. Patrí Moravskému zemskému múzeu v Brne, snímka je z výstavy v Národnom múzeu v Prahe. Foto: che (CC BY-SA 2.5), Wikimedia Commons],
+  caption: [Věstonická Venuša, soška z pálenej hliny vysoká 11~cm, stará asi 29~000 rokov. Patrí Moravskému zemskému múzeu v Brne, snímka je z výstavy v Národnom múzeu v Prahe. Foto: che (CC~BY-SA~2.5), Wikimedia Commons],
 ) <fig:venusa>
 
-O to väčšie prekvapenie prinieslo datovanie črepov z jaskyne Sien-žen-tung (Xianrendong) v provincii Ťiang-si na juhu Číny. Archeológovia tu kopali už v šesťdesiatych rokoch, no nevedeli presne určiť, aké staré sú najstaršie zlomky hrubých hlinených nádob. V roku 2012 zverejnil tím pekinskej archeologičky Wu Siao-chung (Wu Xiaohong) a jej amerických kolegov výsledky rádiouhlíkového datovania kostí a uhlíkov z vrstiev, v ktorých črepy ležali: boli staré dvadsaťtisíc až devätnásťtisíc rokov @wu2012. Hrnce teda vyrobili ľudia, ktorí nemali polia ani domáce zvieratá. Boli to lovci a zberači a žili v najchladnejšom období poslednej doby ľadovej, keď bolo jedla v prírode málo a každá kalória mala cenu. Na niektorých črepoch zostali stopy po ohni. Autori výskumu sa domnievajú, že nádoby slúžili na varenie, a ak majú pravdu, ľudia v nich mohli vyvárať z kostí tuk a dreň alebo variť škrobovité hľuzy a semená, ktoré sa surové sotva dajú jesť. Niektorí archeológovia síce upozorňujú, že vrstvy v jaskyni sú pomiešané a datovanie nemusí byť také isté, ako sa zdá, no aj podľa opatrnejších odhadov sú najstaršie hrnce sveta východoázijské a staršie ako poľnohospodárstvo kdekoľvek na svete.
+O to väčšie prekvapenie prinieslo datovanie črepov z jaskyne Sien-žen-tung (_Xianrendong_) v provincii Ťiang-si na juhu Číny. Archeológovia tu kopali už v šesťdesiatych rokoch, no nevedeli presne určiť, aké staré sú najstaršie zlomky hrubých hlinených nádob. V roku 2012 zverejnil tím pekinskej archeologičky Wu Siao-chung (_Wu Xiaohong_) a jej amerických kolegov výsledky rádiouhlíkového datovania kostí a uhlíkov z vrstiev, v ktorých črepy ležali: boli staré dvadsaťtisíc až devätnásťtisíc rokov @wu2012. Hrnce teda vyrobili ľudia, ktorí nemali polia ani domáce zvieratá. Boli to lovci a zberači a žili v najchladnejšom období poslednej doby ľadovej, keď bolo jedla v prírode málo a každá kalória mala cenu. Na niektorých črepoch zostali stopy po ohni. Autori výskumu sa domnievajú, že nádoby slúžili na varenie, a ak majú pravdu, ľudia v nich mohli vyvárať z kostí tuk a dreň alebo variť škrobovité hľuzy a semená, ktoré sa surové sotva dajú jesť. Niektorí archeológovia síce upozorňujú, že vrstvy v jaskyni sú pomiešané a datovanie nemusí byť také isté, ako sa zdá, no aj podľa opatrnejších odhadov sú najstaršie hrnce sveta východoázijské a staršie ako poľnohospodárstvo kdekoľvek na svete.
 
 Čo sa v takých hrncoch varilo, dnes vieme aspoň z Japonska, kde ľudia kultúry Džómon vyrábali keramiku od konca doby ľadovej (obrázok~@fig:dzomon). Džómon znamená po japonsky šnúrový vzor, lebo do mokrej hliny vtláčali povrázky. Medzinárodný tím pod vedením Olivera Craiga v roku 2013 preskúmal pripálené zvyšky jedla zo 101 nádob zo 13 nálezísk, starých pätnásťtisíc až dvanásťtisíc rokov @craig2013. Tuky, ktoré sa v nich zachovali, pochádzali prevažne zo sladkovodných a morských rýb a mäkkýšov. Najstaršie hrnce, ktorých obsah poznáme, teda slúžili na varenie rýb. Ten istý pokrm, ktorý pred státisícmi rokov piekli ľudia na brehu jazera Chula, sa teraz dusil vo vode.
 
 #figure(
   image("../obrazky/ch01/01-05-dzomon-misy.jpg", width: 85%),
   placement: auto,
-  caption: [Hlboké misy z raného obdobia kultúry Džómon z náleziska Hinamijama v Jokohame. Na povrchu vidieť vtlačené a ryté pásy. Tokijské národné múzeum. Foto: Ismoon (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Hlboké misy z raného obdobia kultúry Džómon z náleziska Hinamijama v Jokohame. Na povrchu vidieť vtlačené a ryté pásy. Tokijské národné múzeum. Foto: Ismoon (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:dzomon>
 
 Hrniec zmenil varenie možno viac ako čokoľvek po objavení ohňa. Vo vode sa dajú variť semená, ktoré by na pahrebe zhoreli, a polievku či kašu možno dať aj dieťaťu bez zubov a starcovi, ktorý už zuby stratil. Z kostí sa dá vyvariť tuk a z rýb olej. Vo vode sa jedlo nespáli a dá sa doň pridať, čo práve je poruke. Varenie vo vode však malo ešte jeden dôsledok, ktorý sa naplno prejavil až o mnoho tisíc rokov neskôr: v nádobe sa jedlo dalo aj uskladniť, nechať kvasiť a odložiť na horšie časy. Pivo a víno, ku ktorým sa ešte dostaneme, by sa bez nádob sotva zrodili.
@@ -132,7 +132,7 @@ Hrniec zmenil varenie možno viac ako čokoľvek po objavení ohňa. Vo vode sa 
 ]
 
 #na-cestach[
-  V *Bojniciach* sa dá navštíviť Prepoštská jaskyňa s Múzeom praveku priamo v centre mesta, pár krokov od známeho zámku. Na južnej Morave pri *Dolných Věstoniciach* stojí Archeopark Pavlov, moderné múzeum zapustené do zeme priamo na nálezisku lovcov mamutov, a originál Věstonickej Venuše patrí Moravskému zemskému múzeu v *Brne*. V *Tokiu* vystavuje Národné múzeum v parku Ueno bohatú zbierku keramiky Džómon vrátane nádob z najstaršieho obdobia. Jaskyňa *Wonderwerk* leží v Severnom Kapsku v Južnej Afrike, medzi mestečkami Danielskuil a Kuruman.
+  V~*Bojniciach* sa dá navštíviť Prepoštská jaskyňa s Múzeom praveku priamo v centre mesta, pár krokov od známeho zámku. Na južnej Morave pri *Dolných Věstoniciach* stojí Archeopark Pavlov, moderné múzeum zapustené do zeme priamo na nálezisku lovcov mamutov, a originál Věstonickej Venuše patrí Moravskému zemskému múzeu v~*Brne*. V~*Tokiu* vystavuje Národné múzeum v parku Ueno bohatú zbierku keramiky Džómon vrátane nádob z najstaršieho obdobia. Jaskyňa *Wonderwerk* leží v Severnom Kapsku v Južnej Afrike, medzi mestečkami Danielskuil a Kuruman.
 ]
 
 == Chlieb skôr ako pole: Ohalo a Šubajka
@@ -152,8 +152,8 @@ Keby sme sa pozreli na celé dejiny ľudského jedla naraz, uvideli by sme v nic
 
 #zhrnutie[
   - Človek je jediný tvor, ktorý si jedlo varí, a nijaká ľudská spoločnosť nežije len zo surovej potravy. *Darwin* považoval oheň za najväčší objav človeka okrem reči.
-  - Podľa *Wranghamovej hypotézy* sa varenie začalo už s _Homo erectus_ pred asi 1,9 milióna rokov a vysvetľuje menšie zuby, čeľuste a črevá a väčší mozog. Archeologické doklady také staré zatiaľ chýbajú a menšie zuby sa dajú vysvetliť aj kamennými nástrojmi.
-  - Najstarší všeobecne uznávaný doklad ohňa pochádza z jaskyne *Wonderwerk* (asi 1 milión rokov), najstaršie varené jedlo sú zrejme *ryby z Gešer Benot Ja’akov* (asi 780~000 rokov). V Európe sa pravidelný oheň objavuje asi pred 400~000 rokmi a z rovnakej doby je aj zrejme najstarší doklad kresania ohňa z *Barnhamu*.
+  - Podľa *Wranghamovej hypotézy* sa varenie začalo už s~_Homo erectus_ pred asi 1,9 milióna rokov a vysvetľuje menšie zuby, čeľuste a črevá a väčší mozog. Archeologické doklady také staré zatiaľ chýbajú a menšie zuby sa dajú vysvetliť aj kamennými nástrojmi.
+  - Najstarší všeobecne uznávaný doklad ohňa pochádza z jaskyne *Wonderwerk* (asi 1 milión rokov), najstaršie varené jedlo sú zrejme *ryby z Gešer Benot Ja’akov* (asi 780~000 rokov). V Európe sa pravidelný oheň objavuje asi pred 400~000 rokmi a z rovnakej doby je aj zrejme najstarší doklad kresania ohňa z~*Barnhamu*.
   - Teplo *zmazovatí škrob*, *denaturuje bielkoviny*, ničí choroboplodné zárodky a niektoré jedy a jedlo zmäkčí. Z vareného vajca sa strávi asi 91~% bielkovín, zo surového 51~%. *Maillardova reakcia* dáva pečenému farbu a vôňu.
   - Podľa *hypotézy drahých tkanív* si človek „zaplatil“ veľký mozog menším črevom, čo umožnila kvalitná potrava. Ľudia na prísnej surovej strave dnes často trpia podváhou.
   - Hlinu ľudia pálili už pred 29~000 rokmi (*Dolné Věstonice*), najstaršie hrnce sú z jaskyne *Sien-žen-tung* v Číne (asi 20~000 rokov). V hrncoch kultúry Džómon sa varili ryby.

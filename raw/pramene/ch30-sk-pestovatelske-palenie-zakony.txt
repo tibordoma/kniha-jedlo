@@ -1,0 +1,24 @@
+Pestovateľské pálenie a súkromná výroba destilátu na Slovensku – právne predpisy (ku kap. 30). Stiahnuté 2026-12-12.
+(a) Zákon č. 530/2011 Z. z. o spotrebnej dani z alkoholických nápojov, znenie účinné od 1. 1. 2026, Slov-lex: https://static.slov-lex.sk/static/SK/ZZ/2011/530/20260101.html
+(b) Zákon č. 467/2002 Z. z. o výrobe a uvádzaní liehu na trh, znenie účinné od 1. 1. 2023 (najnovšie statické znenie, ktoré som našiel), https://static.slov-lex.sk/static/SK/ZZ/2002/467/20230101.html
+(c) noviny.sk (TV JOJ), 4. 8. 2020: „Domáce pálenie destilátov dostane stopku. Záujemcov je vraj málo“, https://www.noviny.sk/slovensko/546600-domace-palenie-destilatov-dostane-stopku-zaujemcov-je-vraj-malo (cez WebFetch).
+
+-- (a) § 6 ods. 1 – 3 (doslovne)
+§ 6 Sadzba dane (1) Sadzba dane z alkoholického nápoja sa ustanovuje vo výške 1 080 eur. (2) Sadzba dane z alkoholického nápoja, ktorým je lieh, sa na hl a. ustanovuje takto: a) základná sadzba dane je vo výške 138 % sadzby dane uvedenej v odseku 1, b) znížená sadzba dane je vo výške 50 % sadzby dane uvedenej v písmene a). (3) Znížená sadzba dane sa uplatní na alkoholický nápoj, ktorým je lieh vyrobený v a) liehovarníckom závode na pestovateľské pálenie ovocia najviac na množstvo 43 l a. z vyrobeného liehu pre jedného pestovateľa a jeho domácnosť 12 ) na daňovom území (ďalej len „domácnosť“) za jedno výrobné obdobie 13 ) za podmienok podľa tohto zákona, alebo b) daňovom sklade, ktorým je malý samostatný liehovar, za podmienok podľa tohto zákona.
+
+-- (a) § 49 Pestovateľské pálenie ovocia, ods. 12 – 13 (doslovne)
+(12) Ak colný úrad príslušný pre prevádzkovateľa liehovarníckeho závodu na pestovateľské pálenie ovocia zistí, že údaje uvedené v žiadosti o výrobu destilátu 62 ) sú nepravdivé a pre pestovateľa a jeho domácnosť za jedno výrobné obdobie 13 ) bolo vyrobené viac ako 43 l a., a ak sa pri výpočte výšky dane použila znížená sadzba dane, je platiteľom dane pestovateľ. Výška dane sa vypočíta ako súčin rozdielu základnej sadzby dane a zníženej sadzby dane a množstva liehu v l a., ktoré bolo vyrobené nad limit 43 l a. Lehotu na podanie daňového priznania a zaplatenie dane určí colný úrad. (13) Lieh vyrobený v liehovarníckom závode na pestovateľské pálenie ovocia nesmie byť predmetom ďalšieho predaja ani iného uvádzania na trh.
+
+-- (b) § 8 ods. 4 (doslovne)
+(4) Pestovateľom je fyzická osoba, ktorá získa kvas alebo inú surovinu (ovocné víno, hroznové víno) z ovocia.
+
+-- (b) § 10 ods. 1 – 5 Súkromná výroba destilátu (doslovne)
+§ 10 Súkromná výroba destilátu (1) Súkromnú výrobu destilátu môže vykonávať len fyzická osoba, ktorá a) dovŕšila 21 rokov veku, b) nebola odsúdená za trestný čin 24a ) a c) ak bola uznaná vinnou zo spáchania priestupku podľa § 13a ods. 1 alebo 2 alebo priestupku podľa osobitného predpisu, 24b ) od nadobudnutia právoplatnosti rozhodnutia o uložení pokuty uplynuli viac ako tri roky. (2) Súkromnou výrobou destilátu možno vyrobiť destilát obsahujúci menej ako 86 objemových percent etylalkoholu v objeme najviac 25 l a. na fyzickú osobu podľa odseku 1 v kalendárnom roku. Ak ide o viaceré fyzické osoby podľa odseku 1 žijúce v spoločnej domácnosti, objem najviac 25 l a. sa posudzuje pre celú domácnosť spoločne. (3) Súkromnú výrobu destilátu možno vykonávať len v najviac 100-litrovom, na výrobu destilátov vyrobenom a určenom certifikovanom zariadení (ďalej len „destilačné zariadenie“) vo vlastníctve fyzickej osoby podľa odseku 1. (4) Súkromnú výrobu destilátu možno vykonávať len v mieste trvalého pobytu fyzickej osoby podľa odseku 1 alebo v mieste, kde sa nachádza ovocný sad alebo záhrada v užívaní fyzickej osoby podľa odseku 1, ktoré táto osoba užíva z titulu vlastníckeho práva alebo iného práva zakladajúceho právo užívania nehnuteľnosti. Na súkromnú výrobu destilátu je možné použiť výhradne ovocie z vlastnej pestovateľskej činnosti, surovinu pochádzajúcu z ovocia z vlastnej pestovateľskej činnosti alebo med z vlastnej produkcie. (5) Destilát vyrobený súkromnou výrobou destilátu nesmie byť predmetom predaja ani iného uvádzania na trh.
+
+-- Prepočet (rešeršista)
+Základná sadzba liehu = 138 % z 1 080 € = 1 490,40 € za hl a. (14,90 € za liter 100 % alkoholu); znížená = 745,20 € za hl a. 43 l a. zodpovedá 86 l pálenky so 50 % alebo 107,5 l so 40 %.
+
+-- (c) noviny.sk 2020 (WebFetch, citáty)
+Ministerstvo financií sa rozhodlo zrušiť domáce súkromné pálenie, ktoré pred asi rokom a pol presadil Most-Híd. Hovorca Pavol Kirinovič: „Približne 220 eur pričom administratívne náklady a náklady finančnej správy dosiahli sumu asi 9000 eur“; „Do tohto procesu sa zapojilo len 26 domácich výrobcov.“ Paušálna ročná spotrebná daň 135 eur.
+Pozn. rešeršistu: znenie zákona 530/2011 účinné od 1. 1. 2026 stále obsahuje súkromného výrobcu destilátu (§ 4 ods. 1 písm. e) a ustanovenia o jeho evidencii) – zrušenie ohlásené v roku 2020 sa teda zrejme neuskutočnilo; overiť na slov-lex.sk.
+

@@ -1,0 +1,45 @@
+Nicolas Appert, L'art de conserver, pendant plusieurs années, toutes les substances animales et végétales (Paris: Patris et Cie, 1810).
+Prameň: Internet Archive, identifikátor b2153276x (sken Wellcome Library), https://archive.org/details/b2153276x ; OCR text https://archive.org/download/b2153276x/b2153276x_djvu.txt , stiahnuté 2026-12-12. Voľné dielo.
+Pozn.: sken má pred titulom aj patitul „Le livre de tous les ménages, ou l'art de conserver…“ (názov neskorších vydaní 1813, 1831; Barbier 2009 uvádza pod týmto názvom aj vydanie 1810). Titulný list: „Ouvrage soumis au Bureau consultatif des Arts et Manufactures, revêtu de son approbation, et publié sur l'invitation de S. Exc. le Ministre de l'intérieur. Par Appert, Propriétaire à Massy, Département de Seine et Oise, ancien Confiseur et Distillateur, élève de la bouche de la Maison ducale de Christian IV.“ Motto z listu ministra: „J'ai pensé que votre découverte méritait un témoignage particulier de la bienveillance du Gouvernement.“
+Strany podľa tlačených čísel v OCR (rímske v úvode). Pravopis OCR opravený len pri zjavných chybách (ſ, rozdelené slová).
+
+== 1. Princíp (s. 7 – 8) – rámček Z prameňa ==
+„Je dois à mes expériences et surtout à une longue persévérance, de m'être convaincu, 1° que la matière du feu a la propriété à elle seule, non-seulement de changer la combinaison des parties constituantes des productions végétales et animales, mais encore celle, sinon de détruire, au moins d'arrêter pour plusieurs années, l'effet de la tendance naturelle de ces mêmes productions à la décomposition ; 2° que son application d'une manière convenable à toutes ces productions, après les avoir privées le plus rigoureusement possible du contact de l'air, opère la parfaite conservation de ces mêmes productions avec toutes leurs qualités naturelles.
+Avant d'entrer dans les détails d'exécution de mon procédé, je dois dire qu'il consiste principalement ;
+1° A renfermer dans des bouteilles ou bocaux les substances que l'on veut conserver ;
+2° A boucher ces différents vases avec la plus grande attention ; car c'est principalement de l'opération du bouchage que dépend le succès ;
+3° A soumettre ces substances, ainsi renfermées, à l'action de l'eau bouillante d'un bain-marie, pendant plus ou moins de temps, selon leur nature, et de la manière que je l'indiquerai pour chaque espèce de comestible ;
+4° A retirer les bouteilles du bain-marie au temps prescrit.“
+
+Pracovný preklad: „Svojim pokusom, a najmä dlhej vytrvalosti, vďačím za to, že som sa presvedčil, po prvé, že živel ohňa má sám osebe tú vlastnosť, že nielen mení zloženie rastlinných a živočíšnych plodín, ale aj na niekoľko rokov ak nie zničí, tak aspoň zastaví prirodzený sklon týchto plodín k rozkladu; a po druhé, že keď sa naň vhodným spôsobom vystavia, potom čo sa čo najdôkladnejšie zbavia styku so vzduchom, zachovajú sa dokonale so všetkými svojimi prirodzenými vlastnosťami.
+Prv než sa pustím do podrobností, musím povedať, že môj postup spočíva najmä v tom,
+1. uzavrieť do fliaš alebo pohárov látky, ktoré chceme uchovať;
+2. tieto nádoby zazátkovať s najväčšou pozornosťou, lebo úspech závisí predovšetkým od zátkovania;
+3. vystaviť takto uzavreté látky pôsobeniu vriacej vody vo vodnom kúpeli, dlhšie či kratšie podľa ich povahy a tak, ako to uvediem pri každom druhu jedla;
+4. vybrať fľaše z vodného kúpeľa v predpísanom čase.“
+(Pozn.: „la matière du feu“ – teplo chápané ešte ako látka, kalorikum; Appert nevie nič o mikróboch.)
+
+== 2. Predslov (s. vii – viii) ==
+„L'art de conserver pendant plusieurs années, dans toute leur fraîcheur, et avec toutes leurs propriétés naturelles, toutes les substances animales et végétales, n'est plus une de ces découvertes douteuses, prônées seulement par l'intérêt et la cupidité.“
+„Un Ministre éclairé, ardent ami des arts et de l'humanité, après avoir fait vérifier mes procédés par une commission spéciale, a daigné accorder à mes travaux des encouragements qui doubleront mon zèle ; mais la récompense la plus flatteuse qu'il pût m'accorder, c'est l'invitation de rendre publique, par la voie de l'impression, la connaissance de mes procédés, ma découverte pouvant être de la plus grande utilité dans les voyages sur mer, dans les hôpitaux et l'économie domestique.“
+
+== 3. List ministra vnútra (s. ix – xii) – k mýtu o Napoleonovej súťaži ==
+„Le Ministre de l'intérieur, comte de l'Empire, à M. Appert, propriétaire à Massy près Paris. Paris, 30 janvier 1810. Deuxième division, Bureau des Arts et Manufactures.
+Mon Bureau consultatif des Arts et Manufactures m'a rendu compte, Monsieur, de l'examen qu'il a fait de vos procédés pour la conservation des fruits, légumes, viandes, bouillons, lait, etc. ; d'après son rapport on ne saurait douter de la réalité de ces procédés. Comme la conservation des substances animales et végétales peut être de la plus grande utilité dans les voyages sur mer, dans les hôpitaux et l'économie domestique, j'ai pensé que votre découverte méritait un témoignage particulier de la bienveillance du Gouvernement. J'ai en conséquence accueilli la proposition qui m'a été faite par mon bureau consultatif, de vous accorder un encouragement de douze mille francs. En prenant cette décision, j'ai eu en vue, d'abord, de vous décerner la récompense due à ceux qui sont auteurs de procédés utiles ; ensuite de vous indemniser des dépenses que vous avez été obligé de faire, soit pour établir vos ateliers, soit pour vous livrer aux expériences nécessaires pour constater la réalité de vos moyens. […]
+Il m'a paru, Monsieur, qu'il importait de répandre la connaissance de vos procédés […]. Je désire donc que, conformément à la proposition que vous avez faite, vous rédigiez une description exacte et détaillée de ces procédés ; cette description que vous remettrez à mon bureau consultatif des Arts et manufactures, sera imprimée à vos frais, après qu'il l'aura examinée et revue. Vous m'en adresserez ensuite deux cents exemplaires. L'envoi de ces exemplaires étant la seule condition que je mette au paiement des douze mille francs qui vous ont été accordés […]. Signé Montalivet.“
+Pracovný preklad jadra: „…považoval som za správne, aby váš objav dostal osobitný dôkaz priazne vlády. Prijal som preto návrh svojho poradného úradu priznať vám podporu dvanásťtisíc frankov … ako odmenu, ktorá patrí autorom užitočných postupov, a ako náhradu výdavkov na dielne a pokusy. … Jedinou podmienkou vyplatenia je, že mi pošlete dvesto výtlačkov opisu.“
+→ Nikde ani zmienka o súťaži, cene vypísanej Napoleonom alebo armádou: ide o „encouragement“ na návrh úradu a výmenou za zverejnenie. (Montalivet = Jean-Pierre Bachasson, gróf de Montalivet, minister vnútra 1809 – 1814.)
+
+== 4. Posudok komisie (s. xii – xiii), 19. 4. 1810 ==
+Podpísaní: Bardel, Gay-Lussac, Scipion-Perier, Molard – opis je „exact et conforme aux diverses expériences que le Sieur Appert a faites devant eux, par l'ordre de Son Excellence“.
+
+== 5. Skúška v námorníctve, Brest (s. xiii – xiv) ==
+„Copie d'une lettre écrite au général Caffarelli, Préfet maritime à Brest, par le Conseil de santé, sous la date du mois de Brumaire an 12“ [október/november 1803]: „Les comestibles préparés selon le procédé du citoyen Appert, et envoyés en ce port par le ministre de la marine, ont, après un séjour de trois mois sur la rade, présenté l'état suivant : Le bouillon en bouteilles était bon ; le bouillon contenu avec un bouilli, dans un vase particulier, bon aussi, mais faible ; le bouilli lui-même très-mangeable. Les fèves et petits pois, apprêtés…“
+(„Po troch mesiacoch na rejde: vývar vo fľašiach dobrý; … varené mäso celkom jedlé.“)
+
+== 6. Avis de l'éditeur (s. v – vi) ==
+Konzervy „de la fabrique de Massy“ v predaji u vydavateľa na quai Napoléon; „MM. les Amiraux chefs d'escadres, et les Etats-majors qui désireraient s'approvisionner pour des voyages de long cours, sont priés de faire leurs demandes à l'avance.“
+
+== 7. Dielňa (s. 9 a n.) ==
+„Mon laboratoire se compose de quatre pièces ou ateliers. La première meublée d'une batterie de cuisine, de fourneaux …, ainsi que d'une marmite pour les consommés de trente voies de capacité, montée en maçonnerie.“ (OCR „weltes“ – asi „voies“; overiť.)
+Výklad k tabuli: prístroje na zátkovanie – stroj na krútenie drôtu, „mâchoir“ na stláčanie zátok, „casse-bouteille“ (drevený špalok, na ktorom sa zátka vráža paletou).

@@ -1,0 +1,30 @@
+Millennium Seed Bank (Royal Botanic Gardens, Kew; Wakehurst, Ardingly, West Sussex)
+[kew.org vracia 403 aj cez WebFetch – oficiálne stránky Kew sa nedali stiahnuť; údaje z prebratej tlačovej správy Kew a zo správ agentúr]
+
+Prameň A: Tlačová správa Kew k 25. výročiu MSB (2025), prevzatá na webe Cumbria Wildlife Trust, „Kew’s Millennium Seed Bank celebrates 25 years of collaborative plant conservation with partners globally“. URL: https://www.cumbriawildlifetrust.org.uk/node/7760 (stiahnuté 2026-12-13)
+Doslovne:
+„• 279 partners in more than 100 countries join celebration of efforts to bank nearly 2.5 billion seeds from over 40,000 species“
+„The Royal Botanic Gardens, Kew, is proud to celebrate the 25th anniversary of the Millennium Seed Bank (MSB), the world’s largest wild plant seed bank …“
+„Located at Kew’s wild botanic garden in Wakehurst, Sussex, UK, the MSB houses nearly 2.5 billion seeds from over 40,000 species, collected and banked through a huge collaborative effort involving 279 partners from 100 countries. … With 45% of all flowering plants at risk of extinction, its role couldn’t be more important.“
+„Since 2010, the MSB has contributed to over 100 restoration projects in the UK and around the world …“
+„For visitors to the UK, there is an opportunity to visit the MSB at Wakehurst throughout the year, with regular family engagement activities that tell the story of seed banking for a younger audience.“
+„… Kew is also launching a £30m Seed Future Fund …“
+[Údaj 2,4 mld. semien a 40 020 druhov k marcu 2023 podľa vyhľadávača (phys.org/Kew 2023) – phys.org blokuje roboty; v texte použiť „vyše 40 000 druhov, takmer 2,5 miliardy semien (2025)“.]
+
+Prameň B: Reuters cez NBC News, „U.K. wild seed bank hits 10 percent target“, 15. 10. 2009. URL: https://www.nbcnews.com/news/amp/wbna33333328 (stiahnuté 2026-12-13)
+Doslovne:
+„The Millennium Seed Bank Project, run by Kew Gardens … held a ceremony to officially deposit the 24,200th species on Thursday, a pink, wild banana from China.“
+Paul Smith (riaditeľ): „"We've brought it in under budget and on time,"“ … „"Ten percent is just the beginning. We have room here to store approximately two-thirds of the world's plant species so we need to get on with it. Species will become extinct if we don't get some of them,"“
+„The wild banana seed, or musa itinerans, is under threat of extinction in southwest China from agricultural development. It is a vital food source for Asian elephants …“
+„Stored at minus-20 degrees centigrade, so they can last for thousands of years …“
+„… held in the cavernous vaults built to withstand a nuclear explosion.“
+
+Prameň C: Wikipedia (en), „Millennium Seed Bank Partnership“. URL: https://en.wikipedia.org/wiki/Millennium_Seed_Bank_Partnership (stiahnuté 2026-12-13) – len na overenie súvislostí:
+„After being awarded a Millennium Commission grant in 1995, the project commenced in 1996, and is now housed in the Wellcome Trust Millennium Building situated in the grounds of Wakehurst Place, West Sussex.“
+„The Wellcome Trust Millennium Seed Bank building was designed by the firm Stanton Williams and opened by Prince Charles in 2000.“
+„The laboratories and offices are in two wings flanking a wide space open to visitors which houses an exhibition. From here visitors can also view the cleaning and preparation of seeds through windows of the work areas and see the entrance to the underground vaults where the seeds are stored at −20 °C (−4 °F).“
+„In October 2009, it reached its 10% goal … by adding Musa itinerans, a wild banana …“
+Cieľ: „Collect the seeds from 75,000 species of plants by 2020, representing 25% of known flora.“ [cieľ 2020 splnený nebol – 2025 „over 40,000 species“]
+Sušiareň: „… stored at 18°C with a 15% relative humidity …“ (vlastne 15 °C? – NEOVERENÉ, nepoužiť), semená sa röntgenujú a ukladajú pri −20 °C.
+
+Rozdiel oproti Svalbardu (pre text): Svalbard = poistka kópií poľných plodín z génových bánk (−18 °C, nik ho neotvára); MSB = divé rastliny vrátane príbuzných plodín, vlastná pracujúca zbierka (−20 °C), časť pre obnovu krajiny. MSB má na Svalbarde len 25 vzoriek (Seed Portal 2026).

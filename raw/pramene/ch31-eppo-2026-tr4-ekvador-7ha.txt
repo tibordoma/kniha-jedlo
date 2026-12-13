@@ -1,0 +1,8 @@
+EPPO Reporting Service no. 01 – 2026, článok 2026/015: „Fusarium oxysporum f. sp. cubense Tropical race 4 is officially confirmed in Ecuador“
+URL: https://gd.eppo.int/reporting/article-8311
+Stiahnuté: 2026-12-13 (doplnok k ch31-panamska-choroba-tr4.txt, kde chýbala rozloha; overenie nálezu F 31-8 z kontroly časti VI)
+Doslovne:
+In Ecuador, a suspected outbreak of Fusarium oxysporum f. sp. cubense Tropical race 4 (EPPO A2 list) was first reported in September 2025 on a 7-hectare farm producing banana in the province of El Oro (canton of Santa Rosa) (EPPO RS 2025/268). In December 2025, the identity of the pest was officially confirmed by laboratory analysis. Phytosanitary measures have been applied. The Ministry of Agriculture, Livestock and Fisheries of Ecuador has declared that the outbreak is contained, under official control and all other areas of Ecuador remain pest free. The pest status of Fusarium oxysporum f. sp. cubense Tropical race 4 in Ecuador is officially declared as: Present: not widely distributed and under official control.
+Sources: IPPC website. Official Pest Reports – Ecuador (ECU-06/1 of 2025-12-19). Ministerio de Agricultura, Ganadería y Pesca (2025-12-18) Agrocalidad confirma presencia del hongo Foc R4T y activa medidas de control para proteger la producción bananera.
+
+POZNÁMKA: 7 ha je rozloha farmy (podozrenie september 2025, potvrdenie december 2025, kantón Santa Rosa). Druhé ohnisko (júl 2026, susedný pozemok) len podľa FreshFruitPortal v ch31-panamska-choroba-tr4.txt, neoverené.

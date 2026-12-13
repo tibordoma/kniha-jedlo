@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Pivo a chlieb Mezopotámie a Egypta
+= Pivo a chlieb: mzda robotníkov Mezopotámie a Egypta
 
 #uvodna-scena[
   Desiateho dňa druhého zimného mesiaca, v dvadsiatom deviatom roku vlády faraóna Ramesseho~III., odložili muži z osady na západnom brehu Nílu náradie. Boli to kamenári, maliari a sochári, ktorí po celé generácie tesali a zdobili hrobky kráľov v skalnom údolí za vrchmi, a ich osada stála v suchej doline, kam sa voda a jedlo museli nosiť z diaľky. Tentoraz však do práce nešli. Prešli popri piatich strážnych stanovištiach, ktoré chránili cestu do údolia, a kričali, aby ich počuli všetci: „Sme hladní!“ Potom došli k zadnému múru chrámu, ktorý dal asi pred tromi storočiami postaviť faraón Thutmose~III., sadli si do jeho tieňa a čakali. Pisár ich partie, Amennacht, si zobral trstinové pero a všetko zapísal.
@@ -45,7 +45,7 @@ Mezopotámske pivo sa nepodobalo na to, ktoré poznáme dnes. Pisári rozlišova
 
 Varenie piva malo v Mezopotámii vlastnú bohyňu. Volala sa Ninkasi a starobabylonská pieseň na jej počesť, ktorú pisári opisovali okolo roku 1800 pred~n.~l., sa číta ako návod, ako sa pivo varí, hoci nie je isté, či ju tak chápali aj samotní pisári @civil1964. Spievajúci v nej oslovuje bohyňu a opisuje jej prácu krok za krokom, od pečenia pivného chleba až po čapovanie.
 
-#recept-z-pramena(dnes: [Pieseň nehovorí o množstvách ani o čase, no postup je zreteľný: naklíčený jačmeň (slad), pivný chlieb z jačmennej múky, kaša s teplou vodou, chladnutie, kvasenie v nádobe a precedenie. Viacerí pivovarníci sa podľa nej pokúsili pivo znova uvariť a vždy im vznikol kalný, slabý a kyslastý nápoj.])[Hymnus na Ninkasi, výber, vlastný preklad podľa anglického prekladu, porovnaj @etcsl-ninkasi][
+#recept-z-pramena(dnes: [Pieseň nehovorí o množstvách ani o čase, no postup je zreteľný: naklíčený jačmeň (slad), pivný chlieb z jačmennej múky, kaša s teplou vodou, chladnutie, kvasenie v nádobe a precedenie. Viacerí pivovarníci sa podľa nej pokúsili pivo znova uvariť a vždy im vznikol kalný, slabý a kyslastý nápoj.])[_Hymnus na Ninkasi_, výber, vlastný preklad podľa anglického prekladu, porovnaj @etcsl-ninkasi][
   Ty si tá, čo pečie pivný chlieb vo veľkej peci a čo kopí hromady olúpaného zrna. Ty si tá, čo polieva slad prikrytý zemou. Ty si tá, čo máča slad v džbáne: vlny stúpajú, vlny klesajú. Ty si tá, čo rozprestiera uvarenú kašu na veľké trstinové rohože, aby vychladla. Ty kladieš kvasnú kaďu, ktorá príjemne zvučí, na veľkú zbernú kaďu. Ty si tá, čo nalieva precedené pivo zo zbernej kade: je ako nápor Tigrisu a Eufratu.
 ]
 
@@ -61,7 +61,7 @@ Pivný chlieb, ktorý Sumeri volali _bappir_, nebol chlebom na jedenie, ale spô
   caption: [Od jačmeňa k pivu. Pri klíčení si zrno vyrobí enzýmy, ktoré v teplej vode premenia škrob na cukor, a kvasinky z cukru urobia alkohol],
 ) <fig:slad>
 
-Doma a v krčmách varili pivo v Mezopotámii najmä ženy, vo veľkých chrámových pivovaroch aj muži. Krčmárky sa museli riadiť zákonom. Babylonský kráľ Chammurapi, ktorý vládol okolo roku 1750 pred~n.~l., dal vytesať na čadičovú stélu vyše dvesto zákonov a štyri z nich sa týkajú krčiem @king1910. Ak krčmárka nechcela za pivo prijať zrno, ale žiadala striebro, alebo ak nalievala menšiu mieru piva, než za ňu dostala zrna, mali ju hodiť do vody. Ak sa v jej krčme stretávali sprisahanci a ona ich neudala, čakala ju smrť. A ak kňažka, ktorá nežila v kláštore, otvorila krčmu alebo do nej vošla piť pivo, mali ju upáliť. Zákony neprezrádzajú, ako často sa takéto tresty naozaj vykonávali. Prezrádzajú však, že krčma bola miestom, kde sa točili peniaze aj reči, a že pivo bolo dosť dôležité na to, aby sa jeho cena a miera strážili zákonom. Aj najslávnejšia mezopotámska báseň, Epos o Gilgamešovi, má svoju krčmárku. Volá sa Siduri, žije na konci sveta a hrdinovi, ktorý hľadá nesmrteľnosť, radí, aby si radšej naplnil brucho a vo dne v noci sa radoval.
+Doma a v krčmách varili pivo v Mezopotámii najmä ženy, vo veľkých chrámových pivovaroch aj muži. Krčmárky sa museli riadiť zákonom. Babylonský kráľ Chammurapi, ktorý vládol okolo roku 1750 pred~n.~l., dal vytesať na čadičovú stélu vyše dvesto zákonov a štyri z nich sa týkajú krčiem @king1910. Ak krčmárka nechcela za pivo prijať zrno, ale žiadala striebro, alebo ak nalievala menšiu mieru piva, než za ňu dostala zrna, mali ju hodiť do vody. Ak sa v jej krčme stretávali sprisahanci a ona ich neudala, čakala ju smrť. A ak kňažka, ktorá nežila v kláštore, otvorila krčmu alebo do nej vošla piť pivo, mali ju upáliť. Zákony neprezrádzajú, ako často sa takéto tresty naozaj vykonávali. Prezrádzajú však, že krčma bola miestom, kde sa točili peniaze aj reči, a že pivo bolo dosť dôležité na to, aby sa jeho cena a miera strážili zákonom. Aj najslávnejšia mezopotámska báseň, _Epos o Gilgamešovi_, má svoju krčmárku. Volá sa Siduri, žije na konci sveta a hrdinovi, ktorý hľadá nesmrteľnosť, radí, aby si radšej naplnil brucho a vo dne v noci sa radoval.
 
 #vedeli-ste[
   Slovo _pivo_ pochádza zo slovesa _piť_ a v praslovančine znamenalo jednoducho nápoj, to, čo sa pije. Že sa z neho stalo meno pre jeden konkrétny nápoj, hovorí za všetko. Sumeri pre pivo používali slovo _kaš_ a Egypťania _henket_.
@@ -99,9 +99,9 @@ O trinásť storočí neskôr, v čase štrajku v Dér el-Medíne, sa platilo st
 
 == Chlieb a pivo, z ktorých je človek
 
-Pre ľudí v Mezopotámii a Egypte neboli chlieb a pivo len potravou. Boli znakom toho, že človek žije ako človek. Najkrajšie to vyrozprával Epos o Gilgamešovi. Enkidu, divoký muž, ktorého bohovia stvorili v stepi, žije medzi zvieratami, pije s gazelami z napájadla a nepozná ľudí, kým ho nevyhľadá neviestka Šamchat. Šesť dní a sedem nocí s ňou ho od zvierat oddelí, gazely pred ním odrazu utekajú a epos hovorí, že sa jeho myseľ rozšírila. Privedie ho medzi pastierov a tí pred neho položia jedlo, aké jedia ľudia.
+Pre ľudí v Mezopotámii a Egypte neboli chlieb a pivo len potravou. Boli znakom toho, že človek žije ako človek. Najkrajšie to vyrozprával _Epos o Gilgamešovi_. Enkidu, divoký muž, ktorého bohovia stvorili v stepi, žije medzi zvieratami, pije s gazelami z napájadla a nepozná ľudí, kým ho nevyhľadá neviestka Šamchat. Šesť dní a sedem nocí s ňou ho od zvierat oddelí, gazely pred ním odrazu utekajú a epos hovorí, že sa jeho myseľ rozšírila. Privedie ho medzi pastierov a tí pred neho položia jedlo, aké jedia ľudia.
 
-#z-pramena[Epos o Gilgamešovi, tabuľka II, vlastný preklad podľa anglického prekladu M. G. Kovacsovej, porovnaj @kovacs1989][
+#z-pramena[_Epos o Gilgamešovi_, tabuľka II, vlastný preklad podľa anglického prekladu M. G. Kovacsovej, porovnaj @kovacs1989][
   Pastieri pred neho položili jedlo, položili pred neho pivo. Enkidu nevedel nič o tom, ako sa je chlieb, nikto ho nenaučil piť pivo. Šamchat otvorila ústa a povedala Enkiduovi: „Jedz, Enkidu, tak sa žije. Pi pivo, ako je zvykom v krajine.“ Enkidu jedol, kým sa nenasýtil, vypil pivo, sedem džbánov, a srdce sa mu rozjarilo a spieval od radosti a tvár mu žiarila. Umyl si chlpaté telo vodou, natrel sa olejom a stal sa človekom.
 ]
 
@@ -112,7 +112,7 @@ Pre ľudí v Mezopotámii a Egypte neboli chlieb a pivo len potravou. Boli znako
 V Egypte aj v Mezopotámii pil pivo každý, od faraóna po nádenníka, ženy aj deti. Pri hostinách v palácoch a chrámoch sa však nalieval aj iný nápoj, ktorý pre obyčajných ľudí nebol a ktorý si kráľ Tutanchamon vzal so sebou aj do hrobu. Rastlina, z ktorej sa robil, nepochádzala z údolí veľkých riek, ale z hôr Kaukazu.
 
 #na-cestach[
-  Chammurapiho zákonník na čadičovej stéle vystavuje *Louvre* v Paríži. Veľké egyptské múzeum v *Gíze*, ktoré sa celé otvorilo v roku 2025, stojí neďaleko pyramíd, pri ktorých ležia aj mestečko a cintorín ich stavebníkov. Pri *Luxore* na západnom brehu Nílu sa dá navštíviť robotnícka osada Dér el-Medína s hrobkami remeselníkov a kúsok od nej chrám Ramesseho~III. v Medinet Habu. Turínsky papyrus o štrajku patrí Egyptskému múzeu v *Turíne* a model Meketreho pekárne a pivovaru Metropolitnému múzeu umenia v *New Yorku*.
+  Chammurapiho zákonník na čadičovej stéle vystavuje *Louvre* v Paríži. Veľké egyptské múzeum v~*Gíze*, ktoré sa celé otvorilo v roku 2025, stojí neďaleko pyramíd, pri ktorých ležia aj mestečko a cintorín ich stavebníkov. Pri *Luxore* na západnom brehu Nílu sa dá navštíviť robotnícka osada Dér el-Medína s hrobkami remeselníkov a kúsok od nej chrám Ramesseho~III. v Medinet Habu. Turínsky papyrus o štrajku patrí Egyptskému múzeu v~*Turíne* a model Meketreho pekárne a pivovaru Metropolitnému múzeu umenia v~*New Yorku*.
 ]
 
 #na-zamyslenie[
@@ -121,10 +121,10 @@ V Egypte aj v Mezopotámii pil pivo každý, od faraóna po nádenníka, ženy a
 
 #zhrnutie[
   - V Mezopotámii a Egypte boli *chlieb a pivo* mzdou aj obetou. Robotník v Dér el-Medíne dostával mesačne štyri vrecia dvojzrnky a poldruha vreca jačmeňa. Keď prídely neprišli, asi v roku 1157 pred~n.~l. vyhlásili prvý zaznamenaný *štrajk*.
-  - Mezopotámske písmo vzniklo v *Uruku* najmä na účtovanie. Tabuľka s menom *Kušim* zaznamenáva asi 135~000 litrov jačmeňa, zrejme na pivo.
+  - Mezopotámske písmo vzniklo v~*Uruku* najmä na účtovanie. Tabuľka s menom *Kušim* zaznamenáva asi 135~000 litrov jačmeňa, zrejme na pivo.
   - Mezopotámske pivo bolo husté a kalné a pilo sa *slamkou*. *Hymnus na Ninkasi* opisuje jeho varenie. *Chammurapiho zákonník* strážil ceny v krčmách.
   - Pri klíčení zrno vytvorí enzýmy, ktoré menia škrob na cukor. Tak vzniká *slad* a z cukru potom kvasinky robia alkohol.
-  - Egypťania piekli *kysnutý chlieb* z dvojzrnky a pivo varili zo sladu a uvareného zrna, nie z chleba. Najstaršie pivovary sú z *Hierakonpola* (asi 3600 pred~n.~l.) a *Abydosu*.
+  - Egypťania piekli *kysnutý chlieb* z dvojzrnky a pivo varili zo sladu a uvareného zrna, nie z chleba. Najstaršie pivovary sú z~*Hierakonpola* (asi 3600 pred~n.~l.) a~*Abydosu*.
   - Pyramídy nestavali otroci, ale remeselníci a roľníci povinní pracovať pre kráľa, ktorých platili chlebom, pivom a mäsom.
-  - V *Epose o Gilgamešovi* sa divoký Enkidu napokon stane človekom, keď zje chlieb a vypije pivo.
+  - V~*Epose o Gilgamešovi* sa divoký Enkidu napokon stane človekom, keď zje chlieb a vypije pivo.
 ]

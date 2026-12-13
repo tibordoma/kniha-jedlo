@@ -1,0 +1,24 @@
+J. Poore, T. Nemecek, „Reducing food's environmental impacts through producers and consumers“, Science 360 (6392), 2018, s. 987–992, doi:10.1126/science.aaq0216. Abstrakt cez Europe PMC (plný text platený – NEČÍTANÝ).
+Údaje na 100 g bielkovín: Our World in Data (Hannah Ritchie a i.), grafy „Greenhouse gas emissions per 100 grams of protein“ (ghg-per-protein-poore), „Land use per 100 grams of protein“ (land-use-protein-poore), „Freshwater withdrawals per 100 grams of protein“ (water-per-protein-poore); metadáta: „Global average … across different food products“, údaje k r. 2010, aktualizované 2019-10-08.
+URL: https://ourworldindata.org/grapher/ghg-per-protein-poore ; https://ourworldindata.org/grapher/land-use-protein-poore ; https://ourworldindata.org/grapher/water-per-protein-poore
+Stiahnuté 2026-12-13 (CSV + metadata.json).
+
+Abstrakt: „we consolidated data covering five environmental indicators; 38,700 farms; and 1600 processors, packaging types, and retailers. Impact can vary 50-fold among producers of the same product, creating substantial mitigation opportunities.“
+„Most strikingly, impacts of the lowest-impact animal products typically exceed those of vegetable substitutes, providing new evidence for the importance of dietary change.“
+OWID (metadáta): emisie „measured in kilograms of CO₂-equivalents per 100 grams of protein“; GWP100.
+
+Výber (globálny priemer na 100 g bielkovín: kg CO2e / m² pôdy / l sladkej vody):
+hovädzie (mäsový dobytok)  49,89 / 163,60 / 727,8
+hovädzie (dojné stádo)     16,87 / 21,90 / 1375,0
+jahňacie a baranie         19,85 / 184,81 / 900,9
+bravčové                    7,61 / 10,73 / 1109,9
+hydina                      5,70 / 7,06 / 381,1
+syr                        10,82 / 39,76 / 2538,6
+vajcia                      4,21 / 5,65 / 520,6
+tofu                        1,98 / 2,20 / 92,9
+hrach                       0,44 / 3,36 / 178,5
+iné strukoviny              0,84 / 7,27 / 203,5
+arašidy                     1,23 / 3,48 / 707,5
+orechy                      0,26 / 7,94 / 2531,4
+Celé CSV v scratchpade k35/stopa-bielkoviny.csv.
+Pozn.: hovädzie z mäsového stáda má asi 25-krát viac emisií na 100 g bielkovín ako tofu (49,9 : 2,0) a asi 113-krát viac ako hrach. Voda: mäsové hovädzie (728 l) má menšiu spotrebu ako syr, bravčové alebo orechy – voda sa do sporu „mäso vs. rastliny“ hodí len opatrne.

@@ -1,0 +1,17 @@
+Výťahy ku kap. 36, kolo 2 kontroly časti VI (bod A33 – pôvod čísla „75 % stratených odrôd“, ktoré uvádza Seed Savers Exchange). Zostavené 2026-12-13 (curl, UA kniha-jedlo-research/1.0).
+
+Záver: číslo pochádza od FAO. Najstarší výskyt, ktorý som našiel: FAO, Harvesting Nature's Diversity (brožúra k Svetovému dňu výživy 1993). Opakuje ho FAO 2004 (s odkazom na „FAO 1999b“) a tlačová správa FAO z 26. 10. 2010. Metóda sa nikde neuvádza; tlačová správa z roku 2010 výslovne hovorí, že správa o stave genetických zdrojov stratu nevyčísľuje, a FAO 2004 (s odkazom na FAO 1996) priznáva, že sústavných štúdií genetickej erózie je málo. Pôvodnú správu „State of the World's PGRFA“ (1996/1998) som nečítal; či číslo pochádza z nej, sa nepotvrdilo.
+
+== 1) FAO, Harvesting Nature's Diversity, Rím: FAO 1993 (téma Svetového dňa výživy 1993; rok podľa katalógu TAMU a posolstva Jána Pavla II. k 13. Svetovému dňu výživy, 15. 10. 1993). https://www.fao.org/3/V1430E/V1430E04.htm (stiahnuté 2026-12-13) ==
+„Agriculture's vanishing heritage
+FAO estimates that since the beginning of this century about 75 percent of the genetic diversity of agricultural crops has been lost. We are becoming increasingly dependent on fewer and fewer crop varieties and, as a result, a rapidly diminishing gene pool. The primary reason is that commercial, uniform varieties are replacing traditional ones […]“
+V rámčeku FACTS na tej istej strane: „Since the beginning of this century about 75 percent of the genetic diversity of agricultural crops has been lost.“
+
+== 2) FAO, What is Agrobiodiversity? (fact sheet z tréningového manuálu Building on Gender, Agrobiodiversity and Local Knowledge), Rím: FAO 2004. https://www.fao.org/3/y5609e/y5609e02.htm (stiahnuté 2026-12-13) ==
+„[Box 5] 100 YEARS OF AGRICULTURAL CHANGE: SOME TRENDS AND FIGURES RELATED TO AGROBIODIVERSITY
+* Since the 1900s, some 75 percent of plant genetic diversity has been lost as farmers worldwide have left their multiple local varieties and landraces for genetically uniform, high-yielding varieties. […]
+Source: FAO. 1999b“
+„While FAO (1996) states that some indicators of genetic erosion have been developed, few systematic studies of the genetic erosion of crop genetic diversity have been made. Furthermore, in the FAO Country Reports (1996) nearly all countries confirm genetic erosion is taking place and that it is a serious problem.“
+
+== 3) FAO, tlačová správa „Crop biodiversity: use it or lose it“, Rím, 26. 10. 2010 (k Druhej správe o stave svetových rastlinných genetických zdrojov pre výživu a poľnohospodárstvo). https://www.fao.org/newsroom/detail/Crop-biodiversity-use-it-or-lose-it/ (stiahnuté 2026-12-13) ==
+„Although the report does not attempt to quantify biodiversity loss, empirical evidence points to the continued extinction of crop biodiversity whittling away at the diversity of traditional food crops that survived the last century. FAO estimates 75 percent of crop diversity was lost between 1900 and 2000.“

@@ -1,0 +1,63 @@
+Cisár Wu-ti z dynastie Liang (梁武帝, vlastným menom Siao Jen 蕭衍, vládol 502 – 549): Tuan ťiou žou wen 斷酒肉文 („Spis o zrieknutí sa vína a mäsa“), v zbierke Kuang chung-ming ťi 廣弘明集 (Tao-süan, 664), zväzok 26. Taishō Tripiṭaka T52, č. 2103, s. 294b16 – 299c. Text: CBETA, API https://cbdata.dila.edu.tw/stable/juans?work=T2103&juan=26 (stiahnuté 2026-12-13, prevedené na čistý text; odkazy na stranu/stĺpec/riadok Taishō v hranatých zátvorkách).
+Preklady sú vlastné pracovné (podľa čínskeho originálu), nie publikované – pred tlačou ich treba brať ako voľné; mliečne výrazy a niektoré budhistické termíny sú približné.
+
+DATOVANIE: Text sám rok neuvádza, len dni 22., 23. a 29. piateho mesiaca. Hsu Li-chiang 2000 (abstrakt, pozri nižšie) ho kladie do 5. mesiaca roku Tchien-ťien 16 = 517 (to isté populárny článok Huang Fu-cchaj 2012). Iné sekundárne zdroje (z vyhľadávania, nečítané) uvádzajú 518 – 523 alebo 520. Zadanie uvádzalo „523?“ – oporu som nenašiel. → V texte „okolo roku 517“ alebo „v rokoch po 517“, nie presný rok.
+
+== 1. Úvod (s. 294b17) ==
+„弟子蕭衍。敬白諸大德僧尼諸義學僧尼諸寺三官。夫匡正佛法是黑衣人事。迺非弟子白衣所急。但經教亦云。佛法寄囑人王。是以弟子不得無言。今日諸僧尼開意聽受。勿生疑閉內懷忿異。“
+= Učeník Siao Jen s úctou oznamuje všetkým ctihodným mníchom a mníškam, učeným mníchom a mníškam a správcom kláštorov: Napravovať Buddhovo učenie je vecou ľudí v čiernom rúchu [mníchov], nie mňa, učeníka v bielom [laika]. Ale sútry hovoria aj to, že Buddhovo učenie je zverené panovníkom. Preto ja, učeník, nemôžem mlčať. Mnísi a mníšky, otvorte dnes mysle a počúvajte; nepochybujte, nezatvárajte sa a neskrývajte v sebe hnev.
+(Pozn.: cisár sa nazýva „učeník“ 弟子 – pokora, ale zároveň hrozí mocou panovníka.)
+
+== 2. Mnísi horší ako „bludári“ (s. 294b22) ==
+„凡出家人所以異於外道者。正以信因信果信經。... 如是若言。出家人猶嗜飲酒噉食魚肉。是則為行同於外道。而復不及。“
+= Mních sa od stúpencov cudzích učení líši práve tým, že verí v príčinu, v následok a v sútry... Ak teda mnísi ešte stále radi pijú víno a jedia ryby a mäso, konajú ako bludári, ba ani im sa nevyrovnajú.
+(Text potom vymenúva „deväť vecí, v ktorých sa mnísi nevyrovnajú bludárom“ 九不及外道 a „deväť, v ktorých sa nevyrovnajú laikom“ 九不及居家人 – napr. laik, ktorý pije a je mäso, aspoň „nezvracia v kláštore“ 終不吐泄寺舍.)
+
+== 3. Výhovorka „kúpené mäso“ (okolo s. 295a) ==
+„或云肉非己殺猶自得噉。以錢買肉亦復非嫌。如是說者是事不然。“
+= Niektorí hovoria: To mäso som nezabil ja, smiem ho teda jesť; kúpiť mäso za peniaze tiež nie je nič zlé. Kto tak hovorí, nemá pravdu.
+(Pozn.: naráža na staré indické pravidlo „troch čistých mies“ – mních smel jesť mäso, ak nevidel, nepočul ani netušil, že zviera zabili kvôli nemu. Kniha to v kap. 14 opisuje pri Buddhovi – spätný odkaz.) Cisár sa odvoláva na Nirvánovú sútru (涅槃經): „一切肉悉斷及自死者“ = zakázané je všetko mäso, aj zo zvierat, ktoré uhynuli samy.
+
+== 4. Hrozba (s. 297c08) ==
+„弟子當依王法治問。諸僧尼若被如來衣不行如來行。是假名僧。與賊盜不異。... 弟子當令寺官集僧眾鳴揵槌捨戒還俗著在家服。依涅槃經還俗策使。“
+= Ja, učeník, ich budem vyšetrovať a súdiť podľa zákona panovníka. Mnísi a mníšky, ktorí nosia Buddhovo rúcho, ale nežijú, ako žil Buddha, sú mnísi len podľa mena a nelíšia sa od zlodejov... Dám správcom kláštorov zvolať mníchov úderom do gongu; [previnilci] sa zrieknu sľubov, vrátia sa do sveta, oblečú si svetské šaty a podľa Nirvánovej sútry budú ako svetskí ľudia povolaní k prácam.
+Ďalej (s. 297c13 – 16): trestať treba najmä starých a tých, čo majú najviac žiakov: „治一無行小僧。不足以改革物心。治如是一大僧。足以驚動視聽。“ = Potrestať jedného bezvýznamného mníšika nestačí, aby sa zmenilo zmýšľanie; potrestať jedného veľkého mnícha – to zatrasie všetkými.
+
+== 5. Cisárov sľub (s. 298a12) – NAJSILNEJŠÍ CITÁT ==
+„弟子蕭衍從今以去至于道場。若飲酒放逸起諸婬欲。欺誑妄語噉食眾生。乃至飲於乳蜜及以蘇酪。願一切有大力鬼神。先當苦治蕭衍身。然後將付地獄閻羅王與種種苦。乃至眾生皆成佛盡。弟子蕭衍。猶在阿鼻地獄中。“
+= Ja, učeník Siao Jen, odo dneška až po deň osvietenia: ak budem piť víno a oddávať sa nevázanosti, ak vo mne vzplanie žiadostivosť, ak budem klamať a jesť živé bytosti, ba čo len piť mlieko a med alebo jesť maslo a tvaroh, nech ma všetci mocní duchovia najprv potrestajú na tele, potom nech ma vydajú kráľovi pekiel Jen-luovi na všetky muky; a keď sa všetky bytosti stanú buddhami, nech ja, učeník Siao Jen, ostanem ešte v pekle Avíči.
+(Pozn.: 蘇酪 – su a lao, mliečne výrobky (prepúšťané maslo, kyslé mlieko/tvaroh); presný význam nejasný. Cisár sa teda vzdáva aj mlieka a medu – viac než neskoršie čínske budhistické pravidlá, ktoré mlieko dovoľovali. Zaujímavý most k vegánom 1944.)
+
+== 6. Zelenina „studená“, mäso „teplé“ – spor o zdravie (s. 298b12 – 22) ==
+„若有信心宜應自強。有決定心菜食何難。菜蔬魚肉俱是一惑。心若能安便是甘露上味。心若不安便是臭穢下食。“
+= Kto má vieru, nech sa vzchopí. Kto je pevne rozhodnutý, prečo by mu bolo zeleninové jedlo ťažké? Zelenina aj ryby a mäso sú rovnako len klam zmyslov. Ak je myseľ pokojná, je to nektár najvyššej chuti; ak pokojná nie je, je to páchnuce, nízke jedlo.
+„凡不能離魚肉者皆云。菜蔬冷於人虛乏。魚肉溫於人補益。作如是說皆是倒見。今試復粗言。其事不爾。若久食菜人榮衛流通。凡如此人法多患熱。榮衛流通則能飲食。以飲食故氣力充滿。是則菜蔬不冷能有補益。“
+= Všetci, čo sa nevedia vzdať rýb a mäsa, hovoria: zelenina je studená a človeka oslabuje, ryby a mäso sú teplé a posilňujú ho. Kto tak hovorí, vidí veci naruby. Poviem to zhruba: nie je to tak. Kto dlho je zeleninu, tomu dobre prúdi krv a životná sila; takí ľudia skôr trpia horúčavou. Keď krv a sila dobre prúdia, človek má chuť do jedla, a keďže dobre je, je plný sily. Zelenina teda nie je studená a vie posilniť.
+(Pozn.: najstarší „spor o zdravie bezmäsitej stravy“ v knihe – argumenty pre aj proti, ktoré sa o 1400 rokov neskôr vrátia u Kellogga.)
+
+== 7. Zhromaždenie (s. 298c22 – 299a) ==
+„寺官三百六十八人　宿德二十五人　義學五百七十四人　導師三十九人 / 右牒眾僧合一千六人 / 寺官三百六十九人　義學六十八人　導師五人 / 右牒合尼僧四百四十二人 / 并右牒僧尼合一千四百四十八人。並以五月二十二日五更。一唱到鳳莊門。“
+= 368 správcov kláštorov, 25 ctihodných starcov, 574 učených mníchov, 39 kazateľov – spolu 1 006 mníchov; 369 správkýň, 68 učených mníšok, 5 kazateliek – spolu 442 mníšok; dohromady 1 448 mníchov a mníšok. Všetci sa 22. dňa piateho mesiaca o piatej nočnej hliadke [pred svitaním] na jedno zvolanie dostavili k bráne Feng-čuang (鳳莊門).
+„二十三日旦。光宅寺法雲。於華林殿前登東向高座為法師。... 唱大涅槃經四相品四分之一。陳食肉者斷大慈種義。法雲解釋。輿駕親御。地鋪席位於高座之北。... 唱竟又禮拜懺悔。普設中食竟出。“
+= Ráno 23. dňa mních Fa-jün (法雲) z kláštora Kuang-čaj zasadol pred sieňou Chua-lin na vysoký stolec obrátený na východ ako učiteľ... prednášali štvrtinu kapitoly Nirvánovej sútry a vykladali vetu „kto je mäso, preťal semeno veľkého súcitu“ (食肉者斷大慈種). Cisár prišiel osobne a sedel na rohoži na zemi severne od vysokého stolca... Potom sa všetci klaňali a kajali, dostali spoločný poludňajší obed a rozišli sa.
+
+== 8. Spor s majstrami disciplíny, 29. deň (s. 299a10 – b) ==
+„二十三日。會其後諸僧尼。或猶云。律中無斷肉事及懺悔食肉法。其月二十九日。又勅請義學僧一百四十一人義學尼五十七人。於華林華光殿使莊嚴寺法超。...“
+= Po zhromaždení 23. dňa niektorí mnísi a mníšky ešte stále hovorili: V pravidlách disciplíny (vinaja) nie je zákaz mäsa ani spôsob, ako sa z jedenia mäsa kajať. Dňa 29. toho mesiaca dal cisár zvolať 141 učených mníchov a 57 učených mníšok do siene Chua-kuang a [vypočul] troch majstrov disciplíny – Fa-čchaoa, Seng-piena a Pao-tua.
+Výsluch (s. 299b14 – 20):
+„制問僧辯法師。復食肉不。僧辯奉答。昔恒不食肉。中年疾病有時暫開。“
+= Cisár sa spýtal majstra Seng-piena: A jete mäso? Seng-pien odpovedal: Kedysi som ho nikdy nejedol; v strednom veku, keď som bol chorý, som si ho občas dovolil.
+„制問寶度法師。復云何。奉答。本住定林末移光宅。二處不得進肉。若在餘處為疾病亦不免開。問講律時噉肉不奉答。講時必有徒眾。於徒眾中不敢。“
+= Cisár sa spýtal majstra Pao-tua: A vy? Odpovedal: Najprv som býval v kláštore Ting-lin, potom v Kuang-čaj; ani v jednom sa mäso nesmelo. Inde som si ho kvôli chorobe niekedy dovolil. – A keď prednášate o disciplíne, jete mäso? – Keď prednášam, sú pri mne žiaci; pred žiakmi sa neodvážim.
+„問不敢有兩義。為不敢食為不敢不食。“
+= Cisár: „Neodvážim sa“ má dva významy. Neodvážite sa jesť, alebo neodvážite sa nejesť?
+→ KANDIDÁT na Z prameňa (krátky, ľudský, s humorom; cisár vypočúva mníchov ako sudca). Alternatíva k Meng-liang lu.
+
+== Sekundárne: Hsu Li-chiang 2000 (abstrakt, NTU Digital Library of Buddhist Studies, https://buddhism.lib.ntu.edu.tw/en/search/search_detail.jsp?seq=345102, stiahnuté 2026-12-13) ==
+徐立強, 梁武帝制斷酒肉之主張與中國佛教素食文化之關係, magisterská práca, Huafan University, 2000, 128 s. [celú prácu som nečítal]
+„中國佛教素食文化的形成，源於梁武帝之制斷酒肉。而梁武帝的制斷酒肉，剛開始進行的並不順利。如〈斷酒肉文〉所載天監16年5月舉行的二次斷酒肉會議，...部份僧眾就質疑禁斷酒肉沒有律典的依據，因此不接受梁武帝的作法。這二次會議，都因為沒有斷肉律典而沒有成功。“
+= Čínska budhistická vegetariánska kultúra vychádza z toho, že cisár Wu z Liang zakázal víno a mäso. Spočiatku sa mu to nedarilo: na dvoch zhromaždeniach v 5. mesiaci roku Tchien-ťien 16 [517]... časť mníchov namietala, že zákaz nemá oporu v pravidlách disciplíny, a neprijala ho. Obe zhromaždenia boli pre chýbajúci zákaz v disciplíne neúspešné.
+„依天監18年5月梁武帝敕寫的〈出家人受菩薩戒法〉可知，...梁武帝開始積極的推廣《梵網經》菩薩戒。...《梵網經》其實已經含有斷酒肉的規定。梁武帝推廣《梵網經》菩薩戒的努力極為成功，也因此，斷酒肉的規定從此成為中國佛教的特色。“
+= Asi rok nato (5. mesiac Tchien-ťien 18 = 519) začal cisár presadzovať bódhisattvovské sľuby Sútry Brahmovej siete (Fan-wang ťing 梵網經), ktorá zákaz vína a mäsa obsahuje. To sa mu podarilo, a zákaz sa odvtedy stal znakom čínskeho budhizmu.
+Hsu ďalej tvrdí (hypotéza, „筆者推論“), že Fan-wang ťing mohla vzniknúť z cisárovho podnetu (v Číne zložená sútra). Angl. abstrakt: „two meetings held in May 517. 1448 monks attended the first meeting.“
+→ Pre hlas „nevieme/spor“: zákaz neprešiel hneď; uchytil sa cez sútru, ktorej pôvod je sporný.

@@ -1,0 +1,32 @@
+Čchang-e 4: biosféra na odvrátenej strane Mesiaca (január 2019)
+
+Prameň A: Sasha Ingber, NPR, „Cotton Seed Sprouts In China's Lunar Lander“, 15. 1. 2019. URL: https://www.npr.org/2019/01/15/685449027/cotton-seeds-have-sprouted-in-chinas-lunar-lander (stiahnuté 2026-12-13)
+Doslovne:
+„Photos released on Tuesday by Chongqing University, in collaboration with the China National Space Administration, show the small, green shoot from a cotton seed reaching out of a latticed container aboard the probe Chang'e-4 …“
+Obsah biosféry podľa Xinhua: „"the seeds of cotton, rapeseed, potato, and arabidopsis, as well as eggs of the fruit fly and some yeast,"“
+„The biosphere was also equipped with water, soil, air, two small cameras and a heat control system, said Xie Gengxin of Chongqing University, the experiment's lead designer.“
+„On Jan. 3, China became the first country to land a spacecraft on the far side of the moon.“
+„Once Chang'e-4 touched down, the ground control center instructed the probe to water the seeds … Light was channeled into a tube in the canister, allowing a cotton seed to sprout.“
+Liu Hanlong (vedúci experimentu, podľa SCMP): potato seeds and rapeseeds also had sprouted [ROZPOR s IEEE 2019 – „only the cotton produced positive results“]; „"We have given consideration to future survival in space," … "Learning about these plants' growth in a low-gravity environment would allow us to lay the foundation for our future establishment of space base."“
+
+Prameň B: CBC News (Reuters), „Plants sprout on moon for 1st time as part of Chinese space mission“, 15. 1. 2019. URL: https://www.cbc.ca/news/science/change-4-sprouts-1.4978514
+Doslovne: „A photograph taken on Jan. 7 and released on Tuesday by China's National Space Administration showed the seeds sprouting on the far side of the moon.“ [utorok = 15. 1. 2019; fotka zo 7. 1.]
+
+Prameň C: Amy Held, NPR, „China Tried To Grow Cotton On The Moon, But It Didn't Work“, 17. 1. 2019. URL: https://www.npr.org/2019/01/17/686169520/plant-china-mooned-over-dies-couldnt-cotton-to-lunar-environment
+Doslovne:
+„China's state-run Xinhua News Agency announced the news, simply stating: "The experiment has ended."“
+Chongqingská univerzita: „"the first green leaf growing on the moon in human history was successfully realized."“
+„Xie Gengxin of Chongqing University, who designed the experiment, told CNN that the temperature inside the biosphere was bouncing around so much that no life could be sustained and the control team remotely shut down power inside.“ [nepriama reč – doslovný Xieho výrok z CNN nemám]
+„In all, Chongqing University said it sent six organisms to the moon …“
+Xinhua cituje CNSA: „"the organisms will gradually decompose in the totally enclosed canister."“
+Melanie J. Correll (Univ. of Florida): „"[The] plants were not exposed to the extreme environments of the moon."“
+Simon Gilroy (Univ. of Wisconsin): „"It's fantastic to be able to sort of say, yeah, it's a first tiny step down that path."“ … „"How do you become a good gardener in space?"“
+
+Prameň D: Andrew Jones, IEEE Spectrum, „China Grew Two Leaves on the Moon“, 30. 9. 2019 (tlač nov. 2019). URL: https://spectrum.ieee.org/china-grew-these-leaves-on-the-moon
+Doslovne:
+„Cotton, arabidopsis and potato seeds, and fruit-fly eggs and yeast were all aboard the 2.6-kilogram mini biosphere, but only the cotton produced positive results.“
+„That reconstruction has now shown that two cotton leaves had grown—rather than just one as initially thought …“
+„All the species died with the onset of the first lunar night, with no power to protect the canister from temperatures that reached as low as minus 190 degrees Celsius. The cotton leaves were dead within one lunar daytime, or around 14 and a half Earth days.“
+Xie: „“The weight of the Chang'e-4 probe demanded that the weight [of the experiment] can't exceed three kilograms,”“ – pôvodne chceli poslať korytnačku: „“Even though it is very meaningful to choose tortoise, the oxygen inside the payload can only be used for about 20 days for turtles,”“
+
+Časová os pre text: 8. 12. 2018 štart; 3. 1. 2019 pristátie (kráter Von Kármán); 7. 1. fotka klíčka; 15. 1. oznámenie; 16./17. 1. „experiment sa skončil“ (Xinhua). Šesť organizmov: bavlna, repka, zemiak, arábkovka (Arabidopsis), kvasinky, vajíčka octomiliek. Štart 8. 12. 2018 – z všeobecných znalostí, NEOVERENÉ v týchto prameňoch.

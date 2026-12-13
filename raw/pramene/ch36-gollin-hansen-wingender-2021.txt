@@ -1,0 +1,65 @@
+PRAMEŇ: Douglas Gollin, Casper Worm Hansen, Asger Wingender, „Two Blades of Grass: The Impact of the Green Revolution“, Journal of Political Economy 129 (8), 2021, s. 2344–2384. doi:10.1086/714444. Autorský akceptovaný rukopis (4. 2. 2021) z ORA Oxford.
+URL: https://ora.ox.ac.uk/objects/uuid:af4be391-8c20-4517-b2f5-47b9bb1f6f2a/files/srf55z830r ; abstrakt publikovanej verzie: https://ideas.repec.org/a/ucp/jpolec/doi10.1086-714444.html
+Stiahnuté: 2026-12-13 (curl, UA kniha-jedlo-research/1.0). Doslovne.
+
+=== ABSTRAKT (publikovaná verzia JPE, podľa RePEc) ===
+We estimate the impact of the Green Revolution in the developing world by exploiting exogenous heterogeneity in the timing and extent of the benefits derived from high-yielding crop varieties (HYVs). We find that HYVs increased yields by 44% between 1965 and 2010, with further gains coming through reallocation of inputs. Higher yields increased income and reduced population growth. A 10-year delay of the Green Revolution would in 2010 have cost 17% of GDP (gross domestic product) per capita and added 223 million people to the developing-world population. The cumulative GDP loss over 45 years would have been US$83 trillion, corresponding to approximately one year of current global GDP.
+
+=== ÚVOD, rukopis s. 3–4 (doslovne) ===
+year of present-day global GDP. Needless to say, this surpasses the amount of resources that
+went into developing HYVs by several orders of magnitude. The income loss would have
+been much greater had the Green Revolution never happened, perhaps reducing GDP per
+capita in the developing world to 50 percent of its current level, if our estimates are taken at
+face value – although we stress that this number is subject to considerable uncertainty and
+depends on a somewhat implausible counterfactual. Despite these reservations, the results
+of this paper clearly place the Green Revolution among the most important economic events
+in the 20th century.
+We find no evidence that the gains from increased agricultural productivity were offset
+by any Malthusian effects; the increased availability of food does not appear to have been
+eroded by population increases. Instead, we find a negative effect of the Green Revolution on
+fertility. Our estimates suggest that the world would have contained more than 200 million
+additional people in 2010 if the onset of the Green Revolution had been delayed for ten years.
+Lower population growth increased the relative size of the working age population, leading
+to a demographic dividend that accounts for roughly one-fifth of our estimated effect on
+GDP per capita. Our paper also sheds light on a concern, often expressed in the literature,
+that agricultural productivity improvements would pull additional land into agriculture at
+the expense of forests and other environmentally valuable land uses. We find evidence to the
+contrary: in keeping with the “Borlaug hypothesis”, the Green Revolution tended to reduce
+the amount of land devoted to agriculture.2
+A large literature considers the social, economic, and environmental impacts of the Green
+2
+
+Norman Borlaug (1914-2009) was a wheat scientist closely associated with the early years of the Green
+Revolution. Borlaug won the Nobel Peace Prize in 1970 for his work in developing and promoting the Green
+Revolution, most notably through his efforts in wheat breeding. Borlaug argued forcefully that improved
+varieties and higher agricultural productivity would lead to reduced pressure on land resources, as higher
+production would be achieved through intensification rather than extensive expansion of agricultural area.
+This argument was dubbed the “Borlaug hypothesis” by Angelsen et al. (2001, p.3)
+
+=== s. 9 (doslovne) ===
+Borlaug, the lead scientist at the Mexican research center brought seeds of the initial semidwarf wheats to India in 1963. In 1965, two semi-dwarf varieties originating from the Mexican
+program were released in India; more or less concurrently, semi-dwarf varieties were released
+in Pakistan. By 1970, nearly 10 million ha of HYV wheat had been planted in Bangladesh,
+India, Nepal, and Pakistan; by 1977-78, the area planted to HYVs had doubled and accounted
+for approximately two-thirds of the wheat area in those countries (Dalrymple, 1985). This
+differential timing of the arrival of HYVs of wheat in Mexico and India is clearly visible in
+
+=== Záver, s. 35–36 (doslovne) ===
+that the calculations disregard possible treatment heterogeneity across sub-groups, meaning
+that the heterogeneity we uncover in this exercise reflects heterogeneity in the exposure to
+the Green Revolution alone. The results show that the third of countries in our sample with
+the highest exposure to the Green Revolution would have been 58 percent poorer in the
+counterfactual without the Green Revolution, whereas the least affected third would “only”
+be 31 percent poorer. We do not find large differences across income groups, as measured
+by GDP per capita in 1964.
+The Green Revolution is often associated with the 1960s and 1970s, but rather than
+slowing down, the rate of adoption and the number of new HYVs increased in the 1980s,
+1990s, and 2000s. Scattered evidence from sub-Saharan Africa suggests that the HYV
+This is the author’s accepted manuscript without copyediting, formatting, or final corrections. It will be published in its final form in an upcoming issue of
+adoption rate has increased by as much in the 2000s as in the four preceding decades.27
+One reason is that compared to other parts of the world, especially South-East Asia, African
+agriculture is specialized in cassava, sorghum, millet and other crops for which HYVs became
+available relatively late. Our results consequently shed light on the divergence between
+South-East Asia and Africa during the second half of the 20th century.
+
+Motto článku (Swift, Gulliverove cesty): „Whoever makes two ears of corn, or two blades of grass, to grow upon a spot of ground where only one grew before, would deserve better of mankind, and do more essential service to his country, than the whole race of politicians put together.“

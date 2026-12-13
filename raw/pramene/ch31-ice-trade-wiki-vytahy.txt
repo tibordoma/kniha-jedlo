@@ -1,0 +1,33 @@
+Obchod s ľadom – výťahy z Wikipédie a iných webov.
+Stiahnuté 2026-12-12 (action=raw): en.wikipedia „Frederic Tudor“, „Ice trade“, „Nathaniel Jarvis Wyeth“, „Wenham Lake“; de.wikipedia „Natureis“, „Carl von Linde“.
+
+== Frederic Tudor (4. 9. 1783 – 6. 2. 1864), en.wiki ==
+- „In 1806 (aged 23), Tudor bought his first brig, Favorite, to carry ice cut from his father's farm Rockwood in Saugus 1500 mi (2400 km) from Charlestown to Martinique.“ „It left dock on February 10, 1806, to the following report in the Boston Gazette: ‚No joke. A vessel has cleared at the Custom House for Martinique with a cargo of ice. We hope this will not prove a slippery speculation.‘“ (prameň wiki: P. C. F. Smith, Crystal Blocks of Yankee Coldness, 1961; Boston Gazette som neoveril – stránka iceharvestingusa.com blokuje prístup)
+- „Although much of the ice melted during the three-week journey south, he did manage to sell much of what remained on board for a loss of $4,500 overall.“ (Pozn.: populárne verzie hovoria, že ľad na Martiniku nikto nekúpil, lebo ho ľudia nepoznali a nemali kde skladovať; wiki hovorí o predaji so stratou.)
+- 1812 – 1813 dlžnícke väzenie; 1815 ľadovňa v Havane (dvojitý plášť, vnútri 19 × 19 stôp, 16 stôp vysoká, okolo 150 t ľadu); „Pursued by sheriffs to the very wharf“ odplával 1. 11. 1815 do Havany.
+- 1816: pokus doviezť ovocie z Kuby do New Yorku s 15 t ľadu – ovocie zhnilo.
+- Izolácia: piliny, hobliny, ryžové plevy; „Sawdust was also free as a waste product of the lumber industry and insulated ice effectively.“
+- „By 1825 … one supplier, Nathaniel Jarvis Wyeth, harnessed horses to a metal blade to cut ice. Wyeth's ice plow made mass production a reality and allowed Tudor to more than triple his production.“
+- „On May 12, 1833, the brig Tuscany sailed from Boston for Calcutta, its hold filled with 180 tons of ice cut during the winter. When it approached the Ganges in September 1833, many believed the delivery was an elaborate joke, but the ship still had 100 tons of ice upon arrival. Over the next 20 years, Calcutta would become Tudor's most lucrative destination, yielding an estimated $220,000 in profits.“ Ľadovne v Kalkate, Bombaji a Madrase; budova v Madrase je dnes Vivekanandar Illam (Čennaí) – Na cestách.
+- Mladý Tudor a nápad: sestra Emma (list 1839) pripisuje nápad bratovi Williamovi (vtip na večierku); verzia o chorom bratovi Johnovi Henrym je dohad.
+
+== Ice trade, en.wiki ==
+- Ceny: v Havane Tudorov ľad 25 centov za libru, v Georgii 6 – 8 centov; konkurenciu zrážal predajom za 1 cent.
+- Kalkata 1833: partneri Samuel Austin a William Rogers; „the initial net shipment of around a hundred tons … sold successfully. With the ice selling for three pence per pound, the first shipment aboard the Tuscany produced profits of $9,900“; od 1835 pravidelne Kalkata, Madras, Bombaj.
+- Wenham Lake: 1842 Jacob Hittinger (Fresh Pond), 1844 Eric Landor (Wenham Lake) – Wenham Lake Ice Company, sklad na Strande v Londýne; ľad propagovaný ako mimoriadne čistý; podnik nakoniec neuspel („the English chose not to adopt chilled drinks in the same way as North Americans“). Thackeray 1856 (A Little Dinner at Timmins) si z Wenham ice robil posmech. Začiatkom 60. rokov premenovali jazero Oppegård v Nórsku na „Wenham Lake“, aby sa nórsky ľad predával pod americkou značkou.
+- Walden Pond: od 1842 zdroj ľadu (Tudor a iní).
+- 1855: v USA vyše 6 – 7 mil. $ v odvetví, okolo 2 mil. t ľadu v skladoch.
+- „By the 1860s, ice was being used to allow the brewing of the increasingly popular lager beer all year round.“
+- Vývoz z USA vrchol okolo 1870: 65 802 t; do Indie vrchol 1856: 146 000 t (číslo zrejme v short tons; nadsadené? – overiť, Weightman 2003).
+- 1879: domácnosti vo východných mestách spotrebovali 2/3 tony ľadu ročne; v New Yorku 1500 vozov len na rozvoz.
+- Koniec 19. stor.: 90 000 zamestnancov, kapitál 28 mil. $; ľadovne až na 250 000 t; Nórsko 1 mil. t ročne (okolo 1900).
+- 1914 USA: 26 mil. t umelého ľadu oproti 24 mil. t prírodného.
+- Zber: ľad aspoň 18 palcov (46 cm) hrubý, rezalo sa často v noci; Wyeth: konský „plough“ na označovanie a rezanie blokov, 1827 kladkostroj na zdvíhanie blokov do ľadovní; „open winters“ → „ice famines“ (1880, 1890 v USA).
+- 1816 Tudor predával v Charlestone domáce „Little Ice Houses“ (drevené, plechom vyložené, na 3 libry ľadu).
+
+== Nathaniel Jarvis Wyeth (1802 – 1856) ==
+- Bostonský podnikateľ, v 20. rokoch predák firmy, ktorá zbierala ľad na Fresh Pond v Cambridgei, dodávateľ ľadu pre Tudora, vynálezca konského rezača ľadu (1825) a ďalších nástrojov; Dictionary of American Biography (cit. en.wiki): „it was said at his death that practically every implement and device used in the ice business had been invented by Nat Wyeth.“ Známy aj výpravami do Oregonu 1832 a 1834 (Fort Hall).
+
+== de.wiki Natureis / Carl von Linde (pivovary) ==
+- Natureis: „Abnehmer waren im späteren 19. Jahrhundert Brauereien, wenn sie jetzt Untergäriges Bier produzierten, das die Einhaltung niederer Temperaturen erforderte.“ Nórsky ľad do Anglicka, Nemecka a Francúzska; Kragerø centrum; „Noch 1896 war das in Berlin in Häusern, Straßen und Geschäften verkaufte Eis fast ausschließlich Natureis“. Menšie ľadovne (Eiskeller) zanikli až v 50. – 60. rokoch 20. stor.
+- Linde: pivovary „ab 1840 von obergärigem englischen Bier auf untergäriges Lagerbier umgestellt hatten. Das Lagerbier … benötigte aber während des Brauprozesses stabil niedrige Temperaturen. Dabei wirkte sich ein milder Winter 1883/1884 günstig aus: Es kam zu einer Knappheit bei Natureis … Bisherige Vorbehalte der Brauer gegen das Kunsteis schmolzen dahin“ (slovná hračka v origináli). 1890 v prevádzke 625 Lindeho strojov, väčšina v pivovaroch (en.wiki: 747 predaných do 1890 – rozpor).

@@ -1,0 +1,44 @@
+Prameň: zemiak v Írsku pred hladom – výťahy z viacerých prameňov (stiahnuté 2026-12-12).
+
+=== A) RTÉ History, „Why was the potato so important?“ (15. 7. 2020), podľa Atlas of the Great Irish Famine (ed. John Crowley, William J. Smyth, Mike Murphy, Cork University Press 2012) ===
+URL: https://www.rte.ie/history/the-great-irish-famine/2020/0715/1153525-why-was-the-potato-so-important
+- Freeman's Journal 23. 7. 1845: „the poor man's property, the potato crop, was never before so large and at the same time so abundant“.
+- Lord Cloncurry (Mansion House Committee) Peelovi 8. 11. 1845: „The Irish agricultural labourers and their families are calculated to amount to more than four millions of human beings whose only food is the potatoes – whose only drink is water – whose houses are previous [sic, = pervious] to rain – to whom a bed or blanket is a luxury almost unknown, and who are more wretched than any other people in Europe“.
+- Arthur Young (70. roky 18. stor.): strava robotníkov „potatoes, milk and butter“; o plodnosti žien: „for twelve years nineteen in twenty of them breed every second year. Vive la pomme de Terre!“
+- Lazy beds: „A spade was used to dig long parallel trenches about three feet apart. A mixture of manure, seaweed and crushed seashells was placed in between the trenches and seed potatoes inserted into the mixture. They were covered with the surrounding sods of earth and when the shoots appeared, they were covered up again.“ „On hillsides in the west and south of the country, the traces of the ridges today are a poignant reminder“ → Na cestách: stopy lazy beds na svahoch západného Írska.
+- „By the 1830s, three-quarters of the labourers in Ireland existed without regular employment of any kind and one-third of the population depended on the potato for ninety per cent of its food requirements.“
+- Conacre: robotníci pracovali pre farmára určitý počet dní v roku za chatrč a kúsok pôdy.
+- „One acre of lazy beds could produce almost six tonnes of potatoes – enough to feed a family for almost a year.“
+- Lumper: „Once called the 'king of potatoes', the high-quality Irish Apple variety was in decline by the 1830s. It was replaced in the diet of the poor by the nutritious, durable and high-yielding Lumper. This watery but reliable variety was suited to precarious, near subsistence existence and by the 1840s a third of the population, especially in Munster, Connacht and west Leinster, grew nothing but Lumpers.“
+- John Feehan (Atlas): „There were one-quarter of a million acres under potatoes in County Cork alone, much more than the total under all crops combined on the island of Ireland today.“
+- „The average agricultural labourer in the west of Ireland in the 1800s consumed between ten and fourteen pounds of potatoes a day. The women and children had smaller portions.“ (10 – 14 lb = 4,5 – 6,4 kg)
+- „meal months“ / „waiting months“ júl – august medzi starou a novou úrodou; úver od „gombeen men“.
+- Pozor: článok nazýva pleseň „fungal infection“ a tvrdí, že prišla do Belgicka „with a shipment of seed potatoes from the United States“ – to je hypotéza, nie istota.
+
+=== B) Spotreba – porovnanie čísel ===
+- Trevelyan 1848, pozn. 70: „as much as fourteen pounds in a single day“ (6,35 kg) – pozri ch32-trevelyan-1848-irish-crisis.txt.
+- Vanhaute, Paping, Ó Gráda 2006, tab. 1.3: Írsko 2,1 kg na osobu a deň (priemer celej populácie); robotníci ~1,5-násobok.
+- Ó Gráda (EH.net encyclopedia „Ireland's Great Famine“, podľa Bourke 1993): „4 to 5 kilos (9 to 11 pounds) daily per adult male equivalent for most of the year“ – stránka eh.net blokuje automatický prístup (403), citát len cez vyhľadávač, NEOVERENÝ doslovne.
+- D. Moore (Slayers, Saviors… 2000): „four to seven kilograms of potatoes per day, per person“ – populárny prameň, nepoužiť.
+→ Pre knihu: „dospelý robotník zjedol za deň štyri až šesť kíl zemiakov“ (Bourke/Ó Gráda 4–5 kg; Atlas 4,5–6,4 kg; Trevelyan 6,35 kg).
+
+=== C) Wikipedia (stiahnuté 2026-12-12) ===
+„Irish Lumper“ (https://en.wikipedia.org/wiki/Irish_Lumper): Department of Agriculture Írska: Lumper „very old variety, and ... probably well known when first recorded by Dutton (1808) in his Agricultural Survey of County Clare. ... It was described by Andrews (1835) as a 'coarse species' and was recommended by Howden (1837) as stock feed due to its enormous yield.“ Od 2008 ho znova pestuje Michael McKillop (grófstvo Antrim); „wet, nasty, knobbly old potato“; varením skôr „waxy“ než „floury“.
+→ „Od ~1810“: prvý záznam Dutton 1808 (Clare); rozšírenie v 20. – 30. rokoch 19. stor. (Bourke). Klon: zemiaky sa množia hľuzami, všetky Lumpery sú geneticky jedna rastlina (spätne kap. 31 Gros Michel – klon banánu).
+„Conacre“ (https://en.wikipedia.org/wiki/Conacre): „a system of letting land, formerly in small patches or strips, and usually for tillage“; nájom na 11 mesiacov, bez práv k pôde; platba peniazmi, prácou alebo oboma; pôdu vlastník pohnojil, nájom 1840 „between £6 and £14 per acre“; „the labourer who took the land was frequently an indigent speculator who, depending on the weather, either made a profit or faced ruin“.
+„Lazy bed“ (https://en.wikipedia.org/wiki/Lazy_bed): hriadky do 2,5 m so stokami; meno možno z „lazy root“ (prezývka zemiaka); pozorovateľ v Connemare: „term 'Lazybed' would seem to be a misnomer, for, in fact, the system calls for a great deal of labour“.
+„Great Famine (Ireland)“: 1845 24 % fariem 1–5 akrov, 40 % 5–15 akrov; „By 1800, it had become a staple food for one in three Irish people“; asi tretina úrody (5 mil. short tons) išla na krmivo; „over three million Irish people were totally dependent on potatoes for food“; Census Commissioners 1851 napočítali 24 neúrod zemiakov od 1728 („the unreliability of the potato was an accepted fact in Ireland“ – Woodham-Smith).
+Komisia lorda Devona, február 1845: „in many districts their only food is the potato, their only beverage water ... their cabins are seldom a protection against the weather ... a bed or a blanket is a rare luxury ... and nearly in all their pig and a manure heap constitute their only property.“
+
+=== D) Írsko ako vývozca obilia (wiki Great Famine, tabuľka obchodu s obilím, v tis. quarters) ===
+1844: vývoz 2 801, dovoz 150 (prebytok +2 651); 1845: vývoz 3 252, dovoz 147; 1846: vývoz 1 826, dovoz 987; 1847: vývoz 970, dovoz 4 519 (z toho kukurica 3 287) → od 1847 Írsko čistý dovozca. RTÉ/Atlas: „high-quality corn was being grown extensively in Ireland, it was primarily for sale and export to the towns of Industrial Britain“.
+Rok 1782 – 1783: pri nedostatku vláda zakázala vývoz potravín (wiki; Ó Gráda 2015 podľa Dicksona: 1782–4 „an embargo on grain exports“; 1756–7 zákaz pálenia; 1800–01 dovoz ryže a kukurice z USA).
+
+=== E) Ó Gráda, Cormac: „Famine in Ireland, 1300–1900“, UCD Centre for Economic Research WP2015/13 (máj 2015), http://hdl.handle.net/10197/6604 ===
+- „there is now a broad consensus on the approximate death toll of about one million (or nearly one in eight of an entire population). Accounts differ as to how much a greater commitment to saving lives would have achieved, but all view the famine as due to a combination of economic backwardness, an ecological shock, and an inadequate and, many would argue, callous official response.“ (s. 13)
+- Aghadrinagh pri Castlebare: 314 obyvateľov 1841 → 9 v 1851; Toomevara (Tipperary) máj 1849 takmer 600 vysťahovaných.
+- „Public expenditure on the crisis totaled about £10 million. ... Mokyr and others have compared it unfavourably to the totals expended on compensating slave-owners in the West Indies in the 1820s [sic; 1830s] and on the Crimean War of 1854-5. And these comparisons do not take into account that most public expenditure on the famine was intended to be a loan, not a grant.“ (s. 20)
+- Verejné práce: „pursued on an unprecedented scale in wintery weather under conditions that were likely to spread disease, and which discriminated against the young, the aged, and the weak. Workers were often paid on a piece rate basis, and payments were hardly sufficient to sustain life“ (s. 21).
+- Chudobince: zriadené až 1838, „some workhouses had yet to open their doors for inmates when the blight struck“; „the authorities imposed virtually the entire burden of famine relief on the workhouse system in the autumn of 1847“.
+- „The publicly administered soup kitchens that provided food to over one-third of the population at their peak in July 1847 are usually awarded higher marks than the public works or the workhouses ... but questions remain about the nutritional quality of the gruel administered.“ (s. 21–22)
+- Malthus 1808 o Írsku: „although it is quite certain that the population of Ireland cannot continue permanently to increase at its present rate, yet it is as certain that it will not suddenly come to a stop“.

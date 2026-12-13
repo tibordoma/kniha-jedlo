@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Sorgo, jam a africká ryža
+= Sorgo, jam a africká ryža: Afrika ako kolíska polí
 
 #uvodna-scena[
   Záplava začala opadávať. Celé mesiace sa rieka Niger rozlievala do šírky, až sa krajina okolo mesta zmenila na plytké vnútrozemské more, z ktorého vytŕčali len hlinené násypy s okrúhlymi domami. Teraz voda klesala a nad hladinou sa ukázali metliny ryže, ktorá počas záplavy rástla spolu s vodou. Ženy sa vydali na polia v úzkych člnoch vydlabaných z kmeňov. Jedna stála na zádi a odrážala sa tyčou, druhá sa nakláňala cez okraj a železným kosákom odrezávala metliny, ktoré ťažko viseli od zrna, a kládla ich do košíka. Medzi stonkami sa brodili biele volavky. Keď sa ženy s plným člnom vracali k násypu, uvideli pri brehu cudzí čln, väčší ako ich. Muži z neho vynášali na breh kusy medi a kamenné korálky, aké sa v delte nedajú nájsť, lebo v bahne nie je ani kameň, ani ruda. Prišli zo severu, z okraja púšte, a za svoj tovar chceli ryžu.
@@ -35,7 +35,7 @@ Keď sa podnebie asi pred päťtisíc rokmi znovu vysušilo, jazerá zmizli a pa
 
 == Sorgo, perlové proso a fonio: zrná Sahelu
 
-Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou metlinou plnou okrúhlych zŕn, ktorá môže dorásť do výšky niekoľkých metrov. Divé sorgo rastie v savanách od Sudánu po Etiópiu a ľudia ho zbierali odnepamäti. Kedy ho začali pestovať, dlho nikto nevedel, lebo zuhoľnatené zrná sorga sú v Afrike vzácne. Pomohli hrnce. Hrnčiari kultúry, ktorú archeológovia nazývajú podľa náhornej plošiny Butana vo východnom Sudáne, primiešavali do hliny plevy a kúsky klasov, ktoré im zostali po mlátení, a tie v keramike zanechali odtlačky. Keď ich archeobotanici preskúmali pod mikroskopom, našli medzi nimi aj klásky sorga, ktoré sa samy neodlomili. Ľudia teda pestovali sorgo vo východnom Sudáne už najneskôr v štvrtom tisícročí pred~n.~l. a aj tu sa rastlina menila pomaly, celé tisícročia @winchell2017.
+Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou metlinou plnou okrúhlych zŕn, ktorá môže dorásť do výšky niekoľkých metrov (obrázok~@fig:sorgo). Divé sorgo rastie v savanách od Sudánu po Etiópiu a ľudia ho zbierali odnepamäti. Kedy ho začali pestovať, dlho nikto nevedel, lebo zuhoľnatené zrná sorga sú v Afrike vzácne. Pomohli hrnce. Hrnčiari kultúry, ktorú archeológovia nazývajú podľa náhornej plošiny Butana vo východnom Sudáne, primiešavali do hliny plevy a kúsky klasov, ktoré im zostali po mlátení, a tie v keramike zanechali odtlačky. Keď ich archeobotanici preskúmali pod mikroskopom, našli medzi nimi aj klásky sorga, ktoré sa samy neodlomili. Ľudia teda pestovali sorgo vo východnom Sudáne už najneskôr vo štvrtom tisícročí pred~n.~l. a aj tu sa rastlina menila pomaly, celé tisícročia @winchell2017.
 
 #karta-plodiny("Cirok dvojfarebný (sorgo)", "Sorghum bicolor", (
   ([Čeľaď], [lipnicovité (_Poaceae_)]),
@@ -46,13 +46,19 @@ Sorgo, ktorému sa po slovensky hovorí aj cirok, je statná tráva s hustou met
   ([U nás], [pestuje sa ako krmivo a na energiu, kedysi aj metlový cirok]),
 ))
 
+#figure(
+  image("../obrazky/ch04/04-06-sorgo.jpg", width: 60%),
+  placement: auto,
+  caption: [Cirok (sorgo) s metlinou zrna na vrchole stebla. Rastlina pripomína kukuricu, no zrná nesie navrchu. Foto: Daniel Georg Döhne (CC~BY-SA~3.0), Wikimedia Commons],
+) <fig:sorgo>
+
 Sorgo je rastlinou suchých krajov. Ako proso a kukurica patrí medzi trávy, ktoré si pri fotosyntéze oxid uhličitý najprv nahromadia, o čom bola reč pri prose v predchádzajúcej kapitole, a vďaka tomu znesie horúčavu a sucho, pri ktorých by pšenica uschla. Keď je sucho, prestane rásť a počká, a keď príde dážď, pokračuje. Preto sa z Afriky rozšírilo do celého sveta. Asi pred štyritisíc rokmi sa spolu s perlovým prosom a fazuľou čiernookou dostalo cez Arabské more do Indie, kde patrí k najdôležitejším plodinám dodnes, a neskôr sa ho naučili pestovať v Číne aj v Amerike. Dnes je piatou najdôležitejšou obilninou sveta. V Afrike sa z neho varí kaša, pečú placky a najmä pivo. Sorgové pivo, kalné, kyslasté a výživné, ktoré sa pije čerstvé, kým ešte kvasí, varia ženy po celej subsaharskej Afrike, od burkinského dola až po juhoafrické umqombothi. Je to jedlo aj nápoj zároveň a pri spoločných prácach na poli, pri svadbách a pohreboch sa bez neho nezaobíde nijaká slávnosť.
 
 Na západ od Nílu, v suchom Saheli na území dnešného Mali, si ľudia domestikovali perlové proso, inú trávu s dlhými valcovitými klasmi, ktoré pripomínajú sviečky. Perlové proso sa uspokojí s ešte menším množstvom dažďa ako sorgo a rastie aj na piesočnatých pôdach na okraji púšte. Plne domestikované perlové proso sa na severovýchode Mali, v údolí Tilemsi, objavuje v druhej polovici tretieho tisícročia pred~n.~l. a odvtedy je hlavnou potravinou Sahelu. A ešte ďalej na západ, v horách dnešnej Guiney, ľudia pestujú fonio, jedno z najdrobnejších obilí sveta, ktorého zrná sú len o málo väčšie ako zrnká piesku. Fonio dozrie za šesť až osem týždňov, rýchlejšie ako ktorákoľvek iná obilnina, a v mnohých dedinách je prvým jedlom, ktoré po dlhom suchom období dozreje, keď sú zásoby z minulého roka dávno zjedené.
 
 Ako sa z týchto zŕn jedlo, zažil v roku 1352 marocký cestovateľ Ibn Battúta, ktorý prekročil Saharu s karavánou a v meste Walata na južnom okraji púšte dostal od miestneho správcu pohostenie na privítanie.
 
-#z-pramena[Ibn Battúta, Cesty (spísané 1355), vlastný preklad z anglického prekladu, porovnaj @ibnbattuta1929][
+#z-pramena[Ibn Battúta, _Cesty_ (spísané 1355), vlastný preklad z anglického prekladu, porovnaj @ibnbattuta1929][
   Podávali jedlo: trochu rozdrveného prosa, zmiešaného s trochou medu a mlieka, v polovici tekvice, ktorá mala tvar veľkej misy. Pýtal som sa: Kvôli tomuto nás ten černoch pozval? Odpovedali: Áno, a podľa nich je to najvyššia forma pohostinnosti.
 ]
 
@@ -85,27 +91,27 @@ V posledných päťsto rokoch africkú ryžu vytlačila ázijská, ktorú do zá
 #figure(
   image("../obrazky/ch04/04-05-dzenne-mesita.jpg", width: 100%),
   placement: auto,
-  caption: [Veľká mešita v Djenné, najväčšia stavba z nepálenej hliny na svete. Dnešná budova je z roku 1907. Foto: BluesyPete (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Veľká mešita v Djenné, najväčšia stavba z nepálenej hliny na svete. Dnešná budova je z roku 1907. Foto: BluesyPete (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:dzenne>
 
 #na-cestach[
-  Mesto *Djenné* v Mali s Veľkou mešitou, najväčšou stavbou z nepálenej hliny na svete, je od roku 1988 zapísané v zozname svetového dedičstva UNESCO spolu s archeologickým náleziskom Djenné-Djeno. Hlinenú omietku mešity každý rok na jar obnovujú obyvatelia mesta pri veľkej slávnosti a pred mešitou sa každý pondelok koná trh, kam ľudia z delty privážajú ryžu, ryby a zeleninu. Pre bezpečnostnú situáciu v Mali však treba pred cestou sledovať odporúčania ministerstva zahraničných vecí, ktoré cesty do tejto oblasti v posledných rokoch neodporúča. Nálezy z Djenné-Djeno vystavuje Národné múzeum v *Bamaku*.
+  Mesto *Djenné* v Mali s Veľkou mešitou (obrázok~@fig:dzenne), najväčšou stavbou z nepálenej hliny na svete, je od roku 1988 zapísané v zozname svetového dedičstva UNESCO spolu s archeologickým náleziskom Djenné-Djeno. Hlinenú omietku mešity každý rok na jar obnovujú obyvatelia mesta pri veľkej slávnosti a pred mešitou sa každý pondelok koná trh, kam ľudia z delty privážajú ryžu, ryby a zeleninu. Pre bezpečnostnú situáciu v Mali však treba pred cestou sledovať odporúčania ministerstva zahraničných vecí, ktoré cesty do tejto oblasti v posledných rokoch neodporúča. Nálezy z Djenné-Djeno vystavuje Národné múzeum v~*Bamaku*.
 ]
 
 == Jam a palma olejná: plodiny lesa
 
-Na juh od savany, v pásme dažďových lesov pozdĺž Guinejského zálivu, sa obilie nedarí. Je tu priveľa dažďa, pôda je chudobná a zrno by na poli zhnilo. Ľudia tu preto domestikovali iné rastliny. Najdôležitejšou z nich je jam, popínavá rastlina, ktorá v zemi tvorí obrovské škrobovité hľuzy. Niektoré vážia desiatky kilogramov a dajú sa uskladniť štyri až šesť mesiacov, čo je v tropickom podnebí, kde sa väčšina potravín pokazí za pár dní, nesmierna výhoda. Genetici zistili, že pestovaný jam pochádza z druhu, ktorý rastie v lese, a že jeho pestovanie sa šírilo z povodia Nigeru @scarcelli2019. Z okolia Nigeru tak pochádza africká ryža, perlové proso aj jam a táto rieka bola jednou z veľkých kolísok poľnohospodárstva na svete. Západná Afrika dnes dopestuje vyše deväť desatín všetkého jamu na svete a v mnohých krajoch sa každý rok slávi sviatok nového jamu, pri ktorom sa prvé hľuzy novej úrody obetujú predkom a až potom sa smú jesť.
+Na juh od savany, v pásme dažďových lesov pozdĺž Guinejského zálivu, sa obilie nedarí. Je tu priveľa dažďa, pôda je chudobná a zrno by na poli zhnilo. Ľudia tu preto domestikovali iné rastliny. Najdôležitejšou z nich je jam, popínavá rastlina, ktorá v zemi tvorí obrovské škrobovité hľuzy (obrázok~@fig:jam). Niektoré vážia desiatky kilogramov a dajú sa uskladniť štyri až šesť mesiacov, čo je v tropickom podnebí, kde sa väčšina potravín pokazí za pár dní, nesmierna výhoda. Genetici zistili, že pestovaný jam pochádza z druhu, ktorý rastie v lese, a že jeho pestovanie sa šírilo z povodia Nigeru @scarcelli2019. Z okolia Nigeru tak pochádza africká ryža, perlové proso aj jam a táto rieka bola jednou z veľkých kolísok poľnohospodárstva na svete. Západná Afrika dnes dopestuje vyše deväť desatín všetkého jamu na svete a v mnohých krajoch sa každý rok slávi sviatok nového jamu, pri ktorom sa prvé hľuzy novej úrody obetujú predkom a až potom sa smú jesť.
 
 #figure(
   image("../obrazky/ch04/04-04-jam-trh.jpg", width: 70%),
   placement: auto,
-  caption: [Hľuzy jamu na predaj v meste Ilorin v Nigérii. Foto: Bukky658 (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Hľuzy jamu na predaj v meste Ilorin v Nigérii. Foto: Bukky658 (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:jam>
 
 Z lesov západnej Afriky pochádza aj palma olejná. Z dužiny jej plodov sa lisuje červenooranžový palmový olej, ktorý dáva západoafrickým polievkam a omáčkam typickú farbu a chuť, a z jadier olej svetlý. Z kmeňa palmy sa navyše dá získať sladká miazga, ktorá do niekoľkých hodín sama od seba skvasí na palmové víno, najrozšírenejší alkoholický nápoj lesných krajov Afriky. Palmový olej je dnes najvyrábanejším rastlinným olejom sveta. Väčšina z neho však už nepochádza z Afriky, ale z plantáží v Indonézii a Malajzii, ktoré vznikli v 20. storočí na mieste vyklčovaných pralesov. Ako plodiny cestovali z jedného konca sveta na druhý a čo to robilo s krajinou a ľuďmi, ešte uvidíme.
 
 #mytus[
-  *Afrika poľnohospodárstvo len prevzala.* Tento názor prežíval v Európe dlho a súvisel aj s presvedčením, že Afričania sami nič podstatné nevytvorili. Najlepšie ho vyvracia ovocie, ktoré v lete krája celý svet. Melón vodový, u nás dyňa, je africký. Genetici v roku 2021 zistili, že jeho najbližším divým príbuzným je sladký kordofánsky melón zo Sudánu @renner2021, a podlhovasté pruhované melóny sa objavujú už na egyptských hrobových maľbách spred asi 4450 rokov. Z Afriky sa melón dostal do Indie, Číny aj Ameriky, rovnako ako sorgo, ktoré dnes živí stovky miliónov ľudí v Indii, alebo zrejme aj okra, bez ktorej by na juhu USA nebolo polievky gumbo. Aj jej meno pochádza z niektorého z bantuských jazykov.
+  *Afrika poľnohospodárstvo len prevzala.* Tento názor prežíval v Európe dlho a súvisel aj s presvedčením, že Afričania sami nič podstatné nevytvorili. Najlepšie ho vyvracia ovocie, ktoré v lete krája celý svet. Melón vodový, u nás dyňa, je africký. Genetici v roku 2021 zistili, že jeho najbližším divým príbuzným je sladký kordofánsky melón zo Sudánu @renner2021, a podlhovasté pruhované melóny sa objavujú už na egyptských hrobových maľbách spred asi 4450 rokov. Z Afriky sa melón dostal do Indie, Číny aj Ameriky, rovnako ako sorgo, ktoré dnes živí stovky miliónov ľudí v Indii, alebo zrejme aj okra, bez ktorej by na juhu Spojených štátov nebolo polievky gumbo. Aj jej meno pochádza z niektorého z bantuských jazykov.
 ]
 
 == Ryža, ktorú priviezli otroci?
@@ -124,13 +130,13 @@ Na spore o čiernu ryžu vidno, ako ťažko sa píšu dejiny ľudí, ktorí po s
 
 
 #na-zamyslenie[
-  Ako by sa dalo zistiť, čo si zotročení Afričania priniesli do Ameriky, keď o nich písali takmer výlučne tí, ktorí ich kúpili? Ktoré stopy by ste hľadali vy: v slovách, v nástrojoch, v piesňach, alebo v genómoch rastlín?
+  Ako by sa dalo zistiť, čo si zotročení Afričania priniesli do Ameriky, keď o nich písali takmer výlučne tí, ktorí ich kúpili? Ktoré stopy by ste hľadali vy: v slovách, v nástrojoch, v piesňach alebo v genómoch rastlín?
 ]
 
 #zhrnutie[
   - Pred 11~000 až 5000 rokmi bola *Sahara zelená*, s pastvinami a jazerami vrátane obrovského jazera *Mega-Čad*. V Afrike sa najprv *choval dobytok* a až potom pestovali plodiny.
   - *Sorgo* domestikovali vo východnom Sudáne najneskôr v 4. tisícročí pred~n.~l., *perlové proso* v Saheli v 3. tisícročí pred~n.~l. Obe znesú sucho a rozšírili sa až do Indie. Zo sorga sa varí pivo.
-  - *Africká ryža* (_Oryza glaberrima_) pochádza z *vnútrozemskej delty Nigeru*. Najstaršia je z mesta *Djenné-Djeno* (asi 2000 rokov). Niektoré jej odrody rastú spolu so záplavou.
-  - V lesoch západnej Afriky ľudia domestikovali *jam* a *palmu olejnú*. Z Afriky pochádzajú aj fonio, teff, fazuľa čiernooká, melón vodový, zrejme aj okra a z Etiópie kávovník.
+  - *Africká ryža* (_Oryza glaberrima_) pochádza z~*vnútrozemskej delty Nigeru*. Najstaršia je z mesta *Djenné-Djeno* (asi 2000 rokov). Niektoré jej odrody rastú spolu so záplavou.
+  - V lesoch západnej Afriky ľudia domestikovali *jam* a~*palmu olejnú*. Z Afriky pochádzajú aj fonio, teff, fazuľa čiernooká, melón vodový, zrejme aj okra a z Etiópie kávovník.
   - Téza, že pestovanie ryže v Južnej Karolíne priniesli *zotročení Afričania*, je sporná. Isté je, že ryžu tam pestovala ich práca.
 ]

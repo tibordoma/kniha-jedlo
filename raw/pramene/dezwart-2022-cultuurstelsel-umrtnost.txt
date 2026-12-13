@@ -1,0 +1,182 @@
+Pim de Zwart, Daniel Gallardo-Albarrán, Auke Rijpma: The Demographic Effects of Colonialism: Forced Labor and Mortality in Java, 1834–1879. The Journal of Economic History 82, č. 1 (2022), s. 211 – 249, doi:10.1017/S0022050721000577 (Open Access, CC BY 4.0; online 20. 12. 2021). PDF z cambridge.org, stiahnuté 2026-12-12 (pdftotext). Doslovné úryvky so stranami. Ku kap. 24 (Cultuurstelsel, káva).
+---------------------------------------------------------------
+[s. 211, abstrakt]
+                                Pim de Zwart, Daniel Gallardo-Albarrán, and Auke Rijpma
+
+                        We investigate the demographic effects of forced labor under an extractive colonial
+                        regime: the Cultivation System in nineteenth-century Java. Our panel analyses
+                        show that labor demands are strongly positively associated with mortality rates,
+                        likely resulting from malnourishment and unhygienic conditions on plantations
+                        and the spread of infectious diseases. An instrumental variable approach, using
+                        international market prices for coffee and sugar for predicting labor demands,
+                        addresses potential endogeneity concerns. Our estimates suggest that without the
+                        abolition of the Cultivation System average overall mortality in Java would have
+                        been between 10 and 30 percent higher by the late 1870s.
+
+
+[...]
+[s. 212]
+                       This paper deals with one of the most extractive colonial regimes
+                    ever to exist: the Cultivation System that was implemented by the Dutch
+                    colonial government in nineteenth-century Java, Indonesia. The system
+                    was devised in the late 1820s by Governor-General Johannes van den
+                    Bosch “to expand the productive capacity of the colony” (his own words,
+                    cited in Elson [1994, p. 42]). Van den Bosch advanced the argument
+                    that peasants were not induced to offer themselves on the labor market
+                    for competitive wages because in Java land was abundant and agricul-
+                    tural productivity was high (De Zwart and Van Zanden 2015, p. 219).
+                    He proposed a system of forced cultivation of cash crops in which the
+                    colonial government set specific targets for various cash crops that had
+                    to be produced in each residency (the largest administrative unit of the
+                    Dutch East Indies), which then translated into targets at the district and
+                    village levels. Although there were substantial differences in amounts of
+                    crops produced from residency to residency, from district to district, and
+                    even from village to village, it is clear that many villages had to devote a
+                    substantial share of their land and labor to the production of one or more
+                    of the major cash crops, such as sugar, coffee, tea, indigo, or tobacco
+                    (Van Baardewijk 1994, p. 12).
+                       The effects of the Cultivation System on economic and social devel-
+                    opment in nineteenth-century Java is one of the main topics in the histo-
+                    riography of colonial Indonesia. Already in the mid-nineteenth century,
+                    contemporaries claimed that excessive exploitation caused the impov-
+                    erishment of the Javanese. Edouard Douwes Dekker (better known as
+                    Multatuli) is the most famous of these critics, but there were others, such
+                    as the Reverend W. R. van Hoëvell who lamented the destitution of the
+                    Javanese, which he saw as the consequence of this “malformed system”
+                    (cited in Elson [1994, p. 203]). More recently, Booth (1998, 2016) put
+                    forth evidence on per capita rice availability, suggesting stagnation or
+                    decline up to 1870, and concludes that the net effect on Javanese incomes
+                    and living standards was probably negative. Van Zanden (2010) uses
+                    historical national accounting to show that per capita consumption as well
+                    as per capita GDP declined during the heydays of the Cultivation System.
+                    On the other hand, some studies are showing the benign effects of the
+                    Cultivation System, such as increased commercial opportunities and the
+                    creation of a globally competitive sugar industry (Fasseur 1975; Bosma
+                    2013). In a particularly thorough study, Elson (1994, pp. 305–307) writes
+                    that “there is a large stock of countervailing evidence which suggests
+
+
+https://doi.org/10.1017/S0022050721000577 Published online by Cambridge University Press
+[...]
+[s. 213]
+
+                    that the Cultivation System promoted a previously unknown level of
+                    general prosperity among the peasantry.” A key reason for the lack of
+                    consensus on the overall impact of the system is regional variation. In
+                    the words of one eminent historian of colonial Java, Fasseur (1986, p.
+                    150): “one must be extremely careful in making generalizations about the
+                    Cultivation System, as it functioned very differently on the different local
+                    and regional levels.” A recent contribution combines a positive evalua-
+                    tion of the Cultivation System and a geographic disaggregated approach.
+                    Dell and Olken (2020) show that areas located near sugar factories in
+                    the 1850s have higher levels of industrialization, education, and house-
+                    hold consumption than other areas today. The construction of roads
+                    and railroads to transport sugar is put forth as an important channel for
+[...]
+[s. 214]
+                    how forced labor was recruited. The third section presents the data we
+                    gathered to examine the demographic effects of colonial institutions in
+                    Java. The fourth section shows the results and the fifth section concludes.
+
+                                  MOBILIZING LABOR IN THE CULTIVATION SYSTEM
+
+                       The Cultivation System was devised in the late 1820s to bolster Dutch
+                    government revenues by forcing Javanese peasants to grow and deliver
+                    cash crops. In return for the delivery of these crops to the government,
+                    peasants received a certain amount of cash (crop payment, or plantloon)
+                    for their produce. These payments could differ from one place to the next
+                    but were generally well below market value (Fasseur 1975, pp. 20–21).
+                    Furthermore, a significant share of this plantloon returned to the govern-
+                    ment coffers in the form of land tax paid by the peasants (Elson 1994).
+
+[...]
+[s. 215]
+
+                    The Cultivation System was extraordinarily profitable for the Dutch. At
+                    its height in the 1850s, net transfers—known as the batig slot—from
+                    the East Indies amounted to almost 4 percent of Dutch Gross Domestic
+                    Product (GDP) annually and accounted for more than 50 percent of Dutch
+                    government revenue (Van Zanden and Van Riel 2004, p. 180). It is diffi-
+                    cult to compare this figure to gains from other colonies since the system
+                    was unique in the fact that all economic activity in the East Indies was
+                    monopolized by the Dutch state. Yet, if we consider Britain’s favorable
+                    balance of payments with India of about £25 million in 1880 to be an
+                    appropriate indicator of the drain from India (Habib 1984, pp. 17–18),1
+                    this was equal to about 2 percent of British GDP (Bank of England
+                    2018).2 In contrast to the Dutch batig slot, this sum did not flow directly
+                    into British government coffers but also included private returns.3
+                       Forced sugar production is the most well-known element of the
+                    Cultivation System and has featured prominently in the research on the
+                    system (Geertz 1963; Elson 1985; Bosma 2013; Dell and Olken 2020).
+                    Yet, it was only one part of the system, and 7 out of 21 residencies were
+                    not involved in sugar production at all.4 Focusing only on sugar produc-
+                    tion thus leaves out a substantial part of the system. In monetary terms,
+                    sugar was a much smaller part of the system than coffee (Table 1). Other
+                    crops that were introduced as a part of the Cultivation System include
+                    coffee, indigo, tea, pepper, tobacco, and cochineal. Table 1 shows
+                    payments made to peasants for these crops between 1834 and 1879.
+                       From the early 1860s on, the Cultivation System was gradually phased
+                    out, as we can see in Table 1. Pepper cultivation was abolished in 1862,
+                    followed by cloves and nutmeg a year later. Forced cultivation of indigo,
+                    tea, cinnamon, and cochineal was abolished in 1865, and tobacco in
+                    1866. The government only gradually withdrew from sugar production
+                    over a 12-year period that lasted from 1878 to 1890. Coffee was not only
+[...]
+[s. 216 – 217, tabuľka 1 (výňatok) a pokračovanie]
+                                                                                                                                                      Table 1
+                                                                                                              MEAN ANNUAL PAYMENTS (IN 1000S CURRENT GUILDERS) FOR CULTIVATION SYSTEM CROPS, 1834–1917
+                                                                                           Crop                       1830s       1840s         1850s        1860s         1870s        1880s        1890s         1900s        1910s
+                                                                                           Coffee                     3,745       4,839         5,450        8,449       10,026         9,510        4,209        1,776           648
+                                                                                           Sugar                        824       1,867         3,016        4,148        5,004         3,198          612            0             0
+                                                                                           Tea                           42         237           881          950            0             0            0            0             0
+                                                                                           Indigo                       688       1.316           829          825            0             0            0            0             0
+                    consistently the most profitable crop; it was also the last to go: in the
+                    Priangan (in West Java), the last compulsory coffee was delivered to
+                    government warehouses in 1917. Thus, the system as a whole was only
+                    gradually abolished over the long period 1862–1917. Table 1 shows how
+                    the system disappears after the 1870s; as the crop payments for culti-
+                    vation crops declines from over 1 guilder (fl.) per capita to fl. 0.21 on
+                    average in the 1890s, down to fl. 0.03 in the 1910s. The system’s end
+                    has often been dated 1870 when the Agricultural Law was implemented
+                    that opened up the Dutch East Indies for private western enterprises. This
+[...]
+[s. 234]
+                    234               De Zwart, Gallardo-Albarrán, and Rijpma
+
+                       Forced cultivation may have negatively affected the food supply as
+                    too much time spent on producing cash crops could result in neglect
+                    in the production of rice, leading to reduced food availability, causing
+                    undernourishment, famines, and excess mortality (Van Niel 1992, p.
+                    140; Boomgaard 1989, pp. 186–191; Elson 1994, pp. 230–232). Former
+                    Resident of Besuki, H.A. van der Poel (1865, pp. 97–118), wrote that
+                    the general rise in rice prices and increasing scarcity of rice results from
+                    neglect on the part of the peasants due to the increased labor in the
+                    Cultivation System. In the Cultivation Report of 1851, high mortality in
+                    Jepara was also considered to be the result of “excessive cultivation” of
+                    sugar in the years preceding (Fasseur 1975, p. 89). Reduced levels of food
+                    consumption until the 1840s have been observed by Boomgaard (1989,
+                    pp. 96–108) and Van Zanden (2010, p. 166), while Booth (1998, pp.
+                    94–95) shows the decline in rice consumption may have persisted until
+                    1865. Rice trade across Java could, in principle, have alleviated short-
+                    ages. Yet markets were still poorly integrated, and local scarcity could
+                    lead to short-term price fluctuations (Van Zanden 2004). Furthermore,
+                    low crop payments combined with relatively high land taxes could
+                    leave peasants short of cash. This lack of purchasing power resulted in
+                    famine in Cirebon and Semarang in the 1840s (Hugenholtz 1986, pp.
+                    161–165). Our analyses, however, show no significant negative relation-
+                    ship between rice prices and crude death rates,29 possibly because annual
+                    price series do not capture the potentially significant seasonal fluctua-
+[...]
+[s. 238]
+                    demand more labor from high-mortality areas. Though possible, qualita-
+                    tive contemporary evidence suggests this was unlikely to be a consistent
+                    pattern across residencies and over time because such deliberate poli-
+                    cies could lead to high mortality that would harm the colonial official’s
+                    careers. Reports about famines and other disasters generally appeared
+                    long after the facts, as local administrators feared for their careers if they
+                    reported such doom in their regions. Many reports, therefore, tended to
+                    depict thriving societies and content peasants (Fasseur 1975, p. 46). For
+                    example, the Resident of Semarang A. A. Buykes reported in January
+                    1850 that any news about famine in his residency was “wildly exag-
+                    gerated and completely untrue” (cited in Fasseur 1975, p. 87). On the
+                    other hand, Dutch officials may have demanded more labor from low-

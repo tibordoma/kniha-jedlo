@@ -80,7 +80,7 @@ Kryštáliky, ktoré Ikeda vyvaril z kombu, boli glutaman, ten istý, ktorý sa 
 Ikeda tušil, že glutaman nebude jediný. Jeho žiak Kodama Šintaró našiel v roku 1913 v hoblinách kacuobuši ďalšiu látku s rovnakou chuťou, inozinan, a o pol storočia neskôr chemik Kuninaka Akira podobnú látku v hubách šiitake. Kuninaka si všimol aj to, čo sa deje, keď sa dve také látky stretnú: glutaman s inozinanom chutí oveľa silnejšie, než by zodpovedalo súčtu oboch @umami-wiki. Riasa a ryba v jednom hrnci teda nie sú náhodná dvojica. Každá prináša do dáši inú polovicu tej istej chuti.
 
 #mytus[
-  *Glutaman sodný škodí zdraviu a spôsobuje „syndróm čínskej reštaurácie“.* Strach z glutamanu sa začal v apríli 1968, keď lekár Robert Ho Man Kwok napísal do časopisu _New England Journal of Medicine_ list, v ktorom sa sťažoval, že po jedle v čínskych reštauráciách v USA cíti necitlivosť v zátylku, slabosť a búšenie srdca, a ako jednu z možných príčin uviedol glutaman @glutamat-wiki. Názov „syndróm čínskej reštaurácie“ sa uchytil rýchlejšie ako akýkoľvek dôkaz. Keď však vedci v roku 2000 podávali glutaman a placebo stotridsiatim ľuďom, ktorí o sebe tvrdili, že sú naň citliví, a ani oni, ani výskumníci nevedeli, kto čo dostal, na všetky štyri podania reagovali len dvaja z nich. Reakcia sa nedala zopakovať @msg-wiki. Americký úrad pre potraviny a liečivá aj ďalšie úrady pokladajú glutaman v bežných množstvách za bezpečný. Paradajky majú v sto gramoch asi 140 miligramov voľného glutamanu, parmezán asi 1200 a materské mlieko viac ako kravské @glutamat-wiki. Viacerí historici dnes pripisujú strach z „čínskeho“ glutamanu skôr nedôvere k cudzej kuchyni ako chemickým faktom.
+  *Glutaman sodný škodí zdraviu a spôsobuje „syndróm čínskej reštaurácie“.* Strach z glutamanu sa začal v apríli 1968, keď lekár Robert Ho Man Kwok napísal do časopisu _New England Journal of Medicine_ list, v ktorom sa sťažoval, že po jedle v čínskych reštauráciách v Spojených štátoch cíti necitlivosť v zátylku, slabosť a búšenie srdca, a ako jednu z možných príčin uviedol glutaman @glutamat-wiki. Názov „syndróm čínskej reštaurácie“ sa uchytil rýchlejšie ako akýkoľvek dôkaz. Keď však vedci v roku 2000 podávali glutaman a placebo stotridsiatim ľuďom, ktorí o sebe tvrdili, že sú naň citliví, a ani oni, ani výskumníci nevedeli, kto čo dostal, na všetky štyri podania reagovali len dvaja z nich. Reakcia sa nedala zopakovať @msg-wiki. Americký úrad pre potraviny a liečivá aj ďalšie úrady pokladajú glutaman v bežných množstvách za bezpečný. Paradajky majú v sto gramoch asi 140 miligramov voľného glutamanu, parmezán asi 1200 a materské mlieko viac ako kravské @glutamat-wiki. Viacerí historici dnes pripisujú strach z „čínskeho“ glutamanu skôr nedôvere k cudzej kuchyni ako chemickým faktom.
 ]
 
 Na Západe Ikedovi dlho neverili. Umami tam pokladali za japonskú zvláštnosť, za slanú chuť s trochou vône, a vedeckým termínom sa stalo až na medzinárodnom sympóziu na Havaji v roku 1985. Rozhodnúť to mohol len jazyk sám. V roku 2000 opísali vedci z univerzity v Miami na jazyku bunky s receptormi, ktoré reagujú práve na glutaman @umami-wiki. Umami nebolo japonskou zvláštnosťou. Japonská kuchyňa, ktorej chýbalo mäso, ho len hľadala vytrvalejšie ako ostatné.
@@ -90,7 +90,7 @@ Na Západe Ikedovi dlho neverili. Umami tam pokladali za japonskú zvláštnosť
 ]
 
 #na-cestach[
-  V *Kjóte* sa v budhistických kláštoroch, napríklad v zenových chrámoch v Arašijame, dá ochutnať šódžin rjóri. Pri jazere *Biwa* sa v reštauráciách a obchodoch predáva funazuši. V *Ósake* sú obchody, ktoré sa kombu venujú stáročia, a v *Tokiu* sa na rybom trhu Tojosu dražia tuniaky. Firma *Adžinomoto* má v Kawasaki pri Tokiu návštevnícke centrum o umami.
+  V~*Kjóte* sa v budhistických kláštoroch, napríklad v zenových chrámoch v Arašijame, dá ochutnať šódžin rjóri. Pri jazere *Biwa* sa v reštauráciách a obchodoch predáva funazuši. V~*Ósake* sú obchody, ktoré sa kombu venujú stáročia, a v~*Tokiu* sa na rybom trhu Tojosu dražia tuniaky. Firma *Adžinomoto* má v Kawasaki pri Tokiu návštevnícke centrum o umami.
 ]
 
 #na-zamyslenie[
@@ -100,8 +100,8 @@ Na Západe Ikedovi dlho neverili. Umami tam pokladali za japonskú zvláštnosť
 #zhrnutie[
   - *Ikeda Kikunae* v rokoch 1907 – 1908 vyvaril z riasy kombu *glutaman* a chuť nazval *umami*. V roku 1909 sa začalo predávať *Adžinomoto*.
   - Edikt cisára *Temmu* (675) zakázal jesť mäso hovädzieho dobytka, koní, psov, opíc a kúr, nie zverinu. Neskôr sa mäso stalo aj šintoistickou *nečistotou*. Zákaz skončil, keď cisár *Meidži* v roku *1872* jedol hovädzie.
-  - *Ryža* bola v Japonsku mierou bohatstva. V období Edo sa úroda a platy počítali v *koku*.
+  - *Ryža* bola v Japonsku mierou bohatstva. V období Edo sa úroda a platy počítali v~*koku*.
   - Plnosť chuti dáva japonským jedlám *dáši* z riasy *kombu* a sušenej ryby *kacuobuši*. Kombu sa cez Sacumu a Rjúkjú pašovala až do Číny.
   - *Suši* bolo pôvodne ryba kvasená v ryži (funazuši). V Ede sa z neho stalo rýchle jedlo z ryže s octom a čerstvej ryby.
-  - Strach z *glutamanu sodného* sa nepotvrdil v slepých pokusoch. Receptory pre umami na jazyku vedci opísali v roku 2000.
+  - Strach z~*glutamanu sodného* sa nepotvrdil v slepých pokusoch. Receptory pre umami na jazyku vedci opísali v roku 2000.
 ]

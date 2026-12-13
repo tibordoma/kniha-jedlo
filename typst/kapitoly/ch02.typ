@@ -28,6 +28,12 @@ V predchádzajúcej kapitole sme videli, že ľudia drvili zrno divých tráv na
 
 Kraj, kde Harlan zbieral divú jednozrnku, leží na severnom okraji oblúka úrodných krajín, ktorý sa tiahne od Jordánskeho údolia cez juhovýchodné Turecko až k horám na hranici Iraku a Iránu (mapa~@map:polmesiac). Rastú tu divé predchodkyne pšenice a jačmeňa, šošovice, hrachu a cíceru a na jar, po zimných dažďoch, sa svahy na niekoľko týždňov zazelenajú a potom zozlátnu. Pred jedenástimi až dvanástimi tisícmi rokmi tu žili ľudia, ktorí už nekočovali tak ako ich predkovia. Stavali si okrúhle kamenné obydlia, kopali jamy na zásoby a používali ťažké mlynské kamene, ktoré sa nedali nosiť so sebou. Zrno divých tráv bolo pre nich, popri gazelách a divých plodoch, jednou z najdôležitejších potravín.
 
+#mapa(
+  image("../obrazky/ch02/02-05-mapa-polmesiac.svg", width: 100%),
+  [Úrodný polmesiac s najstaršími roľníckymi osadami a približná cesta, ktorou sa poľnohospodárstvo šírilo z Anatólie do Európy až na územie dnešného Slovenska. Natural Earth],
+  placement: auto,
+) <map:polmesiac>
+
 #pojem-box("Úrodný polmesiac")[
   Pomenovanie pre oblúk úrodných krajín na Blízkom východe, ktorý na mape pripomína kosáčik mesiaca: od Izraela, Palestíny a Jordánska cez západnú Sýriu a juhovýchodné Turecko po severný Irak a pohorie Zagros na západe Iránu. Pojem rozšíril americký egyptológ James Henry Breasted v učebnici dejín z roku 1916. Púšť v strede oblúka, ktorú mesiac obopína, je na poľnohospodárstvo príliš suchá, kým na svahoch hôr okolo nej padá dosť dažďa, aby tu rástlo obilie bez zavlažovania. Práve tu domestikovali prvé plodiny západnej časti Starého sveta.
 ]
@@ -82,15 +88,9 @@ Keď však japonský botanik Ken-ichi Tanno a britský archeobotanik George Will
 
 Kde sa to stalo, sa dá zistiť aj bez kopania. Nemecký genetik Manfred Heun v roku 1997 porovnal dedičný materiál stoviek rastlín pestovanej a divej jednozrnky z celého Blízkeho východu @heun1997. Pestovanej jednozrnke boli najpodobnejšie divé rastliny z jediného pohoria: z Karadže, teda práve z miesta, kde Harlan o tridsať rokov skôr kosil divé porasty. V jej blízkosti ležia aj približne desaťtisíc rokov staré osady, v ktorých sa našla jedna z najstarších pestovaných jednozrniek. Neskoršie výskumy síce ukázali, že pri iných plodinách bol obraz zložitejší a že ľudia ich domestikovali na viacerých miestach Úrodného polmesiaca naraz, no pre jednozrnku zostáva Karadža najlepším kandidátom.
 
-#mapa(
-  image("../obrazky/ch02/02-05-mapa-polmesiac.svg", width: 100%),
-  [Úrodný polmesiac s najstaršími roľníckymi osadami a približná cesta, ktorou sa poľnohospodárstvo šírilo z Anatólie do Európy až na územie dnešného Slovenska. Natural Earth],
-  placement: auto,
-) <map:polmesiac>
-
 == Göbekli Tepe: chrám pred poľom?
 
-Necelých sto kilometrov od Karadže, na vrchole kopca nad dnešným mestom Šanlıurfa, leží nálezisko, ktoré od deväťdesiatych rokov 20. storočia prevracia predstavy o tom, ako sa ľudia stali roľníkmi. Archeológovia z Istanbulu a Chicaga si ho všimli už v šesťdesiatych rokoch, no považovali ho za stredoveký cintorín. Až nemecký archeológ Klaus Schmidt v roku 1994 pochopil, že kamenné bloky vytŕčajúce zo zeme sú vrcholy obrovských pilierov. Keď ich začal odkrývať, našiel kruhové stavby s kamennými stĺpmi v tvare písmena T, vysokými až päť a pol metra. Na pilieroch boli vytesané líšky, diviaky, hady, škorpióny a supy a niektoré mali ruky s dlaňami zloženými na bruchu, akoby to boli kamenné bytosti. Najstaršie z nich postavili asi v roku 9500 pred~n.~l., teda v čase, keď na Blízkom východe ešte nikto nepestoval domestikované obilie.
+Necelých sto kilometrov od Karadže, na vrchole kopca nad dnešným mestom Šanlıurfa, leží nálezisko, ktoré od deväťdesiatych rokov 20. storočia prevracia predstavy o tom, ako sa ľudia stali roľníkmi. Archeológovia z Istanbulu a Chicaga si ho všimli už v šesťdesiatych rokoch, no považovali ho za stredoveký cintorín. Až nemecký archeológ Klaus Schmidt v roku 1994 pochopil, že kamenné bloky vytŕčajúce zo zeme sú vrcholy obrovských pilierov. Keď ich začal odkrývať, našiel kruhové stavby s kamennými stĺpmi v tvare písmena T, vysokými až päť a pol metra (obrázok~@fig:gobekli). Na pilieroch boli vytesané líšky, diviaky, hady, škorpióny a supy a niektoré mali ruky s dlaňami zloženými na bruchu, akoby to boli kamenné bytosti. Najstaršie z nich postavili asi v roku 9500 pred~n.~l., teda v čase, keď na Blízkom východe ešte nikto nepestoval domestikované obilie.
 
 #osobnost("Klaus Schmidt (1953 – 2014)")[
   Nemecký archeológ z Nemeckého archeologického ústavu, ktorý takmer dvadsať rokov viedol výskum v Göbekli Tepe. Bol presvedčený, že objavil najstaršiu svätyňu ľudstva, ktorú postavili lovci a zberači ešte pred vznikom poľnohospodárstva. Svoju myšlienku zhrnul tak, že najprv bol chrám a až potom mesto: potreba stretávať sa pri spoločných obradoch podľa neho priviedla ľudí k tomu, aby sa usadili, a tí sa museli naučiť, ako nasýtiť stovky robotníkov a pútnikov. Svoje názory vyložil aj v populárnej knihe _Postavili prvé chrámy_ a Göbekli Tepe sa vďaka nemu dostalo do dokumentárnych filmov po celom svete. Zomrel náhle v roku 2014, keď mal šesťdesiat rokov, a výskum po ňom prevzali jeho kolegovia.
@@ -101,7 +101,7 @@ Schmidtova myšlienka bola lákavá, lebo obracala obvyklý poriadok. Učebnice 
 #figure(
   image("../obrazky/ch02/02-07-gobekli-tepe.jpg", width: 100%),
   placement: auto,
-  caption: [Vykopávky v Göbekli Tepe v roku 2011. Medzi múrmi kruhových stavieb vyčnievajú kamenné piliere v tvare písmena T. Najstaršie stavby sú z obdobia okolo roku 9500 pred~n.~l. Foto: Teomancimit (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Vykopávky v Göbekli Tepe v roku 2011. Medzi múrmi kruhových stavieb vyčnievajú kamenné piliere v tvare písmena T. Najstaršie stavby sú z obdobia okolo roku 9500 pred~n.~l. Foto: Teomancimit (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:gobekli>
 
 Otázka, či ľudia nezačali pestovať obilie skôr kvôli pivu ako kvôli chlebu, je mimochodom stará. V roku 1953 ju položil americký botanik Jonathan Sauer archeológovi Robertovi Braidwoodovi, ktorý vtedy kopal v Jarme, jednej z najstarších roľníckych osád v severnom Iraku. Braidwood z nej urobil diskusiu v odbornom časopise s názvom, ktorý sa stal slávnym: _Žili ľudia kedysi len z piva?_ @braidwood1953. Účastníci sa nakoniec opatrne zhodli, že ľudia žili najprv z kaše, potom z chleba a až potom z chleba a piva. K pivu sa ešte vrátime, keď ho Mezopotámčania začnú variť vo veľkom a platiť ním robotníkom.
@@ -109,7 +109,7 @@ Otázka, či ľudia nezačali pestovať obilie skôr kvôli pivu ako kvôli chle
 Výskum, ktorý v Göbekli Tepe pokračoval po Schmidtovej smrti, priniesol prekvapenie aj Schmidtovej teórii. Archeológovia tu našli obydlia, tisíce mlynských kameňov a drvidiel, ktoré slúžili najmä na drvenie obilia, ba aj kanály a nádrže vytesané do skaly, do ktorých sa zmestilo najmenej stopäťdesiat kubických metrov dažďovej vody. Göbekli Tepe teda nebolo len odľahlou svätyňou, kam sa ľudia schádzali na slávnosti. Bolo to aj miesto, kde ľudia žili, a to v čase, keď sa v okolí začínalo pestovať obilie. Schmidtova veta o chráme, ktorý predbehol mesto, dnes neplatí tak jednoznačne, ako si myslel. Jedno však Göbekli Tepe ukázalo presvedčivo: lovci a zberači, ktorí žali divé obilie na svahoch Karadže, neboli jednoduchí kočovníci. Vedeli sa zorganizovať, stavať monumenty a žiť na jednom mieste dlhšie, než sa predpokladalo, a poľnohospodárstvo sa zrodilo práve v takom spoločenstve.
 
 #na-cestach[
-  *Göbekli Tepe* leží asi pätnásť kilometrov severovýchodne od mesta *Šanlıurfa* na juhovýchode Turecka. Od roku 2018 je zapísané v zozname svetového dedičstva UNESCO, má návštevnícke centrum a nad stavbami strechu, z ktorej sa dá pozerať na piliere. Mnohé nálezy vrátane sôch a reliéfov sú vystavené v Archeologickom múzeu v Šanlıurfe, jednom z najväčších múzeí v Turecku. V *Nitre* má bohaté zbierky z praveku vrátane neolitu Ponitrianske múzeum.
+  *Göbekli Tepe* leží asi pätnásť kilometrov severovýchodne od mesta *Šanlıurfa* na juhovýchode Turecka. Od roku 2018 je zapísané v zozname svetového dedičstva UNESCO, má návštevnícke centrum a nad stavbami strechu, z ktorej sa dá pozerať na piliere. Mnohé nálezy vrátane sôch a reliéfov sú vystavené v Archeologickom múzeu v Šanlıurfe, jednom z najväčších múzeí v Turecku. V~*Nitre* má bohaté zbierky z praveku vrátane neolitu Ponitrianske múzeum.
 ]
 
 == Ôsmi zakladatelia: pšenica, jačmeň a ich spoločníci
@@ -160,8 +160,8 @@ Mal teda Diamond pravdu? Pre jednotlivca, ktorý sa narodil v neolitickej dedine
 ]
 
 #zhrnutie[
-  - Divé obilie rástlo v *Úrodnom polmesiaci* v hustých porastoch. *Jack Harlan* v roku 1966 nazbieral pri *Karadži* asi kilogram čistého zrna divej jednozrnky za hodinu.
-  - Divý klas sa po dozretí *rozpadne*. Pri žatve kosákom a siatí sa nevedomky presadili zriedkavé rastliny s klasom, ktorý drží zrno. Pri jačmeni za to môžu gény *Btr1* a *Btr2*.
+  - Divé obilie rástlo v~*Úrodnom polmesiaci* v hustých porastoch. *Jack Harlan* v roku 1966 nazbieral pri *Karadži* asi kilogram čistého zrna divej jednozrnky za hodinu.
+  - Divý klas sa po dozretí *rozpadne*. Pri žatve kosákom a siatí sa nevedomky presadili zriedkavé rastliny s klasom, ktorý drží zrno. Pri jačmeni za to môžu gény *Btr1* a~*Btr2*.
   - *Domestikácia* pšenice trvala podľa väčšiny botanikov *dve až tri tisícročia*, nebola to rýchla revolúcia. Jednozrnku zrejme domestikovali pri Karadži.
   - *Göbekli Tepe* s piliermi z obdobia okolo roku 9500 pred~n.~l. postavili ľudia, ktorí ešte nepestovali domestikované obilie. *Klaus Schmidt* v ňom videl svätyňu, ktorá predbehla poľnohospodárstvo, nové výskumy ukazujú aj obydlia a nádrže na vodu.
   - Osem *zakladateľských plodín*: jednozrnka, dvojzrnka, jačmeň, šošovica, hrach, cícer, vika horká a ľan. *Chlebová pšenica* vznikla krížením s divým mnohoštetom asi pred 9000 rokmi.

@@ -1,0 +1,69 @@
+Isabel de la Cruz-Cabanillas: Chocolate, or an Indian Drinke: The First English Translation of a Spanish Chocolate Treatise. Kwartalnik Neofilologiczny 69, č. 3 (2022), s. 331 – 344, DOI 10.24425/kn.2022.142973. https://journals.pan.pl/Content/125218/PDF/2022-03-KNEO-03.pdf (stiahnuté 2026-12-12). Doslovný výňatok, s. 341 (ST = Colmenero 1631, TT = Wadsworth 1652):
+
+    (12) ST: Dentro de vna calabacilla, tan grande como vna breua (Colmenero 1631: 4).
+         TT: In one Gorde or Cod, which is of the bignesse of a greate black Figge (Wadsworth
+         1652: 14).
+    (13) ST: Las vainillas de Campeche son mui lindas (Colmenero 1631: 5).
+         TT: The Huskes or Cods of Logwood, or Campeche are very good (Wadsworth 1652:
+         17).
+
+    Wadsworth does not use the word vanilla in example (13), since, according to
+the Oxford English Dictionary, it was first recorded in the language in another
+treatise on chocolate, The Indian Nectar, by Stubbe (1662). Regarding Campeche, it
+was first documented in the English language in Wadsworth’s translation (1652)
+according to the Oxford English Dictionary.
+
+---
+Na porovnanie, ako slovo preložili súdobé preklady Colmenera (OCR z archive.org, stiahnuté 2026-12-12; chyby OCR ponechané):
+
+(a) Francúzsky preklad Du chocolate. Discours curieux (Paríž: Sebastien Cramoisy 1643), archive.org BIUSante_07751x01, _djvu.txt.
+Recept z Marcheny (r. 730 – 737 OCR):
+chcnack telle, feptems C 4 cao, ^ne Imrg 
+0" demye de fucre blanc , deux onces de Ca- 
+nelk^quaîorKje grains de poivre ,de AdexU 
+que ap^elléChilé ou Pimiento, demje once 
+de doux de girofle, trois petites goujfes de 
+Campeche ou en fon lieu le poids de deux 
+reales d’anis , aufsi gros qu^ne noifette 
+dAchiotequifoitfujflfant four luy donner 
+Komentár (r. 806 – 811 OCR, s marginálnou poznámkou premiešanou do textu):
+
+le bois de Campe CCS vers. 
+
+tttùriMs,& q.^oî Tout le monde met dans cefte compo- 
+gSabondance fitîon Ics pctltcs goulTcs dc Campeche 
+iaâ^^n\l“hlre font fort bcllcs ôede Todeurquafidefe- 
+oS/ta£a$“noüilà caufequellesnefehauffent pas 
+Colmenerov recept (r. 1553 – 1561 OCR):
+vnepoignée d’anis , deux de ces fleurs appel- 
+lies petites oreilles ou vinacaxüides , 
+deux autres qu'on nomme c^iMecafuchil fi 
+le njentre efloitdur ^ rejferré. En Efpagne 
+au lieu de ces dernier es on pourroit mettre la 
+poudre defixrofes dé Alexandrie vulgaire¬ 
+ment appellées rofes pajles , vne petite goujfe 
+de Campeche, deux drachmes de Canelle^ 
+vne douzaine d'amandes autant de 
+
+(b) Latinský preklad Chocolata Inda. Opusculum de qualitate & naturâ chocolatæ (Norimberga: Wolfgang Ender 1644), archive.org chocolataindaopu00colm, _djvu.txt.
+Komentár k receptu z Marcheny (r. 908 – 910 OCR):
+CampeftresVainiliA  pul ch errimae  funt 
+Sc  Fcenicult  odorem  lpirant,iisqj,qubd 
+nimirum  calida?  non  fint  ,  utimur, 
+Colmenerov recept (r. 1240 – 1244 OCR):
+\duoMecafuchik"Et  nifi '  alvi angufti* 
+mat,  Alexandrinas  rofas  in  pulverem 
+aBas,  item  Vainiliam  unam,Cinamo- 
+uncias  duas ,  Amygdalas  duodecim, 
+decfc  Nuces  avellanas,  mediaSaccha- 
+Register (r. 3255 – 3257 OCR):
+Vanitt&fiveVainiliar^mdt 63.  Vaimliaru 
+
+campefirium  ufus  i% 
+
+Poznámka: Wadsworthov anglický preklad (raw/pramene/colmenero-1631-cokolada.txt) má na tých istých miestach „One Cod of Campeche, or Logwood“ a „Three Cods of the Logwood or Campeche tree“. Španielsky originál podľa Cruz-Cabanillasovej: „Las vainillas de Campeche son mui lindas“ (Colmenero 1631, s. 5). Latinský preklad má „Vainiliam unam“, francúzsky „vne petite gousse de Campeche“ (struk), teda vanilku, nie drevo.
+
+---
+Wikipedia, heslo „Haematoxylum campechianum“ (en), https://en.wikipedia.org/wiki/Haematoxylum_campechianum (API extrakt, stiahnuté 2026-12-12). Doslovne:
+Haematoxylum campechianum (blackwood, bloodwood tree, bluewood, campeachy tree, campeachy wood, campeche logwood, campeche wood, Jamaica wood, logwood or logwood tree) is a species of flowering tree in the legume family, Fabaceae, that is native to southern Mexico, and introduced to the Caribbean, northern Central America, and other localities around the world. 
+The tree was of great economic importance from the 17th century to the 19th century, when it was commonly logged and exported to Europe for use in dyeing fabrics.

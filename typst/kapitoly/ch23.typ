@@ -19,18 +19,29 @@ Zhromaždenie sa skončilo v piatok dopoludnia. Dvaja lekári vyhlásili, že n�
 
 == Plod z etiópskych hôr
 
-Kávovník arabský nepochádza z Arábie. Ako divý ker rastie v horských lesoch na juhozápade Etiópie, v podraste pod vyššími stromami a malé divé porasty sa našli aj v susednom Južnom Sudáne. Sám je krížencom dvoch iných druhov kávovníka, ktoré sa v Afrike stretli pred viac ako pol miliónom rokov. Podobne ako chlebová pšenica, o ktorej sme hovorili pri prvých poliach, si zachoval chromozómy oboch rodičov, a má ich preto dvojnásobok @coffea-arabica-wiki. Kvitne bielymi voňavými kvetmi a jeho plody, ktorým sa hovorí čerešne, dozrievajú dočervena. V každom je pod dužinou a tenkou šupkou dvojica semien, prilepených k sebe plochou stranou. Tie semená nazývame kávové zrná.
+Kávovník arabský nepochádza z Arábie. Ako divý ker rastie v horských lesoch na juhozápade Etiópie, v podraste pod vyššími stromami, a malé divé porasty sa našli aj v susednom Južnom Sudáne. Sám je krížencom dvoch iných druhov kávovníka, ktoré sa v Afrike stretli pred viac ako pol miliónom rokov. Podobne ako chlebová pšenica, o ktorej sme hovorili pri prvých poliach, si zachoval chromozómy oboch rodičov, a má ich preto dvojnásobok @coffea-arabica-wiki. Kvitne bielymi voňavými kvetmi a jeho plody, ktorým sa hovorí čerešne, dozrievajú dočervena. V každom je pod dužinou a tenkou šupkou dvojica semien, prilepených k sebe plochou stranou. Tie semená nazývame kávové zrná.
 
 #karta-plodiny("Kávovník arabský", "Coffea arabica", (
   ([Čeľaď], [marenovité (_Rubiaceae_)]),
-  ([Pôvod], [horské lesy juhozápadnej Etiópie; kríženec _C. canephora_ a _C. eugenioides_]),
+  ([Pôvod], [horské lesy juhozápadnej Etiópie; kríženec _C. canephora_ a~_C. eugenioides_]),
   ([Pestovanie], [Jemen od 15.~storočia; dnes v trópoch, najlepšie vo výške 1200 – 1500~m, neznesie mráz]),
   ([Dnes], [asi 60~% svetovej produkcie kávy, zvyšok väčšinou robusta (_C. canephora_)]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch23/23-07-kavovnik-kohler.jpg"),
+  [Kávovník arabský na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Vetvička s kvetmi a dozrievajúcimi plodmi, podrobnosti kvetu a semená, z ktorých sa praží káva. Voľné dielo, Wikimedia Commons],
+) <fig:kavovnik>
+
 Kofeín, ktorý sme stretli pri čaji, si rastlina nevyrába pre ľudí. Je to jed, ktorý ochromí a zabije hmyz, ktorý by sa na rastlinu dal. Najviac ho majú mladé semenáčiky, ktoré sa ešte nevedia brániť tvrdými listami, a kofeín, ktorý sa z nich dostane do pôdy, navyše brzdí klíčenie iných semien v okolí @kofein-wiki. Ľudí táto obrana neodradila, ale prilákala.
 
 Kto sa v Etiópii prvý zahryzol do kávovej čerešne, o tom pramene mlčia, a kde mlčia pramene, rozprávajú legendy. Najznámejšia z nich je o pastierovi Kaldim, ktorého kozy po spásaní červených bobúľ celú noc poskakovali, a o mníchovi, ktorý z bobúľ uvaril nápoj, aby mohol bdieť pri modlitbách. Ten príbeh však v nijakom starom prameni nie je. Prvý ho vytlačil v roku 1671 v Ríme maronitský profesor orientálnych jazykov Antoine Faustus Nairon. Jeho pastier nemal meno a pásol ťavy alebo kozy v Jemene, nie v Etiópii. Meno Kaldi mu dali až neskorší rozprávači @history-coffee-wiki. Možno ľudia plody kávovníka najprv jedli. Etiópski Oromovia z pražených zŕn s maslom a soľou pripravovali jedlo. Nápoj z pražených zŕn však písomné pramene prvý raz zachytávajú inde, na druhej strane Červeného mora, v Jemene. V 15.~storočí sa tam kávovník pestoval na terasách v horách nad pobrežím a na prelome 15. a 16.~storočia ju z prístavu Mokka, ktorého meno sa stalo synonymom kávy, začali voziť do Džiddy a Káhiry (mapa~@map:kava, obrázok~@fig:mokka). Podľa genetických rozborov z roku 2020 pochádza z jemenských kríkov drvivá väčšina kávovníkov, ktoré sa dnes pestujú na svete @history-coffee-wiki.
+
+#mapa(
+  image("../obrazky/ch23/23-04-mapa.svg", width: 100%),
+  [Cesta kávy z etiópskych hôr cez Jemen, Mekku, Káhiru a Istanbul do Európy. Pri meste je rok prvej doloženej kaviarne alebo prvej zmienky o káve. Natural Earth],
+  placement: auto,
+) <map:kava>
 
 #figure(
   image("../obrazky/ch23/23-03-mokka.jpg", width: 100%),
@@ -58,7 +69,7 @@ Súfiji kávu pili v mešitách a pri sviatkoch. Al-Džazírí píše, že v Mek
 
 Mekkský zákaz neplatil dlho. Sultánov reskript odporcom kávy nevyhovel, v Káhire, kde sultán sídlil, kávu nijaký učenec neodsudzoval, a emir svoju prísnosť zmiernil. Dvaja lekári z Perzie, ktorí proti káve svedčili, sa neskôr dostali do Káhiry. Keď Egypt v roku 1517 dobyl osmanský sultán Selim, dal ich rozťať nadvoje pre veci, ktoré sa im kládli za vinu a ktorých pravdu „pozná len Boh“, ako poznamenal al-Džazírí @dzaziri-sacy1826. Spory sa však opakovali. Odporcovia prirovnávali kávu k vínu a hašišu @history-coffee-wiki, pohoršovali sa nad misou, ktorá kolovala z rúk do rúk ako pohár vína, a nad hrami a hudbou v kaviarňach. V Káhire v roku 1532 dav vyplienil kaviarne a sklady so zrnom @history-coffee-wiki. Zákazy prichádzali a odchádzali, a káva sa šírila ďalej.
 
-Do Istanbulu ju priniesli Arabi. Podľa osmanského kronikára Ibrahima Pečevího otvorili v roku 1554 dvaja kupci, Hakem z Aleppa a Šems z Damasku, prvú kaviareň vo štvrti Tahtakale @history-coffee-wiki. O necelých osemdesiat rokov neskôr bolo v meste toľko kaviarní, že Murad~IV. ich, ako sme videli, dal zatvoriť ako hniezda nepokoja. Takéto zákazy boli skôr symbolické a na pití kávy veľa nezmenili. Časom pripadala v Istanbule jedna kaviareň na šesť či sedem obchodov a koncom 19.~storočia ich tam bolo takmer dvetisícpäťsto @ottoman-coffeehouse-wiki. Evliya Çelebi opísal v sprievode z roku 1638 aj osemdesiat rozprávačov _meddah_, ktorí v kaviarňach rozprávali hrdinské príbehy, a inde vo svojej knihe mlyn na kávu, kde tristo mužov tĺklo zrno v sto mažiaroch s hrmotom ako hrom a kde boli aj tri pece na praženie. Na poriadok tam dozeral kuchár janičiarov, aby sa nikto nebil @evliya-kava. Dovtedy sa ľudia stretávali najmä doma, v mešite a v obchode. Kaviareň sa stala novým miestom, kde sa mohli schádzať aj cudzí ľudia, len aby sa porozprávali (obrázok~@fig:kahvehane) @ottoman-coffeehouse-wiki.
+Do Istanbulu ju priniesli Arabi. Podľa osmanského kronikára Ibrahima Pečevího otvorili v roku 1554 dvaja kupci, Hakem z Aleppa a Šems z Damasku, prvú kaviareň vo štvrti Tahtakale @history-coffee-wiki. O necelých osemdesiat rokov neskôr bolo v meste toľko kaviarní, že Murad~IV. ich, ako sme videli, dal zatvoriť ako hniezda nepokoja. Takéto zákazy boli skôr symbolické a na pití kávy veľa nezmenili. Časom pripadala v Istanbule jedna kaviareň na šesť či sedem obchodov a koncom 19.~storočia ich tam bolo takmer dvetisícpäťsto @ottoman-coffeehouse-wiki. Evliya Çelebi opísal v sprievode z roku 1638 aj osemdesiat rozprávačov _meddah_, ktorí v kaviarňach rozprávali hrdinské príbehy, a inde vo svojej knihe mlyn na kávu, kde tristo mužov tĺklo zrno v sto mažiaroch s hrmotom ako hrom a kde boli aj tri pece na praženie. Na poriadok tam dozeral kuchár janičiarov, aby sa nikto nebil @evliya-hammer1846. Dovtedy sa ľudia stretávali najmä doma, v mešite a v obchode. Kaviareň sa stala novým miestom, kde sa mohli schádzať aj cudzí ľudia, len aby sa porozprávali (obrázok~@fig:kahvehane) @ottoman-coffeehouse-wiki.
 
 #figure(
   image("../obrazky/ch23/23-02-kahvehane.jpg", width: 100%),
@@ -72,7 +83,7 @@ Prvý Európan, ktorý kávu opísal, bol nemecký lekár a botanik Leonhard Rau
 
 Do Európy prišla káva cez prístavy, ktoré obchodovali s Osmanmi. Na Malte, kde rytieri svätého Jána držali tureckých otrokov, sa o kaviarni hovorí už v roku 1633, v Benátkach sa prvá otvorila v roku 1645 @history-coffee-wiki. V Anglicku sa podľa neskoršieho záznamu začala piť v roku 1650 v Oxforde a o dva roky neskôr v Londýne. Londýnsku kaviareň si otvoril sluha. Pasqua Rosée bol Grék z Dubrovníka a v prístavnom meste Smyrna slúžil anglickému kupcovi Danielovi Edwardsovi, ktorému okrem iného každý deň varil kávu. Keď sa Edwards koncom roka 1651 vrátil do Londýna, vzal si Roséeho so sebou. Priatelia k nim chodili na kávu tak často, že to Edwardsovi narúšalo rodinný život, a tak Roséemu pomohol postaviť stánok pri cintoríne kostola svätého Michala, v uličke neďaleko londýnskej burzy. Rosée dal vytlačiť leták, najstaršiu známu reklamu na kávu @rosee-wiki.
 
-#z-pramena[Pasqua Rosée, Cnosť kávového nápoja, leták, Londýn 1652, vlastný preklad z angličtiny, porovnaj @rosee1652][
+#z-pramena[Pasqua Rosée, _Cnosť kávového nápoja_, leták, Londýn 1652, vlastný preklad z angličtiny, porovnaj @rosee1652][
   Zrno alebo bobuľa nazývaná káva rastie na malých stromoch, len v púšťach Arábie. Odtiaľ ju privážajú a pije sa všeobecne vo všetkých panstvách Veľkého pána [tureckého sultána]. Je to jednoduchá nevinná vec, z ktorej sa robí nápoj tak, že sa vysuší v peci, rozomelie na prášok a uvarí s pramenitou vodou. Pije sa jej asi pol pinty, hodinu predtým nalačno a hodinu potom bez jedla, a má sa piť taká horúca, ako sa len dá zniesť, pričom nikdy nezoderie kožu z úst ani nevyvolá pľuzgiere. […] Veľmi oživuje ducha a robí srdce ľahkým. Je dobrá proti boľavým očiam, a tým lepšie, ak nad ňu podržíte hlavu a vdychujete paru. […] Zabraňuje ospalosti a robí človeka spôsobilým na prácu, ak musí bdieť, a preto ju nemáte piť po večeri, iba ak chcete bdieť, lebo vám zaženie spánok na tri alebo štyri hodiny.
 ]
 
@@ -90,7 +101,7 @@ Ani v Londýne nebola káva bez nepriateľov. V roku 1674 vyšiel anonymný let�
   caption: [Londýnska kaviareň koncom 17.~storočia na kresbe neznámeho autora. Vľavo za pultom sedí majiteľka, chlapec nalieva kávu z kanvice pri ohni, muži pri dlhom stole fajčia, čítajú a debatujú a na stene visia oznamy. Britské múzeum. Voľné dielo],
 ) <fig:londyn>
 
-Káva, ktorú pili v Londýne, Benátkach aj Istanbule, pochádzala stále takmer celá z jedného kraja. Až do konca 17.~storočia bol Jemen hlavným výrobcom a vývozcom kávy na svete a Mokka jej hlavným prístavom. Veľké množstvá kávy odtiaľ odvážala aj anglická Východoindická spoločnosť. Holanďania sa však neuspokojili s tým, že ju budú kupovať. Odniesli sadenice kávovníka do svojich kolónií vo Východnej Indii a neskôr do Ameriky @history-coffee-wiki.
+Káva, ktorú pili v Londýne, Benátkach aj Istanbule, pochádzala stále takmer celá z jedného kraja. Až do konca 17.~storočia bol Jemen hlavným výrobcom a vývozcom kávy na svete a Mokka jej hlavným prístavom. Veľké množstvá kávy odtiaľ odvážala aj anglická Východoindická spoločnosť, ktorú londýnski kupci založili v roku 1600 na obchod s Áziou. Holanďania sa však neuspokojili s tým, že ju budú kupovať. Odniesli sadenice kávovníka do svojich kolónií vo Východnej Indii a neskôr do Ameriky @history-coffee-wiki.
 
 Keď sa táto časť knihy začínala, stavala väčšina Európanov svoj stôl z vlastného poľa. Jedla chlieb z obilia, ktoré dorástlo za dedinou, pila pivo z vlastného jačmeňa, korenie a cukor patrili na stoly boháčov a ryba zo severných morí bola najmä pôstnym jedlom. O päť storočí neskôr sedeli londýnski kupci nad nápojom z jemenských hôr a čítali pri ňom správy o lodiach. Chlieb a pivo zo stola nezmizli. Pribudlo však niečo, čo sa na poli za dedinou dopestovať nedalo, a kto to chcel mať, musel sa oň postarať na druhom konci sveta.
 
@@ -98,21 +109,15 @@ Keď sa táto časť knihy začínala, stavala väčšina Európanov svoj stôl 
   *Prvú viedenskú kaviareň otvoril Kolschitzky z kávy, ktorú po obliehaní v roku 1683 nechali pri Viedni Turci.* Jerzy Franciszek Kulczycki, po nemecky Kolschitzky, bol skutočný človek a počas tureckého obliehania Viedne naozaj prešiel v tureckom odeve cez nepriateľské línie a priniesol správu, že sa blíži pomoc. Mesto ho za to odmenilo. Príbeh, že dostal vrecia kávy z tureckého tábora a otvoril z nich kaviareň U modrej fľaše, si však v roku 1783 vymyslel Gottfried Uhlich a historik Karl Teply to odhalil v roku 1980. Prvé doložené povolenie podávať vo Viedni kávu dostal v roku 1685 arménsky kupec Johannes Diodato @kulczycki-wiki. Viedenskí kaviarnici si Kolschitzkého aj tak ešte dlho pripomínali a vo Viedni má dodnes ulicu aj sochu.
 ]
 
-#mapa(
-  image("../obrazky/ch23/23-04-mapa.svg", width: 100%),
-  [Cesta kávy z etiópskych hôr cez Jemen, Mekku, Káhiru a Istanbul do Európy. Pri meste je rok prvej doloženej kaviarne alebo prvej zmienky o káve. Natural Earth],
-  placement: auto,
-) <map:kava>
-
 #u-nas[
   V Košiciach zriadili v roku 1756 kaviareň v budove starej radnice, ktorú mesto od 16.~storočia nepoužívalo. Podľa historika košického divadla to bolo v tom čase niečo nové a kaviareň sa stala spoločenským strediskom mesta. Keď na mieste radnice v rokoch 1788 až 1790 postavili prvé košické divadlo, kaviareň v ňom otvorili znova @kosice-divadlo-wiki. Na mieste starého divadla dnes stojí budova Národného divadla Košice.
 ]
 
 #zhrnutie[
   - *Kávovník arabský* je kríženec dvoch druhov kávovníka z horských lesov juhozápadnej *Etiópie*. *Kofeín* je pre rastlinu jed proti hmyzu.
-  - Nápoj z *pražených* zŕn sa zrodil v 15.~storočí v *Jemene*. Pastier *Kaldi* je legenda, ktorú prvý vytlačil *Nairon* v roku 1671.
+  - Nápoj z~*pražených* zŕn sa zrodil v 15.~storočí v~*Jemene*. Pastier *Kaldi* je legenda, ktorú prvý vytlačil *Nairon* v roku 1671.
   - Kávu rozšírili *súfiji*, ktorým pomáhala bdieť pri nočných modlitbách. Kofeín obsadí receptory *adenozínu*, ktorý vyvoláva únavu.
-  - V roku *1511* dal emir *Chájir Beg* zakázať kávu v *Mekke*. Sultán v Káhire zákaz neschválil. Prvú kaviareň v *Istanbule* otvorili v roku *1554*.
-  - Do Európy prišla káva cez prístavy obchodujúce s Osmanmi (*Malta* 1633, *Benátky* 1645). *Pasqua Rosée* otvoril v roku *1652* prvú kaviareň v *Londýne*. Kaviarne sa stali miestom debát, obchodu a správ.
-  - Príbeh o *Kolschitzkom* a prvej viedenskej kaviarni je vymyslený. V *Košiciach* zriadili kaviareň v starej radnici v roku *1756*.
+  - V roku *1511* dal emir *Chájir Beg* zakázať kávu v~*Mekke*. Sultán v Káhire zákaz neschválil. Prvú kaviareň v~*Istanbule* otvorili v roku *1554*.
+  - Do Európy prišla káva cez prístavy obchodujúce s Osmanmi (*Malta* 1633, *Benátky* 1645). *Pasqua Rosée* otvoril v roku *1652* prvú kaviareň v~*Londýne*. Kaviarne sa stali miestom debát, obchodu a správ.
+  - Príbeh o~*Kolschitzkom* a prvej viedenskej kaviarni je vymyslený. V~*Košiciach* zriadili kaviareň v starej radnici v roku *1756*.
 ]

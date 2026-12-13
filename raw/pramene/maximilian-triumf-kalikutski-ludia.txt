@@ -1,0 +1,10 @@
+Triumfálny sprievod cisára Maximiliána I. (Hans Burgkmair a ďalší, drevorezy) – „kalikutskí ľudia“.
+
+1) The Metropolitan Museum of Art, New York, Collection API (https://collectionapi.metmuseum.org/public/collection/v1/objects/…), stiahnuté 2026-12-12:
+- objectID 431767: „People from Calicut, from "The Triumphal Procession of Emperor Maximilian" (Triumph Des Kaisers Maximilian I)“ | Hans Burgkmair | printed 1883–84 | https://www.metmuseum.org/art/collection/search/431767 | tags: Weapons, Men. Na obrázku (DP834160.jpg) je doska s číslom 130: muži v sukniach a čelenkách z peria, s kopijami.
+- objectID 431769: rovnaký názov, doska 131: muži a ženy v sukniach z peria, s dobytkom, deťmi, opicou a košmi plodov.
+- objectID 431770: rovnaký názov, tags: Men, Elephants (doska 129 so slonom).
+
+2) English Wikipedia, heslo „Triumphal Procession“ (https://en.wikipedia.org/wiki/Triumphal_Procession), načítané cez WebFetch 2026-12-12, doslovný výňatok: „including exotic people from Calicut with an elephant (129), American Indians (130)“. Podľa hesla program navrhol Maximilián so Stabiom v roku 1512, drevorezy vznikali v rokoch 1516 – 1519, hlavným autorom bol Hans Burgkmair.
+
+Poznámka: Krondl (koncept 2020, pozn. 11, podľa Ch. Feesta, Pirckheimer Jahrbuch 1992) tvrdí, že „calecutisch“ sa v nemčine 16. storočia používalo všeobecne pre exotické veci a že na drevorezoch pre Maximiliána nesú „kalikutskí“ Indiáni klasy kukurice. Kukuricu som na malom obrázku dosky 131 nevedel s istotou rozoznať; do textu ide len to, čo je doložené vyššie.

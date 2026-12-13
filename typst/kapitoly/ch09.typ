@@ -56,7 +56,7 @@ Izraeliti v tom neboli sami. Herodotos, ktorého sme už stretli pri pyramídach
 #figure(
   image("../obrazky/ch09/09-02-obeta-prasata.jpg", width: 62%),
   placement: auto,
-  caption: [Obeta mladého diviaka alebo prasaťa pri oltári. Vnútro aténskej misky kylix, asi 510 – 500 pred~n.~l. Louvre, Paríž. Foto: Marie-Lan Nguyen (CC BY 2.5), Wikimedia Commons],
+  caption: [Obeta mladého diviaka alebo prasaťa pri oltári. Vnútro aténskej misky kylix, asi 510 – 500 pred~n.~l. Louvre, Paríž. Foto: Marie-Lan Nguyen (CC~BY~2.5), Wikimedia Commons],
 ) <fig:obeta>
 
 Pre veriacich Židov aj moslimov zákaz nijaké vysvetlenie nepotrebuje. Je to Boží príkaz a dodržiava sa preto, že ho dal Boh, nie preto, že by sa niekto dopátral jeho rozumného dôvodu. Rabíni ho rátali medzi ustanovenia, ktorých zmysel človek nemusí poznať, a jeden starý výklad Levitika radí, aby Žid nehovoril „bravčové mi nechutí“, ale „chutilo by mi, no môj Otec v nebesiach to zakázal“. Na dôvod sa však ľudia pýtali odjakživa. Už v 1.~storočí vykladal židovský filozof Filón Alexandrijský zákony o jedle ako výchovu k sebaovládaniu: Boh podľa neho zakázal práve najchutnejšie mäso, aby sa človek naučil krotiť svoje chúťky. O vyše tisíc rokov neskôr napísal filozof a lekár Mojžiš Maimonides, ktorý pôsobil na sultánskom dvore v Káhire, že bravčové je pre ľudské telo príliš tučné a vlhké a že prasa žije v špine a žerie výkaly, a preto ho Boh zakázal.
@@ -82,7 +82,7 @@ Kresťanstvo, ktoré vzišlo zo židovstva, zákaz bravčového väčšinou nepr
 Na opačnom konci Ázie je prasa kráľom. V Číne ho chovajú vyše deväťtisíc rokov, bravčové je tam dodnes mäsom, ktorého sa zje najviac, a žije tam asi polovica všetkých prasiat sveta. Mnohí hinduisti v Indii, ku ktorým sa ešte dostaneme, zasa uctievajú kravu a jej mäso nejedia, hoci Európan nad hovädzím ani nezaváha.
 
 #vedeli-ste[
-  Čínsky znak pre domov a rodinu, 家 (ťia, pinyin _jiā_), sa skladá z dvoch častí: hore je strecha a pod ňou prasa. Podľa jedného z výkladov bol domov tam, kde máš pod strechou prasa. Najstarší čínsky slovník znakov však prasa v ňom vysvetľuje inak, ako náznak výslovnosti; iní bádatelia v znaku vidia obetné prasa v chráme predkov.
+  Čínsky znak pre domov a rodinu, 家 (ťia, _jia_), sa skladá z dvoch častí: hore je strecha a pod ňou prasa. Podľa jedného z výkladov bol domov tam, kde máš pod strechou prasa. Najstarší čínsky slovník znakov však prasa v ňom vysvetľuje inak, ako náznak výslovnosti; iní bádatelia v znaku vidia obetné prasa v chráme predkov.
 ]
 
 Antiochova ríša sa asi o storočie neskôr rozpadla a jej zvyšky pohltil Rím. Zákaz, ktorý chcela zlomiť, ju prežil o vyše dvetisíc rokov. Rimania, ktorí po nej prevzali vládu aj nad Judskom, mali k prasaťu ešte bližšie ako Gréci. Pochúťkou bolo pre nich prasacie vemeno a v kuchárskych receptoch, ktoré sa po nich zachovali, bravčové korenili rascou a koriandrom a polievali omáčkou z rýb, ktorá pri výrobe páchla na celé okolie. Napriek tomu patrila k najdrahším veciam na rímskom stole.
@@ -98,7 +98,7 @@ Antiochova ríša sa asi o storočie neskôr rozpadla a jej zvyšky pohltil Rím
 #zhrnutie[
   - Asi v roku 167 pred~n.~l. nútil *Antiochos~IV.* Židov jesť bravčové. Podľa Druhej knihy Makabejcov starý *Eleazár* radšej zomrel. Zákaz bravčového dodržiavajú dodnes Židia aj moslimovia.
   - Prasa je všežravec, potrebuje tieň a vodu a nedá mlieko ani vlnu. Na suchom Blízkom východe ho v dobe bronzovej chovali čoraz menej a sčasti ho možno nahradila *sliepka*.
-  - V horských dedinách Izraelitov a v Judsku sa prasacie kosti takmer nenachádzajú, u *Filištíncov* je ich veľa. Podobne sa však správali aj ďalší susedia a severný Izrael bravčové jedol. Zákaz sa upevnil postupne.
-  - Pre veriacich je zákaz Božím príkazom. Vysvetlenia: sebaovládanie (*Filón*), zdravie (*Maimonides*), poriadok sveta (*Mary Douglasová*), ekológia (*Marvin Harris*). Výklad o *trichinelóze* je moderný mýtus.
-  - Väčšina kresťanov zákaz neprevzala, Korán bravčové zakazuje tiež. V *Číne* je bravčové najdôležitejšie mäso, u nás bola základom zimných zásob *zabíjačka*.
+  - V horských dedinách Izraelitov a v Judsku sa prasacie kosti takmer nenachádzajú, u~*Filištíncov* je ich veľa. Podobne sa však správali aj ďalší susedia a severný Izrael bravčové jedol. Zákaz sa upevnil postupne.
+  - Pre veriacich je zákaz Božím príkazom. Vysvetlenia: sebaovládanie (*Filón*), zdravie (*Maimonides*), poriadok sveta (*Mary Douglasová*), ekológia (*Marvin Harris*). Výklad o~*trichinelóze* je moderný mýtus.
+  - Väčšina kresťanov zákaz neprevzala, Korán bravčové zakazuje tiež. V~*Číne* je bravčové najdôležitejšie mäso, u nás bola základom zimných zásob *zabíjačka*.
 ]

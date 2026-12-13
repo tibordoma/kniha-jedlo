@@ -1,0 +1,28 @@
+Justus Liebig – výťahy k podkap. 4 (Guáno a liadok).
+A) Organic Chemistry in its Applications to Agriculture and Physiology, ed. Lyon Playfair (London: Taylor and Walton, 1840) – anglický preklad knihy Die organische Chemie in ihrer Anwendung auf Agricultur und Physiologie (Braunschweig: Vieweg, 1840). Internet Archive organicchemistr00playgoog, OCR https://archive.org/download/organicchemistr00playgoog/organicchemistr00playgoog_djvu.txt , stiahnuté 2026-12-12.
+B) Principles of Agricultural Chemistry, with Special Reference to the Late Researches Made in England (London: Walton and Maberly, 1855). Internet Archive principlesagric00liebgoog, OCR https://archive.org/download/principlesagric00liebgoog/principlesagric00liebgoog_djvu.txt , stiahnuté 2026-12-12.
+Pozn.: nemecký originál 1840 som nemal v čitateľnej podobe (Fraktur OCR na archive.org nepoužiteľné; Deutsches Textarchiv neprístupný skriptom) – nemecké znenie overiť ručne v DTA (liebig_agricultur_1840).
+
+== A1. Guáno v knihe 1840 (s. 81 – 82) ==
+„The barren soil on the coast of Peru is rendered fertile by means of a manure called Guano, which is collected from several islands on the South Sea. It is sufficient to add a small quantity of guano to a soil, which consists only of sand and clay, in order to procure the richest crop of maize.“
+Poznámka pod čiarou: „The guano, which forms a stratum several feet in thickness upon the surface of these islands, consists of the putrid excrements of innumerable sea-fowl that remain on them during the breeding season.“
+(Liebig tu cituje z cudzieho opisu – úvodzovky v origináli.)
+
+== A2. Liebigov omyl o dusíku (s. 85 n.) ==
+„No conclusion can then have a better foundation than this, that it is the ammonia of the atmosphere which furnishes nitrogen to plants.“
+→ Liebig 1840 veril, že rastliny dostanú dosť dusíka z čpavku vo vzduchu a v daždi, a dôležité sú hlavne minerálne látky (fosfor, draslík…). Lawes a Gilbert v Rothamstede pokusmi ukázali, že pšenica na hnojenie dusíkom reaguje silno – spor Lawes – Liebig (40. – 50. roky). Pre knihu: aj veľký chemik sa v dusíku mýlil – dusík bol najťažší orech.
+
+== A3. Kosti a kyselina sírová – zárodok superfosfátu (s. 184 – 185) ==
+„The most easy and practical mode of effecting their division is to pour over the bones, in a state of fine powder, half of their weight of sulphuric acid diluted with three or four parts of water, and after they have been digested for some time, to add one hundred parts of water, and sprinkle this mixture over the field …“
+→ Liebig 1840 navrhol rozpúšťať kostnú múčku v kyseline sírovej; John Bennet Lawes si 1842 dal patentovať výrobu „superfosfátu“ (fosfáty + kyselina sírová) a 1843 začal vyrábať v Deptforde (pozri ch32-rothamsted-lawes.txt).
+
+== B1. Zákon minima (Principles 1855, s. 31, téza 40) – citát ==
+„By the deficiency or absence of one necessary constituent, all the others being present, the soil is rendered barren for all those crops to the life of which that one constituent is indispensable. The soil yields rich crops, if that substance be added in due quantity and in an available form.“
+Pracovný preklad: „Ak chýba čo i len jedna nevyhnutná zložka alebo je jej málo, hoci všetky ostatné sú prítomné, pôda je neplodná pre všetky plodiny, ktorým je práve táto zložka nevyhnutná pre život. Pôda dá bohatú úrodu, ak sa jej tá látka dodá v náležitom množstve a v prístupnej podobe.“
+Pozn.: Zákon minima prvý sformuloval Carl Sprengel (1828; en.wiki „Sprengel (1840)“ – dátum sporný), Liebig ho spopularizoval; obraz súdka s doskami rôznej dĺžky (Liebigov sud) je neskorší didaktický obraz, nie Liebigov (neoverené, kto ho zaviedol – nepripisovať Liebigovi). Wiki: „a principle developed in agricultural science by Carl Sprengel (1840) and later popularized by Justus von Liebig“ (en.wiki, Liebig's law of the minimum, rev. 1368998221, 2026-08-12).
+
+== B2. Guáno v Anglicku – Liebig sám (Principles 1855, s. 117 – 118) ==
+„When, in September, 1840, the first edition of my work appeared, not a single pound of guano had been used by farmers as manure; and if any one will take the trouble to compare the produce of English agriculture, since 1841, in corn and cattle, with the produce of the same land before 1840, he will find that by the use of guano, against which so many voices were at first raised, till the right mode of using it was learned, the produce of the land has risen to an extent which has hardly been equalled by the results of any other discovery in agriculture.“
+„I do not say this to claim any merit for myself, because Humboldt and Boussingault had long before pointed out the value of guano to those countries in which it had been used from time immemorial.“
+→ Dobrý doklad: guáno v Anglicku od 1841; Liebig sám priznáva prednosť Humboldtovi a Boussingaultovi.
+O Lawesovi (s. 117): Liebig tvrdí, že „ammoniacal salts alone, if used uninterruptedly, must, sooner or later, exhaust the soil“ a že výsledky Lawesových sedemročných pokusov by vedel predpovedať z rozboru pôdy – polemika.

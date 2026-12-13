@@ -1,0 +1,22 @@
+Wu C'-mu 吳自牧, Meng-liang lu 夢粱錄 („Záznam sna o prosovej kaši“), 20 zväzkov, dokončené 15. dňa 8. mesiaca 10. roku Sien-šun = 6. 9. 1274 (zh.wikipedia „夢粱錄“). Opis Lin-anu 臨安 (dnešné Chang-čou), hlavného mesta Južných Sungov, krátko pred mongolským dobytím (1276).
+Text: Wikisource, „夢粱錄/卷16“, https://zh.wikisource.org/wiki/夢粱錄/卷16 (wikitext stiahnutý 2026-12-13), zv. 16, oddiel „麵食店“ (Rezancové jedálne). Iné vydanie som neporovnával; znaky ako na Wikisource (面 = 麵).
+Preklad vlastný pracovný; mnohé názvy jedál sú nejasné (sungské kuchynské termíny) – preklady názvov sú návrhy, nie istota.
+
+== Kontext (oddiel „分茶酒店“) ==
+„杭城食店，多是效學京師人，開張亦效禦廚體式，貴官家品件。“
+= Jedálne v meste Chang[-čou] väčšinou napodobňujú ľudí z [bývalého] hlavného mesta [Kchaj-fengu]; aj otvárajú ich podľa vzoru cisárskej kuchyne a jedál vznešených domov.
+
+== Hlavná pasáž: vegetariánske jedálne (oddiel „麵食店“) ==
+„又有專賣素食分茶，不誤齋戒，如頭羹、雙峰、三峰、四峰、到底簽，蒸果子鱉、蒸羊大段、果子魚、油炸魚繭兒、三鮮奪真、雞元魚、元羊蹄、梅魚、兩熟魚、炸油河魨、大片腰子、鼎煮羊、麩乳水龍、麩筍辣羹、雜辣羹、白魚辣羹飯。又下飯如五味熝麩、糟醬燒麩、假炙鴨、乾簽雜鳩、假羊事件、假驢事件、假煎白腸、蔥焙油炸骨頭、米脯大片羊、紅熝大件肉、煎假烏魚等下飯。素面如大片鋪羊面、三鮮面、炒鱔面、卷魚面、筍潑刀、筍辣面、乳齏淘、筍齏淘、筍菜淘面、七寶棋子、百花棋子等面，皆精細乳麩筍粉素食。“
+= Sú aj [jedálne], ktoré predávajú iba bezmäsité jedlá (su-š' fen-čcha 素食分茶), aby človek neporušil pôst: napríklad polievky tou-keng, „dva vrchy, tri vrchy, štyri vrchy“, závitky „až na dno“; dusená „korytnačka“ z ovocia, dusené veľké kusy „baraniny“, „ryba“ z ovocia, vyprážané „rybie kokóny“, „tri čerstvé, ktoré prekonajú pravé“ (三鮮奪真), „kuracia jüan-ryba“, „baranie nožičky“, „ryba mej“, „dvakrát pripravená ryba“, vyprážaný „čtverzubec“ (炸油河魨 – jedovatá ryba fugu!), veľké plátky „obličiek“, „baranina varená v trojnožke“, „vodný drak“ z lepku a mlieka, pikantná polievka z lepku a bambusových výhonkov, zmiešaná pikantná polievka, ryža s pikantnou polievkou z „bielej ryby“. K ryži napríklad lepok dusený na päť chutí, lepok pečený s kvasnicovými výliskami a pastou, falošná pečená kačica (假炙鴨), ..., falošné baranie drobky (假羊事件), falošné oslie drobky (假驢事件), falošné vyprážané biele črevo [klobása] (假煎白腸), „kosti“ pečené s cibuľkou a vyprážané, veľké plátky „baraniny“ ..., veľké kusy „mäsa“ dusené dočervena, vyprážaná falošná „čierna ryba“ [hadohlav] (煎假烏魚). Bezmäsité rezance: s veľkými plátkami „baraniny“, s tromi čerstvými [prísadami], s praženým „úhorom“ (炒鱔面), so „závitkami z ryby“, ... – všetko jemné bezmäsité jedlá z mlieka [?], lepku, bambusových výhonkov a škrobu (皆精細乳麩筍粉素食).
+
+Pozn.:
+- 素食分茶: fen-čcha 分茶 = v sungskej hovorovej reči jedáleň s celými jedlami (Meng-liang lu: „大凡面食店，亦謂之「分茶店」“ = rezancové jedálne sa tiež volajú fen-čcha).
+- Výslovne „falošné“ (假) sú: pečená kačica, baranie drobky, oslie drobky, vyprážané črevo, čierna ryba; ďalšie názvy („baranina“, „úhor“, „obličky“, „čtverzubec“) sú mäsové názvy jedál v čisto bezmäsitom podniku – teda tiež napodobeniny.
+- Suroviny podľa textu: 乳 (mlieko? – v čínskom budhizme mlieko nebolo zakázané; možno aj sójové „mlieko“/tofu – nejasné), 麩 (lepok, fu = mien-ťin), 筍 (bambusové výhonky), 粉 (škrob/rezance zo škrobu). TOFU SA V ZOZNAME NEMENUJE – sungská „kačica“ bola skôr z lepku. Tofu sa v tom istom zväzku spomína len v lacných jedálňach: „又有賣萊羹飯店，兼賣煎豆腐、煎魚、煎鯗、燒菜、煎茄子，此等店肆乃下等人求食粗飽“ = jedálne s polievkou a ryžou, kde predávajú aj vyprážané tofu, vyprážanú rybu, sušenú rybu, zeleninu a baklažán – tam chodia „nižší ľudia“ najesť sa dosýta. → Pozor na podnadpis „Kačica z tofu“: pre Sungov presnejšie „kačica z lepku“; kačice z tofu/jubu doložil Shurtleff až u Jüan Meja 1790 (pozri ch35-shurtleff-2014-meat-alternatives.txt).
+- Mäsové jedálne v tom istom zväzku majú pravé jedlá s podobnými názvami (napr. „炒鱔“ pražený úhor, „鼎煮羊“ baranina z trojnožky, „兩熟鯽魚“), teda vegetariánska jedáleň ponúkala to isté menu bez mäsa.
+
+== Vegetariánske cukrárne a pekárne (oddiel „葷素從食店“) ==
+„更有專賣素點心從食店，如豐糖糕、乳糕、栗糕、鏡面糕、重陽糕、棗糕、乳餅、麩筍絲、假肉饅頭、筍絲饅頭、裹蒸饅頭、菠菜果子饅頭、七寶酸餡、姜糖辣餡、糖餡饅頭、活糖沙餡、諸色春繭、仙桃、龜兒、包子、點子、諸色油炸、素夾兒、油酥餅兒、筍絲麩兒、果子、韻果、七寶包兒等點心。“
+= Sú aj obchody, ktoré predávajú len bezmäsité pečivo a sladkosti: ... mliečne koláče (乳糕), gaštanové koláče, ... jujubové koláče, mliečne placky (乳餅 – syr?), pásiky lepku s bambusovými výhonkami, parené buchty plnené „falošným mäsom“ (假肉饅頭), buchty s bambusovými výhonkami, ... buchty so špenátom a ovocím, ... bezmäsité kapsičky, ... lepok s pásikmi bambusových výhonkov ...
+Pozn.: aj v mäsovom zozname jedál toho istého zväzku sú „假“ jedlá (napr. 油炸假河魨, 假熝鴨, 腰子假炒肺 – obličky ako falošné pľúca), teda „falošné“ neznamenalo vždy bezmäsité – v mäsových podnikoch išlo o jedno mäso napodobňujúce iné. Netvrdiť, že každé 假 je vegetariánske.

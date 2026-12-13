@@ -1,0 +1,56 @@
+Baijiu – dejiny destilácie v Číne: výťahy z Wikipédie a tlače (ku kap. 30). Stiahnuté 2026-12-12.
+Pramene:
+(a) Wikipedia (zh): 白酒, https://zh.wikipedia.org/wiki/白酒 (wikitext, action=raw)
+(b) Wikipedia (en): Baijiu, https://en.wikipedia.org/wiki/Baijiu
+(c) Wikipedia (en): Alcohol in China, https://en.wikipedia.org/wiki/Alcohol_in_China (cituje Haw, Stephen G.: Marco Polo in China, Routledge 2006/2012, s. 147 – 148)
+(d) Wikipedia (zh): 茅台酒, https://zh.wikipedia.org/wiki/茅台酒
+(e) Global Times, 22. 10. 2024: „New research pushes back history of Chinese alcohol distillation by 1,000 years“, https://www.globaltimes.cn/page/202410/1321642.shtml (cez WebFetch; zhrnutie a krátke citáty, nie celý text).
+
+-- (a) zh 白酒, sekcia 历史 (doslovne vrátane poznámok s citátmi prameňov)
+历史==
+中國的白酒被普遍认为源於[[元朝]]，例如[[李时珍]]《[[本草纲目]]》称“[[燒酒]]，非古法也，自元时起始创其法”，也有观点认为在[[宋代]]甚至[[唐代]]就已经由[[西域]]或[[契丹]]传入但这些说法存在较大争议<ref>李华瑞.中国烧酒起始探微[J].历史研究, 1993(5):13.DOI:CNKI:SUN:LSYJ.0.1993-05-003.</ref><ref>万伟成.李渡烧酒作坊遗址与中国白酒起源[M].世界图书出版广东有限公司,2014.</ref><ref name="qidan">{{Cite book|title=中國燒酒起源新探|last=|first=|author=馮恩學|quote=契丹春捺缽，冬季寒冷的氣候使北方人有飲用燒酒驅寒的需求，促使蒸餾酒進行商業生產，產生了以發酵穀物為原料的固體蒸餾酒方法。|date= 20 May 2014 |publisher=吉林大学社会科学学报, 2015, 55(1):8.}}</ref>。白酒的製作方法可能源自[[阿拉伯人]]的[[蒸餾酒]]技術<ref>彭向前.何为"密沙华"酒[J].文史知识, 2017, 000(001):86-88.</ref>。[[契丹人]]的[[春捺缽]]亦有蒸餾酒技術<ref name="qidan"/><ref name="原来你是这样的宋朝">{{Cite web|url=http://www.sohu.com/a/117499695_523156|title=【金庸武侠百科】乔峰喝的是什么酒？|accessdate=2018-08-09|date=2016-10-28|work=www.sohu.com|archive-url=https://web.archive.org/web/20180809060747/http://www.sohu.com/a/117499695_523156|archive-date=2018-08-09|dead-url=yes}}</ref>。類似製作方法的酒類，還有[[日本燒酒]]（燒酎）、[[韓國燒酒]]、[[琉球燒酒]]（泡盛）等。其起源與白酒相同，皆是在元代後出現，但因地域及使用原料不同，使得這些酒類各自擁有不同的風味。
+
+在元代時，阿拉伯的[[中东亚力酒|亞力酒]]傳入蒙古帝國，音译称阿剌吉、哈喇基等，蒸餾酒技術也隨之傳入<ref>元·[[忽思慧]]《[[饮膳正要]]》：“用好酒蒸熬取露成阿剌吉”</ref><ref>元·[[许友壬]]《[[至正集]]》：“世以水火鼎炼酒取露，气烈而清，秋空沆瀣不过也。其法出西域，由尚方达贵家，今汗漫天下矣。译曰阿剌吉云。”</ref><ref>元明之间[[叶子奇]]《[[草木子]]》：“法酒，用器烧酒之精液取之，名曰哈喇基。酒极醲烈，其清如水，盖酒露也。……此皆元朝之法酒，古无有也。”</ref><ref>[[李时珍]]《[[本草纲目]]》：“烧酒非古法也，自元时始创其法。”</ref><ref>明[[方以智]]《[[物理小识]]》：“烧酒元时始创其法，名阿剌吉。”</ref>。白酒在[[维吾尔语]]中称作阿克阿拉克，即白色亚利酒。在元代時稱為燒酎，至明代時稱為[[燒酒]]，又稱露酒。也有说法认为[[唐朝]]甚至[[汉代]]时已经有蒸馏酒<ref>{{cite web |url=http://www.sytu.edu.cn/zhgjiu/j1-2.htm |title=存档副本 |accessdate=2009-05-15 |deadurl=yes |archiveurl=https://web.archive.org/web/20090604010627/http://www.sytu.edu.cn/zhgjiu/j1-2.htm |archivedate=2009-06-04 }}</ref>
+
+在明清時期以及近代中国，白酒则被称为烧酒。而当時的-{白酒}-，指的是[[濁酒]]，为发酵时间较短的一类米酒。另一类发酵时间长的米酒为黄酒。白（米）酒及黃酒中
+
+-- (b) en Baijiu, sekcia History (bez poznámok)
+No exact dates are known for the invention of the modern form of baijiu as it emerged gradually with the historical development of distillery technology.
+
+* Prototypical alcohol making in [[China]] dates back to as early as the [[Neolithic|Neolithic Age]] with archaeological discoveries of alcoholic beverage containers belonging to that period. 
+* A systematic distillery process was likely developed during the [[Han dynasty]] (202 BC – 220 AD) with archeological finds of brick arts depicting distilling scenes.
+* The first proto-baijiu was likely made during the [[Tang dynasty]] (618–907) as the drink was described by poets [[Bai Juyi]] (白居易) and [[Yong Tao]] (雍陶) at the time. 
+* The flourishing of [[Song dynasty]] (960–1279) commerce and urbanization likely popularized alcohol consumption with a boom of ''Jiuguan'' (酒馆, 'pub, bar') in major cities. 
+* By this time the proto-baijiu was likely to be only about 15% ABV as literature from the time recorded "bowls of alcohol consumed" suggesting that it must have been weaker than the modern form baijiu. 
+* During the [[Yuan dynasty]] (1271–1368), Middle Eastern distillery technology spread to China, which probably improved the existing distillery techniques, allowing for higher-degree distilled alcohol to be possible. 
+* The distillation technology matured as baijiu began to resemble its modern form around the [[Ming dynasty]] (1368–1644). Detailed description of Baijiu was recorded in ''[[Compendium of Materia Medica|Bencao Gangmu]]'' (本草纲目, Compendium of Materia Medica) by Li Shizhen. 
+* Baijiu continued to evolve with the refinements of baijiu making techniques over the centuries until today.
+
+Baijiu is characterized by solid-state fermentation and distillation using a grain culture called ''[[qū]]'', which allows for simultaneous [[Hydrolysis#Polysaccharides|saccharification]] and [[fermentation]]. This is a typical feature of liquors produced in East Asia. Chinese ''baijiu'' is always distilled from grain, produced in batches and blended.
+
+== Serving ==
+
+-- (b) en Baijiu, trh
+''Baijiu'' is the world's bestselling liquor, with {{convert|5000000000|L|abbr=out|sp=us}} sold as of 2016, and 10.8 billion liters sold in 2018, more than [[whisky]], [[vodka]], [[gin]], [[rum]] and [[tequila]] combined. As well as the most consumed liquor, with 1.2 billion nine-liter cases consumed in 2018, mostly in China – three times the global consumption of vodka.
+
+-- (c) en Alcohol in China, destilácia
+Distillation may have been practiced in China as early as the [[Eastern Han dynasty|later Han]] but the earliest evidence so far discovered has been dated to the [[Jin dynasty (1115–1234)|Jin]] and [[Southern Song dynasty|Southern Song]]. A [[still]] dating to the 12th century was found during an archaeological dig at [[Qinglong, Hebei|Qinglong]] in [[Hebei]]. Despite the popularity of [[Islam]] in the [[Mongol Empire]] and its growth within China during the Mongolian [[Yuan dynasty]], the common consumption of distilled spirits such as ''[[baijiu]]'' dates to the same era.
+
+-- (d) zh 茅台酒, 清朝 (Cun-i fu-č' 遵義府志)
+===清朝===
+茅台镇在[[清朝|清]][[嘉庆]]、[[道光]]年间造酒已初具规模，据《遵义府志》记载：“茅台酒，仁怀城西茅台村制酒，黔省称第一。茅台烧房不下二十家，所费山粮不下二万石”。光绪年间，“茅春、茅台烧春、回沙茅台”已远销诸省，其独特工艺也大体定型，所酿之酒曰“茅台烧”。但古酿造作房被[[太平天国]]翼王[[石达开]]进攻贵州时所毁。
+
+-- (d) zh 茅台酒, 1950 – 1960
+=== 中华人民共和国建国初期 ===
+{{see also|中华人民共和国特供体制}}1950年代初，[[中华人民共和国政府]]进行公私合营。在[[中华人民共和国]]建国初期，茅台酒是省级部门才能获得的特供酒。将原三家最主要的茅台镇私人烧坊，即出产[[王茅]]的荣和烧坊（经理王秉乾）、出产[[华酒]], 又称“华茅”的成义烧坊（创始人华联辉）、和出产[[赖永初酒]]，又称“赖茅”的恒兴烧坊（经理赖永初）、合并成立国营茅台酒厂，以原恒兴烧坊业主赖永初为新厂主管。三家烧坊均献出其祖传茅台酿造配方，由新厂优选改进，投入生产。1952年[[第一届全国评酒会]]将茅台酒评为名酒，在白酒中排名第一。当时评出的名酒中只有四种白酒，因此后来将茅台等四种酒称为[[中国四大名酒]]。
+
+“[[大跃进]]”时中国各地频“[[放卫星]]”，毛泽东亲自干预茅台生产，于1958年提出要“产量搞上一万吨”；然后产量经过连级跳，从57年的283吨变成60年的912吨。
+
+-- (e) Global Times 2024 – výťah (WebFetch)
+Titulok: „New research pushes back history of Chinese alcohol distillation by 1,000 years“, 22. 10. 2024.
+Destilačný prístroj z bronzu z hrobky markíza z Chaj-chun (海昏侯, Ťiang-si), „discovered from the tomb's wine storage chamber“; tri časti: „heavenly pot“, valcová nádoba, kotol.
+Tím strediska pre ochranu historického a kultúrneho dedičstva pri Čeng-čouskej univerzite (Jao Č'-chuej, 姚智辉) postavil repliku v mierke 1 : 2, destiloval pivo a žlté víno: „distillation efficiency of over 70 percent“.
+Záver tímu: destiláty existovali „as early as the Western Han Dynasty (206BC-AD25)“; to „pushed back the origins of China's alcohol distillation technology by around 1,000 years“; článok to kladie proti Pen-cchao kang-mu (pôvod za Jüanov).
+Jao pripúšťa aj iné použitie: čistenie a destilácia rumelky a kvetových rosí.
+Pozn. rešeršistu: ide o pokus s replikou, článok neuvádza recenzovaný časopis ani analýzu pôvodného obsahu.
+

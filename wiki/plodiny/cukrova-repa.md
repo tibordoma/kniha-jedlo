@@ -6,3 +6,4 @@
 - Napoleon: kontinentálna blokáda; 1813 zákaz dovozu cukru a 32 000 ha repy (History of sugar).
 - 1840 asi 5 % svetového cukru z repy, 1880 vyše 50 %.
 - Slovensko: Šurany 1854 – 1999 najstarší trvalo funkčný cukrovar; Sládkovičovo 1867 (Karl Kuffner, prvý predseda cukrovarníckeho spolku v Uhorsku); spolu 41 cukrovarov v dejinách; dnes Sereď a Trenčianska Teplá; expozícia cukrovarníctva v Sládkovičove (SPPK).
+- Kap. 30: lieh z cukrovej repy z kolóny (podkapitola Kotol a kolóna); jonge jenever aj z melasy [[pramene/palenka-gin]]. Napoleon: [[osoby/napoleon]].

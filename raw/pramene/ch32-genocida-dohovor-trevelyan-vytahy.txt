@@ -1,0 +1,23 @@
+Prameň: Dohovor OSN o genocíde (čl. II) a Trevelyan ako úradník – výťahy k oprave kap. 32 po kontrole časti VI (stiahnuté 2026-12-13, wikitext cez action=raw).
+
+=== 1) Wikipedia „Genocide Convention“ (https://en.wikipedia.org/wiki/Genocide_Convention), oddiel Definition of genocide ===
+Článok 2 Dohovoru o zabránení a trestaní zločinu genocídy (9. 12. 1948), doslovne podľa citácie v hesle:
+„... any of the following acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such:
+(a) Killing members of the group;
+(b) Causing serious bodily or mental harm to members of the group;
+(c) Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part;
+(d) Imposing measures intended to prevent births within the group;
+(e) Forcibly transferring children of the group to another group.“
+Oddiel k čl. II(c): „The third prohibited act is distinguished from the genocidal act of killing because the deaths are not immediate (or may not even come to pass), but rather create circumstances that do not support prolonged life.“
+→ Pre knihu: aj pri písm. c) dohovor žiada úmysel zničiť skupinu „ako takú“ (úvodná veta článku); samo vedomie, že politika povedie k smrti, nestačí.
+
+=== 2) Posudky pre New Jersey (už v ch32-hladomor-politika-pomoc-spor.txt, časť 5, a ch32-great-famine-wiki-vytahy.txt, r. 94) ===
+Rice a Boyle: „the British government pursued a policy of mass starvation in Ireland with intent to destroy in substantial part the national, ethnic and racial group commonly known as the Irish People“ – podľa čl. II(c) dohovoru z roku 1948. Wiki Great Famine: obaja boli profesori práva, „who had not been previously known for studying Irish history“.
+
+=== 3) Wikipedia „Sir Charles Trevelyan, 1st Baronet“ (https://en.wikipedia.org/wiki/Sir_Charles_Trevelyan,_1st_Baronet) ===
+- Úvod: „an English civil servant … took up the post of Assistant Secretary to the Treasury. During this time he was responsible for facilitating the government's response to the Great Famine in Ireland.“
+- „The Great Famine in Ireland … its effects were severely worsened by the actions and inactions of the Whig government, headed by Lord John Russell in the crucial years from 1846 to 1852. … A leading exponent of the providentialist perspective was Trevelyan, who was chiefly responsible for administering Irish relief policy throughout the famine years.“
+- „Historians disagree about Trevelyan's exact role in famine relief policy in Ireland.“ (Sonnelitter 2018, s. 11 – 12): „According to Robin Haines, this phrase, which Trevelyan never actually wrote, is the result of a misinterpretation by historian Jennifer Hart … Haines argues that Trevelyan's most contemptuous words were for Irish landlords, and he was known at the time for his empathy towards Irish Catholics.“
+- „In 1846, Trevelyan ordered the Peelite Relief Programmes … to be shut down. This was done on 21 July 1846 by Sir Charles Wood.“ (Murchadha 2011, s. 51) – Wood bol v Russellovej vláde ministrom financií (Chancellor of the Exchequer).
+- Apríl 1846: „… coûte que coûte (at any cost), the people must not, under any circumstances, be allowed to starve.“ (Bourke, „Apologia for a dead civil servant“, Irish Times 5. – 6. 5. 1977)
+- UCC Multitext: Trevelyan ako „Assistant Secretary to HM Treasury (1840–1859) under the Whig administration of Lord Russell“.

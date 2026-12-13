@@ -29,7 +29,14 @@ Raw: `raw/pramene/ligon-1657-barbados.txt`, `equiano-1789-plavba.txt`, `cukor-ru
 
 ## Spotreba a zrušenie
 - Británia 1770 päťkrát viac cukru ako 1710 (Ponting); 1740 – 1820 najcennejší dovoz; okolo 1750 cukor najcennejší tovar európskeho obchodu, pätina dovozu (Ponting). Solow: 1660 cukor cennejší ako všetky ostatné koloniálne produkty.
-- Saint-Domingue v 18. stor. vyrábalo viac ako všetky britské ostrovy spolu (Moya Pons); revolúcia 1791.
+- Saint-Domingue v 18. stor. vyrábalo viac ako všetky britské ostrovy spolu (Moya Pons); revolúcia 1791. Haiti v roku 1804 vyhlásilo nezávislosť (Dessalines sa vyhlásil za cisára – nie republiku; opravené pri kontrole časti V).
 - Fox 1791: 26 vydaní za necelý rok, vyše 200 000 výtlačkov; „v každej libre cukru… zjeme dve unce ľudského mäsa“; rodina s 5 libr. cukru týždenne zabráni za 21 mesiacov zotročeniu alebo vražde jedného človeka.
-- Petícia 1792: 400 000 podpisov; 1807 zákaz obchodu, 1833 zrušenie otroctva v Britskej ríši; Wedgwoodov medailón 1787; rytina lode Brookes.
+- Petície 1792 (stovky petícií): spolu 400 000 podpisov; 1807 zákaz obchodu, 1833 zrušenie otroctva v Britskej ríši; Wedgwoodov medailón 1787; rytina lode Brookes.
 - Williams 1944 (Capitalism and Slavery); Engerman: zisky z obchodu a plantáží pod 5 % britskej ekonomiky v ktoromkoľvek roku priemyselnej revolúcie; Drescher, Econocide 1977 – zrušenie napriek výnosnosti, morálne pohnútky; Inikori – celoatlantický obchod; Eltis 2025: zmena hodnôt podstatná.
+
+## Kontrola časti V (2026-12-12)
+Podrobne v `kontroly/cast-5/opravy-ch27.md`, `kolo2-ch27.md`, `fakty-ch27.md`.
+- Opravené podľa existujúcich prameňov: Ligon – epidémia „before a month was expired“ (do mesiaca od príchodu); temper = „a liquor made of water and Withs“, neskôr vápno; v Ligonovej dobe sa rum pálil z peny, neskôr najmä z melasy; Hispaniola – prvá úroda trstiny 1501 (history-sugar-wiki), v 16. stor. ju predbehla Brazília; zákon o cukre 1764 clo znížil, prísnejšie bolo vymáhanie; Drescher tézu „dokazoval“; Inikori – celoatlantický obchod a trhy (capitalism-slavery-wiki); Bussa 1816 a Jamajka 1831, zákon 1833 s 20 mil. libier pre majiteľov a „učňami“ do 1838 (raw `zrusenie-otroctva-1833-wiki-vytahy.txt`); cukrovary na Slovensku od 19. stor. (SPPK dokladá Šurany 1854 ako najstarší nepretržite pracujúci).
+- Kolo 2, nové výťahy v `raw/pramene/`: `ch27-haiti-kuba-cukor-vytahy.txt` (Ferrer 2014; Arango, Sugar industry in Cuba – výroba na Kube 1790 – 1820 z 14 000 na 55 000 t); `ch27-bussa-1816-socha-emancipacie.txt` (The National Archives, Bussa's rebellion; Emancipation Statue 1985, Karl Broodhagen); `ch27-europski-sluhovia-barbados.txt` (Handler – Reilly 2017; Irish indentured servants, „barbadosed“); `ch27-caricom-reparacie.txt` (CARICOM Reparations Commission od 2013, plán 2014); `ch27-brookes-plagat-verzie.txt` (RMG, Princeton – plymouthská pobočka koniec 1788 jednoduchý plán, londýnsky výbor jar 1789 podrobná verzia; Library of Congress bez miesta a dátumu).
+- Doplnok autora: Drax Hall a Richard Drax (drax-hall-wiki; Barbados Today 10. 11. 2026) – plantáž, kde sa na Barbadose po prvý raz pestovala trstina, dom postavil James Drax začiatkom 50. rokov 17. stor., Beckles: takmer 30 000 mŕtvych na plantážach Draxovcov.
+

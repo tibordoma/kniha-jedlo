@@ -1,0 +1,27 @@
+Tripadvisor, Yelp a falošné recenzie. Stiahnuté 2026-12-13.
+
+(A) Wikipedia (en), „Tripadvisor“: https://en.wikipedia.org/wiki/Tripadvisor
+„Tripadvisor LLC was founded by Stephen Kaufer, Langley Steinert, Nick Shanny, and Thomas Palka in February 2000. Kaufer came up with the idea of such a company after being frustrated with planning a family vacation.“ (Founded: February 14, 2000)
+„In September 2011, after receiving a complaint submitted by online investigations company KwikChex, the UK Advertising Standards Authority (ASA) launched a formal investigation … The ASA found that Tripadvisor "should not claim or imply that all its reviews were from real travellers, or were honest, real or trusted"“
+„In December 2014, the Italian Antitrust Authority fined Tripadvisor €500,000 for improper commercial practices“
+„In September 2019, the consumer group Which? said … about one in seven reviews showed clear signs of being fake positive reviews.“ (hotely)
+Wikipedia (en), „Yelp“: Founded October 2004 (Jeremy Stoppelman a Russel Simmons, San Francisco).
+
+(B) TripAdvisor, tlačová správa „TripAdvisor Releases Data Detailing Fake Review Volumes In First-Of-Its-Kind Transparency Report“, 17. 9. 2019: https://tripadvisor.mediaroom.com/2019-09-17-TripAdvisor-Releases-Data-Detailing-Fake-Review-Volumes-In-First-Of-Its-Kind-Transparency-Report (curl 403, čítané cez WebFetch – citáty doslovne z výťahu nástroja)
+„66 million reviews were submitted to TripAdvisor in 2018 by the global travel community.“
+„Only a small fraction of all review submissions — 2.1% — were determined to be fraudulent“
+„This equated to over 1 million fake reviews that were prevented from being displayed on TripAdvisor.“
+„4.7% of all review submissions were rejected or removed by either TripAdvisor's advanced analysis technology“ (… alebo moderátormi)
+„browse more than 795 million reviews and opinions of 8.4 million accommodations, restaurants, experiences“
+
+(C) Monica Pitrelli (CNBC), „Here's how many fake reviews Tripadvisor found on its website in 2024“, prevzaté NBC New York, 25. 5. 2025: https://www.nbcnewyork.com/news/business/money-report/heres-how-many-fake-reviews-tripadvisor-found-on-its-website-in-2024/6277840/
+„Around 8% of the 31.1 million reviews submitted to Tripadvisor in 2024 were fake, according to the "Tripadvisor Transparency Report 2025."“ – „Tripadvisor says 2.7 million review submissions in 2024 were fake.“
+„But that doesn't mean the number of fake reviews on the site doubled, said Becky Foley … citing the company's more aggressive stance against "incentivized reviews."“
+„… boosting (54%) and member fraud (39%) have long made up the bulk of those reviews. Paid reviews (4.8%) are a smaller but "more pernicious" category“
+„In 2024, more than one-third of all paid submissions detected by Tripadvisor came from Indonesia and Vietnam, while in 2022 most paid reviews came from India“
+„In 2024, Tripadvisor removed more than 200,000 reviews that it suspected were written by AI“
+„Violators aren't pulled off the site, but their rankings are penalized for a year … Repeat offenders receive a red badge on their listing "that says this property is trying to deceive you,"“
+
+(D) Medziročné správy z vyhľadávania (NEČÍTANÉ v origináli): 2021 (za 2020) – 3,6 % podaní falošných, spolu odmietnutých/odstránených viac ako 2 mil. (8,6 %); 2023 (za 2022) – 1,3 mil. falošných, 72 % zachytených pred zverejnením.
+
+POZOR: čísla sú vlastné hlásenia firmy; definícia „falošnej“ recenzie sa menila (2024 zahŕňa aj „incentivized“). Na porovnanie rokov nevhodné bez výhrady.

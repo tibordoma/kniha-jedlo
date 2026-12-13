@@ -1,7 +1,7 @@
 # Sója, kódži, tofu a saké – pramene ku kap. 19
 
 ## Scéna: Silla 683
-- Samguk sagi, zv. 8 (raw/pramene/samguk-sagi-sinmun-683.txt): 3. rok kráľa Sinmuna (683), 2. mesiac – za manželku si berie mladšiu dcéru hodnostára Kim Hum-una; dary (納采): 15 vozov hodvábu; ryža, víno, olej, med, čang (醤), kvasené bôby (豉), sušené mäso, nakladané (醯) – 135 vozov; 150 vozov obilia (租). 4. mesiac: na rovine sneh hlboký na stopu. 5. mesiac, 7. deň: hodnostári v jej dome ju menujú za manželku; v ten deň za svitania jej naproti manželky hodnostárov a po 30 starenkách zo štvrtí Liang a Saliang; nevesta na voze, sprievod veľmi okázalý; pri severnej bráne paláca zosadla a vošla.
+- Samguk sagi, zv. 8 (raw/pramene/samguk-sagi-sinmun-683.txt): 3. rok kráľa Sinmuna (683), 2. mesiac – za manželku si berie mladšiu dcéru hodnostára Kim Hum-una; dary (納采): 15 vozov hodvábu; ryža, víno, olej, med, čang (醤), kvasené bôby (豉), sušené mäso, nakladané (醯) – 135 vozov; 150 vozov obilia (租). 4. mesiac: na rovine sneh hlboký na stopu. 5. mesiac, 7. deň: hodnostári v jej dome ju menujú za manželku; v ten deň za svitania pre ňu poslali štyroch hodnostárov (大常、孫文、坐耶、吉叔) s manželkami a po 30 starenkách zo štvrtí Liang a Saliang (v texte od kontroly časti IV „štyria hodnostári so svojimi manželkami“); nevesta na voze, sprievod veľmi okázalý; pri severnej bráne paláca zosadla a vošla.
 - Wikipedia (Meju, Doenjang, Soy sauce): tento záznam sa uvádza ako doklad čangu, ganjangu, doenjangu, medžu a džotkalu v Kórei. Kniha Wej (3. stor.): „ľudia z Kogurja dobre varia kvasené bôby“; nástenné maľby v hrobke Anak č. 3 (4. stor.) – džbány na čang; Korjosa: ganjang a doenjang v pomoci po vpáde Kitanov (1018) a v hladomore (1052).
 
 ## Sója

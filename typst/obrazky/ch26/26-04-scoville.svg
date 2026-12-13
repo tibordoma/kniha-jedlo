@@ -3,7 +3,7 @@
 <line x1="150.0" y1="10" x2="150.0" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
 <text x="150.0" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">100</text>
 <line x1="202.7" y1="10" x2="202.7" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
-<text x="202.7" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">1 000</text>
+<text x="202.7" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">1000</text>
 <line x1="255.5" y1="10" x2="255.5" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
 <text x="255.5" y="181.0" font-family="Lato" font-size="7.1" text-anchor="middle" font-weight="normal" fill="#555">10 000</text>
 <line x1="308.2" y1="10" x2="308.2" y2="171" stroke="#D8D4C4" stroke-width="0.5"/>
@@ -28,8 +28,8 @@
 <text x="142.0" y="127.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">habanero (Karibik)</text>
 <rect x="308.2" y="119.5" width="28.7" height="10" rx="2" fill="#A23B28"/>
 <text x="142.0" y="144.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">Carolina Reaper (USA)</text>
-<rect x="370.2" y="136.5" width="11.7" height="10" rx="2" fill="#7F2A1F"/>
+<rect x="368.6" y="136.5" width="10.4" height="10" rx="2" fill="#7F2A1F"/>
 <text x="142.0" y="161.1" font-family="Lato" font-size="7.6" text-anchor="end" font-weight="normal" fill="#2B2B2B">čistý kapsaicín</text>
 <circle cx="424.4" cy="158.5" r="4" fill="#5A1B15"/>
-<text x="417.4" y="161.1" font-family="Lato" font-size="7.3" text-anchor="end" font-weight="normal" fill="#555">asi 16 miliónov</text>
+<text stroke="#FBFAF5" stroke-width="2.6" stroke-linejoin="round" x="417.4" y="161.1" font-family="Lato" font-size="7.3" text-anchor="end" font-weight="normal" fill="#555">asi 16 miliónov</text><text x="417.4" y="161.1" font-family="Lato" font-size="7.3" text-anchor="end" font-weight="normal" fill="#555">asi 16 miliónov</text>
 </svg>

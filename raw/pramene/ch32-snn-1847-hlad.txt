@@ -1,0 +1,146 @@
+Slovenskje národňje novini (SNN), roč. 2 – 4 (1846 – 1848): správy o hlade a týfuse v Hornom Uhorsku
+Výťah pre kap. 32 (rámček U nás). Stiahnuté 2026-12-12.
+
+PRAMEŇ A METÓDA
+- Digitálna knižnica SNK (DIKDA), periodikum „Slovenskje národňje novini“, root uuid:92beebe4-d0a8-43d0-99db-94bb5479a563,
+  https://dikda.snk.sk/periodical/uuid:92beebe4-d0a8-43d0-99db-94bb5479a563 (verejne prístupné, 1195 strán).
+- OCR text všetkých strán stiahnutý cez API Kramerius 7 (…/search/api/client/v7.0/items/<pid>/ocr/text) a prehľadaný lokálne.
+- Dátumy čísel z hlavičiek (roč. 1847 nemá v DIKDA dátumy pri číslach). Hlavičky č. 177, 180, 181, 188, 189, 197 overené na faksimile:
+  č. 177 = piatok 16. 4. 1847; č. 180 = utorok 27. 4.; č. 181 = piatok 30. 4.; č. 188 = piatok 28. 5.; č. 189 = utorok 1. 6. („1. Lipna“ = 1. júna);
+  č. 197 = utorok 29. 6. Ostatné z OCR hlavičiek: č. 148 = 1. 1. 1847 („1. Vel. Sečná“); č. 163 = ut 23. 2.; č. 165 = ut 2. 3.; č. 169 = ut 16. 3.;
+  č. 174 = sobota 3. 4. (Veľká noc 1847 = 4. 4.); č. 209 = ut 10. 8. („10. Klasna“); č. 210 = pi 13. 8.; č. 227 = pi 15. 10.; č. 242 = ut 7. 12.;
+  č. 245 = pi 17. 12. 1847; č. 253 = ut 18. 1. 1848; č. 256 = pi 28. 1. 1848; č. 259 = ut 8. 2. 1848.
+  Mesiace v štúrovskom kalendári: Veľký sečeň = január, Malý sečeň = február, Brezeň = marec, Duben = apríl, Kveteň = máj, Lipeň = jún,
+  Červenec = júl, Klasen = august, Malý rujen = september, Veľký rujen = október, Listopad = november, Prosinec = december.
+- PREPIS: citáty sú z OCR DIKDA; zjavné chyby OCR (l namiesto ť, ï atď.) opravené, inak pravopis originálu (štúrovčina, „bou“, „ňje“...).
+  Dva citáty sú porovnané s faksimile (označené [faksimile ✓]); ostatné pred tlačou porovnať s obrazom strany v DIKDA.
+- POZOR: v niektorých správach (napr. č. 210, Štúrova snemová reč č. 252 – 254) sú dobové antisemitské výroky o krčmároch. Necitovať ich; ak sa
+  téma pálenky použije, podať ju bez nich (pozri Demjanič 2016 nižšie).
+
+0. JESEŇ 1846 – ZEMIAKY
+- č. 135 (13. 11. 1846), s. 541, „Z Maljeho Hontu“ [OCR, zlomený stĺpcový text]: obava z nedostatku „pre ňeobičajnuo hňitja zemjakou“; zemiaky
+  v jamách „napospol sú plnje blatom“; „tá každodenná živnosť nášho ludu švábka“ – choroba zemiakov, z ktorej „dve tretini zbútlejú alebo celkom
+  zhňijú“; stolica 12. 10. 1846 vyslala komisiu súpisu chudobných a žiada pomoc z kráľ. pokladnice.
+
+1. ORAVA – zima 1846/47
+- č. 148 (1. 1. 1847), s. [x]: „…lebo Oravskí lud len zemjakamí pred hladom sa zachránil, potrebi svoje uspokojil a dane splácať mohou; teraz ale že
+  ňičoho ňemá, len pred sebou najsmutňejšú budúcnosť.“
+- č. 163 (23. 2. 1847), s. 652, správa zo stoličného zhromaždenia (Dolný Kubín): po smrti palatína Jozefa (zomrel 13. 1. 1847) smútok, „hudbi teda
+  a tance na všetkích [mjestach? OCR „rojestach“] prestali“; súpis chudobných: „Takích čo ňemaju ňič, ale aňi robiť ňemuožu, teda starích, detí a siruot, a tak
+  naozajsních žobrákov sa našlo 12,057. Takích čo ňemajú aňi jedneho zrna, aňi jedneho zemjaka, ale si muožu dačo virobiť je na više 13,000.“
+  — zemianstvo zložilo 24 000 zl. striebra: „To je najvjac na jeden tíďen!“ … „ak pomoc dáka z hora ňeprjde, teda z nášho ludu mnohí ako
+  v Irskej hladom musja pohinúť. … ich ku jari bude na 40,000“.
+- tamže, „Z Oravi“: „Bjeda, ktorá sa na horňích stranách stôl. našej rozmohla, ňeustúpi aňi Irskej. Práve po tjeto dňi došla osv. p. Administrátorovi
+  úradňja zpráva, že v osade Erdôdke [pravdepodobne Erdútka, maď. Erdőtka – overiť] už traja hladom zomreli.“ Lekári pri pitve „v zoschnutích žalúdkach zomretích tíchto ňič inšjeho
+  ňenašli ako sečku, rez a hlávki lanovje“.
+- č. 165 (2. 3. 1847), s. 658: „…zomreli na Erdódke od hladu traja ludja, matka so dvoma deťmi. Z úradnjeho višetrovaňja sa doznalo, že tjeto
+  obeťi hladu mali v žalúdku plevi, sečku, ďjetki ale mali čistú práznotu.“ (dátum úmrtia 29. januára)
+- č. 174 (3. 4. 1847), s. 694, „Z Oravi“ (stoličný zbor 16. – 22. 3.): kráľovský dekrét – vláda „posjela Jeho Exc. Mikuláša Vajiho, strážca koruni
+  uhorskej, s kr. radcom N. Ambrósim do Oravi s tím naručeňím, abi chudobe čím najprimeraňejšje pomuocť hladeli“. Na tom istom zbore list lekára
+  oravského panstva: zbierkou od dobrodincov opatruje vyše 35 opustených sirôt.
+  Tamže autor: za 60 000 zl. sa dalo kúpiť asi 18 000 meríc ovsa na siatie pre „horňjakov“.
+- č. 177 (16. 4. 1847), s. 707: návrh dopisovateľa „H. G.“ „od Serpani [? OCR], v Prešporskej stolici“, „ustrnutí nad Oravskou bjedou“, aby sa v bohatších krajoch robili peňažné zbierky
+  a posielali Oravskej stolici.
+- č. 181 (30. 4. 1847), s. [721]: Homolova prosba Chorvátom a Slavóncom, aby prijali Oravcov na neobrobenú pôdu – „vistehovaňja sa z ňeúrodnej
+  a ludnatosťou preplňenej Oravi“. č. 181, s. 723: „Do Pešťe bi bolo solvá 5000 Oravcov prišlo…“
+- č. 182 (4. 5. 1847), s. 726 – 727: Oravci na ceste do Slavónie; „…ako umjera teraz v skalnatej Orave“.
+- č. 209 (10. 8. 1847), s. [833] – 834, „Z Oravi“ (mimoriadny zbor od 26. 7.) [faksimile ✓ pre citát o horúčke]:
+  „…ochodze Námestovskej a Trsťjanskej služnodvorskovja udávali, že už više 1000 ludu následkom hladu zomrelo.“
+  Úradná správa hlavného (stoličného) lekára Dr. [Baltazára] Demiana „o stave terajšjeho zdravja ludu horňjackeho, kďe vikladau príčini, pre ktorje
+  tak velká smrťelnosť v Orave sa nachodí, kďe v ňjektorích ďeďinách horňjeho viďjeka už každí štvrtí zomreu. Hovoriu teda, že horúčka s petečamí
+  spojená vjacej tisíc ludu zachvátila, ale tak bola ňeúmorná, žebi sotvá jeden z 20tich bou zomreu, kebi lekársku poradu boli zažívali a pálenku
+  v tejto ňemoci ňepili…“ (petečie = škvrny pri škvrnitom týfuse). Demian ďalej: zemiaky „už na mnohích mjestach hňiť začínajú“; pred rokom
+  zložilo sľub striezlivosti vyše 20 000 ľudí, teraz verných sotva 3 000. Predsedajúci (administrátor) mu vyčítal, že sa stará, „do čoho sa mu
+  starať ňetreba“.
+  Tamže: kráľ. komisár Anton Ambró požaduje úpis na 13 000 zl. str. pôžičky z krajinskej pokladnice; „Jeho Excell. gróf Appoňyi kancellár
+  z peňazí vo Vjedňi pre chudobu sosbjeraních i do Oravi 1000 zl. strjebra posjela“; na Ambróov návrh zriadené obecné kuchyne (asi 4 týždne);
+  cez neho aj 8 000 zl. str. od grófa Zichyho, správcu oravského panstva, na nákup obilia.
+- č. 210 (13. 8. 1847), s. [837]: „Vidno že následkom hladu už tisíci … padli.“ (prejav ev. kňaza; zvyšok prejavu nepoužiť – dobové predsudky)
+
+2. ŠARIŠ, SPIŠ, GEMER, TURIEC, LIPTOV
+- č. 169 (16. 3. 1847), s. 674, Šarišská stolica (zhromaždenie od 1. 3., predseda hlavný župan Juraj Andrássy) [OCR]:
+  „…je počet z čjastki celkovitích žobrákov, z čjastki zárobku k víživе ňevihnuťňe potrebujúcich 26,000, hovorím dvacať šesť tisíc a ešte k tomu
+  dakolko sto.“ … „Ňje len vi, ňešťastní Oravci a druhí bratja v každom okamžeňí so smrťou sa pasujúci; ňje len vi sa zpitujete: ‚Či dožijeme
+  do zajtra?‘ ale aj v Šáriši 26,000 s ustrnuťím čaká…“ — „…už pred mesjacom bolo v Makovickom pochoďe, na Haličskej hraňici ležjacom, 113
+  osuob hladom umretích.“ Sľúbených 15 000 zl. str., zložených len 6 054.
+- č. 169, s. 674, Gemerská stolica: zbor v Plešivci od 1. 3. – vojsku sa namiesto ovsa dáva seno, „žjadna ďeďina v tejto drahoťe … zrno pre vojakov
+  dávať nútiť sa ňebuďe“.
+- č. 174 (3. 4. 1847), s. 695, „Z pod Kohúta, v Gemerskej stolici“: zemiaky „sa už po 3, 4 za groš predávajú“; „starec, tam djeťa od hladu umrelo“;
+  podpora 2× týždenne po 18 grajciarov na 6 týždňov.
+- č. 186 (18. 5. 1847), s. [741], Spišská stolica: „Dňa 17. m. m. došjeu b. Mikuláš Vay a ukázau stolici svoj vísledok stráni višetruvaňja hladu“
+  – z rozkazu kráľa 5 000 na vojsko a 20 000 zl. str. pre ľud.
+- č. 186, s. 742, Turiec: „Hlad a ňedostatok sa zo dňa na ďeň vetší a vetší rozmáha.“
+- č. 197 (29. 6. 1847), s. 788, Liptov: „…tam horúčka velmi panuje… Lekári tamošní hovorja, že od 1. januára až do 1-ho lipňa toho roku na každjeho
+  jedneho narodzenjeho zomrelo 6—9.“ – redakcia: „prirodzeňím následkom minulo- a tohoročňej bjedi, núdze a drahoti!“
+- č. 242 (7. 12. 1847), s. 968, z Liptova: prof. Ján Benedicty z kežmarského lýcea „umreu na hatmáz [= týfus], ktorá ňemoc po našich podtatránskich
+  slovenskích stoliciach už temer od roka ňeprestajňe panuje a hrozňe — aňi cholera ňje horšje — pustoší.“
+- č. 227 (15. 10. 1847), s. 908: „…zimňice, a mnohje spojenje s hatmázom (typhus)“ – slovo „hatmáz“ redakcia sama vysvetľuje ako typhus.
+- č. 245 (17. 12. 1847), s. 981, Horehronie (podľa správy podžupana): „…prišla ešte horúčka, tak zvaní typhus, na ktorú tam više 1000 ludí už
+  umrelo“; „Na Vernáre a inďe je vjacej domov už klincami pozabíjaních, lebo všetci vimreli“; „Siruot celkom opusťeních … sme 323 načítali“.
+- č. 256 (28. 1. 1848), s. 1023, z Liptova: „V cirkvi Vrbicko-Mikulášskej zomrelo predoš. roku 377 luďí, a tak vjac ako pod cholerou, a naroďilo
+  sa len 166.“
+
+3. TRENČIANSKA STOLICA, KYSUCE
+- č. 180 (27. 4. 1847), s. 718: kráľ vyslal „baróna Mikuláša Vayho, strážca koruni, a Antona Ambru, námestnjeho radcu, ako svojich kommissárov“.
+  s. 719 (o nemenovanej stolici): „…v ktorej sa od hladu nákazlivje ňemoce tak strhávajú, že král. kommissár Jeho Excell. Ambro zvláštne porjadki
+  porobiť museu“.
+- č. 181 (30. 4. 1847), s. 722, Trenčianska stolica (zbor 12. – 14. 4.): stoliční lekári dosvedčili, „že ludja v Turzovke, na Čjernom atď. ňje tak
+  od ňejakej chitlavej ňemoci, lež vjac od hladu“ (a od jedla z mlyna, sečky, šupín, kôrovej múky) mrú; vo väčšine obcí kuchyne s „poljevkou núdze
+  (Nothsuppe), ako v B. Bistrici, Ostrihome, Ňitre, Žiliňe“; 12 000 zl. str. od zemianstva a kňazstva a sľúbená čiastka „z tích 200,000 zl.
+  strjebra od Jeho Jasnosti pre chudobu daruvaních“ (komisár b. Vay).
+- č. 188 (28. 5. 1847), s. 750: „Z úradních zpráv sa i to ukázalo, že v osadách Caci, Maríkovej, Sudeči a Donaniši [OCR; obec neidentifikovaná], mnohí luďja v hlaďe
+  a v horúčke zomreli“.
+- č. 189 (1. 6. 1847), s. 754, Trenčianska stolica: „Keď už Kisucká dolina više 53,000 duší … do tak smutnjeho stavu padla, že v Čaci za jednu noc
+  od hladu na ulici 6, a v Turzovce, kím rad pri rozdávaňí poljevki na ňich prišol, traja zomreli, više 400 rodín z Bistríc, zo Zborová atď.
+  do Slavónie na vždi sa vistehovalo…“ – pomoc: komisár Ambró a nitriansky biskup Imrich Palugyay, ktorý „ňedbajúc na chĺri o chitlavích v tích
+  dolinách panujúcich ňemocach, horúčkach, úmorních šplahach (petečňach)“ navštívil Kysuce a daroval vyše 20 000 zl. v. č.; „v samej Turzovce više
+  1800 ludom poljevka núdze každodenňe rozdáva“.
+- č. 259 (8. 2. 1848), s. 1035: „v Horňom Trenčíňe, ťažkje ňemoci horúčki … značňe mnoho ludu na druhí svet prenášajú, tak že sa osadi nachádzajú,
+  v ktorích aj 20 ludí čo ďeň umjera. O Žilinskom okolí sa hovorí, že v ňom više 15,000 luďí zomrelo“ – výslovne „hovorí sa“, neoverené.
+
+4. PEŠŤ A IRSKO V TÝCH ISTÝCH ČÍSLACH
+- č. 164 (asi 26. 2. 1847), s. 656, podľa Budapesti Híradó: „v predmesťjach Pešťjanskich hrozní hlad panuje“.
+- č. 177 (16. 4. 1847), s. 707: v Pešti „Nemocnice sú vraj preplnenje, v ktorích každodenne od 10—20 hladom ubitích ludí zomjera.“
+- Írske správy pravidelne v rubrike „Englická“: č. 149 (5. 1. 1847): „Zprávi z Irskej velmi sú smutnje: hlad a bjeda, bitki pre chljeb a vraždi sú
+  každoďennje“; č. 156 (29. 1. 1847), s. 626: v grófstve Cork „každí ďen vraj i 12 luďí zomre od hladu alebo na ňemoce z hladu povstalje“;
+  č. 161 (16. 2. 1847), s. 646, citát z Cork Reporter. → v redakcii sa Orava a Írsko porovnávajú výslovne (č. 163: „ňeustúpi aňi Irskej“).
+
+5. ŠTÚR NA SNEME (prejav 21. 12. 1847, vytlačené v SNN č. 252 – 254)
+- č. 253 (18. 1. 1848), s. 1012 [faksimile ✓]:
+  „…jedno ňemuožem zamlčať, a to je hroznuo panuvaňja hladu, ktoruo v našej krajiňe, tohoto roku hrozňe žúrilo. Viďeli sme tje vihladlje, opadlje
+  tváre, vjeme že tisíce na hladomru do hrobu sa podostávali…“
+  „Mohou bi síce dakdo navrhnúť, že príčinu a rozmožeňja sa tohoto [hladu] ňetreba v pomerach urbárskich hladať, na čo ale odpovedám, prečo práve
+  táto hladomra len v tích krajinách najhrozňejšje žúrila, kďe tjeto alebo tomuto podobnje pomeri sú v živoťe? prečo sa len u nás, v Galícii
+  a ňešťastnej Irskej tak náramňe rozmohla? — Veť vlaňi skoro v celej Europe bou rok ňeúrodní a drahota panuvala.“
+  (Prejav bol o „urbárskom odkúpení“ – vyvlastnení poddanských povinností; zrušenie poddanstva prijal snem v marci 1848, aprílové zákony.)
+  [V tom istom prejave sú hanlivé výroky o židovských krčmároch – nepoužiť.]
+
+SEKUNDÁRNE K TOMU
+- ADAMČÍK, Tomáš. Katolícki prispievatelia do Štúrových Slovenských národných novín. In: PODOLAN, Peter (ed.). Štúdie k jubileu Ľudovíta Štúra.
+  Historia nova 10. Bratislava: Stimul, 2016, s. 10 – 22, tu s. 20. https://fphil.uniba.sk/fileadmin/fif/katedry_pracoviska/ksd/h/Hino10.pdf
+  „Sociálnu agendu SNN dopĺňali v období 40. rokov i správy katolíckych kňazov zo severných stolíc Horného Uhorska, ktorí reflektovali
+  katastrofálnu sociálnu situáciu počas tzv. skapatých rokov. … O hladovej situácii v hornej časti Trenčianskej stolice informoval v SNN predovšetkým
+  kaplán Ján Ondrisík. Článok o hladomore v Kysuckej doline sa rozhodol napísať i Eugen Gerometta, no napokon ho neuverejnil v Štúrovom tlačovom
+  orgáne, ale poslal ho priamo do redakcie Pesti Hírlap-u“ (GEROMETTA, Jenő: Trencsinmegye. Bittse mezővárosából. Pesti Hírlap, 20. 6. 1847, s. 402).
+- DEMJANIČ, Pavol. Židia v listoch a publicistike Ľudovíta Štúra. Tamže, s. 34 – 47, tu s. 43 – 44: Štúrov snemový prejav z 21. 12. 1847 (SNN 253,
+  s. 1012) – cituje časť o pálenkách ako „hlavňou príčinou … tej hladomri, ktorá po horňích viďjekach Uhorskej panuvala“; upozorňuje na hanlivé výrazy.
+
+6. RECEPT: „POLJEVKA NÚDZE“ (kandidát na rámček Recept z prameňa)
+- č. 156 (piatok 29. 1. 1847), s. 625 – 626, „Z B. Bistrice“ [OCR, pred tlačou porovnať s faksimile; na prelome strán chýba kúsok textu]:
+  „Vo všeobecnej bjeďe ňje len to je povinnosť skutočňe spomáhať, ale i druhích pozornimí urobiť na takje prostrjedki … Dať bjednemu groš, dva, je
+  dobre, ale dať sa hladnjemu ďeň po dňi statočňe zdravjeho jedla najesť do sítosti, za groš lebo dva, to je, mislím, ešťe lepšje. Ako? Takto:
+  Prví ďeň vezmú sa 4 holbi hrachu prešp. mjeri a 4 holbi pohánki (tatárki), 2 funti velmi drobno pokrájanjeho mesa, ¼ funta omasti, za 2 groše
+  cibule, za 8 groši chleba, ½ lóta čjerneho koreňja, 1 funt soli a za 2 groše petržlenu. Nech 4 holbi hrachu stoja 1 zl., pohánki 1 zl., 2 funti
+  mesa 24 grajc., soľ 12 grajc., chljeb 24 gr., ½ lóta čjer. koreňja 3 gr., petržlenu 6 gr., cibuľa 6 gr., omasta 12 grajc., stojí to spolu 3 zl.
+  27 grajc. v šajnach, nu[…] [s. 626] …mnohích mjestach aňi toľko, a dá 80 holbí velmi dobrej zdravej poljevki, keď sa takto pripraví. Hrach sa dá
+  (alebo mjesto ňeho 4 holbi buobu) večer do ťekúcej vodi, na druhí ďeň ráno do čistjeho kotla a na to sa naleje 100 holbí vodi a varí sa za
+  3 hoďini, potom sa dajú 4 holbi pohánki a 2 funti na drobno sekanjeho mesa. Na panvu dá sa ¼ funta omasti, v ktorej sa na ťenko sekaná cibuľa
+  užjari, k čomu sa pridá za 8 groši namelenjeho chleba, a všetko sa potom dá do kotla a dobre v ňom zmješa. Utlčje sa potom 1 funt soli a pou lóta
+  čjerneho koreňja, natre sa za 2 groše petržlenu a dnu dá. To sa ešťe potom zase 3 hoďini varí, tak že sa všetko dobre rozvarí a na 80 holbí
+  sa vivarí. Potom sa hňeď viberje a kotol vidrhňe. — Dá to teda 40 porcií velmi chutnej silnej poljevki po 2 holbi.“
+  Obmeny: 2. deň bôb namiesto hrachu, údená bravčovina namiesto hovädziny, bobkový list, 3 holby octu; 3. deň krúpky namiesto pohánky; 4. deň
+  šošovica, bravčovina a 1½ holby škrabaných a namletých zemiakov.
+  Prepočet (môj): 3 zl. 27 gr. v. č. (šajny) / 40 porcií ≈ 5 grajciarov za porciu (2 holby). Holba (prešporská) ≈ 0,7 – 0,85 l – OVERIŤ.
+  Hneď za tým v tom istom čísle: „Zprávi z Irskej sú strašnje…“ (Cork).
+- Názov „polievka núdze (Nothsuppe)“ používa aj č. 181 (30. 4. 1847) pri kuchyniach v Trenčianskej stolici; v Turzovke ju dostávalo denne vyše
+  1800 ľudí (č. 189, 1. 6. 1847).

@@ -4,3 +4,5 @@
 - Kap. 15: Chúzestán → islamský svet → Egypt, Sicília, Andalúzia; Watson a kritici; križiaci pri Tripolise 1099 („zucra“, Albert z Aachenu V 37); šerbet z _šarba_ len naznačený [[pramene/bagdad-cukor-alembik]].
 - Vráti sa: kap. 22 (šerbet), kap. 27 (Karibik, plantáže, rum). Neopakovať pôvod slov cukor a candy.
 - Kap. 25: Kolumbus vysadil trstinu pri La Isabele 1494 („ujalo sa to malé množstvo“). Kap. 27: Madeira, Svätý Tomáš, Brazília, Barbados, rum, otroctvo, bojkot, repa [[pramene/cukor-rum]]; cukrová repa [[plodiny/cukrova-repa]].
+- Kap. 28, podkapitola Čokoláda pre Európu: Španieli začali do kakaa pridávať cukor z karibských a brazílskych plantáží, „o ktorých sme hovorili v predchádzajúcej kapitole“ [[pramene/kakao-cokolada]]. Kap. 29: čaj s cukrom z Karibiku pili už aj robotníci („ako sme videli pri cukre“) [[pramene/opium-caj]].
+- Kap. 30: tabuľka 30.1 (rum, cachaça, batávsky arak z melasy alebo šťavy); arak z Batávie z melasy; sodžu od roku 1965 aj z melasy [[pramene/palenka-azia-uhorsko]]. Súvisí: [[plodiny/rum]], [[plodiny/arak-a-punc]], [[pojmy/obchod-s-otrokmi]], [[miesta/svaty-tomas]].

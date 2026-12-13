@@ -4,7 +4,7 @@
 = Sleď a treska: more ako pôstna špajza
 
 #uvodna-scena[
-  Začiatkom januára 1432 vyhodilo more na holý ostrovček medzi skalami pri Røste, na samom konci Lofot, za polárnym kruhom, hŕstku vyziabnutých mužov. Boli to Benátčania z lode kupca Pietra Queriniho, ktorá v apríli predchádzajúceho roka vyplávala z Kréty s vínom, korením a bavlnou do Flámska. Búrky ju zahnali ďaleko na sever a rozbili. Zo šesťdesiatich ôsmich mužov ich na ostrove žilo jedenásť. Vyše mesiaca sa živili tým, čo našli medzi skalami, kým ich neobjavili rybári z Røstu. Kňaz, ktorý s nimi priplával, podal Querinimu kus ražného chleba a pivo. Querini si zapísal, že mu to bola manna z neba. Benátčania potom prežili na Røste vyše troch mesiacov, v domoch rybárov, ktorí nezamykali dvere. A celý ten čas sa pozerali, ako ich hostitelia vešajú ryby na drevené stojany a nechávajú ich vysychať vo vetre.
+  Začiatkom januára 1432 vyhodilo more na holý ostrovček medzi skalami pri Røste, na samom konci Lofot, za polárnym kruhom, hŕstku vyziabnutých mužov. Boli to Benátčania z lode kupca Pietra Queriniho, ktorá v apríli predchádzajúceho roka vyplávala z Kréty s vínom, korením a bavlnou do Flámska. Búrky ju zahnali ďaleko na sever a rozbili. Zo šesťdesiatich ôsmich mužov ich na ostrove žilo jedenásť. Vyše mesiaca sa živili tým, čo našli medzi skalami, kým ich neobjavili rybári z Røstu. Kňaz, ktorý s nimi priplával, podal Querinimu kus ražného chleba a pivo. Querini si zapísal, že mu to bola mana z neba. Benátčania potom prežili na Røste vyše troch mesiacov, v domoch rybárov, ktorí nezamykali dvere. A celý ten čas sa pozerali, ako ich hostitelia vešajú ryby na drevené stojany a nechávajú ich vysychať vo vetre.
 ]
 
 Querini a dvaja z jeho mužov svoju cestu po návrate opísali a ich správy sú jedným z mála svedectiev o tom, ako sa v stredoveku žilo na severnom pobreží Nórska @kerr-querini. Na Røste podľa nich nerástlo nijaké obilie a v zime trvala noc dvadsaťjeden hodín. Ľudia žili z dvoch rýb, z tresky a z obrovskej platesy, halibuta, a tresku sušili bez soli na slnku a vetre, kým nebola suchá ako drevo. Každý rok naložili loď sušenej tresky a soleného halibuta a poslali ju do Bergenu, odkiaľ ju väčšie lode rozvážali do Nemecka, Anglicka, Škótska a Pruska. Za ryby dostali jedlo, nápoje a šatstvo, všetko, čo na skalách nedorástlo. Ryby z najvzdialenejšieho kúta Európy tak putovali tam, kde sa pôstny kalendár, o ktorom sme rozprávali pri chlebe a chmeli, dodržiaval najprísnejšie. Kto chcel v pôste jesť niečo sýte, potreboval rybu, a väčšina Európy žila ďaleko od mora.
@@ -26,11 +26,11 @@ Treska z Lofot sa sušila vetrom. Každú zimu, od januára do apríla, pripláv
 #figure(
   image("../obrazky/ch17/17-03-stojany-reine.jpg", width: 100%),
   placement: auto,
-  caption: [Drevené stojany s treskou v Reine na Lofotoch v marci 2019. Ryby na nich visia od zimy do jari a vysušia sa bez soli, len na vetre a mraze. Foto: Christoph Strässler (CC BY-SA 2.0), Wikimedia Commons],
+  caption: [Drevené stojany s treskou v Reine na Lofotoch v marci 2019. Ryby na nich visia od zimy do jari a vysušia sa bez soli, len na vetre a mraze. Foto: Christoph Strässler (CC~BY-SA~2.0), Wikimedia Commons],
 ) <fig:stojany>
 
 #ako-to-funguje[
-  *Prečo sa sušená a solená ryba nekazí.* Baktérie a plesne potrebujú na život vodu, a to nie hocijakú, ale voľnú, ktorá nie je pevne naviazaná na iné látky. V čerstvom mäse je jej dosť. Keď ryba vyschne na vetre, vody v nej ostane len okolo pätiny a baktérie sa nemôžu množiť. Soľ robí to isté inak. Na povrchu ryby sa rozpustí, k sebe pritiahne vodu z buniek a tú, ktorá v rybe ostane, naviaže tak pevne, že baktérie z nej nemôžu piť. Je to ten istý dôvod, pre ktorý ľudia od nepamäti konzervovali soľou mäso a syry a pre ktorý bola soľ taká cenná. Solenú rybu sa dá aj vysušiť, a tak vznikne tovar, ktorý vydrží ešte dlhšie (obrázok~@fig:konzervacia).
+  *Prečo sa sušená a solená ryba nekazí.* Baktérie a plesne potrebujú na život vodu, a to nie hocijakú, ale voľnú, ktorá nie je pevne naviazaná na iné látky. V čerstvom mäse je jej dosť. Keď ryba vyschne na vetre, vody v nej ostane len okolo pätiny a baktérie sa nemôžu množiť. Soľ robí to isté inak. Na povrchu ryby sa rozpustí, k sebe pritiahne vodu z buniek a tú, ktorá v rybe ostane, naviaže tak pevne, že baktérie z nej nemôžu piť. Je to ten istý dôvod, pre ktorý ľudia od nepamäti konzervovali soľou mäso a syry a pre ktorý bola soľ taká cenná. Solená ryba sa dá aj vysušiť, a tak vznikne tovar, ktorý vydrží ešte dlhšie (obrázok~@fig:konzervacia).
 ]
 
 #figure(
@@ -55,7 +55,7 @@ Stredoveký sleď prichádzal do strednej Európy najmä z Baltu. Každú jeseň
 #figure(
   image("../obrazky/ch17/17-02-olaus-magnus-skane.jpg", width: 62%),
   placement: auto,
-  caption: [Sleďový trh v Skåne na drevoreze z _Dejín severských národov_ švédskeho arcibiskupa v exile Olausa Magnusa (1555). Rybár prináša úlovok, slede sa ukladajú do košov a skladajú na hromady. Voľné dielo, Wikimedia Commons],
+  caption: [Sleďový trh v Skåne na drevoreze z~_Dejín severských národov_ švédskeho arcibiskupa v exile Olausa Magnusa (1555). Rybár prináša úlovok, slede sa ukladajú do košov a skladajú na hromady. Voľné dielo, Wikimedia Commons],
 ) <fig:olaus>
 
 Hanza nebola štát. Bolo to spoločenstvo kupcov a neskôr miest, od Brúgg na západe po Novgorod na východe, ktoré si navzájom chránili lode, cesty a výsady. Jej srdcom bol Lübeck a Lübeck mal k sleďom to najdôležitejšie: soľ. Necelých sto kilometrov na juh leží Lüneburg, pod ktorým je ložisko soli, a z jeho slaných prameňov sa varila soľ, ktorá sa vozila po starej soľnej ceste a neskôr kanálom do Lübecku a odtiaľ na trh v Skåne (mapa~@map:sled). Soľ z Lüneburgu a sleď zo Skåne boli dve polovice jedného obchodu a kto ovládal oboje, ovládal pôstny stôl celej strednej Európy.
@@ -107,17 +107,17 @@ Treska, o ktorej Soncino počul, že sa pri Newfoundlande dá naberať košom, s
 ]
 
 #na-cestach[
-  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v *Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V *Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť bacalà alla vicentina. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
+  Na *Lofotoch* stoja drevené stojany so sušiacou sa treskou takmer pri každom prístave a v dedinke *Å* je múzeum sušenej tresky. Hanzový *Bryggen* v~*Bergene* s múzeom Hanzy je v zozname svetového dedičstva UNESCO @bryggen-unesco, rovnako ako staré mesto *Lübecku*, kde je aj Európske múzeum Hanzy. V~*Lüneburgu* je v starej soľovarni Nemecké soľné múzeum. V Holandsku sa v júni oslavuje prvý sleď a v rybárskych mestách, ako *Scheveningen* alebo *Vlaardingen*, sa dá ochutnať priamo zo stánku. *Sandrigo* pri Vicenzi pozýva každý september na slávnosť bacalà alla vicentina. *Red Bay* v Labradore patrí od roku 2013 k svetovému dedičstvu UNESCO a má návštevnícke centrum o baskických veľrybároch.
 ]
 
 #na-zamyslenie[
-  Rybári z Røstu poslali každý rok celý svoj úlovok do Bergenu a dostali za ňu obilie, ktoré sami nevedeli vypestovať. Kto bol v tom obchode silnejší, ten, kto mal rybu, alebo ten, kto mal chlieb?
+  Rybári z Røstu poslali každý rok celý svoj úlovok do Bergenu a dostali zaň obilie, ktoré sami nevedeli vypestovať. Kto bol v tom obchode silnejší, ten, kto mal rybu, alebo ten, kto mal chlieb?
 ]
 
 #zhrnutie[
   - Benátčan *Pietro Querini* stroskotal v roku 1432 pri *Røste* na Lofotoch a opísal, ako sa tam suší treska a posiela do *Bergenu*.
   - Ryba sa uchovávala *vetrom* (sušená treska), *soľou* (sleď v sudoch) alebo oboma (solená sušená treska). Baktérie bez voľnej vody nežijú.
-  - *Sleď* z Baltu sa predával na trhu v *Skåne* a solil soľou z *Lüneburgu*. Obchod ovládala *Hanza* s centrom v *Lübecku*.
+  - *Sleď* z Baltu sa predával na trhu v~*Skåne* a solil soľou z~*Lüneburgu*. Obchod ovládala *Hanza* s centrom v~*Lübecku*.
   - Nemecký *kontor v Bergene* (asi 1350 – 1754) vymieňal obilie za sušenú tresku zo severu Nórska. V drevených domoch sa nesmelo kúriť, v zime sa žilo v spoločných *schøtstuer*.
   - *Holanďania* lovili sleďa na otvorenom mori z lodí *buizen* a nakladali ho metódou *kaken*. Willem Beukelszoon ju nevynašiel.
   - Po *Cabotovej* plavbe (1497) sa pri Newfoundlande lovila treska, z ktorej vznikol *bacalhau* a bacalao. *Baskovia* lovili v Labradore aj veľryby.

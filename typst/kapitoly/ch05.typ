@@ -7,7 +7,7 @@
   Pod skalným previsom vysoko nad údolím bolo cez deň teplo a sucho. Rodina, ktorá sem prišla na jeseň, ako každý rok, rozložila svoje koše a vaky z agávových vlákien pod skalou a deti od rána triedili, čo nazbierali v okolitých krovinách: žalude, plody opuncií, struky mesquitu a tvrdé zelené tekvice. Žena pri ohni opekala na rozpálenom kameni zopár drobných klasov, nie väčších ako palec, s niekoľkými radmi tvrdých zŕn. Muž ich obracal palicou a deti netrpezlivo čakali. Jeden klas sa zakotúľal priďaleko do pahreby a zrná na ňom s praskotom popukali a rozleteli sa do prachu ako biele kvietky. Deti sa za nimi vrhli. Keď ostatné klasy zhnedli, každý dostal jeden a ohlodal ho do posledného zrnka. Ohlodané šúľky pohodili na zem medzi zvyšky žaluďov a tekvicových šupiek, kde ich čoskoro prikryl prach.
 ]
 
-Prach a sucho ich zachovali vyše šesťtisíc rokov. Jaskyňu Guilá Naquitz v údolí Oaxaca na juhu Mexika preskúmal v šesťdesiatych rokoch americký archeológ Kent Flannery a v jej suchých vrstvách našiel neobyčajne dobre zachované zvyšky rastlín vrátane troch drobných kukuričných šúľkov. V roku 2001 ich Flannery s botaničkou Dolores Pipernovou, ktorú poznáme z mlynského kameňa z Ohala, nechal datovať novou metódou rádiouhlíkového datovania, ktorej stačí len zrnko vzorky. Šúľky boli staré asi 6250 rokov a patrili k najstarším kukuričným klasom, aké sa kedy našli @piperno2001. Na kukuricu, akú poznáme dnes, sa však sotva podobali. Každý šúľok bol menší ako malíček, mal len niekoľko radov zŕn a už vtedy za sebou mali tisícročia premien.
+Prach a sucho ich zachovali vyše šesťtisíc rokov. Jaskyňu Guilá Naquitz v údolí Oaxaca na juhu Mexika preskúmal v šesťdesiatych rokoch americký archeológ Kent Flannery a v jej suchých vrstvách našiel neobyčajne dobre zachované zvyšky rastlín vrátane troch drobných kukuričných šúľkov. V roku 2001 ich Flannery s botaničkou Dolores Pipernovou, ktorú poznáme z mlynského kameňa z Ohala, nechal datovať novou metódou rádiouhlíkového datovania, ktorej stačí len zrnko vzorky. Šúľky boli staré asi 6250 rokov a patrili k najstarším kukuričným klasom, aké sa kedy našli @piperno2001. Na kukuricu, akú poznáme dnes, sa však sotva podobali. Každý šúľok bol menší ako malíček, mal len niekoľko radov zŕn a už vtedy za sebou mal tisícročia premien.
 
 #figure(
   image("../obrazky/ch05/05-01-guila-naquitz-ai.jpg", width: 100%),
@@ -18,6 +18,12 @@ Prach a sucho ich zachovali vyše šesťtisíc rokov. Jaskyňu Guilá Naquitz v 
 #minitoc
 
 Amerika bola osídlená najmenej pätnásťtisíc rokov, no až do Kolumbovej plavby nemala s Európou, Áziou ani Afrikou nijaký kontakt, ktorý by ovplyvnil jej poľnohospodárstvo. Ľudia tu preto museli začať odznova, s celkom inými rastlinami. V Mezoamerike, ako archeológovia nazývajú dnešné Mexiko a susedné krajiny Strednej Ameriky, si vypestovali kukuricu, fazuľu, tekvice a čili, v Andách zemiaky a quinou (mapa~@map:amerika). Z týchto plodín sa po roku 1492 stali potraviny celého sveta. Ako však vznikli? A čo sa stalo tam, kam sa plodina rozšírila, no vedomosti, ktoré ju robili výživnou, zostali doma?
+
+#mapa(
+  image("../obrazky/ch05/05-06-mapa-amerika.svg", width: 80%),
+  [Dve kolísky poľnohospodárstva v Amerike: Mezoamerika s kukuricou, fazuľou, tekvicou a čili a Andy so zemiakmi, quinou a lamami. Natural Earth],
+  placement: auto,
+) <map:amerika>
 
 #botanicka-tabula(
   image("../obrazky/ch05/05-02-kukurica-blanco.jpg"),
@@ -59,9 +65,9 @@ Kukurica, fazuľa a tekvica sa v Mezoamerike nepestovali oddelene, ale na jednom
 
 Tri sestry sa dopĺňajú aj na tanieri. V bielkovinách kukurice je málo dvoch stavebných kameňov, ktoré telo potrebuje, kým fazuľa ich má dosť. Podobne sa dopĺňalo obilie so strukovinami v Úrodnom polmesiaci. Tortilla s fazuľou, ktorú v Mexiku jedia dodnes pri každom jedle, je teda výživnejšia, než by bola tortilla či fazuľa samotná. A čili papričky, ktoré sa v Mezoamerike pestovali tiež odpradávna, pridali chuť aj vitamíny. K čili sa ešte vrátime, keď sa vydá dobyť svet.
 
-Pre národy Mezoameriky nebola kukurica len potravinou. Bola látkou, z ktorej boli sami stvorení. Kniha Popol Vuh, posvätný text Mayov K'iče z dnešnej Guatemaly, ktorý v 16. storočí zapísali latinkou, rozpráva, ako sa bohovia niekoľkokrát pokúsili stvoriť ľudí. Ľudia z hliny sa rozpadli, ľudia z dreva nemali rozum ani srdce a nepamätali si svojich stvoriteľov. Až potom prišla kukurica.
+Pre národy Mezoameriky nebola kukurica len potravinou. Bola látkou, z ktorej boli sami stvorení. Kniha _Popol Vuh_, posvätný text Mayov K'iče z dnešnej Guatemaly, ktorý v 16. storočí zapísali latinkou, rozpráva, ako sa bohovia niekoľkokrát pokúsili stvoriť ľudí. Ľudia z hliny sa rozpadli, ľudia z dreva nemali rozum ani srdce a nepamätali si svojich stvoriteľov. Až potom prišla kukurica.
 
-#z-pramena[Popol Vuh, vlastný preklad podľa španielskeho prekladu A. Recinosa][
+#z-pramena[_Popol Vuh_, vlastný preklad podľa španielskeho prekladu A. Recinosa][
   Zo žltej a bielej kukurice bolo ich telo, z kukuričného cesta im urobili ruky a nohy. Do tela našich otcov, prvých štyroch ľudí, ktorí boli stvorení, vošlo len kukuričné cesto.
 ]
 
@@ -85,7 +91,7 @@ Nikto v starovekom Mexiku nevedel nič o vitamínoch. Ľudia len zistili, že s 
 
 Následky na seba nenechali dlho čakať. Španielsky lekár Gaspar Casal opísal v roku 1735 v Astúrii, kraji na severe Španielska, kde chudobní sedliaci jedli takmer len kukuricu, zvláštnu chorobu, ktorú miestni volali _mal de la rosa_, ružová choroba @casal1762. Chorým na rukách a krku, všade tam, kde na nich svietilo slnko, sčervenala a zhrubla koža, trpeli hnačkami a postupne strácali rozum. Jeho kniha vyšla až po jeho smrti. Taliani chorobu nazvali pelagra, drsná koža, a v 19. storočí ňou trpeli desaťtisíce sedliakov v Lombardii a Benátsku a neskôr v Rumunsku. Lekári sa nevedeli zhodnúť, čo ju spôsobuje. Taliansky psychiater Cesare Lombroso bol presvedčený, že je to jed v pokazenej kukurici, iní hľadali choroboplodný zárodok.
 
-Na začiatku 20. storočia sa pelagra objavila aj na juhu USA. Chudobní sedliaci, čierni aj bieli, a robotníci v textilných továrňach tam žili na jednotvárnej strave z kukuričnej múky, slaniny a melasy a v roku 1916 bolo v trinástich južných štátoch hlásených asi stotisíc prípadov. Tisíce ľudí zomreli. Mnohí lekári sa obávali, že ide o nákazu, ktorá sa šíri ako tuberkulóza, a ľudia sa chorým vyhýbali. Americká vláda poslala na Juh lekára, ktorý mal s nákazami bohaté skúsenosti, Josepha Goldbergera.
+Na začiatku 20. storočia sa pelagra objavila aj na juhu Spojených štátov. Chudobní sedliaci, čierni aj bieli, a robotníci v textilných továrňach tam žili na jednotvárnej strave z kukuričnej múky, slaniny a melasy a v roku 1916 bolo v trinástich južných štátoch hlásených asi stotisíc prípadov. Tisíce ľudí zomreli. Mnohí lekári sa obávali, že ide o nákazu, ktorá sa šíri ako tuberkulóza, a ľudia sa chorým vyhýbali. Americká vláda poslala na Juh lekára, ktorý mal s nákazami bohaté skúsenosti, Josepha Goldbergera.
 
 #osobnost("Joseph Goldberger (1874 – 1929)")[
   Narodil sa v chudobnej židovskej rodine pri Girálte v Šarišskej župe, v dnešných Giraltovciach na východnom Slovensku. Keď mal sedem rokov, rodina sa vysťahovala do New Yorku. Goldberger tam vyštudoval medicínu a v roku 1899 nastúpil do americkej verejnej zdravotnej služby, ktorá ho posielala všade, kde vypukla epidémia. Bojoval so žltou zimnicou, týfusom aj horúčkou dengue a všetky tri choroby pri tom sám prekonal. Pelagra bola jeho najväčšou úlohou a zamestnávala ho do konca života.
@@ -123,18 +129,11 @@ Najväčším problémom zemiakov je, že sa nedajú dlho skladovať. Čerstvé 
 
 Čuňo umožnilo andským národom niečo, čo by bez neho nebolo možné: uskladniť jedlo na roky. Inkovia, ktorí v 15. storočí ovládli celé Andy od dnešného Ekvádoru po Čile, stavali na svahoch nad svojimi mestami a pozdĺž ciest stovky kamenných skladov. Ukladali do nich kukuricu, čuňo, sušené mäso aj látky a zo zásob živili vojsko, robotníkov aj obyvateľov v neúrodných rokoch. Ich ríša nemala peniaze ani trhy, aké poznáme z Európy či Ázie. Jej bohatstvom boli zásoby. Aké trvácne čuňo je, ukázal nedávny nález. V roku 2026 archeológovia oznámili, že v inckom provinčnom stredisku Tambo Viejo na pobreží južného Peru našli v hlinenom džbáne zapustenom do podlahy dva päťstoročné zemiaky sušené mrazom, ktoré sa zachovali v suchom púštnom piesku.
 
-#mapa(
-  image("../obrazky/ch05/05-06-mapa-amerika.svg", width: 80%),
-  [Dve kolísky poľnohospodárstva v Amerike: Mezoamerika s kukuricou, fazuľou, tekvicou a čili a Andy so zemiakmi, quinou a lamami. Natural Earth],
-  placement: auto,
-) <map:amerika>
-
 #na-cestach[
-  Jaskyňa *Guilá Naquitz* leží v údolí Oaxaca neďaleko mestečka Mitla a od roku 2010 patrí k pamiatkam svetového dedičstva UNESCO spolu s ďalšími jaskyňami v okolí Yagulu a Mitly. Samotná jaskyňa nie je prístupná, no v *Oaxace* sa na trhoch dá ochutnať tradičná kuchyňa z kukurice vrátane veľkých opekaných tortíl tlayudas. Pri meste *Cusco* v Peru je takzvaný Park zemiakov, kde andské komunity pestujú stovky starých odrôd, a v *Lime* sídli Medzinárodné stredisko pre zemiaky s jednou z najväčších génových bánk zemiakov na svete. Na trhoch okolo jazera *Titicaca* sa čuňo predáva dodnes.
+  Jaskyňa *Guilá Naquitz* leží v údolí Oaxaca neďaleko mestečka Mitla a od roku 2010 patrí k pamiatkam svetového dedičstva UNESCO spolu s ďalšími jaskyňami v okolí Yagulu a Mitly. Samotná jaskyňa nie je prístupná, no v~*Oaxace* sa na trhoch dá ochutnať tradičná kuchyňa z kukurice vrátane veľkých opekaných tortíl tlayudas. Pri meste *Cusco* v Peru je takzvaný Park zemiakov, kde andské komunity pestujú stovky starých odrôd, a v~*Lime* sídli Medzinárodné stredisko pre zemiaky s jednou z najväčších génových bánk zemiakov na svete. Na trhoch okolo jazera *Titicaca* sa čuňo predáva dodnes.
 ]
 
 Andskí roľníci chovali aj zvieratá, lamy a alpaky, ktoré im nosili náklady a dávali vlnu a mäso. Nikdy ich však nedojili. V celej Amerike pred príchodom Európanov nikto nepil mlieko zvierat a dospelí ľudia ho ani nepotrebovali. V Starom svete sa medzitým odohral jeden z najzvláštnejších príbehov o jedle a ľudskom tele, ktorý sa začal tým, že niekto prvýkrát podojil kravu, a skončil tým, že sa zmenil dedičný materiál celých národov. O ňom bude nasledujúca kapitola.
-
 
 #na-zamyslenie[
   Európania prevzali kukuricu, no nie nixtamalizáciu, a doplatili na to pelagrou. Ktoré vedomosti o jedle podľa vás dnes prehliadame len preto, že pochádzajú od ľudí, ktorých nepovažujeme za odborníkov?

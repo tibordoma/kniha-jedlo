@@ -1,0 +1,9 @@
+# Paradajka
+- Kapitoly: [[kapitoly/kap-25-kolumbovska-vymena]] (hlavná), [[kapitoly/kap-14-indicky-stol]], [[kapitoly/kap-20-japonsky-stol]], [[kapitoly/kap-26-cili-dobyva-svet]], [[kapitoly/kap-28-kakao-a-cokolada]]. Pramene: [[pramene/kolumbovska-vymena]].
+- Ľuľkovité; v kartách zemiaka (kap. 25) a čili (kap. 26) ako príbuzná. Latinské meno ani vlastná karta v knihe nie sú.
+- Kap. 14, podkapitola Šesť chutí: stará India nepoznala čili, zemiaky ani paradajky – „prišli z Ameriky až po Kolumbovi, o čom bude ešte reč“; aj v zhrnutí [[pramene/india-stol]].
+- Kap. 20, podkapitola Piata chuť: v rámčeku Mýtus (glutaman sodný) majú paradajky asi 140 mg voľného glutamanu v 100 g; v texte paradajkový pretlak medzi surovinami bohatými na glutaman [[pojmy/umami]].
+- **Hlavná:** kap. 25, podkapitola Paradajka: zlaté jablko z kvetinového záhona (a koniec podkapitoly Kukurica, maniok a batáty): v Číne _fan-čchie_, cudzí baklažán; Mattioli 1544 – nový druh baklažánu, o desať rokov neskôr _pomi d'oro_ → _pomodoro_; Cosimo I. Medicejský dostal v roku 1548 košík zo svojej záhrady pri Florencii; Taliani ju dlho pestovali pre krásu; nedôvera pre príbuznosť s ľuľkom zlomocným, blenom a mandragorou, tomatín a solanín v listoch, stonkách a zelených plodoch; Španielsko skôr (Lope de Vega 1618); Latini 1692 – najstaršie recepty na omáčku, ešte nie s cestovinami ([[osoby/antonio-latini]]); na vidiek pomaly, vo Florencii do kuchyne koncom 17. alebo začiatkom 18. stor.; Na cestách (Neapol, San Marzano); zhrnutie.
+- Kap. 26, podkapitola Turecké korenie: bulharskí záhradníci pestovali papriku spolu s paradajkami a uhorkami. Kap. 28, podkapitola Kakaw: Španieli v roku 1545 zapísali, že za jeden kakaový bôb sa dala kúpiť veľká paradajka.
+- Vráti sa: kap. 33 (pizza) – len spätne na kap. 25.
+- Súvisí: [[pojmy/kolumbovska-vymena]].

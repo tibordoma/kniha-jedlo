@@ -1,0 +1,75 @@
+PRAMEŇ: Abstrakty z PubMed – Peng et al. 1999 (Nature 400:256–261) a Hedden 2003 (Trends in Genetics 19:5–9).
+URL: https://pubmed.ncbi.nlm.nih.gov/10421366/ ; https://pubmed.ncbi.nlm.nih.gov/12493241/
+Stiahnuté: 2026-12-13 (curl eutils, UA kniha-jedlo-research/1.0). Doslovne.
+
+1. Nature. 1999 Jul 15;400(6741):256-61. doi: 10.1038/22307.
+
+'Green revolution' genes encode mutant gibberellin response modulators.
+
+Peng J(1), Richards DE, Hartley NM, Murphy GP, Devos KM, Flintham JE, Beales J, 
+Fish LJ, Worland AJ, Pelica F, Sudhakar D, Christou P, Snape JW, Gale MD, 
+Harberd NP.
+
+Author information:
+(1)John Innes Centre, Norwich Research Park, UK.
+
+Comment in
+    Nature. 2000 Jan 6;403(6765):12. doi: 10.1038/47345.
+
+World wheat grain yields increased substantially in the 1960s and 1970s because 
+farmers rapidly adopted the new varieties and cultivation methods of the 
+so-called 'green revolution'. The new varieties are shorter, increase grain 
+yield at the expense of straw biomass, and are more resistant to damage by wind 
+and rain. These wheats are short because they respond abnormally to the plant 
+growth hormone gibberellin. This reduced response to gibberellin is conferred by 
+mutant dwarfing alleles at one of two Reduced height-1 (Rht-B1 and Rht-D1) loci. 
+Here we show that Rht-B1/Rht-D1 and maize dwarf-8 (d8) are orthologues of the 
+Arabidopsis Gibberellin Insensitive (GAI) gene. These genes encode proteins that 
+resemble nuclear transcription factors and contain an SH2-like domain, 
+indicating that phosphotyrosine may participate in gibberellin signalling. Six 
+different orthologous dwarfing mutant alleles encode proteins that are altered 
+in a conserved amino-terminal gibberellin signalling domain. Transgenic rice 
+plants containing a mutant GAI allele give reduced responses to gibberellin and 
+are dwarfed, indicating that mutant GAI orthologues could be used to increase 
+yield in a wide range of crop species.
+
+DOI: 10.1038/22307
+PMID: 10421366 [Indexed for MEDLINE]
+
+
+2. Trends Genet. 2003 Jan;19(1):5-9. doi: 10.1016/s0168-9525(02)00009-4.
+
+The genes of the Green Revolution.
+
+Hedden P(1).
+
+Author information:
+(1)Long Ashton Research Station, Department of Agricultural Sciences, University 
+of Bristol, Long Ashton, BS41 9AF, Bristol, UK. peter.hedden@bbsrc.ac.uk
+
+The spectacular increases in wheat and rice yields during the 'Green 
+Revolution', were enabled by the introduction of dwarfing traits into the 
+plants. Now, identification of the genes responsible for these traits shows that 
+they interfere with the action or production of the gibberellin (GA) plant 
+hormones. We knew that the wheat Rht genes encode growth repressors that are 
+normally suppressed by GA, and recent work shows that the rice sd1 gene encodes 
+a defective enzyme in the GA-biosynthetic pathway.
+
+DOI: 10.1016/s0168-9525(02)00009-4
+PMID: 12493241 [Indexed for MEDLINE]
+
+=== DOPLNOK (2026-12-13): ďalšie pramene pre rámček Ako to funguje ===
+
+--- Chen et al. 2018, „The Photoperiod-Insensitive Allele Ppd-D1a Promotes Earlier Flowering in Rht12 Dwarf Plants of Bread Wheat“, Frontiers in Plant Science 9:1312, doi:10.3389/fpls.2018.01312 (PMC6204387, CC BY). Úvod doslovne: ---
+The introduction of semi-dwarf genes ( Rht-B1b and Rht-D1b ) into bread wheat ( Triticum aestivum. L) was a crucial component of the Green Revolution in the 1970s ( Flintham et al., 1997 ; Hedden, 2003 ). The higher yields of these semi-dwarf varieties were associated with improved lodging resistance and the resulting ability to tolerate higher rates of chemical fertilizers ( Worland et al., 1994 ). The decrease in stem stature resulted in an increase in assimilate partitioning to developing ears, enabling greater floret survival at anthesis and increased grain numbers per ear ( Youssefian et al., 1992 ). Rht-B1b and Rht-D1b reduce stem internode length and therefore overall plant height by decreasing the sensitivity of plant tissues to endogenous Gibberellin Acid (GA) ( Peng et al., 1999 ; Sun, 2010 ). To date, Rht-B1b and Rht-D1b are still the major semi-dwarf genes in wheat breeding, and there are only a few dwarf genes ( Rht-B1b , Rht-D1b , and Rht8 ) successfully applied in wheat breeding projects ( Ellis et al., 2004 ; Botwright et al., 2005 ; Zhang et al., 2006 ). Owing to the narrowed genetic background of dwarfing genes, there is a need to broaden dwarf ( Rht ) genetic resources for wheat production in the future. In the deep sowing conditions, especially in water-limited areas, the semi-dwarf alleles Rht-B1b and Rht-D1b reduce coleoptile length, seedling vigor, and the capacity to emerge at the seedling stage, leading to low yield and poor final plant biomass ( Rebetzke et al., 2001 , 2004 , 2007 ; Botwright et al., 2005 ). In irrigated and fertilized environments, the height reduction effect of Rht-B1b and Rht-D1b may not be sufficient, and serious lodging could still happen in wheat varieties with these semi-dwarf alleles ( Stapper and Fischer, 1990 ; Berry et al., 2007 ). 
+
+--- Austin, Bingham, Blackwell, Evans, Ford, Morgan, Taylor, „Genetic improvements in winter wheat yields since 1900 and associated physiological changes“, J. Agric. Sci. 94 (3), 1980, 675–689, doi:10.1017/S0021859600028665. Summary doslovne (výber), URL https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/genetic-improvements-in-winter-wheat-yields-since-1900-and-associated-physiological-changes/949885E5732108F7E0D5C79D56F5D2E6 ---
+„In both fields the two highest yielding entries, Hobbit and the advanced breeding line 989/10, outyielded Little Joss by close to 40%.“ „The newer, high yielding, varieties were shorter and reached anthesis earlier than the older varieties. They had lower stem weights/m2 than the older varieties but similar maximum leaf area indices and leaf weights/m2. Within each experiment the total dry-matter production of the varieties was similar, the increase in grain yield due to variety improvement being associated mainly with greater harvest index (ratio of grain yield to grain + straw yield).“ „breeders may be able to increase harvest index, from the present value of about 50% to about 60%“ (pokus s nízkym N 38 kg/ha a vysokým 104 kg/ha; poliehaniu bránili siete).
+
+--- Maeoka, Sadras, Ciampitti, Diaz, Fritz, Lollato, „Changes in the Phenotype of Winter Wheat Varieties Released Between 1920 and 2016…“, Frontiers in Plant Science 10:1786, 2020, doi:10.3389/fpls.2019.01786 (PMC7002544). Kansas, ozimná pšenica. ---
+Abstrakt doslovne: „Historical varieties were taller, had thinner stems, and allocated more biomass to the stem than semidwarf varieties. Yield gains resulted from increases in harvest index and not in biomass accumulation at grain filling and maturity, as shoot biomass was similar among varieties.“
+Tab. 3, sezóna 2017–2018 (výnos t/ha | HI | výška cm): Kharkof 1920 (vysoká, Rht-B1a) 3,9 | 0,39 | 125; Scout 66 1966 (vysoká) 4,9 | 0,44 | 119; Karl 92 1988 (polozakrpatená, Rht-B1b) 5,5 | 0,54 | 100; Jagger 1994 5,9 | 0,50 | 104; Jagalene 2001 6,3 | 0,56 | 103; Fuller 2006 5,5 | 0,52 | 102; KanMark 2014 6,2 | 0,52 | 94; Larry 2016 6,2 | 0,55 | 101. (Sezóna 2016–2017 bola suchá: HI 0,13–0,37.)
+Text: „For irrigated spring wheat in Mexico, genetic improvement accounted for 28% and increased use of N fertilizers for 48% of the yield improvement between 1968 and …“ (citát z druhej ruky, pôvod v citovanej literatúre).
+
+--- CIMMYT (Shindler 2016, pozri ch36-cimmyt-norin10-shindler-2016.txt): „From 150 centimeters (cm) that other varieties measured, Norin 10 reduced wheat plant height to 60-110 cm. The shorter stature is a result of the reduced height genes Rht1 and Rht2.“ (Rht1 = Rht-B1b, Rht2 = Rht-D1b.) ---
+--- Borlaug, Nobelova prednáška 1970: staré vysoké odrody „would produce only ten kilos of additional grain for each kilo of nitrogen applied, while the new varieties can produce twenty to twenty-five kilos or more“; poliehanie pri 4,5 t/ha, s Norin 10 potenciál 9 t/ha. Lionæs: nové odrody „were able to stand two or three times more artificial fertilizer“. ---

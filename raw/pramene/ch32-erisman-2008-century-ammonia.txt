@@ -1,0 +1,20 @@
+Jan Willem Erisman, Mark A. Sutton, James Galloway, Zbigniew Klimont, Wilfried Winiwarter, „How a century of ammonia synthesis changed the world“, Nature Geoscience 1 (10), 2008, s. 636 – 639. doi:10.1038/ngeo325.
+PDF (kópia na kurzovej stránke Caltech): http://rpdata.caltech.edu/courses/bootcamp2022/howCenturyAmmoniaSynthesisChangedTheWorld.pdf , stiahnuté 2026-12-12. Strany 636 – 637.
+
+== Úvod (s. 636) ==
+„Although over 78% of the atmosphere is composed of nitrogen, it exists in its chemically and biologically unusable gaseous form.“
+„The importance of Haber's discovery cannot be overestimated — as a result, millions of people have died in armed conflicts over the past 100 years, but, at the same time, billions of people have been fed.“
+„… the current worldwide use of fertilizer nitrogen is about 100 Tg N per year.“
+„Haber's other motivation, not mentioned in his lecture, was to provide the raw material for explosives to be used in weapons, which requires large amounts of reactive nitrogen. Haber's discovery has therefore had a major influence on both World Wars and all subsequent conflicts.“
+
+== Koľkých ľudí živí (s. 636 – 637) – KĽÚČOVÉ ČÍSLA ==
+„We estimate that the number of humans supported per hectare of arable land has increased from 1.9 to 4.3 persons between 1908 and 2008. This increase was mainly possible because of Haber–Bosch nitrogen.“
+„Smil estimated that at the end of the twentieth century, about 40% of the world's population depended on fertilizer inputs to produce food. It is difficult to quantify this number precisely because of changes in cropping methods, mechanization, plant breeding and genetic modification, and so on. However, an independent analysis, based on long-term experiments and national statistics, concluded that about 30–50% of the crop yield increase was due to nitrogen application through mineral fertilizer.“
+„Overall, we suggest that nitrogen fertilizer has supported approximately 27% of the world's population over the past century, equivalent to around 4 billion people born (or 42% of the estimated total births) since 1908.“
+„Consistent with Smil, we estimate, that by 2000, nitrogen fertilizers were responsible for feeding 44% of the world's population. Our updated estimate for 2008 is 48% — so the lives of around half of humanity are made possible by Haber–Bosch nitrogen.“
+„… it remains questionable to what extent the consequences can be considered as beneficial.“
+
+== Nezamýšľané dôsledky (s. 637) ==
+„Of the total nitrogen manufactured by the Haber–Bosch process, approximately 80% is used in the production of agricultural fertilizers. However, a large proportion of this nitrogen is lost to the environment: in 2005, approximately 100 Tg N from the Haber–Bosch process was used in global agriculture, whereas only 17 Tg N was consumed by humans in crop, dairy and meat products.“ → zo 100 t dusíka na poli zje človek 17 t.
+„… the global nitrogen-use efficiency of cereals decreased from ~80% in 1960 to ~30% in 2000.“
+Asi 40 % strateného hnojivového dusíka sa denitrifikuje späť na N2 – strata energie „at least 32 MJ kg–1 N fixed, or about 1% of the global primary energy supply“; zvyšok „cascades through atmospheric, terrestrial, aquatic and marine pools“ (dusíková kaskáda – Galloway).

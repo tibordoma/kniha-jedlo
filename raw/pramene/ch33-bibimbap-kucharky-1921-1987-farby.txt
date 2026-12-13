@@ -1,0 +1,72 @@
+Bibimbap v kuchárskych knihách a časopisoch 1921 – 1987: od miešania v kuchyni k farebnému aranžmánu
+Stiahnuté 2026-12-12 (UA kniha-jedlo-research/1.0).
+
+PRAMENE
+[A] 정경란 Čong Kjong-ran, 「비빔밥의 역사」, 한국콘텐츠학회논문지 15/11 (2015), 603–615. https://koreascience.kr/article/JAKO201535258425465.pdf (s. 608–612 citujú pôvodné texty v starom pravopise)
+[C] 조미숙 Čo Mi-suk, 이경란 I Kjong-ran, 「비빔밥의 조리과정 변화 연구 – 근대 이후 조리서를 중심으로」 (A Study on Changes of the Cooking Process of Bibimbab in Cook Books Written around 100 Years from Late 19th Century), Korean J. Food & Nutr. 24/4 (2011), 535–550. https://koreascience.kr/article/JAKO201123736028940.pdf
+
+----------------------------------------------------------------------
+1. Hlavný záver [C] (anglický abstrakt, doslovne)
+----------------------------------------------------------------------
+„It is found that the ingredients were mixed with the rice before being served in the cook books written in late 19th century until mid 20th century, while the ingredients were separately decorated on top of the rice in the cook books written from mid 20th century until late 20th century. Gochujang(Korean chilly paste), which is common spicy seasoning for Bibimbab in the present time, appeared only in Hangukeumak(1987) which is written in late 20th century. Prior to Hangukeumak(1987), chilly powder or chilly was used for chilly-based spicy seasoning.“
+= „V kuchárskych knihách od konca 19. do polovice 20. storočia sa prísady miešali s ryžou ešte pred podávaním, kým v knihách od polovice do konca 20. storočia sa ozdobne kládli navrch ryže. Gočudžang, dnes bežné ochutenie bibimbapu, sa objavuje až v Hanguk-ŭi mat (1987); predtým sa na pálivosť používalo mleté čili alebo čili.“
+Pozn.: platí pre analyzované kuchárske knihy; v reštauráciách bol gočudžang skôr (Čindžu 1929, nižšie; Ču Jong-ha 2010: jukhoe a gočudžang v Čindžu od 20. rokov). I Kju-gjong v 19. stor. spomína 美椒醬骨董飯 (bibimbap s čili pastou).
+
+----------------------------------------------------------------------
+2. 1929 – časopis 『별건곤 Pjolgongon』 č. 24: „晉州비빔밥“ ([A] s. 609, pôvodný pravopis)
+----------------------------------------------------------------------
+„맛나고 갑 헐한 晋州비빔밥은 서울비빔밥과 갓치 큰 고기졈을 그냥 노흔 것과 콩나물발이 셋치나 되는 것을 넝쿨지게 노흔 것과는 도져히 비길 수 업슴니다. 하-얀 쌀밥 우에 色을 조화식혀서 날늘듯한 새파란 야채 엽헤는 고사리나물 또 엽헤는 노르스름한 슉쥬나물 이러한 방법으로 가지각색 나물을 둘녀노흔 다음에 고기를 잘게 닉여 끄린 장국을 붓어 비비기에 젹당할만큼 그우에는 유리됴각갓흔 黃쳥표 서느 사슬을 노흔 다음 엽헤 육회를 곱게 썰어놋코 입맛이 깩금한 고초장을 조곰 언슴니다. 여긔에 니러나는 향취는 사람의 코를 찌를 뿐 안이라 보기에 먹음직함니다. 갑도 단돈 10錢. … 이럿케 소담하고 비위에 맛는 비빔밥으로 길녀진 晋州의 젊은이들은 미술의 재질이 만흔 것임니다. 또한 義氣의 烈烈한 XX졍신을 길너주는 것임니다.“
+Slovenský preklad (rešeršista; „서느 사슬“ nejasné – asi tenké prúžky):
+„Chutný a lacný čindžuský bibimbap sa vôbec nedá porovnať so soulským, kde je len tak nahádzaný veľký kus mäsa a ako úponky rozvešané sójové klíčky s trojpalcovými stonkami. Na snehobielej ryži sa zladia farby (色을 조화식혀서): vedľa sviežej, akoby trepotajúcej sa zelenej zeleniny papraď, vedľa nej nažltlé klíčky fazule mungo – takto sa dookola rozloží zelenina všetkých farieb, potom sa naleje toľko vývaru z jemne posekaného mäsa, aby sa dalo dobre miešať, navrch sa dajú tenké prúžky žltého rôsolu ako sklenené črepiny, vedľa jemne nakrájané surové hovädzie jukhoe a trochu štipľavého gočudžangu. Vôňa, ktorá z toho stúpa, nielenže udrie do nosa, ale aj na pohľad je to lákavé. A len za desať čonov. … Mladí ľudia z Čindžu, ktorí vyrástli na takom úhľadnom a chutnom bibimbape, majú veľký výtvarný talent. A pestuje v nich aj ohnivého, spravodlivého ducha XX [cenzúra; zrejme „národného“/„protijaponského“].“
+→ NAJSTARŠÍ NÁJDENÝ DOKLAD o tom, že sa na bibimbape cení súlad farieb – v RESTAURAČNOM čindžuskom bibimbape, ako estetika a lokálpatriotizmus. O piatich farbách, prvkoch či jin-jang ani slovo. A už tu je jedlo nositeľom „ducha“ (cenzurované XX za japonskej vlády).
+
+----------------------------------------------------------------------
+3. 1934 – Pang Sin-jong 方信榮, 『조선요리제법 朝鮮料理製法』 („부빔밥“; 1. vyd. 1917/1921) – [A] s. 609
+----------------------------------------------------------------------
+„… 밥을 고슬고슬하게 지어서 대접에 반쯤 담고 여러 가지 만든것들을 가추가추 색스럽게 밥 우에 올려놓고 계란 채친것과 섭산적을 잘게 썰어서 얹고 뜨거운 장국 국물을 먹을 때 부어서 고춧가루를 섞어 먹나니 미리 비벼놓는것보다 이렇게 하는것이 매우 취미잇고 맛도 좋고 보기도 좋으니라“
+[A] moderný preklad: „여러 가지 만든 것들을 가지가지 색깔 맞추어 밥 위에 올려놓고 … 미리 비벼 놓는 것보다 이렇게 하는 것이 매우 취향에 맞고 맛도 좋고 보기에도 좋다“
+= „… ryžu uvar sypkú, daj do misky do polovice, všetko pripravené rozlož na ryžu pekne farebne (색스럽게 / ‚s ohľadom na farby‘), navrch prúžky vajíčka a nadrobno nakrájané hovädzie placky, pri jedle zalej horúcim vývarom a primiešaj mleté čili. Je to oveľa príjemnejšie ako vopred premiešať, aj chutí to lepšie, aj lepšie to vyzerá.“
+→ Aranžmán podľa farieb, odôvodnený vkusom a vzhľadom. Žiadne prvky.
+→ Tá istá kniha vo vydaní 1921 ([A] s. 608, „1921년 조선요리제법의 ‘부빔밥’“) ešte všetko miešala v hrnci: „… 기름 소금을 치고 져가락으로 슬슬져어 부벼셔 각각 쥬발에 퍼담은후에 …“ = „… pridaj olej a soľ, paličkami zľahka premiešaj a rozdeľ do misiek …“; navrch len nakrájané placky, tchwigak, vajíčko a čili. Medzi vydaniami 1921 a 1934 teda Pang Sin-jong prešla od miešania k farebnému aranžmánu ([C] datuje 1. vyd. 1917).
+
+----------------------------------------------------------------------
+4. 1936 – I Jong-gi 李用基, 『조선무쌍신식요리제법 朝鮮無雙新式料理製法』 (1. vyd. 1924) – [A] s. 610–611
+----------------------------------------------------------------------
+Recept: všetko sa premieša v hrnci a v miskách, navrch obložiť a „알고명을 다른고명이 뵈지안토록“ (vaječnú ozdobu dať tak hrubo, aby iné ozdoby nebolo vidieť!). Potom autorov komentár (pôvodný pravopis):
+„… 마음대로 부비는것이만으나 음식이란것은 각각먹어야 각각맛을아는것이라 모다석거 먹기를죠와하는사람은 쟁쳥한성질을 덜가진듯한사람이요 어듸가 대졉을밧드래도 체모를보는자리에 국에밥도 아니말거늘 엇지 삼태물건을 쓰레기통에 넛는것갓치 여러 가지를 휩쓰러너코 …“
+= „… mnohí si miešajú, čo chcú, ale jedlo treba jesť po jednom, aby človek poznal chuť každého; kto rád mieša všetko dokopy, je zrejme človek bez [jasnej, čistej – 쟁청한] povahy. Kde sa na slušnosť dbá, tam sa ani ryža do polievky nedáva – ako potom môže niekto hádzať všetko dovedna, akoby sypal smeti do koša …“
+(Nasleduje satira o hosťoch, ktorí sa na kare napchajú bibimbapom, červenajú sa, grgajú a utekajú na záchod – text v [A], nepreložený.)
+Ďalej o pôvode mena:
+„대체 부빔이라는 출처는 골동이라는 말이니 장사가 무슨 물건이든지 오래되고 파상난 것과 헌넝마지 버려노코 팔고사는데를 골동가게라 일커르니 그것만보아도 부빔밥이 여러가지 잡되게 석는 것이니 …“
+[A] preklad konca: „가게도 신선하고 아담한 물건을 각각 정결하게 벌려 놓는 것이 보기에 깨끗한데 … 여러가지 물건을 복잡하게 벌려놓은 비빔밥을 좋아 하는 사람도 있는데 매우 어수선하게 보인다. 골동이란 말은 일본사람이 많이 쓰나 한문을 아는 사람은 우리나라도 예전부터 글로는 많이 쓰던 말이다“
+= „Slovo pubim pochádza od kolttong: obchodu, kde sa predáva všetko staré, rozbité a handry, sa hovorí kolttong-obchod; už z toho je jasné, že bibimbap je všeličo nahádzané dohromady. … Aj obchod vyzerá čisto, keď je každá vec úhľadne vyložená zvlášť … no sú ľudia, čo majú radi bibimbap s kopou vecí neporiadne poukladaných – vyzerá to veľmi chaoticky. Slovo kolttong používajú najmä Japonci, ale kto vie po čínsky, vie, že sa u nás v písme používalo odjakživa.“
+→ VÝBORNÝ KONTRAST pre kapitolu: v roku 1936 jeden z najznámejších kórejských kuchárskych autorov pokladá bibimbap za neporiadny a miešanie za znak nečistej povahy; o 70 rokov neskôr je to „harmónia vesmíru“.
+
+----------------------------------------------------------------------
+5. 1948 – Son Džong-gju 孫貞圭, 『우리음식』: „비빔밥(骨董飯)“ – [A] s. 611–612
+----------------------------------------------------------------------
+„그릇에 담을 때는 위에다 고기와 채소를 보기 좋게 늘어놓는 것도 좋고, 계란을 얇게 부쳐서 가늘게 썰어 놓는 것도 좋다. 그러나 보통 집안에서 해먹을 때는, 위에 놓는 고명이 없어도 속에 충분히 섞이어 있으니까 괜찮다.“
+= „Pri dávaní do misky je dobré navrch pekne rozložiť mäso a zeleninu, alebo dať tenko usmažené a na prúžky nakrájané vajíčko. Keď sa to však robí doma, ozdoby navrchu nie sú potrebné – všetko je aj tak dobre premiešané vnútri.“
+
+----------------------------------------------------------------------
+6. 1954/1957 – Pang Sin-jong, 『우리나라 음식 만드는 법』 – [A] s. 612, [C] Table 2
+----------------------------------------------------------------------
+„7. 밥을 고슬고슬하게 지어서 사발에 반쯤 담고 그위에 이상 여러 가지 만들어 놓은 재료들을 색 맞추어 얹고 계란 채친 것을 맨위에 뿌려서 덮어 놓으라. (비고) 1. 이것을 식사 시간에 섞어가면서 간을 맞추어 먹고, 2. 또 한가지 법은 밥에다가 이상 여러 가지 재료를 전부한데 섞어서 묻혀 가지고 그릇에 담기도 한다.“
+= „7. Sypkú ryžu daj do misky do polovice, navrch polož všetky pripravené prísady tak, aby sa farby zladili (색 맞추어), a celé to prikry prúžkami vajíčka. (Pozn.) 1. Pri jedle sa to premieša a dochutí; 2. alebo sa všetko vopred premieša s ryžou a až potom dá do misky.“
+
+----------------------------------------------------------------------
+7. 1976 – Hwang Hje-song 黃慧性, 『한국요리백과사전』 – [C] Table 2
+----------------------------------------------------------------------
+„6. 고슬고슬하게 지어 놓은 밥에다 위의 재료들을 고루 섞어 넣고 비벼서 간을 잘 맞추어 큰 대접에 담고 위에 생선전과 계란 황백지단 채를 고명으로 얹는다. 원 궁중법은 이러하나 음식점에서는 아주 비벼서 담지 않고 흰밥 위에 재료를 색스럽게 얹는다.“
+= „6. Do sypkej ryže rovnomerne primiešaj prísady, premiešaj, dochuť, daj do veľkej misy a navrch polož ako ozdobu rybacie placky a prúžky žltej a bielej omelety. Takto je to podľa pôvodného dvorského spôsobu; v reštauráciách sa však vopred nemieša, ale prísady sa pekne farebne kladú na bielu ryžu.“
+„골동반(비빔밥)의 유래: 골동이란 여러 가지 재료를 갖추었다는 뜻이므로 매우 귀하다고 붙인 이름이다. … 특별히 섣달 그믐날에는 남은 음식물을 해를 넘기지 않고 먹는 뜻으로 비빔밥을 해서 저녁에 먹는다.“
+= „Pôvod mena kolttongban: kolttong znamená, že sú pohromade rozličné prísady, a meno sa dalo preto, že je to veľmi vzácne. … Najmä na posledný deň roka sa bibimbap robí na večeru, aby zvyšky jedla neprešli do nového roka.“
+→ Hwang (dvorská kuchárka, „ľudský poklad“ dvorskej kuchyne) tu podáva premiešaný bibimbap ako „dvorský“ a farebný aranžmán ako REŠTAURAČNÝ zvyk. O piatich farbách nič (porov. jej heslo komjong 1995 v ch33-bibimbap-encykorea.txt).
+
+----------------------------------------------------------------------
+8. 1987 – 『한국의 맛』 – [C] Table 2
+----------------------------------------------------------------------
+„12. 그릇에 밥을 담고, 그 위에 준비한 나물을 색스럽게 돌려 담고 알쌈과 튀각을 가운데에 올려놓는다. 13. 맑은장국을 곁들이고, 기호에 따라 볶은 약고추장도 곁들인다.“
+= „12. Do misky daj ryžu, navrch dookola farebne rozlož pripravenú zeleninu a do stredu polož vaječné taštičky a tchwigak. 13. Podávaj s čistým vývarom a podľa chuti s opraženým gočudžangom (jak-kočudžang).“
+
+ZÁVER: Kuchárske texty 1929 – 1987 hovoria o farbách ako o estetike (조화, 색스럽게, 색 맞추어 – „zladiť farby“, „pekne farebne“), nikdy o piatich farbách, svetových stranách či prvkoch. Kanonický „farebný bibimbap“ s prísadami v kruhu je reštauračná forma 20. storočia; doma a „po dvorsky“ sa miešalo vopred.

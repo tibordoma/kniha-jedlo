@@ -1,0 +1,13 @@
+Yelena Mejova, Sofiane Abbar, Hamed Haddadi, „Fetishizing Food in Digital Age: #foodporn Around the World“, Proceedings of the Tenth International AAAI Conference on Web and Social Media (ICWSM 2016); preprint arXiv:1603.00229v1, 1. 3. 2016.
+URL: https://arxiv.org/abs/1603.00229 (PDF stiahnuté 2026-12-13; strany podľa preprintu, s. 1–2)
+
+s. 1, Abstract: „Worldwide, the popular #foodporn hashtag has been used to share appetizing pictures of peoples’ favorite culinary experiences. … In this study, we examine nearly 10 million Instagram posts by 1.7 million users worldwide. An overwhelming (and uniform across the nations) obsession with chocolate and cake shows the domination of sugary dessert over local cuisines.“
+s. 1, Úvod (pôvod slova): „Gastro-porn was first coined by Alexander Cockburn in 1977 in a review of a cookbook: “True gastro-porn heightens the excitement and also the sense of the unattainable …“ (citát ďalej nedoslovne – Cockburn, „Gastro-Porn“, New York Review of Books, 8. 12. 1977 – nečítané, dátum overiť)
+s. 1: „In the United States, for example, the most liked Instagram posts are from donut and cupcake shops (Mejova et al. 2015).“
+s. 1: „We find that a staggering 46% of the nearly 10 million Instagram posts mentioning #foodporn we collected were geo-located – a proportion vastly outnumbering similar collection of Twitter posts (which had only 5.8% with available geo-location data).“
+s. 2, Data: „… we collected all posts containing the keyword #foodporn, resulting in a collection spanning 6 Nov 2014 – 6 Apr 2015 containing 9,378,193 posts from all over the world.“ Na porovnanie (kratšie obdobie): „#food (consisting of 1,460,226 posts)“, „#instagood (3,368,416 posts)“.
+s. 2: „In the 150 days of our dataset, over 1.7 million individual users tagged their posts with it, making the average rate at 62K posts per day. As with most social media, United States dominates the conversation, with Italy being the second-highest user.“
+s. 2: „This data spans 222 countries … At their head are the United States, Italy, and United Kingdom“; „We find China (CN) to be an outlier, with disproportionately few users“.
+s. 2, tab.: „Travelers“ (príspevky z viacerých krajín) – 5,30 % používateľov, 15 % príspevkov.
+
+→ Pre graf/CSV: 62 000 príspevkov #foodporn denne (nov. 2014 – apr. 2015). Ďalší bod (bez overenia): >130 mil. príspevkov s #foodporn celkovo (White Hutchinson, 2019).

@@ -1,0 +1,66 @@
+PRAMENE: Pandžáb, pesticídy a rakovina – „Cancer Train“ (tlač) a epidemiológia (PubMed). Stiahnuté 2026-12-13 (curl, UA kniha-jedlo-research/1.0).
+HODNOTENIE: súvislosť pesticídov a rakoviny v Pandžábe NIE JE preukázaná; prieskumy sú malé, ovplyvnené fajčením, alkoholom, ťažkými kovmi a uránom vo vode a lepším záchytom. Písať opatrne („mnohí ju pripisujú“).
+
+=== 1) Down To Earth, 15. 6. 2005, „Cancer train“ (reportáž z Bathindy) ===
+URL: https://www.downtoearth.org.in/coverage/cancer-train-9644
+At 9.20 pm everyday, a passenger train leaves Bhatinda town for Bikaner in Rajasthan. "It's full of cancer patients," says Umendra Dutt of the ngo Kheti Virasat. The patients are bound for the Acharya Tulsi Regional Cancer Treatment and Research Center (rcc) -- one of the 19 regional cancer research centres in the country. A train full of cancer patients? How widespread could this killer disease be in Bhatinda district (it carries the same name as the town)? I head there. The initial foray reveals that the re is very little documentation to to show the disease's prevalence in the district. But that's no hindrance. For, the villagers I meet are full of talk of cancer-caused deaths in recent years, and of numerous co-villagers who suffer the disease.
+Cancer patients can travel free throughout the country, but rcc has really made things easier for its wards: there are people in the hospital specifically to sign the travel concession forms. "Lots of cancer patients travel free on this train," says Rajinder Singh, supervisor (booking) at the Bhatinda railway station. He even shows me that week's records: they show that an average of six patients travelled everyday on the Bhatinda-Bikaner passenger mail, that week.
+Indeed, my visit to villages in the area is a spiral of similar stories: there is Bhola Singh, a school teacher from Jajjal who had brain cancer. He is dead. "The entire village had grieved, for Bhola was one of the few educated here," said Gurmeet, Bhola's brother. He, too, has been spraying his 4 ha land with liberal doses of pesticides, since the last two years. Pesticides hold centrestage in another sorry tale: Gurbaksh Singh of Jajjal. He died of throat cancer in 2002. Gurbaksh's brother Sukhdev told me that in 1985 they sprayed a litre of fenvalerate over 8 ha. Now they spray the same dose over 1.2 ha. Gurcharan Singh at Mahi Nangal described the bane aptly, "We inflict poison on our land. We grew pulses earlier but now these don't even flower. This is because the soil is not rested. We suffer diseases for the same reason." 
+rcc is carrying out a study to find out the reason for increased incidence of cancer. "Pesticides could be a problem but it's too early to link the two conclusively," avers D P Punia, rcc's director. "We do know, however, that pesticides cause mutations. And significantly, lymphoma and leukaemia, which are linked to mutation, are on the rise. But cancer is a group of diseases and cannot have just one reason," he adds.
+
+=== 2) Al Jazeera, Sujanya Das, 9. 1. 2015, „On the ‘Cancer Train’ of India’s pesticides“ ===
+URL: https://www.aljazeera.com/features/2015/1/9/on-the-cancer-train-of-indias-pesticides
+The 12-coach train has gained its name from a sudden surge in cancer cases in India’s northwest Punjab state that many blame on growing pollution and pesticide use – and an ineffective response by authorities.
+Poor patients from across Punjab flock to catch the 9:30pm train to head to the desert city of Bikaner for specialist treatment, arriving early morning after a seven-hour journey. On this occasion, the train’s sole reserved compartment, with a capacity of 72, is occupied by 30 cancer patients.
+“Earlier, this train used to be known as the ‘TB Train’ [as tuberculosis patients used to frequent faraway hospitals], but over the past few years it has come to be known as the ‘Cancer Express’,” said DP Kataria, a conductor on the train for 25 years.
+“There has been no comprehensive survey on the prevalence of cancer in Punjab, so there is no concrete data on it,” said Dr Pritpal Singh of the Baba Farid Centre for Special Children. 
+Punjab’s government commissioned its own cancer survey in 2010 in Punjab that identified 130 cancer patients per 100,000 people – in line with the national average of 137.
+Singh was highly critical of the methodology used, however, calling it a “mockery” of cancer surveys.
+Dr Karnjit Singh, Punjab’s director of health, insisted that multiple factors were responsible for the spike in cancer cases within the state.
+“There are several factors such as Hepatitis B, virus infection and smoking,” he told Al Jazeera. “It would be wrong to say pesticide poisoning is causing cancer in the state.” 
+
+=== 3) The Tribune, 20. 9. 2022, „Hospitals nearer home, no more rush on ‘cancer train’“ ===
+URL: https://www.tribuneindia.com/news/punjab/hospitals-nearer-home-no-more-rush-on-cancer-train-433411
+The Abohar-Jodhpur Express, infamously dubbed as the “cancer train”, may soon shed its tag because the number of cancer patients travelling from Malwa to Bikaner, Rajasthan, for treatment has nosedived over the past few years.
+Reason: several cancer hospitals, both government and private, have come up in the region.
+To name a few, the Advanced Cancer Institute-cum-Hospital, Bathinda; Government Medical College and Hospital, Faridkot; All India Institute of Medical Sciences (AIIMS), Bathinda; and Homi Bhabha Cancer Hospital and Research Centre, Sangrur, are catering to cancer patients.
+Around six years ago, 80 to 100 cancer patients travelled by the Abohar-Jodhpur Express for Acharya Tulsi Regional Cancer Hospital and Research Centre, Bikaner, every day. The number has now come down to 15 to 25 patients.
+The price for a one-way ticket is Rs 210, but cancer patients have the facility to travel free of cost.
+A senior railway official said, “After the chemotherapy, traversing a long distance back home in extreme weather conditions is difficult for patients. Earlier, they did not have a choice. Now, several health facilities have come up near their home. In the past seven years, there has been a fall of 85 per cent in the occupancy by cancer patients.”
+
+=== 4) Thakur J. S. et al., „Epidemiological study of high cancer among rural agricultural community of Punjab in Northern India“, Int J Environ Res Public Health 5 (5), 2008, 399–407, doi:10.3390/ijerph5050399 (PMID 19151435) – abstrakt doslovne ===
+Based on a citizen's report, a house-to-house survey was conducted in Talwandi 
+Sabo and Chamkaur Sahib Community Development Blocks in Bathinda and Roop Nagar 
+District respectively in Punjab state located in a northern part of India to 
+identify the number of existing cancer cases, and the number of cancer deaths 
+that occurred in the last 10 years. Age adjusted prevalence of confirmed cancer 
+cases per 100,000 population was 125 (107/85315) in Talwandi Sabo and 72 
+(71/97928) in Chamkaur Sahib. Cancer of female reproductive system, i.e., 
+breast, uterus/cervix and ovary were more common in Talwandi sabo whereas cancer 
+of blood and lymphatic system, esophagus, and bones were more common in Chamkaur 
+Sahib. Cancer deaths per 100,000 populations per year were 52 in Talwandi Sabo 
+compared to 30 at Chamkaur Sahib. A comparison of the characteristics of 
+randomly selected individuals, from the villages where a cancer case existed or 
+death due to cancer had occurred in last 2 years, revealed that involvement in 
+cultivation, pesticide use, alcohol consumption and smoking were more common in 
+Talwandi Sabo as compared to Chamkaur Sahib. Limited studies show that in 
+drinking water the levels of heavy metals such as As, Cd, Cr, Se, Hg were 
+generally higher, and pesticides such as heptachlor, ethion, and chloropyrifos 
+were also higher in samples of drinking water, vegetables, and blood in Talwandi 
+Sabo as compared to Chamkaur Sahib. As multiple factors were responsible for 
+significantly higher prevalence of cancer cases in Talwandi Sabo, therefore, a 
+multi-pronged strategy to discourage the indiscriminate use of pesticides, 
+tobacco and alcohol needs to be adopted for cancer prevention, and a cancer 
+registry should be set up for elucidation of the role of pesticides and heavy 
+metals in the etiology of cancer in this area.
+
+=== 5) Grewal G. S. et al., „Cancer Incidence and Epidemiological Trends in Punjab: A Population-Based Registry Analysis…“, Cureus 17 (7), 2025, e87339, doi:10.7759/cureus.87339 (PMID 40761994) – výsledky doslovne ===
+RESULTS: A total of 11,471 new cancer cases were recorded, comprising 5,394 
+(47.0%) men and 6,077 (53.0%) women. The AARs were 108.2 per 100,000 in men and 
+124.6 per 100,000 in women. The overall CR was 92.7 per 100,000, and the M/I % 
+was 26.9%. The most common cancer sites were the esophagus (987; 18.3%) in men 
+and breast (1,489; 24.5%) in women. Rural residents had higher M/I % (28.5%) 
+than urban residents (24.3%; p = 0.003), indicating later-stage diagnosis and 
+care barriers. The Indian registries recorded the highest incidence of childhood 
+lymphoma among girls.
+Pozn.: AAR 108,2 (muži) a 124,6 (ženy) na 100 000 je v indickom porovnaní stredná úroveň, nie výnimočne vysoká – porovnanie s inými registrami neoverené (NCDIR).

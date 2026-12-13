@@ -1,0 +1,27 @@
+PRAMEŇ: Our World in Data, grapher „Wheat yields“ (t/ha), dáta FAO (FAOSTAT, Production: Crops and livestock products) – „Food and Agriculture Organization of the United Nations (2025) and other sources – with major processing by Our World in Data“; OWID lastUpdated 2026-11-23.
+URL: https://ourworldindata.org/grapher/wheat-yields.csv?v=1&csvType=full&useColumnShortNames=false (metadáta: …/wheat-yields.metadata.json)
+Stiahnuté: 2026-12-13 (curl, UA kniha-jedlo-research/1.0). Úplný ročný rad 1961–2024 pre Indiu, Mexiko, Pakistan a svet je v scratchpade k36/vynosy-psenica.csv.
+Metadáta (doslovne): „In most of the cases yield data are not recorded but obtained by dividing the production data by the data on area harvested.“
+
+Výber (t/ha, zaokrúhlené na 2 miesta):
+rok | India | Mexiko | Pakistan | svet
+1961 | 0.85 | 1.68 | 0.82 | 1.09
+1965 | 0.91 | 2.51 | 0.86 | 1.22
+1966 | 0.83 | 2.25 | 0.76 | 1.41
+1967 | 0.89 | 2.73 | 0.81 | 1.34
+1968 | 1.10 | 2.63 | 1.07 | 1.45
+1970 | 1.21 | 3.02 | 1.17 | 1.49
+1975 | 1.34 | 3.60 | 1.32 | 1.57
+1980 | 1.44 | 3.85 | 1.57 | 1.86
+1985 | 1.87 | 4.28 | 1.61 | 2.17
+1990 | 2.12 | 4.21 | 1.82 | 2.56
+1995 | 2.56 | 3.73 | 2.08 | 2.51
+2000 | 2.78 | 4.94 | 2.49 | 2.72
+2005 | 2.60 | 4.75 | 2.59 | 2.85
+2010 | 2.84 | 5.42 | 2.55 | 3.02
+2015 | 2.75 | 4.53 | 2.73 | 3.34
+2020 | 3.44 | 5.32 | 2.87 | 3.53
+2023 | 3.52 | 6.20 | 3.12 | 3.63
+2024 | 3.56 | 5.66 | 3.27 | 3.64
+
+Pre roky pred 1961 (odhady, iné pramene): Mexiko 1943/44 ≈ 0,75 t/ha (Borlaug 1970); Mexiko 1957–59 ≈ 1,45 t/ha (USDA ERS-F 322, 1971; OCR); India 1950/51 = 0,663 t/ha (RBI Handbook – len zo snippetu vyhľadávania); India 1960/61 = 0,851 t/ha (Economic Survey 2000-01). Pakistan: Lionæs 1970 „approximately 100 kilos per decare“ (= 1 t/ha) pred zavedením nových odrôd – nesedí s FAOSTAT 1961 (0,82), nepoužiť.

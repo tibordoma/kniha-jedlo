@@ -33,6 +33,12 @@ Kedy a kde sa to stalo, sa dá vyčítať z dedičného materiálu dnešných vi
   ([U nás], [šesť vinohradníckych oblastí od Malých Karpát po Tokaj]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch08/08-06-vinic-kohler.jpg"),
+  [Vinič hroznorodý na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Vetvička s listami, súkvetím a úponkami, strapec zrelého hrozna, podrobnosti kvetu, bobule a semená. Voľné dielo, Wikimedia Commons],
+  sirka: 48%,
+) <fig:vinic>
+
 Pri víne sa nemuselo vymýšľať nič také zložité ako slad. Hrozno má cukru dosť a žijú na ňom aj kvasinky, najmä na popraskaných bobuliach, ku ktorým ich prinesie hmyz. Jemný sivý povlak na hrozne, ktorý ľudia za kvasinky často pokladajú, je pritom vosk. Keď sa zrelé bobule rozpučia, mušt sa s kvasinkami premieša a začne kvasiť sám, v teple za deň či dva. Kto mal nádobu, ktorá udržala tekutinu, a strapce, ktoré mohol uschovať, dostal víno takmer náhodou. Ťažšie bolo zabrániť, aby sa víno ďalej zmenilo na ocot. To sa podarí len v nádobe, kam sa nedostane vzduch, a preto sú dejiny vína zároveň dejinami nádob.
 
 == Najstaršie vinárne: od Gadachrili Gory po Areni
@@ -64,7 +70,7 @@ Spôsob, ktorý sa tomu najstaršiemu asi najviac podobá, si zachovali Gruzínc
 #figure(
   image("../obrazky/ch08/08-03-kvevri.jpg", width: 70%),
   placement: auto,
-  caption: [Hrdlá kvevri zakopaných do podlahy vínnej pivnice v Kachetii na východe Gruzínska. Foto: Tomasz Przechlewski (CC BY 2.0), Wikimedia Commons],
+  caption: [Hrdlá kvevri zakopaných do podlahy vínnej pivnice v Kachetii na východe Gruzínska. Foto: Tomasz Przechlewski (CC~BY~2.0), Wikimedia Commons],
 ) <fig:kvevri>
 
 == Víno kráľov: Egypt, Feničania a amfory
@@ -89,7 +95,7 @@ Grécky symposion sa odohrával v najlepšej miestnosti domu, v andróne, kam ma
 
 Symposion nebol obyčajnou pitkou. Mal svoj poriadok: na začiatku sa trochu nezmiešaného vína obetovalo bohom, potom sa spievalo, recitovali sa básne, dávali sa hádanky a viedli rozhovory, a keď sa hostia rozjarili, hrali sa. Najobľúbenejšou hrou bol kottabos. Hráč ležiac na pohovke zatočil miskou a vrhol zvyšok vína z jej dna na terč, napríklad na malú misku položenú na vrchole stojana, a snažil sa ju zhodiť (obrázok~@fig:kottabos). Pritom mohol vysloviť meno toho, koho miloval, a ak zasiahol, bolo to dobré znamenie. Patrónom tohto všetkého bol Dionýzos, boh vína, divadla a extázy, ktorý ľuďom priniesol radosť aj šialenstvo. A o tom, kde je medzi nimi hranica, mali Gréci celkom jasnú predstavu.
 
-#z-pramena[Eubulos podľa Athénaia, Hostina učencov II 36b – c, vlastný preklad podľa anglického prekladu, porovnaj @athenaios1927][
+#z-pramena[Eubulos podľa Athénaia, _Hostina učencov_ II 36b – c, vlastný preklad podľa anglického prekladu, porovnaj @athenaios1927][
   Rozumným miešam len tri kratery. Prvý pre zdravie, ten vypijú ako prvý. Druhý pre lásku a potešenie. Tretí pre spánok, a keď ho dopijú, múdri hostia idú domov. Štvrtý už nie je náš, ale patrí násiliu. Piaty kriku, šiesty bujarej pitke, siedmy modrinám pod okom. Ôsmy patrí strážnikovi, deviaty žlči a desiaty šialenstvu a hádzaniu nábytku.
 ]
 
@@ -114,7 +120,7 @@ Podobne videli Gréci a neskôr Rimania aj Keltov, ktorých opisovali ako ľudí
 Víno sa tak za päťtisíc rokov dostalo z hôr Kaukazu až na kopce nad Dunajom a Rhônou. Všade, kam prišlo, sa okolo neho vytvorili pravidlá: kto ho smie piť, z čoho, s čím a koľko. Nebol to obyčajný nápoj, ale znak postavenia a súčasť obradov. Aj symposionu predchádzala hostina z mäsa obetných zvierat, ktoré kňaz rozdeľoval medzi bohov a ľudí. Nie každé zviera sa však hodilo na obetu a nie každé mäso sa smelo jesť. Na východnom pobreží Stredozemného mora, v horách Judska, žil národ, ktorého zákon zakazoval bravčové tak prísne, že ľudia boli ochotní radšej zomrieť, ako by ho zjedli. Prečo práve prasa?
 
 #na-cestach[
-  V *Gruzínsku* sa dá v Kachetii, vinárskom kraji na východe krajiny, navštíviť desiatky marani s kvevri, mnohé aj v kláštoroch, ako v Alaverdi alebo v Ikalte. Najstaršie nálezy vrátane črepov z Gadachrili Gory vystavuje Gruzínske národné múzeum v *Tbilisi*. Jaskyňa *Areni* v Arménsku je prístupná a v dedine sa každú jeseň koná slávnosť vína. Krater z Vix patrí múzeu v Châtillon-sur-Seine v *Burgundsku*. Na Slovensku vedie po vinárskych obciach Malokarpatská vínna cesta z *Bratislavy* cez Pezinok a Modru a slovenský Tokaj sa dá spoznať vo *Viničkách* a v *Malej Tŕni*.
+  V~*Gruzínsku* sa dá v Kachetii, vinárskom kraji na východe krajiny, navštíviť desiatky marani s kvevri, mnohé aj v kláštoroch, ako v Alaverdi alebo v Ikalte. Najstaršie nálezy vrátane črepov z Gadachrili Gory vystavuje Gruzínske národné múzeum v~*Tbilisi*. Jaskyňa *Areni* v Arménsku je prístupná a v dedine sa každú jeseň koná slávnosť vína. Krater z Vix patrí múzeu v Châtillon-sur-Seine v~*Burgundsku*. Na Slovensku vedie po vinárskych obciach Malokarpatská vínna cesta z~*Bratislavy* cez Pezinok a Modru a slovenský Tokaj sa dá spoznať vo *Viničkách* a v~*Malej Tŕni*.
 ]
 
 #na-zamyslenie[
@@ -123,9 +129,9 @@ Víno sa tak za päťtisíc rokov dostalo z hôr Kaukazu až na kopce nad Dunajo
 
 #zhrnutie[
   - Divý vinič je *dvojdomý*, pestovaný obojpohlavný. Podľa genetickej štúdie ho domestikovali dvakrát, možno už pred 11~000 rokmi, na *Kaukaze* a v západnej Ázii. Množí sa odrezkami.
-  - Víno nepotrebuje slad: hrozno má cukor a *kvasinky* sa naň dostanú samy. Najstaršie víno z hrozna je z *Gadachrili Gory* v Gruzínsku (asi 6000 pred~n.~l.), víno so živicou z *Hadži Firuz Tepe*, najstaršia vinárňa z jaskyne *Areni* (asi 4000 pred~n.~l.).
-  - Gruzínci dodnes kvasia víno v *kvevri*, hlinených nádobách zakopaných do zeme.
+  - Víno nepotrebuje slad: hrozno má cukor a~*kvasinky* sa naň dostanú samy. Najstaršie víno z hrozna je z~*Gadachrili Gory* v Gruzínsku (asi 6000 pred~n.~l.), víno so živicou z~*Hadži Firuz Tepe*, najstaršia vinárňa z jaskyne *Areni* (asi 4000 pred~n.~l.).
+  - Gruzínci dodnes kvasia víno v~*kvevri*, hlinených nádobách zakopaných do zeme.
   - V Egypte bolo víno nápojom elity. *Tutanchamonove* džbány niesli ročník, vinicu a meno vinára. *Feničania* a Gréci rozšírili vinič po Stredomorí.
-  - Na gréckom *symposione* sa víno miešalo s vodou v *kratere*. Nezriedené víno pili podľa Grékov len *barbari*, napríklad Skýti.
+  - Na gréckom *symposione* sa víno miešalo s vodou v~*kratere*. Nezriedené víno pili podľa Grékov len *barbari*, napríklad Skýti.
   - Kelti kupovali víno z gréckej Massalie. *Krater z Vix* je najväčšia zachovaná grécka bronzová nádoba. Vinič sa na Slovensku pestuje asi od rímskych čias.
 ]

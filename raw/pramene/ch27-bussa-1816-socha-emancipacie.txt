@@ -1,0 +1,127 @@
+Bussovo povstanie na Barbadose (1816) a socha Emancipácie v Bridgetowne (ku kap. 27, bod A22 kontroly časti V).
+Stiahnuté 2026-12-12. Dopĺňa raw/pramene/zrusenie-otroctva-1833-wiki-vytahy.txt.
+
+== 1. The National Archives (Kew), Education Service: „Bussa's rebellion: How and why did the enslaved Africans of Barbados rebel in 1816?“ Pracovný list s prameňmi, PDF, 26 s.
+https://cdn.nationalarchives.gov.uk/documents/education/bussa.pdf (text vytiahnutý pomocou pdftotext; čísla strán podľa poradia strán v PDF)
+
+-- s. 4, Teachers' notes, Further activity (zástava povstalcov):
+Further activity:
+Teachers can discuss as historical source, the sketch of a flag taken from the enslaved at Barbados
+during the rising featured in this lesson.
+
+It has been suggested that the flag shows that they were striving for the freedoms that had been
+denied to them. The enslaved wanted to be free, be able to marry and have access to the privileges
+of the planters. At this point they did not want to overthrow the British Crown but rather wanted
+Britain to bring about emancipation in opposition to the local colonial authorities. Thus the flag
+appears to stress the rebels’ loyalty to Britain and Crown while presenting their strong desire for
+liberty as British citizens.
+
+•   Can you spot King George III, Britannia & lion, a man and woman, plantation owner, drum and
+crowns?
+•   Can you explain the presence of these images in the flag?
+•   What do you think the slogans on the flag mean? “Happiness ever remains the endeavor”; “Royal
+G.R. [George Rex] Endeavour for once”; “endeavour for once”; and “Britannier [Britannia] are
+always happy to assist all such sons as endeavour.”
+•   The enslaved were often kept illiterate to prevent them from showing resistance or access the
+means to fight for freedom. How is this flag an example of their resistance to enslavement?
+
+-- s. 6, Background:
+Background
+An African-born enslaved man called Bussa led the rebellion on Barbados. Very little is known
+about him, except that he was a ranger at the Bayley plantation in St Philip. A ranger was the head
+officer among the enslaved workers on an estate. He would have to look after boundaries and
+fences and deal with the day-to-day business arising between the estates. This meant that rangers
+travelled throughout the area. It is likely that Bussa enjoyed the confidence and respect of both the
+black community and plantation owners.
+
+Bussa planned the uprising with people from the different estates. This included Jackey, the driver
+at the Simmons estate, King Wiltshire, a carpenter at Bayley’s and Nanny Grigg, a literate domestic
+at Simmons.
+
+The uprising started at Bayley’s estate. It was an attempt by the enslaved people to change the
+society on Barbados. They believed that Barbados belonged to them and wanted their freedom
+from the plantation owners.
+
+The act to end the slave trade had been passed in Parliament in 1807. In 1815 the slaves thought
+that they were going to gain their freedom when Governor Leith returned from Guadeloupe,
+another Caribbean island. They believed that he was bringing a ‘free paper’ with him to set them
+free.
+
+Bussa commanded about 400 men and women against the troops. These included the West India
+Regiment, an all black branch of the British Army. He was killed in battle and his troops continued
+to fight until they were defeated by superior firepower. One white civilian and one black soldier
+were killed during the fighting. Compared to this, 50 enslaved people died in battle and 70 were
+executed in the field. Another 300 were taken to Bridgetown for trial, of which 144 were executed
+and 132 sent away to another island.
+
+Bussa’s rebellion was one of many rebellions that took place in the Caribbean over the centuries,
+showing black people’s determination to gain their freedom. Rebellion was their attempt to
+influence the abolition movement.
+
+
+-- s. 24 – 25, Source 4b: Letter from Colonel Edward Codd to James Leith, his report of the insurrection, 25 April 1816. Catalogue Ref: CO 28/85 (prepis):
+…pervaded the minds of those misguided people since the proposed introduction of the Registry
+Bill, that their emancipation was desired by the British Parliament, and this idea seems to have
+conveyed by mischievous persons, and the indiscreet conversations of individuals on the measure.
+I am happy to state that though I very particularly enquired how far ill treatment might have urged
+them to revolt, yet I never heard it assigned as a reason by any of them, but on the contrary it was
+acknowledged whom I spoke to or examined that they had been well treated. They maintained
+however to me, that the island belonged to them and not to white men, whom they proposed to
+destroy, reserving the females, whose lot in case of success is very easy to conceive.
+
+-- s. 12 – 13, Source 2b: Letter from Colonel Edward Codd to James Leith, his report of the insurrection, CO 28/85 (prepis; o požiaroch):
+India Regiment (late the Bourbons) to which I attached their late officers, under the command of
+Major Cassidy, accompanied by a detachment of the royal regiment of St Michael’s militia about
+250 strong under the command of Colonel Mayers, leaving however a force fully adequate to the
+protection of the garrison and town under the command of Lt. Colonel Edwards late of the Bourbon
+Regiment.On arriving in the Parish of St. Philip, I found that the system of plunder and devastation,
+which had been pursued by the insurgents, had been very alarming in its extent and ruinous in its
+consequences. Canes, Plantations, Provision grounds, a few dwelling houses and rocks on some of
+the estates in that and the neighbouring Parish of Christ Church having been involved in a general
+flame whilst household…
+
+
+
+== 2. Wikipedia, „Bussa's rebellion“, https://en.wikipedia.org/wiki/Bussa%27s_rebellion (action=raw; poznámky vynechané)
+-- infobox (strany a straty):
+| strength1   = {{Plainlist|
+*800 soldiers<ref name="The National Archives">{{cite web |url=https://www.nationalarchives.gov.uk/education/resources/bussas-rebellion/ |author=The National Archives |author-link=The National Archives (United Kingdom) |title=Bussa's rebellion |access-date=2020-10-16 |archive-url=https://web.archive.org/web/20201001044954/https://www.nationalarchives.gov.uk/education/resources/bussas-rebellion/ |archive-date=2020-10-01}}</ref>
+*3 cannons}}
+| strength2   = ~400 (actively fighting)<ref name="nlj">[http://www.nlj.gov.jm/history-notes/The%20Emancipation%20Wars.pdf "The Emancipation Wars"], National Library of Jamaica</ref> ~5,000 (total rebelling)
+| casualties1 = {{Plainlist|
+*1 soldier killed
+*1 civilian killed}}
+| casualties2 = {{Plainlist|
+*50 killed in battle
+*214 executed
+*170 exiled
+*many mutilated}}
+
+-- oddiely Bussa, Revolt, Legacy:
+==Bussa==
+Bussa ({{IPAc-en|'|b|ʌ|s|ə}}) was born a free man in [[West Africa]] of possible [[Igbo people|Igbo]] descent and was captured by [[African slave trade|African merchants]], sold to [[Atlantic slave trade|European slave traders]] and transported to Barbados in the late 18th century as a slave, where under the [[Barbados Slave Code]] slavery had been legal since 1661. Not much is known about him and there are no earlier records of him, and virtually no biographical information about Bussa is available. Records show a slave named "Bussa" was a ''ranger'' (a head officer among the slaves) on "[[Bayley's Plantation]]" in the parish of [[Saint Philip, Barbados|Saint Philip]] around the time of the rebellion. This position would have given Bussa more freedom of movement than the average slave and would have made it easier for him to plan and coordinate the rebellion.
+
+==Revolt==
+[[File:Bussa statue.png|thumb|left|upright|''[[Emancipation Statue (Haggett Hall, Barbados)|Emancipation Statue]]'' (1985) in [[Bridgetown]]]]
+
+The revolts arose at a time when the [[Parliament of the United Kingdom|British Parliament]] was working on schemes to ameliorate the conditions of slaves in the Caribbean. Preparation for this rebellion began soon after the House of Assembly discussed and rejected the [[Imperial Registry Bill]] in November 1815, which would have registered West Indian slaves. Historians believe that slaves interpreted some of the parliamentary proposals as preparatory to emancipation and took action when emancipation did not take place.
+
+Among Bussa's collaborators were Joseph Pitt Washington Franklin (a free man), John and Nanny Grigg, a senior domestic slave, and Jackey on Simmons' Plantation as well as other slaves, drivers, and artisans. Jackey was a Creole driver who was an important figure. The planning was undertaken at a number of sugar estates, including Bailey's plantation, where it began. By February 1816, Bussa was an African driver, one of the few in his position. He and his collaborators decided to start the revolt on 14 April, Easter Sunday.
+
+Bussa, King Wiltshire, Dick Bailey, and Johnny led the slaves into battle at Bailey's Plantation on Tuesday, 16 April. He commanded some 400 rebels, men and women, most of whom were believed to be Creole, born in the islands. He was killed in battle, but his forces continued the fight until they were defeated by superior firepower of the colonial militia. The rebellion failed, but its influence was significant to the future of Barbados.
+
+==Legacy==
+Bussa remains a popular figure in Barbados.
+
+In 1985, 169 years after his rebellion, the [[Emancipation Statue (Haggett Hall, Barbados)|Emancipation Statue]], created by Karl Broodhagen, was unveiled in Haggatt Hall, in the parish of St Michael. Many Barbadians attributed the statue to Bussa and nicknamed it "Bussa's Statue".
+
+In 1998, the [[Parliament of Barbados]] named Bussa as one of the eleven [[Barbadian National Heroes|National Heroes of Barbados]].
+
+== 3. Wikipedia, „Emancipation Statue“ (presmerované z „Bussa Emancipation Statue“), https://en.wikipedia.org/wiki/Emancipation_Statue
+The '''Emancipation Statue''' is a public [[sculpture]] symbolising the "breaking of the chains" of slavery at Emancipation. It is located in [[Barbados]], east of [[Bridgetown]] at centre of the J.T.C. Ramsay roundabout formed at the junction of the [[ABC Highway]] and Highway 5.  Many Barbadians refer to the statue as [[Bussa's rebellion#Bussa|Bussa]], the name of a slave who helped inspire a revolt against the [[plantocracy]] society in Barbados in 1816, though the statue is not actually sculpted to be Bussa.
+
+The statue, made of bronze, was created in 1985 by [[Barbadian people|Barbadian]]-[[Guyanese people|Guyanese]] sculptor [[Karl Broodhagen]] 20 years after the island's independence.
+
+In 1998 the [[Cuban President]], [[Fidel Castro]] delivered an impassioned speech at the statue during his visit to Barbados.
+
+The statue sparked a debate on Twitter in 2017 as it reminded many that such representations of freed slaves did not exist in the USA.

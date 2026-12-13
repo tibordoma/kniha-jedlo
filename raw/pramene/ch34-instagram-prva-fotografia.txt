@@ -1,0 +1,27 @@
+Instagram – začiatky a „prvá fotografia“. Stiahnuté 2026-12-13. (Pramene sa rozchádzajú – materiál na „nevieme“.)
+
+(A) Wikipedia (en), „Instagram“: https://en.wikipedia.org/wiki/Instagram
+„Instagram began development in San Francisco as Burbn, a mobile check-in app created by Kevin Systrom and Mike Krieger. … they refocused their app on photo-sharing … They renamed it Instagram, a portmanteau of instant camera and telegram.“
+„The first Instagram post was a photo of South Beach Harbor at Pier 38, posted by Mike Krieger at 5:26 p.m. on July 16, 2010. On October 6, 2010, the Instagram iOS app was officially released through the App Store.“
+„It rapidly gained popularity, reaching 1 million registered users in two months, 10 million in a year, and 1 billion in June 2018. In April 2012, Facebook acquired the service for approximately US$1 billion in cash and stock.“
+
+(B) Guinness World Records, „First photograph uploaded to Instagram“: https://www.guinnessworldrecords.com/world-records/453679-first-photograph-uploaded-to-instagram
+„On 16 July 2010, Instagram’s co-founder and CEO Kevin Systrom (USA) uploaded a picture of a golden retriever to the app, which was then known as “Codename”. The names of the dog and its owner are not known, but the foot in the picture belongs to Systrom’s girlfriend. The photograph was taken at a taco stand named Tacos Chilakos in Todos Santos on the Baja California Peninsula in Mexico. The app was made available to the public in October that year, by which time it had been retitled "Instagram".“
+
+(C) TIME (bez mena v texte), „Watch the CEO of Instagram Describe the App's First Photo Ever“, 16. 7. 2015: https://time.com/4061227/instagram-first-photo/
+„Five years ago today on July 16, 2010, Instagram CEO and co-founder Kevin Systrom took a picture of a dog in Mexico near a taco stand, with a guest appearance by his girlfriend’s foot.“
+Systrom: „“Had I known it would have been the first photo posted on Instagram as it is today, I think I would have tried a little harder,”“ – „The photo was posted with a filter called X-PRO2, which still exists.“
+„Today, over 400 million users share over 80 millions of photos each day on Instagram“ (2015)
+
+(D) Matthew Panzarino, „The first photo was uploaded to Instagram two years ago today. This is it.“, The Next Web, 17. 7. 2012: https://thenextweb.com/news/the-first-photo-was-uploaded-to-instagram-two-years-ago-today-this-is-it
+„Systrom says it was taken at Chilako tacos in Todos Santos.“ „Since then, 50 million people have uploaded 1 billion photos on Instagram.“
+
+(E) GIGAZINE, „Reverse engineering found out which is the first photo posted on Instagram“, 19. 1. 2020 (strojový preklad z japončiny, text miestami skomolený): https://gigazine.net/gsc_news/en/20200119-instagram-first-photo/
+Podľa časových pečiatok: instagram.com/p/C/ – Systromov pes, 16. 7. 2010 14:24 PDT; /p/D/ – „a photo of a taco store posted five minutes after“ (14:29); /p/E/ – priateľka (14:33); /p/G/ – Krieger, výhľad z prenajatej kancelárie, „July 16, 2010, 10 am Hour 26 minutes“ – teda skôr než pes. (Wiki uvádza pre Kriegera 17:26 – zrejme iné časové pásmo/UTC; NEOVERENÉ.) Gigazine spomína aj „first food photo“ používateľa @abbott 16. 7. 2010 13:08 PDT – NEOVERENÉ.
+
+(F) White Hutchinson Leisure & Learning Group (poradenská firma), „The first Instagram food photos“, február 2019: https://www.whitehutchinson.com/news/lenews/2019/february/article103.shtml
+„The foot in the puppy photo belongs to Kevin's girlfriend, Nicole Schuetz.“ „The next three photos Kevin took that day dealt with food, establishing the relationship between food and photo sharing, also now known as foodporn.“
+„Over 130 million posts on Instagram carry the hashtag #foodporn.“ (2019, bez prameňa)
+„YPulse, in a 2015 survey, found nearly two-thirds of 13-32-year-olds (63%) had posted a photo of food or drinks on social media. A survey by Maru/Matchbox found that 69% of 18-34-year-olds take a photo (or video) of their food before eating.“ (prieskumy z druhej ruky)
+
+ZÁVER PRE TEXT: Najznámejšia „prvá fotografia“ (pes a noha pri stánku s tacos v Todos Santos, 16. 7. 2010, 3 mesiace pred spustením 6. 10. 2010) je pravdepodobne až druhá – skôr v ten deň poslal Krieger fotku prístavu v San Franciscu. Že na stánku s tacos sa fotilo jedlo, je doložené len slabo (Gigazine, White Hutchinson). Bezpečne: „Jedna z prvých fotografií na Instagrame vznikla pri stánku s tacos“.

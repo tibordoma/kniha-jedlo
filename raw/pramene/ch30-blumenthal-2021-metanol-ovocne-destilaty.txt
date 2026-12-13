@@ -1,0 +1,204 @@
+Blumenthal, P.; Steger, M. C.; Einfalt, D.; Rieke-Zapp, J.; Quintanilla Bellucci, A.; Sommerfeld, K.; Schwarz, S.; Lachenmeier, D. W.: Methanol Mitigation during Manufacturing of Fruit Spirits with Special Consideration of Novel Coffee Cherry Spirits. Molecules 2021, 26(9), 2585. https://doi.org/10.3390/molecules26092585 . Licencia CC BY 4.0.
+PDF: KITopen (Karlsruhe), https://publikationen.bibliothek.kit.edu/1000133190/114521762 ; text vytiahnutý pdftotext. Stiahnuté 2026-12-12. Čísla strán podľa „x of 16“ v PDF.
+(Dirk W. Lachenmeier – CVUA Karlsruhe, štátne laboratórium kontroly potravín.)
+
+== s. 1 – 3 (abstrakt, úvod, toxicita) – doslovne ==
+Correspondence: lachenmeier@web.de; Tel.: +49-721-926-5434
+
+Abstract: Methanol is a natural ingredient with major occurrence in fruit spirits, such as apple, pear,
+plum or cherry spirits, but also in spirits made from coffee pulp. The compound is formed during
+fermentation and the following mash storage by enzymatic hydrolysis of naturally present pectins.
+Methanol is toxic above certain threshold levels and legal limits have been set in most jurisdictions.
+Therefore, the methanol content needs to be mitigated and its level must be controlled. This article
+will review the several factors that influence the methanol content including the pH value of the mash,
+the addition of various yeast and enzyme preparations, fermentation temperature, mash storage,
+and most importantly the raw material quality and hygiene. From all these mitigation possibilities,
+lowering the pH value and the use of cultured yeasts when mashing fruit substances is already
+common as best practice today. Also a controlled yeast fermentation at acidic pH facilitates not only
+reduced methanol formation, but ultimately also leads to quality benefits of the distillate. Special care
+has to be observed in the case of spirits made from coffee by-products which are prone to spoilage
+with very high methanol contents reported in past studies.
+
+Published: 28 April 2021
+
+Methanol is an alcohol that is typically found in almost all kinds of alcoholic beverages
+and some other fermented food products [1–5]. Methanol may occur in alcoholic beverages
+through two major pathways: a natural one (pectin degradation), as well as an artificial
+one (adulteration by illegal addition of the pure compound). Only the latter pathway
+(adulteration) is typically associated with major morbidity and mortality due to methanol
+poisoning [6–9]. While adulteration is still prevalent and incidences have increased due to
+alcohol shortages during the COVID-19 pandemic [10], this article will exclusively focus on
+the first pathway, the natural content of methanol in spirits and its mitigation. Regarding
+the mitigation of problems related to methanol addition, we have recently provided a
+separate review [11].
+In the human body, methanol may be endogenously present in low concentrations [12,13],
+while in most alcoholic beverages such as beer and wine, the natural content of methanol is also
+typically the sugar-containing materials of the region are preferred. For instance, countries
+in Central Europe mainly utilize fruits such as cherries, apples, and plums while other
+regions focus on grains (Eastern Europe) or sugar cane materials (Central and Southern
+America). From all natural materials used for fermentation, fruits are associated with
+the highest concentrations of methanol in the end-product, because of their pectin content. Typically, stone fruits of the genus Prunus (cherries, plums) and pome fruits of the
+genera Malus and Pyrus (apples, pears) are associated with the highest methanol levels.
+More recently, coffee cherries (genus Coffea) were identified as fruits possibly leading to
+comparably high methanol levels in their spirits [15].
+Methanol concentrations in spirits are closely linked to enzymatic activities in the
+fruits and during the alcoholic fermentation process. Pectin methylesterase activity (1) may
+derive endogenously from the fruits themselves but also during alcoholic fermentation by
+pectin methylesterase formed from yeast metabolism or from other microorganisms [16–18].
+Pectin methylesterase activity may also be exogenously introduced by addition of certain
+pectolytic enzyme preparations. A negligible pathway may be thermic demethylation of
+pectins [19].
+Pectin methylesterase
+
+Pectin + H2 O −−−−−−−−−−−−→ Pectic acid + methanol
+
+(1)
+
+When methanol has been released from the fruits’ pectin, it inevitably becomes part
+of the mash [20]. Its level is dependent on the degree of esterification of the pectin inside
+the fruits and the fruit-dependent ratio between sugar and pectin [5,21]. Another pathway
+suggested for methanol formation in protein-rich fruits such as jejube (Chinese date,
+Ziziphus jujube Mill.) was glycine deamination, followed by decarboxylation and reaction
+with nitrite from fertilizer use [22].
+The European Union (EU) regulates maximum methanol contents in spirits dependent on the utilized raw materials [4,23,24]. For ethyl alcohol of agricultural origin, the
+maximum level of methanol is 30 g/hL of 100% vol alcohol (pure alcohol, pa), while for
+vodka it is 10 g/hL pa and the lowest level is defined for London gin with 5 g/hL pa. The
+limits are higher for fruit-based materials: for wine spirit 200 g/hL pa, for grape marc and
+cider 1000 g/hL pa, for fruit marc 1500 g/hL pa, for fruit spirits in general 1000 g/hL pa,
+
+beverages and spirits. To ensure that the residual methanol content present in spirits is
+safe, methanol content has to be strictly monitored [2,27].
+Methanol is one of the few compounds occurring in foods for which excellent human
+toxicity data is available. This data mostly origins from the experience with poisonings
+from methanol containing spirits that sadly still regularly occur worldwide in connection
+with unrecorded and illicit alcohol consumption [11]. Methanol is metabolized in the body
+to its toxic metabolites, formaldehyde and formic acid. The accumulation of formic acid
+may cause metabolic acidosis including damage to the retina, the central nervous system
+and other organs [2,28].
+It must be directly noted that such poisonings typically occur from methanol addition
+to spirits (mostly found on the illicit market), while the natural content due to fermentation
+from fruits does not typically exceed levels causing acute toxicity [11].
+Poisoning outbreaks were reported from all regions worldwide, the size of which
+ranging from a few to over 800 victims, with fatality rates of over 30% in some instances [29].
+Paine and Dayan [2] reported that the low concentrations of methanol naturally occurring
+in most alcoholic beverages are not causing any harm. According to WHO [29], methanol
+concentration in typical ranges of 6–27 mg/L in beer and 10–220 mg/L in spirits are not harmful.
+Paine and Dayan [2] also reported that the daily tolerable, virtually safe dose of methanol
+for an adult is 2 g and the toxic dose is 8 g. For a drinking volume of 100 mL of a spirit at
+40% vol, the tolerable concentration would be 2% vol methanol (i.e., 5000 g/hL pa). Hence, the
+EU general limit for naturally occurring methanol in fruit spirits of 1000 g/hL pa [23] offers
+a safety margin of about 5 for heavy consumers of fruit spirits. Compared to other toxic food
+constituents, this margin is rather low, so that the limits must be strictly controlled and adhered
+by industry. Considering the demand for precautionary public health protection, it is obviously
+prudent to lower the methanol content in fruit spirits as low as it is reasonably achievable
+(ALARA principle).
+4. Factors Influencing the Methanol Content of Fruit Spirits
+
+== s. 7 – 9, kap. 4.3.1 Methanol Reduction during Pot Still Distillation – doslovne ==
+4.3. Distillation Method and Conditions
+4.3.1. Methanol Reduction during Pot Still Distillation
+Methanol has a boiling point (64.7 ◦ C) that is considerably lower than the ones of
+ethanol (78.5 ◦ C) and water (100 ◦ C). However, it is nevertheless difficult to separate
+methanol from the azeotropic ethanol-water mixture [14]. When the alcohol mixture is
+distilled in simple pot stills such as the ones used by most small-scale artisanal distilleries
+
+Molecules 2021, 26, 2585
+
+throughout Central Europe, the solubility of methanol in water is the major factor rather
+than its boiling point. As methanol is highly soluble in water, it will distil over more at the
+end of distillations when vapours are richer in water. That means, methanol will appear
+in almost equal concentration in almost all fractions of pot still distillation in reference to
+ethanol (i.e., as g/hL pa), until the very end where it accumulates in the so-called tailings
+fraction (Figure 2) [4,5,14,20,32,37,40,47]. However, even today many professional distillers
+believe that methanol concentrates preferably in the first fractions (heads fractions). And
+that methanol is the reason that heads fractions smell and taste bad (which is caused
+by acetaldehyde and ethyl acetate but not by methanol). It is of note that single studies
+that suggested that methanol may be enriched in the first distillation fractions were not
+plausible and potentially erroneous (e.g., compare the abstract with the conclusion section
+in Xia et al. [22], which report completely conflicting information—from the data presented
+in the work it can be assumed that the study from China is in fact corroborating the studies
+from Europe and the United States that methanol is enriched in the tailings while the
+information in the abstract that it is enriched in the heads fractions is most probably a
+translation mistake).
+
+Figure 2. Distillation characteristics of ethanol and methanol affected by different reflux ratios (v) during distillation of
+Bartlett pear mashes (redrawn from [32]).
+
+Various distillation tests carried out show that the methanol content in the product
+(hearts) fractions can hardly be influenced by different distillation techniques. Even in
+experiments with various “catalysts”, no groundbreaking findings have yet emerged. Only
+relatively expensive silver wool as adsorbent led to methanol reductions of up to 20% [34].
+Therefore, the separation of tailings, which also has to be done for sensorial reasons,
+is so far the only option for a reduction of methanol during pot still distillation. The
+reduction of methanol contents of the product fractions in g/hL pa compared to mash may
+be between 20 and 30%. On the other hand, an extremely late separation of tailings can
+cause an increase of methanol contents of about 20% in the product fractions [39].
+In general, it can be seen that the methanol content in the spirit increases with reflux
+ratio increases. That means the higher the reinforcement and the slower the distillation is,
+the higher the methanol content in the distillate [32,66] (Figure 2). Distillation parameters
+also had an influence on the methanol content of the distillates. Especially the dephlegmator
+
+Molecules 2021, 26, 2585
+
+
+temperature showed a significant effect on the methanol content. Within the parameters
+tested using 150 L still, three trays and one dephlegmator, the decrease in methanol content
+varied between 16% and 36% [25].
+On the other hand, Scherübel [20] suggests the following three measures to reduce
+methanol by improvements in pot still distillation:
+
+•
+•
+
+•
+
+Perform double distillation: it is always advisable to carry out two subsequent distillations with regard to methanol separation
+Increase separation efficiency: The methanol separation can be increased by a simple
+optional parallel connection of a conventional spirits tube and a more separationefficient column. If possible, this column should be at least partially cooled at the top
+to increase internal reflux and thus separation efficiency.
+Cooling at the head: When use of an additional column is not feasible, partial cooling
+of the spirits tube at the beginning of the second distillation can also increase the
+internal reflux and thus increase the separation efficiency.
+
+In summary, there is still a bit of discrepancy regarding the influence of reflux ratios
+
+== s. 6, kap. 4.1.2 a 4.1.3 (pH, ohrev mladiny) – doslovne ==
+4.1.2. Inhibition of Pectin Methylesterase by Acidification of Mash
+pH is one of the most important factors which highly affects the activity of enzymes.
+Pectin methylesterase showed an optimum at pH 8 and 50 ◦ C [57]. Other authors suggested
+pH 5–6 as optimum for pectin methylesterase [37,38]. Pectin methylesterases from yeast
+may have optimal pH values ranging from 3.75 to 6 [58].
+Therefore, the proposed pH for fermentations to avoid pectin methylesterase activity
+is 2.5 [32,34] (Figure 1). No large differences were reported between pH 2.8 and 3.3,
+however [47]. Denes et al. [59] stated a decrease to 1% of the enzyme activity by decreasing
+the pH to 4.5 (pectin methylesterase from apples).
+
+Figure 1. Kinetics of methanol formation in Bartlett pear mashes affected by the initial mash pH and fermentation time
+(redrawn from [32]).
+
+There is a clear indication from several studies of an up to 50% reduction in methanol
+by acidification of fruit mashes [4,22,25,26,33–35].
+
+Molecules 2021, 26, 2585
+
+6 of 16
+
+There is not a clear preference about the kind of acid to be used. Gössinger et al.
+suggest ortho-phosphoric acid (85%) [26,53] while Pieper et al. suggested sulfuric acid [35].
+Commercially available products for acidification often contain mixtures of several acids
+such as malic acid/hydroxypropionic acid or phosphoric acid/lactic acid.
+Gerogiannaki-Christopoulou used citric acid resulting in a decrease of about 15%
+methanol in grape pomace distillate [36]. However, while some organic acids such as citric
+acid might be depleted during fermentation by their inclusion in metabolic pathways,
+inorganic acids appear to be more appropriate. Buffer systems ensuring a long-term
+stability of mash pH might be an interesting option for future investigation.
+4.1.3. Inhibition of Pectin Methylesterase by Sterilization of Mash
+A significant reduction of methanol by 40–90% [37,38] can be achieved by thermal deactivation of pectin methylesterase (often referred to as “mash heating”). There are various
+suggestions for temperature/time combinations to achieve the enzyme’s denaturation.
+Sterilization at temperatures higher than 70 ◦ C was generally suggested to effectively
+prevent the production of methanol by inactivation of pectin methylesterase [57,60]. Methanol
+can be reduced by targeted thermal deactivation of pectin methylesterase by heating the mash
+to 80 ◦ C up to 85 ◦ C for a holding time of 30 min or to 60 ◦ C for 45 min [31,37,38]. Pasteurization
+at 72 ◦ C for 15 s prevented the production of methanol in fermented plant beverages containing
+Morinda citrifolia (noni fruit) [60]. In cider spirit, the pasteurization (30 min at 50 ◦ C, then
+heated to about 85 ◦ C) of the apple juice prior to fermentation reduced the methanol content by

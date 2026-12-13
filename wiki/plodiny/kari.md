@@ -1,0 +1,6 @@
+# Kari
+- Kapitoly: [[kapitoly/kap-26-cili-dobyva-svet]] (hlavná), [[kapitoly/kap-14-indicky-stol]]; podľa osnovy [[kapitoly/kap-33-gulas-kari-a-pizza]]. Pramene: [[pramene/cili-sirenie]].
+- Kniha slovo nevysvetľuje (indické jedlá v omáčke); ide o to, odkedy je indické kari pálivé a červené od čili.
+- Kap. 14, podkapitola Šesť chutí: „Kto si dnes predstaví indickú kuchyňu, vidí kari pálivé od čili a zemiaky v omáčke. Nič z toho však stará India nepoznala.“ – sľub návratu [[pramene/india-stol]].
+- **Hlavná:** kap. 26, podkapitola Kari bez čili: dlhá cesta do Indie (splnený sľub; začína takmer rovnakou vetou ako kap. 14): Portugalci v Goe od 1510, Kapverdy a Svätý Tomáš ako zastávky; vindaloo z portugalského _carne de vinha d'alhos_; Collinghamová – čili na Malabarskom pobreží okolo 1528; Watt 1908 (Fuchs, Lobel 1570, Clusius) proti mlčaniu Garcie da Orta (1563) a prvému istému opisu v holandskej knihe o rastlinách Malabaru (koniec 70. rokov 17. stor.); stanovisko rozprávača („váži mlčanie lekára … viac“); Billing a Sherman 1998 vs. Bromham 2021 („bližšie k pravde bol Monardes“). Zhrnutie. [[plodiny/cili]]
+- Vráti sa: kap. 33 (jedlo ako identita) – čili v kari len spätne na kap. 14 a 26.

@@ -1,0 +1,53 @@
+PRAMENE: Mexický poľnohospodársky program Rockefellerovej nadácie (MAP, 1943 – 1965) a výnosy pšenice v Mexiku. Stiahnuté 2026-12-13 (curl, UA kniha-jedlo-research/1.0).
+
+=== 1) Rockefeller Archive Center, „The Rockefeller Foundation’s Mexican Agriculture Program, 1943-1965“ (Resource, 4. 1. 2022) ===
+URL: https://resource.rockarch.org/story/the-rockefeller-foundations-mexican-agriculture-program-1943-1965/
+The Rockefeller Foundation (RF)’s Mexican Agriculture Program (MAP), which operated from 1943 to 1965, is now credited with launching the global transformation known as the “Green Revolution.” MAP was the RF’s first intensive agricultural endeavor and its first operating program since the International Health Division (IHD). The success of MAP eventually encouraged RF Trustees to discontinue the IHD in order to place agriculture at the center of an expanded model of public health research and promotion.
+IHD Associate Director John A. Ferrell lobbied RF leadership for an agriculture initiative in Mexico throughout the 1930s, but the Foundation’s focus remained elsewhere. By the 1940s, two factors changed this decision. First, the RF was forced to abandon projects in Europe and Asia during World War II, and the Foundation needed to channel its staff and expertise to a new region. Second, Mexican President Manuel Ávila Camacho sought to modernize Mexican farming and boost the economy, making Mexico more open to U.S. aid and inspiring the Roosevelt administration to seek help in building an important wartime alliance.
+United States Vice President Henry A. Wallace, an experienced Iowa corn breeder, attended Camacho’s 1940 inauguration and toured surrounding farms. Soon thereafter, he remarked to RF President Raymond Fosdick “if the yield per acre in corn and beans could be increased, it would have a greater effect on the national life of Mexico than anything that could be done.”Raymond B. Fosdick Memorandum, 1941, as quoted in William C. Cobb, “The Historical Backgrounds of the Mexican Agriculture Program,” March, 1956, Rockefeller Archive Center, Library Stacks 323 Agr-16, Part II, p.6. Although Mexico was technically not overpopulated in terms of the ratio of people to land mass, it had many features of overpopulated countries including rampant hunger, poverty, and substandard levels of food production.
+The Foundation approached Wallace’s idea with its signature strategy: it dispatched three experts on a reconnaissance survey. In July 1941 agriculture professors Elvin Stakman (University of Minnesota), Paul Mangelsdorf (Harvard University), and Richard Bradfield (Cornell University) embarked on a two-month, 5,000-mile journey in a station wagon. Their trip is now regarded as the founding moment of the “Green Revolution.”
+Their subsequent report recommended a Foundation-operated program using a core staff of U.S.-trained specialists with not only agricultural experience but also “a genuine interest in Mexico and real sympathy with its people and problems.”“Summary of Recommendations,” 1941, RAC, RG 1.2, Series 323, Box 10, Folder 63. They advised “starting at the top and expanding downward” over trying to “start at the bottom” with agricultural schools and extension work. In 1941 Mexico had no academics with advanced degrees in agriculture and insufficient indigenous expertise to establish extension programs. So in 1943 the RF signed a formal agreement with the Mexican government, which established a new department, the Office of Special Studies (OSS) to coordinate the program.
+J. George Harrar, who later became RF President, began his Foundation career directing this program. Staff members included corn breeder Edwin J. Wellhausen, soil scientist William E. Colwell, potato breeder John Niederhauser, and plant pathologist Norman E. Borlaug, whose contributions to the world food supply eventually won him the 1970 Nobel Peace Prize. Headquartered in Mexico City, MAP conducted field experiments and training programs at the National School of Agriculture in nearby Chapingo, on 150 acres donated by the Mexican government.
+It took much longer for Mexico to become self-sufficient in wheat production. However, Borlaug’s innovations would change wheat production worldwide forever. Borlaug began by tackling stem rust, a highly contagious mold-like fungus that breeds on a variety of grasses and transfers to wheat just as it comes to maturity. Stem rust could ruin entire fields of wheat at once. After extensive testing, MAP staff discovered that while foreign varieties were more resistant to stem rust than native wheat varieties, foreign varieties tended to mature late in the season. Furthermore, higher-yielding wheat varieties were more rust-susceptible than lower-yielding ones.
+The MAP wheat program made three key discoveries. First, enhancing soil, particularly through nitrogen supplementation, increased wheat yield even with ongoing stem rust problems. Second, to make new hybrid crosses, in 1945 Borlaug began “shuttle-breeding,” or moving seed from Chapingo, with its early growing season, to Sonora, which had a later growing season. Shuttle breeding cut development time in half and fostered varieties that could thrive across a variety of conditions. Finally, Borlaug began working with “Norin” dwarf wheat imported from the U.S., a short straw variety that was both rust-resistant and higher yielding. When it was incorporated into the elaborate crosses already developed, wheat production rose dramatically. Mexico became self-sufficient in wheat production by 1956, and in MAP’s first twenty years, Mexico tripled its wheat production.
+
+=== 2) USDA ERS, High-Yielding Varieties of Wheat in Developing Countries, ERS-Foreign 322, Washington, D.C., september 1971 ===
+URL: https://ageconsearch.umn.edu/record/317769/files/ERSforeign322.pdf (OCR: „^“ = 4, „6U/6h“ = 64)
+     The production of high-yielding varieties of wheats in developing
+countries in recent years has been so successful as to be termed a Green
+Revolution.  These wheats (semi dwarfs ) , originating in Mexico, are short
+stemmed, photo insensitive, and highly responsive to inputs.      Total semi-
+dwarf wheat area in India, Pakistan, Mexico, Turkey, Afghanistan, Tunisia,
+Iran and Morocco, expanded rapidly from 0.6 million hectares in 1966 to
+10.6 million hectares in 1970.   Production during the same period increased
+from 1.6 million tons to 22.7 million tons.     In 1970, semi dwarf wheat in
+these countries accounted for 25 percent of the total wheat area and U9
+percent of the total wheat output.   This agricultural advance is attributed
+to programs developed by individual governments with the assistance of
+international institutions and private agencies.
+wheat production in Mexico, the originating country.   The high-yielding semi-
+dwarf wheat varieties were released and quickly adopted by Mexico's growers in
+the early 1960's.   They now account for over 90 percent of Mexico's total wheat
+area ( h6)
+         .   Wheat yields increased from an average of 1,^50 kilograms per
+hectare in 1957-59 to 2,670 kilograms in 1 967-69.  Current reports indicate
+that the national yield average is now 3,000 kilograms per hectare. As a
+result of higher levels of production, Mexico has become self-sufficient in
+wheat.   Despite a considerable reduction in the area sown to HYV wheat, the
+Government has even had to cope with surplus wheat supplies (6_, 7_, '8_, 1^)
+     The first major shipment of 250 tons of semidwarf wheat from Mexico was
+imported by India in 1965 • It was composed of the Mexican varieties, Lerma
+Rojo and Sonora 6U, and was sown on about 3,000 hectares with excellent results.
+Thus, when the food situation in India became aggravated by the droughts in
+1965 and 1966, the Government moved swiftly to import 18,000 tons of semidwarf
+wheat seeds from Mexico. This was the largest shipment of its kind in Indian
+agricultural history.  The administrative speed and efficiency with which it
+was handled made the transaction even more remarkable.  The seed was distributed
+in time for sowing the 1967 crop.  Concurrently, the Government of India
+strengthened the package program 9/ for farmers by suggesting improved cultural
+
+=== 3) Borlaug, Nobelova prednáška 1970 (ch36-borlaug-nobel-1970.txt): Mexiko 1943 – „importing more than fifty percent of the wheat that it consumed“, „national average yield of 750 kilos per hectare“; „Mexico became self-sufficient in wheat production for the first time in 1956“; výnos „only slightly less than 3,000 kilos during the past harvest“ (1970). ===
+
+=== 4) Gollin, Hansen, Wingender 2021 (ch36-gollin-hansen-wingender-2021.txt), rukopis s. 9 a tab. A: „Wheat breeding in Mexico initially focused on disease resistance – in particular, resistance to wheat leaf rust … The first rust-resistant variety was released in 1948“ – POZOR: RAC, Easterbrook a Borlaug hovoria o hrdzi stebelnej (stem rust, Puccinia graminis); en.wiki: straty 1939 – 1941 od stem rust. ===
+
+=== 5) Wikipédia (en) Norman Borlaug, sekundárne (raw 2026-12-13): Borlaug prišiel do Mexika v júli 1944; kyvadlové šľachtenie od 1945 – Chapingo/Toluca (centrálna vysočina, 2 500 m n. m.) a Valle del Yaqui pri Ciudad Obregón (Sonora); „700 miles (1,000 km) apart, 10 degrees apart in latitude, and 8,500 feet (2600 m) apart in altitude“; Harrar spočiatku proti, Borlaug podal výpoveď, Stakman spor urovnal (zdroj: Hesser 2006 – NEČÍTANÉ); „By 1963, 95% of Mexico's wheat crops used the semi-dwarf varieties“; 1964 Lerma Rojo 64, Siete Cerros, Sonora 64, Super X. ===

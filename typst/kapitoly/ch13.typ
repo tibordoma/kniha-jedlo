@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Korenie Indického oceánu a monzúny
+= Korenie Indického oceánu: obchod na krídlach monzúnu
 
 #uvodna-scena[
   V lete 1999 kopali archeológovia v Berenike, rímskom prístave na egyptskom pobreží Červeného mora, ktorý dnes leží uprostred púšte. Na dvore pri malom chráme narazili na hrdlo veľkého zásobného džbánu, ktorý niekto kedysi zapustil do podlahy. Bol to cudzí kus. Hrnčiar ho nevyrobil v Egypte ani v Itálii, ale v Indii. Keď z neho opatrne vybrali zeminu, uvideli, že je plný drobných, scvrknutých čiernych guľôčok. Bolo ich vyše sedem kilogramov. Vedúci výskumu Steven Sidebotham a Willeke Wendrichová nemuseli dlho hádať, čo našli. Bolo to čierne korenie, vypestované na druhom konci oceánu a zabudnuté v džbáne takmer dvetisíc rokov.
@@ -71,7 +71,7 @@ Potom rieka zmenila koryto a Muziris zanikol, tak dôkladne, že dlho nikto neve
 #figure(
   image("../obrazky/ch13/13-03-mince-pudukottai.jpg", width: 85%),
   placement: auto,
-  caption: [Rímske zlaté mince z pokladu v Pudukottai v južnej Indii, jedna z čias Caligulu a dve z čias Nera. Britské múzeum, Londýn. Foto: Uploadalt (CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Rímske zlaté mince z pokladu v Pudukottai v južnej Indii, jedna z čias Caligulu a dve z čias Nera. Britské múzeum, Londýn. Foto: Uploadalt (CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:mince>
 
 Ako veľký bol ten obchod, prezradil v roku 1985 kus papyrusu z nenápadnej zbierky Rakúskej národnej knižnice vo Viedni @muziris-papyrus. Na jednej strane je zlomok úverovej zmluvy z polovice 2.~storočia. Kupec si v nej požičiava peniaze na výpravu do Muzirisu a zaväzuje sa, že tovar, ktorý z Indie dovezie, dopraví púšťou do Koptu a odtiaľ po Níle do Alexandrie, kde ho bude veriteľ držať ako záruku, kým mu kupec nesplatí dlh. Na druhej strane je výpočet cla z nákladu jednej lode. Volala sa Hermapollon a z jej nákladu poznáme slušnú časť, hoci papyrus je na tom mieste poškodený a bádatelia ho dopĺňajú: slonovina, vzácne látky, vonný nard z povodia Gangy a korenie, ktorého bolo podľa výpočtov talianskeho historika Federica De Romanisa čo do hodnoty najviac. Nie všetci bádatelia čítajú papyrus rovnako, no aj pri opatrnom počítaní vychádza, že náklad jedinej lode mal cenu niekoľkých miliónov sesterciov. Rímsky senátor musel mať majetok aspoň milión sesterciov, aby smel zasadnúť v senáte. Na korení sa dalo zbohatnúť, ak loď neroztrhla búrka a neolúpili ju piráti.
@@ -82,7 +82,7 @@ V Ríme sa korenie stalo tým, čím je dnes soľ: samozrejmou súčasťou takme
 
 Bolo drahé, no nie nedostupné. Podľa Plínia stála libra dlhého korenia v Ríme pätnásť denárov, bieleho sedem a čierneho štyri @plinius-xii. Libra čierneho korenia teda stála asi týždenný plat legionára, menej ako najlepšie kadidlo, kým dlhé korenie vyše troch týždňov. Čo si o tom myslel Plínius, prezrádza jeho povzdych, ktorý patrí k najslávnejším vetám o jedle v celom starovekom písomníctve.
 
-#z-pramena[Plínius Starší, Prírodopis XII 29, vlastný preklad podľa anglického prekladu H. Rackhama, porovnaj @plinius-xii][
+#z-pramena[Plínius Starší, _Prírodopis_ XII 29, vlastný preklad podľa anglického prekladu H. Rackhama, porovnaj @plinius-xii][
   Je pozoruhodné, ako veľmi sa korenie ujalo. Pri niektorých veciach nás láka sladká chuť, pri iných vzhľad, no korenie nemá nijakú prednosť ani ako plod, ani ako bobuľa. Jeho jedinou príjemnou vlastnosťou je štipľavosť, a kvôli nej chodíme až do Indie! Kto bol prvý, kto ho chcel skúsiť pridať do jedla, alebo kto vo svojej žravosti nemal dosť na tom, že je hladný? Korenie aj zázvor rastú vo svojich krajinách divo, a predsa sa kupujú na váhu ako zlato alebo striebro.
 ]
 
@@ -97,7 +97,7 @@ Džbán v Berenike asi stál pri chráme, kde sa obetovalo bohom, a nikto nevie,
 Rimania poznali Indiu najmä z prístavov a z gréckych cestopisov, ktoré o nej rozprávali všeličo pravdivé aj rozprávkové. Vedeli, že tam žijú askéti, ktorí nejedia mäso, no o tom, ako sa v tej obrovskej krajine žije a čo sa tam varí, vedeli málo. A práve v tých storočiach sa tam menil vzťah k zvieraťu, ktoré Rimania zapriahali do pluhu.
 
 #na-cestach[
-  V indickej *Kerale* pri meste Kodungallúr predstavuje Muziris Heritage Project nálezisko Pattanam a pamiatky starého prístavu a v *Kóčine* sa dá prejsť starou štvrťou Mattančéri so skladmi a obchodmi s korením. Na plantážach v kopcoch Západných Ghát, napríklad pri Munnáre, sa dá vidieť korenie na kôloch aj na stromoch. Papyrus z Muzirisu patrí do zbierky Rakúskej národnej knižnice vo *Viedni*, ktorá má aj papyrusové múzeum. V *Ríme* leží na mieste skladov korenia Maxentiova bazilika na Fóre.
+  V indickej *Kerale* pri meste Kodungallúr predstavuje Muziris Heritage Project nálezisko Pattanam a pamiatky starého prístavu a v~*Kóčine* sa dá prejsť starou štvrťou Mattančéri so skladmi a obchodmi s korením. Na plantážach v kopcoch Západných Ghát, napríklad pri Munnáre, sa dá vidieť korenie na kôloch aj na stromoch. Papyrus z Muzirisu patrí do zbierky Rakúskej národnej knižnice vo *Viedni*, ktorá má aj papyrusové múzeum. V~*Ríme* leží na mieste skladov korenia Maxentiova bazilika na Fóre.
 ]
 
 #na-zamyslenie[
@@ -108,7 +108,7 @@ Rimania poznali Indiu najmä z prístavov a z gréckych cestopisov, ktoré o nej
   - *Korenie čierne* je popínavá rastlina z Malabáru v juhozápadnej Indii. Čierne, biele aj zelené korenie sú bobule tej istej rastliny, len inak spracované. Štipľavosť spôsobuje *piperín*.
   - Zrnká korenia sa našli už v múmii *Ramesseho~II.* (1213 pred~n.~l.). Ako sa tam dostali, nevieme.
   - *Monzún* fúka v lete z juhozápadu, v zime zo severovýchodu. Lode s ním preplávali Arabské more za štyridsať dní a vrátili sa v tom istom roku.
-  - Hlavným prístavom korenia bol *Muziris*. Rimania za korenie platili zlatom a striebrom, ako dosvedčujú tamilské básne, poklady mincí a *papyrus z Muzirisu* vo Viedni.
-  - V *Berenike* sa našlo vyše sedem kilogramov korenia v indickom džbáne.
+  - Hlavným prístavom korenia bol *Muziris*. Rimania za korenie platili zlatom a striebrom, ako dosvedčujú tamilské básne, poklady mincí a~*papyrus z Muzirisu* vo Viedni.
+  - V~*Berenike* sa našlo vyše sedem kilogramov korenia v indickom džbáne.
   - V Ríme stála libra čierneho korenia štyri denáre. *Alarich* žiadal v roku 408 ako výkupné aj tritisíc libier korenia.
 ]

@@ -50,7 +50,7 @@
 // neostane sám na konci strany.
 // ---------------------------------------------------------------------
 #let ram(title: none, color: rgb("#3C8DC5"), body) = block(
-  breakable: false,
+  breakable: true,
   width: 100%,
   fill: color.lighten(93%),
   stroke: (left: 1.5pt + color),
@@ -67,10 +67,10 @@
 // ---------------------------------------------------------------------
 // Rámčeky s piktogramom (farby a ikony z bookly ostávajú).
 // Téma modern pri týchto rámčekoch nadpis nezobrazuje, preto ho
-// vkladáme tučne do prvého riadka obsahu. Rámčeky sa nezalamujú cez stranu
-// (breakable: false), preto do nich patria krátke texty (zhruba do pol strany).
+// vkladáme tučne do prvého riadka obsahu. Rámčeky sa môžu zalomiť cez stranu
+// (breakable: true), inak by nedeliteľný rámček nechal pod sebou dieru.
 // ---------------------------------------------------------------------
-#let ikonovy-box(nazov, icon: "info", color: rgb(29, 144, 208)) = body => block(breakable: false, custom-box(icon: icon, color: color)[
+#let ikonovy-box(nazov, icon: "info", color: rgb(29, 144, 208)) = body => block(breakable: true, custom-box(icon: icon, color: color)[
   #block(below: 0.6em, sticky: true, text(weight: "bold", fill: color.darken(20%), nazov))
   #body
 ])
@@ -101,7 +101,7 @@
 
 // Ukážka z iného prameňa (zákon, zmluva, vedecký článok) -- vlastný preklad.
 // Druhý argument je zdroj, napr. #z-pramena[Zmluva o Antarktíde, 1959, čl. IV][...]
-#let z-pramena(zdroj, body) = block(breakable: false, custom-box(icon: "report", color: eastern)[
+#let z-pramena(zdroj, body) = block(breakable: true, custom-box(icon: "report", color: eastern)[
   #block(below: 0.6em, sticky: true, text(weight: "bold", fill: eastern.darken(20%), "Z prameňa"))
   #emph(body)
   #align(right, text(size: 0.9em)[-- #zdroj])
@@ -147,7 +147,7 @@
   bytes(read("obrazky/ikony/" + subor).replace("#000000", farba.to-hex())),
   width: sirka,
 )
-#let ram-s-ikonou(subor, color, body) = block(breakable: false, grid(
+#let ram-s-ikonou(subor, color, body) = block(breakable: true, grid(
   columns: (auto, 1fr),
   column-gutter: 0.75em,
   align: top + left,
@@ -220,6 +220,7 @@
     { set image(width: 100%); obrazok },
   ),
   caption: popis,
+  placement: auto,
   ..args,
 )
 
@@ -275,12 +276,14 @@
   // prvý koniec vety: bodka (otáznik, výkričník), medzera a veľké písmeno
   let rez = none
   // „(a) … (b) …“ pri dvojiciach obrázkov: len prvá časť, bez „(a)“
-  for m in s.matches(regex("[.?!]\s+([\"„“(]?\p{Lu}|\([a-h]\))")) {
+  for m in s.matches(regex("[.?!]\s+([\"„“(*]?\p{Lu}|\([a-h]\))")) {
     let pred = s.slice(0, m.start).split(regex("\s")).last().trim("(", at: start)
-    let skratka = (m.text.starts-with(".") and (pred.clusters().len() <= 1 or pred in _skratky
+    // „… pred n. l. Ilustrácia …“: za „n. l.“ s veľkým písmenom sa veta končí
+    let nl = s.slice(0, m.start).match(regex("n\.[\s\u{00A0}]l$")) != none
+    let skratka = (m.text.starts-with(".") and not nl and (pred.clusters().len() <= 1 or pred in _skratky
       or pred.match(regex("^[IVXLCDM]+$")) != none))
     if not skratka {
-      rez = if m.text.starts-with(".") { m.start } else { m.start + 1 }
+      rez = if m.text.starts-with(".") and not nl { m.start } else { m.start + 1 }
       break
     }
   }
@@ -405,6 +408,8 @@
   // Radová číslovka (19. storočie, 7. novembra) sa nesmie oddeliť od
   // nasledujúceho slova na koniec riadka.
   show regex("\\d+\\. "): it => it.text.trim() + "\u{00A0}"
+  // Rozsah (1961 – 2024, s. 136 – 138) sa nezalomí pri pomlčke.
+  show regex("\\d[ \u{00A0}]–[ \u{00A0}]\\d"): it => it.text.replace(" ", "\u{00A0}")
   // Označenie licencie (CC BY-SA 4.0) sa nesmie rozdeliť na konci riadka.
   show regex("CC[ \u{00A0}]BY(-NC)?(-ND)?(-SA)?[ \u{00A0}]\d\.\d"): it => box(it)
   body

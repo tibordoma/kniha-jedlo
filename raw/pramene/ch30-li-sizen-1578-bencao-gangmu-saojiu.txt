@@ -1,0 +1,62 @@
+Li Š'-čen (李時珍, 1518 – 1593): Pen-cchao kang-mu (本草綱目, Kompendium materia medica), dokončené 1578, vyd. 1593/1596; kapitola Ku č' s' (穀之四, „Obilniny 4“), heslá 燒酒 (pálenka) a 葡萄酒 (hroznové víno).
+Text: Wikisource (čínsky), https://zh.wikisource.org/wiki/本草綱目/穀之四 (wikitext cez action=raw), stiahnuté 2026-12-12.
+Poznámka: prepis na Wikisource má na niekoľkých miestach odseknuté konce riadkov (napr. „用器“ bez „承取滴露“). Úplnejšie znenie prvej vety cituje aj zh Wikipédia 白酒 a sekundárne čínske články: „燒酒非古法也，自元時始創其法，用濃酒和糟入甑，蒸令氣上，用器承取滴露。凡酸壞之酒，皆可蒸燒。“ Čísla strán tlačeného vydania nemám.
+
+-- Heslo 燒酒 (pálenka), doslovne podľa Wikisource
+=== 燒酒 ===
+
+（《綱目》）
+
+【釋名】火酒（《綱目》）、阿剌吉酒（《飲膳藥正》）
+
+【集解】
+
+時珍曰︰燒酒非古法也。自元時始創其法，用濃酒和糟入甑，蒸令氣上，用器
+凡酸壞之酒，皆可蒸燒。近時惟以糯米或粳米或黍或秫或大麥蒸熟，和曲
+蒸取。其清如水，味極濃烈，蓋酒露也。
+
+穎曰︰暹邏酒以燒酒復燒二次，入珍寶異香。其壇每個以檀香十數斤燒煙熏令如漆，然
+後入酒蠟封，埋土中二、三年，絕去燒氣，取出用之。曾有人攜至舶，能飲三、四杯即醉，價值數倍也。有積病，飲一、二杯即愈，且殺蠱。予親見二人飲此，打下活蟲長二寸許，謂之魚蠱云。
+
+【氣味】辛、甘，大熱，有大毒。
+
+時珍曰︰過飲敗胃傷膽，喪心損壽，甚則黑腸腐胃而死。與薑、蒜同食，令冷水、綠豆粉解其毒。
+
+【主治】消冷積寒氣，燥濕痰，開郁結，止水泄，治霍亂瘧疾噎膈，心腹死，殺蟲辟瘴，利小便，堅大便，洗赤目腫痛，有效（時珍）。
+
+【發明】
+
+時珍曰︰燒酒，純陽毒物也。面有細花者爲真。與火同性，得火即燃，同乎焰消。北人四時飲之，南人止暑月飲之。其味辛甘，升揚發散；其氣燥熱，勝濕祛寒。故能開怫郁而消沉積，通膈噎而散痰飲，治泄瘧而止冷痛也。辛先入肺，和水飲之，則抑使下行，通調水道，而小便長白。熱能燥金耗血，大腸受刑，故令大便燥結，與薑、蒜同飲即生痔也。
+飲之，汗出而膈快身涼；赤目洗之，淚出而腫消赤散，此乃從治之方焉。過飲不節，殺人頃
+刻。近之市沽，又加以砒石、草烏、辣灰、香藥，助而引之，是假盜以方矣。善攝生者宜戒
+之。按︰劉克用《病機賦》云︰有人病赤目，以燒酒入鹽飲之，而痛止腫消。蓋燒酒性走，引鹽通行經絡，使郁結開而邪熱散，此亦反治劫劑也。
+
+【附方】新七。
+
+冷氣心痛︰燒酒入飛鹽飲，即止。
+陰毒腹痛︰燒酒溫飲，汗出即止。
+嘔逆不止︰真火酒一杯，新汲井水一杯，和服甚妙。（瀕湖）
+寒濕泄瀉，小便清者︰以頭燒酒飲之，即止。
+耳中有核，如棗核大，痛不可動者︰以火酒滴入，仰之半時，即可風蟲牙痛︰燒酒浸花椒，頻頻漱之。
+寒痰咳嗽︰燒酒四兩，豬脂、蜜、香油、茶末各四兩，同浸酒內，以茶下之，取效。
+
+=== 葡萄酒 ===
+
+-- Heslo 葡萄酒 (hroznové víno), doslovne – časť o páleni hrozna
+=== 葡萄酒 ===
+
+（《綱目》）
+
+【集解】詵曰︰葡萄可釀酒，藤汁亦佳。
+
+時珍曰︰葡萄酒有二樣︰釀成者味佳，有如燒酒法者有大毒。釀者，取汁同曲，如常釀
+糯米飯法。無汁，用乾葡萄末亦可。魏文帝所謂葡萄釀酒，甘於曲米，醉而易醒者也。燒者，取葡萄數十斤，同大曲釀酢，取入甑蒸之，以器承其滴露，紅色可愛。古者西域造之，唐時破高昌，始得其法。按︰梁《四公子記》云︰高昌獻葡萄乾凍酒。傑公曰︰葡萄皮薄者味美，皮濃者味苦。八風谷凍成之酒，終年不壞。葉子奇《草木子》云︰元朝於冀寧等路造葡萄酒，八月其餘皆冰，獨此不冰，乃酒之精液也，飲之令人透腋而死。酒至二、三年，亦有大毒。《飲膳正要》云︰酒有數等，出哈喇火者最烈，西番者次之，平陽、太原者又次之。或云︰葡萄
+久貯，亦自成酒，芳甘酷烈，此真葡萄酒也。
+
+-- Pracovný preklad kľúčových viet (rešeršista)
+„Pálenka nie je starý spôsob. Jej spôsob sa po prvý raz vymyslel za Jüanov: silné víno sa zmieša s výpalkami (糟), vloží do parnej nádoby (甑), naparí sa, aby para stúpala, a nádobou sa zachytávajú kvapky rosy. Všetko víno, ktoré skyslo a pokazilo sa, sa dá vypáliť. V poslednom čase sa len lepkavá ryža, obyčajná ryža, proso, lepkavé proso alebo jačmeň uvaria na pare, zmiešajú s kvasným štartérom (曲) [… a po kvasení] vypária. Je číra ako voda, chuť má nesmierne silnú; je to vlastne vínna rosa.“
+Názvy: 火酒 „ohnivé víno“; 阿剌吉酒 („a-la-ťi“, z arab. ʿaraq) – podľa Jin-šan čeng-jao (飲膳正要, 1330).
+Wang Jing (穎曰): siamské víno (暹邏酒) sa z pálenky páli ešte dvakrát, pridajú sa vzácne vône; džbány sa vyúdia santalom, víno sa zapečatí voskom a zakope do zeme na 2 – 3 roky.
+Li Š'-čen: pálenka je „čisto jangová jedovatá vec … horí, keď sa priblíži oheň“; „Severania ju pijú vo všetkých štyroch ročných obdobiach, južania len v letných mesiacoch.“ „Kto pije bez miery, zabije sa v okamihu. Dnes ju predavači na trhu ešte miešajú s arzénom, prilbicou … – to je ako dať zlodejovi zbraň.“
+Hroznové víno: dva druhy – kvasené je dobré; „pálené má veľký jed“: desiatky džinov hrozna sa nechajú prekvasiť s veľkým čchü, „vložia do parnej nádoby, vypária a nádobou sa zachytí kvapkajúca rosa, červenej, milej farby. V staroveku ho robili na Západe (西域); za Tchangov, keď dobyli Kao-čchang, po prvý raz získali tento spôsob.“
+

@@ -1,0 +1,22 @@
+Génová banka SR (VÚRV Piešťany, NPPC) na Svalbarde
+
+Prameň A: seedvault.no, „First Slovak seeds deposited in the Seed Vault“, 28. 10. 2019. URL: https://www.seedvault.no/2019/10/28/first-slovak-seeds-deposited-in-the-seed-vault/ (stiahnuté 2026-12-13)
+Doslovne:
+„Denisa Frelichova, Slovak Ambassador to Norway and Pavol Hauptvogel, director of Research Institute of Plant Production at NPPC in Piešťany carry one of the four Slovak seed boxes into the Seed Vault on Monday the 21st of October.“
+„“Climate change is a big problem and genetic diversity is declining in both our country and in the rest of the world. If we want to protect the diversity, we must also protect the seeds. It is very important, not only for the Slovak people but for the entre world” said said Gabriela Matecna, Slovakian Minister of Agriculture and Rural Development.“
+„In all, four boxes with seeds were sent from the Slovakian genebank to Svalbard. They contained in total 630 seed samples primarily cereals as wheat and barley, but also some legumes and vegetables.“
+„As Poland and Slovakia also have started to deposit seeds, Svalbard Global Seed Vault now have 78 institutions represented.“
+„At that time [február 2020], the second of the three Seed Vault rooms will probably need to be taken into use as the first storage room is almost filled up.“
+Vlastný preklad citátu ministerky (návrh): „Klimatická zmena je veľký problém a genetická rozmanitosť ubúda u nás aj vo zvyšku sveta. Ak chceme chrániť rozmanitosť, musíme chrániť aj semená.“
+
+Prameň B: seedvault.no, „Seeds of 150 new species safeguarded in the Seed Vault“, 14. 2. 2022. URL: https://www.seedvault.no/2022/02/14/seeds-of-150-new-species-safeguarded-in-the-seed-vault/
+Doslovne: „Fruits from Slovakia. The Research Institute of Plant Production, Piestany in Slovakia deposited 452 seed samples. Many of which are seeds of fruits like apple, cherry and apricots that are distinct to specific districts of Slovakia.“ René Hauptvogel: „The conservation of crop diversity is a key point in the overall protection of the environment. Without maintaining the diversity of life forms, it is not possible to maintain a healthy, safe, and sufficiently productive environment even for us humans.“
+
+Prameň C: seedvault.no, február 2024 (6. 3. 2024). URL: https://www.seedvault.no/2024/03/06/february-2024-norwegian-minister-of-agriculture-and-food-welcomes-the-largest-number-of-new-gene-banks-depositing-seeds-to-the-svalbard-global-seed-vault-since-its-opening-in-2008/
+Tabuľka: „National Agricultural and Food Centre Slovakia 199 7 species, 191 wheat“
+
+Prameň D: seedvault.no, jún 2025 (5. 6. 2025). URL: https://www.seedvault.no/2025/06/05/the-svalbard-june-depositjune-2025-seed-samples-of-cultural-iconic-plants-from-korea-the-netherlands-and-benin-are-sent-to-the-seed-vault-among-seeds-from-11-other-countriesthe-svalbard-june-deposi/
+Tabuľka: „National Agricultural and Food Centre Slovakia 160 1 Barley, peavine ( Lathyrus ), lentils, beans, peas and wheat“; popis fotky: „Rene Hauptvogel from National Agricultural and Food Centre, Slovakia carries a new seed box from their gene bank into the Seed Vault“.
+
+Prameň E: Seed Portal (NordGen), stav 2026-12-13: „Research Institute of Plant Production Piestany – SVKPIEST – SVK001 – 1,591 [vzoriek] – 38 [taxónov]“. URL: https://seedvault.nordgen.org/Information/Depositors
+Súčet známych vkladov 630 + 452 + 199 + 160 = 1 441; zvyšok (asi 150) z vkladu, ktorý som nenašiel v správach (pravdepodobne 2020/2021/2023) – v texte použiť stav portálu: „asi 1 600 vzoriek“.

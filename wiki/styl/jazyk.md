@@ -16,3 +16,4 @@ Len konvencie, ktoré určil autor. Sú to pravidlá spisovnosti, nie štýlu.
 - Cudzie ženské priezviská sa prechyľujú (Rosalind Franklinová, Lise Meitnerová, Alexandra Rosatiová) – tak to robia cestopis aj dejepis.
 - Výnimka: čínske, kórejské a japonské ženské mená sa neprechyľujú (archeologička Lee Kjong-a). Východoázijské mená v domácom poradí, priezvisko prvé (Ikeda Kikunae, Kim Pu-sik). – Autor 2026-12-11.
 - Soli a anióny podľa slovenského názvoslovia na -an: glutaman sodný, glutaman, inozinan (nie glutamát, inozinát); kyselina glutámová. – Autor 2026-12-11.
+- Čísla: štvorciferné bez medzery (6187, 5000), päť- a viacciferné s nezlomiteľnou medzerou (`14~363`, `1~417~799`); platí aj v schémach. – Autor 2026-12-13.

@@ -17,6 +17,12 @@ Ašoka nebol mierny vládca od narodenia. Bol vnukom Čandraguptu, zakladateľa 
 
 #minitoc
 
+#mapa(
+  image("../obrazky/ch14/14-04-mapa-india.svg", width: 100%),
+  [India v čase Ašoku s niektorými miestami jeho ediktov a cesta čínskych poslov, ktorí sa v 7.~storočí vybrali do Magadhy naučiť sa variť cukor. Cesta je len približná. Natural Earth],
+  placement: auto,
+) <map:india>
+
 == Oheň, obeta a ghí
 
 Najstaršie texty Indie sú hymny. Ľudia, ktorí hovorili jazykom príbuzným s perzštinou, gréčtinou aj slovenčinou a ktorí podľa väčšiny jazykovedcov a genetikov prišli do severozápadnej Indie v 2.~tisícročí pred~n.~l., ich celé stáročia odovzdávali ústne, z učiteľa na žiaka, a zapísali ich až oveľa neskôr. Najstaršia zbierka sa volá Rigvéda a jej hymny sa spievali pri obetách. Kňazi zapaľovali oheň, v ktorom videli boha Agniho, posla medzi ľuďmi a bohmi, a liali doň to najcennejšie, čo mali: zrno, mlieko, nápoj sóma z vylisovanej rastliny, o ktorej sa dodnes nevie naisto, čo to bolo, a najmä ghí. Jeden z hymnov Rigvédy je celý venovaný ghí. Jeho prúdy sa v ňom valia k ohňu ako rieky a ponáhľajú sa k nemu ako usmiate ženy na slávnosť.
@@ -55,7 +61,7 @@ Prečo práve krava? Americký antropológ Marvin Harris, s ktorým sme sa stret
   *Indovia boli vždy vegetariáni.* Neboli a ani dnes nie sú. Podľa rozsiahleho prieskumu z roku 2021 sa za vegetariánov považuje asi 39~percent dospelých Indov @pew2021. Medzi džinistami je to 92~percent, medzi sikhmi 59, medzi hinduistami 44 a medzi budhistami 25, medzi kresťanmi a moslimami len okolo desatiny. Veľké sú aj rozdiely medzi krajmi: na severe Indie sa za vegetariánov považuje 71~percent hinduistov, na východe, v Bengálsku, kde sa jedia ryby, len 18~percent. Prieskumy, ktoré sa pýtajú, čo ľudia naozaj jedia, vychádzajú s nižšími číslami. Mäso pritom mnohí Indovia jedia len príležitostne a takmer všetci sa vyhýbajú aspoň niektorému druhu. V najstarších dobách, ako sme videli, sa jedlo aj hovädzie.
 ]
 
-Väčšina Indov dodnes hovädzie neje a podľa toho istého prieskumu si takmer tri štvrtiny hinduistov myslia, že kto ho je, nemôže byť hinduista. Ochrana kráv je v dnešnej Indii aj politickou otázkou. Vo väčšine štátov je zabitie kravy zakázané zákonom, v Kérale, v Západnom Bengálsku či na severovýchode sa však hovädzie bežne je a India patrí k najväčším vývozcom byvolieho mäsa na svete. Spory o kravu sa v posledných rokoch viackrát skončili násilím voči ľuďom podozrivým z jej zabitia alebo z obchodu s jej mäsom, najčastejšie voči moslimom a dalitom, ľuďom z najnižších vrstiev starého kastového poriadku. Krava, ktorú kedysi obetovali bohom, sa stala jedným z najsilnejších symbolov toho, ako chápu sami seba mnohí hinduisti.
+Väčšina Indov dodnes hovädzie neje a podľa toho istého prieskumu si takmer tri štvrtiny hinduistov myslia, že kto ho je, nemôže byť hinduista. Ochrana kráv je v dnešnej Indii aj politickou otázkou. Vo väčšine štátov je zabitie kravy zakázané zákonom, v Kerale, v Západnom Bengálsku či na severovýchode sa však hovädzie bežne je a India patrí k najväčším vývozcom byvolieho mäsa na svete. Spory o kravu sa v posledných rokoch viackrát skončili násilím voči ľuďom podozrivým z jej zabitia alebo z obchodu s jej mäsom, najčastejšie voči moslimom a dalitom, ľuďom z najnižších vrstiev starého kastového poriadku. Krava, ktorú kedysi obetovali bohom, sa stala jedným z najsilnejších symbolov toho, ako chápu sami seba mnohí hinduisti.
 
 == Šesť chutí: čo sa jedlo na indickom stole
 
@@ -77,12 +83,17 @@ Jedna z chutí na indickom tanieri mala celkom zvláštny pôvod. Sladkosť pozn
   ([Dnes], [najviac sa jej dopestuje v Brazílii a Indii]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch14/14-06-trstina-kohler.jpg"),
+  [Cukrová trstina na tabuli z Köhlerovej knihy o liečivých rastlinách (1887). Stonky s listami, metlina kvetov a podrobnosti kvietkov. Voľné dielo, Wikimedia Commons],
+) <fig:trstina>
+
 Šťava z trstiny sa dala piť alebo zahustiť na hnedú hmotu, ktorá dnes v Indii nesie meno gur (obrázok~@fig:gur). Indovia však prišli aj na to, ako zo šťavy vyrobiť niečo, čo sa nepokazí, dá sa sypať a prepravovať na veľké vzdialenosti: kryštály cukru. Kedy presne, to pramene neprezradia, no najneskôr v polovici 1.~tisícročia nášho letopočtu ich vedeli variť a predávať. Indické slová pre cukor prežili v jazykoch celého sveta. Sanskritské _šarkara_, pôvodne „zrnká, štrk“, prešlo cez perzštinu a arabčinu do taliančiny a nemčiny a prišlo k nám ako _cukor_. A slovo _khanda_, čiže „kúsok“, sa cez perzštinu, arabčinu a francúzštinu dostalo do angličtiny ako _candy_, cukrík.
 
 #figure(
   image("../obrazky/ch14/14-03-gur.jpg", width: 75%),
   placement: auto,
-  caption: [Varenie guru pri ceste z Bengalúru do Majsúru na juhu Indie: šťava z trstiny sa varí v širokom kotli nad pecou, do ktorej sa prikladá vylisovaná trstina. Foto: The.lawrd (GFDL, CC BY-SA 3.0), Wikimedia Commons],
+  caption: [Varenie guru pri ceste z Bengalúru do Majsúru na juhu Indie: šťava z trstiny sa varí v širokom kotli nad pecou, do ktorej sa prikladá vylisovaná trstina. Foto: The.lawrd (GFDL, CC~BY-SA~3.0), Wikimedia Commons],
 ) <fig:gur>
 
 #ako-to-funguje[
@@ -95,26 +106,20 @@ Jedna z chutí na indickom tanieri mala celkom zvláštny pôvod. Sladkosť pozn
   caption: [Od trstiny ku kryštálu: lisovanie, varenie, kryštalizácia pri chladnutí a oddelenie melasy],
 ) <fig:cukor>
 
-Cukor bol vynález, o ktorý sa zaujímali aj vládcovia iných krajín. V 7.~storočí poslal čínsky cisár Tchaj-cung z dynastie Tchang (pinyin _Tàizōng_) poslov do indickej krajiny Magadha, ktorá ležala okolo Pátaliputry, starého Ašokovho hlavného mesta (mapa~@map:india). Medzi úlohami, ktoré dostali, bolo aj naučiť sa, ako sa varí cukor @mazumdar1998. Čínske kroniky zaznamenali, že poslovia sa vrátili s tým, čo sa naučili, a že cisár potom dal trstinu spracúvať v kraji pri Jang-c'-ťiangu a cukor tam bol vraj lepší ako ten, ktorý prichádzal zo západu. Pramene sa líšia v tom, kedy presne poslovia putovali, uvádzajú sa roky 643 až 648. Indický cukor sa tak dostal na východ v podobe receptu skôr, ako sa v Európe stal niečím viac než vzácnym liekom.
-
-#mapa(
-  image("../obrazky/ch14/14-04-mapa-india.svg", width: 100%),
-  [India v čase Ašoku s niektorými miestami jeho ediktov a cesta čínskych poslov, ktorí sa v 7.~storočí vybrali do Magadhy naučiť sa variť cukor. Cesta je len približná. Natural Earth],
-  placement: auto,
-) <map:india>
+Cukor bol vynález, o ktorý sa zaujímali aj vládcovia iných krajín. V 7.~storočí poslal čínsky cisár Tchaj-cung z dynastie Tchang (_Taizong_) poslov do indickej krajiny Magadha, ktorá ležala okolo Pátaliputry, starého Ašokovho hlavného mesta (mapa~@map:india). Medzi úlohami, ktoré dostali, bolo aj naučiť sa, ako sa varí cukor @mazumdar1998. Čínske kroniky zaznamenali, že poslovia sa vrátili s tým, čo sa naučili, a že cisár potom dal trstinu spracúvať v kraji pri Jang-c'-ťiangu a cukor tam bol vraj lepší ako ten, ktorý prichádzal zo západu. Pramene sa líšia v tom, kedy presne poslovia putovali, uvádzajú sa roky 643 až 648. Indický cukor sa tak dostal na východ v podobe receptu skôr, ako sa v Európe stal niečím viac než vzácnym liekom.
 
 Ašokova ríša sa po jeho smrti rozpadla, no myšlienka, ktorú dal vytesať do skál, ju prežila o vyše dvetisíc rokov. India sa nestala krajinou bez mäsa, no stala sa krajinou, kde je nejesť mäso bežnou a váženou voľbou, pre jedných prejavom súcitu, pre iných aj znakom čistoty a postavenia. Leviu hlavicu z Ašokovho stĺpa v Sárnáthe má dnes India v štátnom znaku (obrázok~@fig:sarnath).
 
 #figure(
   image("../obrazky/ch14/14-02-sarnath.jpg", width: 45%),
   placement: auto,
-  caption: [Levia hlavica z Ašokovho stĺpa v Sárnáthe, asi 250~pred~n.~l., dnes štátny znak Indie. Archeologické múzeum v Sárnáthe. Foto: Chrisi1964 (CC BY-SA 4.0), Wikimedia Commons],
+  caption: [Levia hlavica z Ašokovho stĺpa v Sárnáthe, asi 250~pred~n.~l., dnes štátny znak Indie. Archeologické múzeum v Sárnáthe. Foto: Chrisi1964 (CC~BY-SA~4.0), Wikimedia Commons],
 ) <fig:sarnath>
 
 Trstina a umenie variť cukor sa však nezastavili na hraniciach Indie. Putovali na západ, k Peržanom a od nich k Arabom, ktorí z cukru urobili prepych palácov od Bagdadu po Andalúziu. A v tom istom svete, kde cukor rafinovali do biela, prišli učenci aj na ďalšiu vec: ako z kvaseného nápoja vyvariť jeho podstatu.
 
 #na-cestach[
-  Ašokove edikty sú dodnes vytesané na skalách po celej Indii, napríklad v *Girnáre* pri meste Džunágarh v Gudžaráte alebo v *Dhaulí* pri Bhuvanéšvare, neďaleko bojiska v Kalinge. V *Sárnáthe* pri Váránasí, kde Buddha podľa tradície prvý raz kázal, stojí zvyšok Ašokovho stĺpa a v múzeu jeho levia hlavica. V *Patne*, kde stála Pátaliputra, sa v parku Kumhrár dajú vidieť zvyšky maurijskej siene so stĺpmi. V zime sa na indickom vidieku v otvorených kotloch varí gur a na trhoch sa predáva v blokoch a kužeľoch.
+  Ašokove edikty sú dodnes vytesané na skalách po celej Indii, napríklad v~*Girnáre* pri meste Džunágarh v Gudžaráte alebo v~*Dhaulí* pri Bhuvanéšvare, neďaleko bojiska v Kalinge. V~*Sárnáthe* pri Váránasí, kde Buddha podľa tradície prvý raz kázal, stojí zvyšok Ašokovho stĺpa a v múzeu jeho levia hlavica. V~*Patne*, kde stála Pátaliputra, sa v parku Kumhrár dajú vidieť zvyšky maurijskej siene so stĺpmi. V zime sa na indickom vidieku v otvorených kotloch varí gur a na trhoch sa predáva v blokoch a kužeľoch.
 ]
 
 #na-zamyslenie[

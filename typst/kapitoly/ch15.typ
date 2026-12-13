@@ -1,7 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
 
-= Bagdad, cukor a alembik
+= Bagdad, cukor a alembik: kuchyňa kalifov
 
 #uvodna-scena[
   Kalif al-Mustakfí žil v Bagdade v neustálom strachu. Na trón ho dosadili vojenskí velitelia a on vedel, že ho môžu kedykoľvek zvrhnúť. Jedného dňa, okolo roku 945, pozval svojich starých priateľov a navrhol im, aby sa rozprávali o rôznych jedlách a recitovali verše, v ktorých básnici jedlá opísali. V dohodnutý deň prišli a prvý z hostí predniesol verše básnika Ibn al-Mutazza o podnose s pikantnými predjedlami: s estragónom, kaparami, majoránom, škoricou, cesnakom a olivami, s tenkými plátkami marinovanej ryby a s reďkvou v octe, ktorej biele a červené plátky sa podobajú na kôpky strieborných mincí pomiešané so zlatými. Kalif dal hneď priniesť presne také predjedlá, aké báseň opisovala, a vyhlásil, že v ten deň chce mať na stole len tie jedlá, ktoré mu niekto opíše vo veršoch. Hostia teda pokračovali a kuchári behali.
@@ -33,7 +33,7 @@ Jedno z obľúbených jedál tej kuchyne prežilo dodnes, len pod iným menom. V
 
 O kus ďalej rozpráva al-Warráq príbeh z Bagdadu. Kalif al-Amín, syn Hárúna ar-Rašída, počul o kuchárke menom Bidba, otrokyni byzantského pôvodu, ktorá patrila jeho strýkovi, princovi a labužníkovi Ibráhímovi ibn al-Mahdímu. Jej meno vraj znamenalo tá, ktorá vyniká vo všetkom. Kalif si od nej želal sikbádž z hovädzieho, jahňacieho, kozľacieho a z hydiny. V ten deň nechcel jesť nič iné a po jedle chcel piť, kým sa neopije. Bidba si ráno dala priniesť ambru a indické aloové drevo a ich dymom navoňala mäso, hrniec aj misu. Jej sikbádž bol hostinou v jednom hrnci: hovädzie mäso a vnútornosti v octe, potom kozľa, celé jahňa uložené do hrnca na kolenách, kury, kurčatá, prepelice a vrabce a nakoniec baklažán, mrkva, cibuľa a šafran. Na stôl ho niesli v najväčšej mise, akú v kuchyni mali, na chlebe nasiaknutom vývarom, s kľačiacim jahňaťom v strede a hydinou okolo. Keď ho priniesli, vôňa vraj naplnila celú sieň. Príbeh mimochodom ukazuje aj to, kto v kuchyniach Bagdadu často varil: ženy a muži, ktorých niekto kúpil alebo dostal ako dar.
 
-#recept-z-pramena(dnes: [Dá sa uvariť aj v menšom: kilogram hovädzieho a jahňacieho pliecka udusiť v zmesi vínneho octu a vody s mletým koriandrom, petržlenovou vňaťou a cesnakom, na konci osladiť medom, ktorého je asi štvrtina množstva octu, a dofarbiť štipkou šafranu. Čistý ocot, aký predpisuje recept, je na dnešný jazyk veľmi kyslý. Chuť je kyslo-sladká, podobná dnešným perzským duseným jedlám s ovocím.])[Ibn Sajjár al-Warráq, Kniha o varení, kap. 49, sikbádž kráľa Chosraua, výber, vlastný preklad podľa anglického prekladu N. Nasrallah, porovnaj @nasrallah2007][
+#recept-z-pramena(dnes: [Dá sa uvariť aj v menšom: kilogram hovädzieho a jahňacieho pliecka udusiť v zmesi vínneho octu a vody s mletým koriandrom, petržlenovou vňaťou a cesnakom, na konci osladiť medom, ktorého je asi štvrtina množstva octu, a dofarbiť štipkou šafranu. Čistý ocot, aký predpisuje recept, je na dnešný jazyk veľmi kyslý. Chuť je kyslo-sladká, podobná dnešným perzským duseným jedlám s ovocím.])[Ibn Sajjár al-Warráq, _Kniha o varení_, kap. 49, sikbádž kráľa Chosraua, výber, vlastný preklad podľa anglického prekladu N. Nasrallahovej (2007), s.~248 – 249, porovnaj @nasrallah2007][
   Vezmi štyri libry vyberaného jahňacieho mäsa a rovnako veľa tučného hovädzieho. Hovädzie dobre umy, vlož ho do hrnca a zalej sladkým octom, aby bolo celé ponorené. Postav hrniec na žeravé uhlie a nechaj ho trikrát zovrieť, kým mäso nie je takmer hotové. Potom ho vyber, ocot vylej, mäso vráť do hrnca, pridaj jahňacie, pokrájané na kusy, a zalej ho čistým octom tak, aby ho prevýšil na štyri prsty. Pridaj rovnaký diel žeruchy, petržlenovej vňate a koriandrovej vňate, zopár vetvičiek ruty a dvadsať listov cedrátu. Keď zelina zvädne, vyhoď ju. Potom pridaj mletý koriander zaviazaný v kúsku plátna a cesnak napichnutý na drievkach a nechaj na uhlí, kým nie je všetko celkom mäkké. Teraz pridaj včelí med alebo cukrový sirup, štvrtinu toľko, koľko bolo octu, a viac, ak je ocot veľmi kyslý. Pridaj aj mletý šafran, no len toľko, aby neprehlušil chuť jedla. Prestaň prikladať do ohňa a nechaj hrniec na dohasínajúcom uhlí, kým neprestane bublať. Potom ho zlož z ohňa a nalievaj, ak Boh dá.
 ]
 
@@ -104,7 +104,7 @@ Kalif al-Mustakfí, ktorý si dal priniesť jedlá zo všetkých básní, sa ich
 Soľ, kadidlo, korenie aj cukor, ktoré sme v tejto časti sledovali, cestovali ďaleko od miest, kde sa zrodili, a všade, kam prišli, menili chuť jedla aj bohatstvo tých, ktorí s nimi obchodovali. Európa, kam prichádzali, ich však ešte dlho poznala len z kostolov, lekární a stolov boháčov. Bežný človek jedol to, čo mu dorástlo za humnom, a jedol podľa kalendára, ktorý mu určoval, kedy sa smie najesť do sýtosti a kedy sa musí postiť.
 
 #na-cestach[
-  V *Kášáne* v Iráne sa každoročne v máji počas sviatku Golábgírí destiluje ružová voda v medených kotloch tak ako pred stáročiami a v okolitých dedinách sa dá navštíviť destilácia priamo v domoch. V *Motrile* v Andalúzii ukazuje múzeum cukrovej trstiny, ako sa tu cukor varil od arabských čias. Keramiku a sklo z abbásovských čias vystavujú *Louvre* v Paríži, Museum für Islamische Kunst v *Berlíne* a Freerova galéria vo *Washingtone*. V *Káhire* sa dá prejsť stredovekou ulicou al-Muizz, ktorá vedie celým historickým centrom.
+  V~*Kášáne* v Iráne sa každoročne v máji počas sviatku Golábgírí destiluje ružová voda v medených kotloch tak ako pred stáročiami a v okolitých dedinách sa dá navštíviť destilácia priamo v domoch. V~*Motrile* v Andalúzii ukazuje múzeum cukrovej trstiny, ako sa tu cukor varil od arabských čias. Keramiku a sklo z abbásovských čias vystavujú *Louvre* v Paríži, Museum für Islamische Kunst v~*Berlíne* a Freerova galéria vo *Washingtone*. V~*Káhire* sa dá prejsť stredovekou ulicou al-Muizz, ktorá vedie celým historickým centrom.
 ]
 
 #na-zamyslenie[
@@ -112,10 +112,10 @@ Soľ, kadidlo, korenie aj cukor, ktoré sme v tejto časti sledovali, cestovali 
 ]
 
 #zhrnutie[
-  - V *Bagdade* 10.~storočia sa o jedle písalo a recitovalo. Kalif *al-Mustakfí* si dal priniesť jedlá, ktoré mu hostia opísali vo veršoch.
+  - V~*Bagdade* 10.~storočia sa o jedle písalo a recitovalo. Kalif *al-Mustakfí* si dal priniesť jedlá, ktoré mu hostia opísali vo veršoch.
   - Najstaršia arabská kuchárska kniha *Ibn Sajjára al-Warráqa* má vyše šesťsto receptov. Typické boli kyslo-sladké jedlá, šafran, mandle, ružová voda a cukor. Kuchárka *Bidba* varila kalifovi al-Amínovi *sikbádž*, mäso v octe s medom, z ktorého sa stalo španielske escabeche.
   - S rozširovaním islamu sa *cukrová trstina* dostala z Perzie do Egypta, na Sicíliu a do Andalúzie. *Watson* to nazval poľnohospodárskou revolúciou, kritici považujú slovo za prehnané. Križiaci ju v roku 1099 cmúľali pri Tripolise.
-  - Najstaršie opisy *alembiku* zanechali alexandrijskí alchymisti, medzi nimi *Mária Židovka*. Učenci islamského sveta ho zdokonalili a *al-Kindí* v ňom destiloval ružovú vodu.
+  - Najstaršie opisy *alembiku* zanechali alexandrijskí alchymisti, medzi nimi *Mária Židovka*. Učenci islamského sveta ho zdokonalili a~*al-Kindí* v ňom destiloval ružovú vodu.
   - Alkohol vrie pri 78~°C, voda pri 100~°C, a preto je destilát vína silnejší. Pitie destilátov je najskôr doložené v Európe, prvý návod je zo *Salerna* asi z roku 1150.
-  - Slová *alembik* a *alkohol* pochádzajú z arabčiny.
+  - Slová *alembik* a~*alkohol* pochádzajú z arabčiny.
 ]

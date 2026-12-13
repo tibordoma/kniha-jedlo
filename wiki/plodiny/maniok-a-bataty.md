@@ -1,0 +1,9 @@
+# Maniok a batáty
+- Kapitoly: [[kapitoly/kap-25-kolumbovska-vymena]] (hlavná), [[kapitoly/kap-01-ohen]], [[kapitoly/kap-04-sorgo-jam-a-africka-ryza]], [[kapitoly/kap-26-cili-dobyva-svet]], [[kapitoly/kap-30-palenka]]. Pramene: [[pramene/kolumbovska-vymena]].
+- Maniok: ker s hrubými škrobnatými koreňmi; v koreňoch sú látky, z ktorých sa uvoľňuje jedovatý kyanid, v horkých odrodách oveľa viac ako v sladkých. Batáty: sladké hľuzy. Latinské mená ani karty v knihe nie sú.
+- Kap. 1: šimpanz vložil do „variča“ kúsok surového batátu (pokus Warnekena a Rosatiovej) [[pramene/warneken2015]].
+- Kap. 4: úvod – predstava, že kukurica a maniok prišli z Ameriky a Afrika ich len prevzala; fufu z jamu alebo manioku (podkapitola Africká ryža z delty Nigeru).
+- **Hlavná:** kap. 25, podkapitola Kukurica, maniok a batáty: Amerika živí Afriku a Áziu: Taínovia piekli z manioku placky, Španieli ho pokladali za slabé a nebezpečné jedlo (podkapitola Pšenica a víno za oceánom); hľuzy _ages_ z úvodnej scény boli zrejme batáty; maniok priviezli portugalskí kupci z Brazílie, v 16. stor. už v Angole; v kraji okolo rieky Kongo poistka proti suchu, kobylkám a hladnému obdobiu (Nweke 2005); horké odrody pre škodcov, otrokom ho niekedy dávali sotva spracovaný; „trpké spojenectvo“ kukurice a manioku s obchodom s otrokmi ([[pojmy/obchod-s-otrokmi]]); dnes základ stravy pre vyše 500 mil. ľudí, v Konžskej demokratickej republike vyše 1000 kcal na človeka denne; batáty cez Tichý oceán (Mexiko – Manila) na Filipíny a ďalej, Čína dnes pestuje vyše polovice batátov sveta. Zhrnutie.
+- Kap. 26, podkapitola Kari bez čili: na ostrov Svätý Tomáš sa z Brazílie dostali maniok, batáty, ananás aj arašidy ([[miesta/svaty-tomas]]).
+- Kap. 30, podkapitola Paj-ťiou, sodžu a šóču a tabuľka 30.1: sodžu od roku 1965 z liehu z batátov, melasy a tapioky; šóču aj z batátov [[pramene/palenka-azia-uhorsko]].
+- Súvisí: [[pojmy/kolumbovska-vymena]]. Vráti sa: nie.

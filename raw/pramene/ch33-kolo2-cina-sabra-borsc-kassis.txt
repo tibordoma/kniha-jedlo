@@ -1,0 +1,75 @@
+VÝŤAHY ku kap. 33, kolo 2 kontroly časti VI (A19, A22). Stiahnuté 2026-12-13 (kniha-jedlo-research/1.0 alebo nástroj na čítanie webu). Doslovné úryvky; „…“ = vynechávka.
+
+======================================================================
+1) UNESCO – Chinese cuisine (A19)
+   https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444
+   (stiahnuté skriptom curl, 2026-12-13)
+----------------------------------------------------------------------
+Presný názov prvku: „Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food“
+„Nomination file No. 02444“
+„Decision / Inscription: 21.COM 7.b.47“
+„Inscribed in 2026 (21.COM) on the Representative List of the Intangible Cultural Heritage of Humanity“
+Opis: „Chinese cuisine refers to the selection, processing, combination and cooking of ingredients, as well as the enjoyment and sharing of food. It encompasses knife skills, processing methods such as marinating, fermenting and air-drying, and cooking methods such as stir-frying, steaming and braising. It is characterized by the use of woks, steamers, clay pots and chopsticks. Balancing staple foods and dishes and following specific dish-serving sequences, the cuisine emphasizes visual aesthetics, aromas and shapes. It is consumed broadly and featured in rites of passage, traditional festivals, and social gatherings, such as birthday and wedding banquets and New Year's Eve dinners.“
+Prekladový návrh názvu: „Čínska kuchyňa: poznatky a postupy Číňanov pri príprave a vychutnávaní jedla“.
+
+People's Daily Online (Xinhua), 2. 12. 2026, „Wok of fame: Chinese cuisine enters UNESCO intangible cultural heritage list“
+   https://en.people.cn/n3/2026/1202/c90000-20525085.html  (cez nástroj na čítanie webu, parafráza nástroja + krátke citáty)
+- zapísané v utorok 1. 12. 2026 v Sia-mene (Xiamen, Fu-ťien) na 21. zasadnutí Medzivládneho výboru;
+- Čína má po zápise 46 položiek na zoznamoch, najviac zo všetkých krajín;
+- článok kladie čínsku kuchyňu „alongside the gastronomic meal of the French, traditional Mexican cuisine and Neapolitan pizza-making from Italy“; o „prvej celej kuchyni“ nehovorí.
+→ V texte bez presného dňa (rozhodnutie A1): „v decembri 2026“.
+
+======================================================================
+2) Sabra – obchodná strana izraelského hummusu (A22)
+----------------------------------------------------------------------
+a) Globes, 22. 11. 2024, „Strauss sells 50% Sabra dips stake to PepsiCo“
+   https://en.globes.co.il/en/article-1001494830  (cez nástroj na čítanie webu)
+„In 2005, Strauss acquired 51% of Sabra for $9 million“ … „in 2008 PepsiCo bought the balance of the shares“ … „formed a joint venture with PepsiCo, with each owning 50%“
+„Since that time Sabra has become the biggest dips and spreads company in the US and the leader in the hummus market.“
+„Sabra is the biggest dips and spreads brand in the US in terms of sales and market share, according to IRI data“ … „while in terms of hummus it has the biggest market share in the US.“
+Strauss „is selling its 50% stake in Sabra Dipping Co.“ … „for $243.8 million“ (Sabra a Obela).
+
+b) Globes, 28. 8. 2005, „Strauss Salads buy US co Sabra for $8.7m“
+   https://en.globes.co.il/en/article-1000006000  (cez nástroj na čítanie webu)
+Strauss Salads kupuje 51 % Sabry od Blue and White Foods LLC za 8,7 mil. USD; tržby 2005 asi 27 mil. USD (2004: 18 mil.).
+
+c) Food Dive, Christopher Doering, 22. 11. 2024, „PepsiCo to acquire full ownership of Sabra, Obela brands for $244M“
+   https://www.fooddive.com/news/pepsico-buys-rest-of-sabra-obela-brands-for-244m/733713  (cez nástroj na čítanie webu)
+„Pepsico and Strauss created Sabra as a joint venture in 2008, with each company owning 50% of the business.“
+„Sabra's market share is roughly 37% compared to more than 60% at one point.“
+„Sabra has nearly $400 million in U.S. retail sales.“
+
+d) en.wikipedia „Sabra (company)“, action=raw, 2026-12-13 (len stopa): založená 1986 v USA (Zohar Norman, Yehuda Pearl) ako Sabra-Blue & White Foods; 2005 kúpil Strauss; 3/2008 spoločný podnik s Frito-Lay (PepsiCo) 50 : 50; „By 2016, Sabra had gained a 60% market share of hummus in the United States“; 2024 Strauss predal podiel PepsiCo. Oddiel „Boycott campaigns“ – Strauss do roku 2010 uvádzal na webe podporu brigády Golani; cieľ kampaní BDS (nepoužité).
+Pôvod mena značky v prameňoch nie je; v texte len „rovnako ako“ hebrejské označenie Izraelčana narodeného v krajine (sabra – pozri Hirsch, ch33-hummus-izrael-ariel-hirsch.txt, r. 24: „the food of the new sabra“).
+
+e) Rekordy ako reklama – z existujúceho výťahu ch33-hummus-rekordy-2009-2010.txt:
+- CSM 11. 5. 2010 (Mitnick): „The January record-setting event was sponsored by Israeli hummus manufacturer Tsabar Salads.“
+- AFP 8. 1. 2010: satelitnú anténu „provided by sponsors“.
+- AP 24. 10. 2009 (Bejrút): Fady Jreissati, „vice president of operations at International Fairs and Promotions group, the event's organizer“.
+Vzťah Tsabar Salads k Straussu sa nepodarilo doložiť – v texte nespájať.
+
+======================================================================
+3) Ruská reakcia na zápis ukrajinského boršču, 1. 7. 2022 (A22)
+----------------------------------------------------------------------
+a) The Moscow Times (AFP), Joris Fioriti, 1. 7. 2022, „Beet This: Ukraine Wins Fight To Protect Borshch Soup“
+   https://www.themoscowtimes.com/2022/07/01/beet-this-ukraine-wins-fight-to-protect-borshch-soup-a78179  (curl, 2026-12-13)
+„Ukraine prizes borshch, a nourishing soup with beetroot as its base, as a national dish even though it is also widely enjoyed in Russia, other ex-Soviet countries and Poland.“
+„But Moscow slammed the decision, with Foreign Ministry spokeswoman Maria Zakharova accusing Kyiv of trying to appropriate the soup for "one people... one nationality... This is xenophobia," she said.“
+„She later said on Telegram: "To give the world a culinary example of 'modern Kyiv nationalism,' I will cite a fact: hummus and pilaf are recognized as national dishes of several nations."“
+„"Victory in the borshch war is ours," Ukraine's Culture Minister Oleksandr Tkachenko said on Telegram …“
+
+b) Al Jazeera, 1. 7. 2022, „Ukrainian borshch soup culture added to UNESCO heritage list“
+   https://www.aljazeera.com/news/2022/7/1/unesco-ukraine-borshch  (curl, 2026-12-13)
+„Russian foreign ministry spokeswoman Maria Zakharova slammed the move as a bid to make it belong to "one nationality". "This is xenophobia," she said.“
+„The soup is also widely consumed in Russia and other Eastern European countries where it is known as borscht.“
+
+======================================================================
+4) Palestínsky hlas – Reem Kassis (A22)
+----------------------------------------------------------------------
+NPR, Fresh Air (Terry Gross), 7. 4. 2021, „For This Palestinian Cook, The Kitchen Is A 'Powerful Place' — Not A 'Life Sentence'“ (prepis)
+   https://www.npr.org/transcripts/984991700  (curl, 2026-12-13)
+Úvod: „Reem Kassis, wrote about the history of Palestinian food along with some of her personal history in her first book, "The Palestinian Table." … Kassis is Palestinian and was raised in East Jerusalem“ (žena: „Her mother… her father“, „her husband“).
+GROSS: „You describe hummus as the most recognizable and most controversial Middle Eastern dish. What is controversial about hummus?“
+KASSIS: „So hummus itself is controversial abroad because just a few decades ago, nobody knew what it was. … Now, suddenly, since the late '80s, it's become much more popular and recognized abroad as Israeli. And I think that's where the controversy happens. This is a dish that is inherently Arab. And abroad, it's being marketed as Israeli without any mention to those origins.“
+KASSIS: „… when I'm here and I see something that I know is such an important part of my culinary identity being appropriated as Israeli, it feels almost like adding insult to injury … So I've said this before, it's not about the chickpea itself. It's not about the dish. It's more about what that omission signifies to people like me who are Palestinian, who see our history being sidestepped completely and ignored abroad.“
+KASSIS (o národných kuchyniach): „the whole idea of national cuisine itself is relatively recent. It came about with the rise of the nation state in the 19th century. Food at its core is very regional.“

@@ -1,0 +1,53 @@
+Pramene k tabuľke „Z čoho sa páli“ (ku kap. 30) – mimo nariadenia EÚ 2019/787. Stiahnuté 2026-12-12.
+(a) USA: 27 CFR § 5.143 Whisky (Standards of identity), Table 1 to paragraph (c), eCFR API (verzia k 2025-06-01): https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I/section-5.143
+(b) Wikipedia (en): Cognac; Calvados (brandy); Pisco; Tequila; Mezcal; Cachaça; Akvavit; Kirsch (Kirschwasser); Scotch whisky.
+
+-- (a) 27 CFR 5.143 – tabuľka typov whisky, riadky 1 – 3 (doslovne)
+Table 1 to Paragraph ( c )—Types of Whisky and Production, Storage, and Processing Standards Type Source Distillation proof Storage Neutral spirits permitted Allowable coloring, flavoring, blending materials permitted (1) Whisky, which may be used as the designation for any of the type designations under the class “whisky,” or may be used as the designation if the whisky does not meet one of the type designations but satisfies the class designation Fermented grain mash Less than 190° Oak barrels with no minimum time requirement No Yes. (2) Bourbon Whisky, Rye Whisky, Wheat Whisky, Malt Whisky, Rye Malt Whisky, or [name of other grain] Whisky Fermented mash of not less than 51%, respectively: Corn, Rye, Wheat, Malted Barley, Malted Rye Grain, [Other grain] 160° or less Charred new oak barrels at 125° or less No Yes, except for bourbon whisky. (3) Corn Whisky. (Whisky conforming to this standard must be designated as “corn whisky.”) Fermented mash of not less than 80% corn 160° or less Required only if age is claimed on the label. If stored, must be stored at 125° or less in used or uncharred new oak barrels No Yes.
+
+-- (b) Cognac – výroba (bez poznámok)
+The brandy must be twice [[Distillation|distilled]] in copper [[pot still]]s and aged at least two years in French [[Aging barrel|oak barrel]]s from [[Limousin]] or [[Forest of Tronçais|Tronçais]], [[Allier]] or [[Nevers]] – the majority coming from the first two.
+...
+===Fermentation and distillation===
+[[File:Cognac pot still - 20091205.jpg|thumb|A Charentais-style [[alembic]] cognac [[pot still]]]]
+After the grapes are [[pressed (wine)|pressed]], the juice is left to ferment for 2–3 weeks, with the region's native wild yeast converting the fruit sugars into [[ethanol|alcohol]]; neither sugar nor sulphur may be added. At this point, the resulting wine is about 7 to 8% alcohol.
+
+Distillation takes place in traditionally shaped Charentais copper [[alembic]] [[Pot still|stills]], the design and dimensions of which are also legally controlled. Two distillations must be carried out; the resulting ''eau de vie'' is a colourless spirit of about 70% alcohol.
+
+-- (b) Calvados – výroba
+The fruit is harvested and pressed into juice, which is fermented into a dry [[cider]]. It is then [[distilled]] into ''[[eau de vie]]''. After two or three years of [[aging barrel|aging in oak]] casks, it can be sold as calvados. The longer it is aged, the smoother the drink becomes. Usually, maturation takes several years.
+
+==Double and single distillation==
+[[File:calva still.jpg|thumb|right|Calvados [[pot still]]]]
+The appellation of AOC (''[[appellation d'origine contrôlée]]'') for calvados authorises double distillation for all calvados, but it is required for the ''Calvados Pays d'Auge''.
+
+-- (b) Pisco – Peru
+In Peru, pisco is produced only using copper [[pot still]]s, like [[Single malt Scotch|single malt]] [[Scotch whisky|Scotch whiskies]], rather than [[continuous still]]s like most [[vodka]]s. Unlike the Chilean variety, Peruvian pisco is never diluted after it is distilled and enters the bottle directly at its distillation strength.
+
+-- (b) Tequila – modrá agáve a zákon
+Tequila differs from [[mezcal]]—other distilled spirits from the agave plant—because it is made only from blue agave. By Mexican law, no beverage may be sold as tequila unless it contains between 35% and 55% alcohol content (70 and 110 U.S. proof) and is produced in the state of Jalisco and limited municipalities in the states of [[Guanajuato]], [[Michoacán]], [[Nayarit]], and [[Tamaulipas]].
+
+-- (b) Mezcal – artesanal a ancestral
+* '''Artisanal mezcal''' ({{lang|es|mezcal artesanal}}) – For mezcal produced using artisanal stills.  Autoclaves, diffusers, and column stills are prohibited. The agave hearts must be cooked in pit hearths or clay/brick ovens. Milling must be done with mallets, stone mills, or mechanical mills. The juice must be fermented in animal skins or pits or tanks made with stone, clay, or wood. The most common types of stills used are the copper or stainless steel [[alembic]]-type stills (used by the vast majority), the modified {{lang|es|refrescador}} alembic-type stills with a {{lang|es|refrescadera}} (a cylinder of continuously flowing cold water surrounding the still head), and the Filipino-type stills. Mezcal produced in this way are distilled once, twice, or thrice, depending on the regional tradition, but the most common number of distillations is twice. The vast majority of certified mezcal belong to this category.
+* '''Ancestral mezcal''' ({{lang|es|mezcal ancestral}}) – For mezcal produced completely by traditional methods. Stainless steel and modern equipment are prohibited. This requires the agave hearts to be pit-cooked and crushed by mallets or stone mills. The juice must be fermented in animal skins or pits or tanks made with stone, clay, or wood. It must only be distilled using Filipino-type stills made of clay or wood.
+
+-- (b) Cachaça – úvod a 1532
+is a [[Liquor|distilled spirit]] made from fermented [[sugarcane]] juice. Also known as ''pinga'', ''caninha'', and other names, it is the most popular spirit in Brazil, and the most popular cane spirit in the world (though almost entirely due to domestic consumption).{{Self-published inline|date=Au
+...
+Sugar production was mostly switched from the [[Madeira|Madeira islands]] to Brazil by the Portuguese in the 16th century. In Madeira, [[aguardente]] de cana is made by distilling fermented sugar cane juice into liquor, and the pot stills from Madeira were brought to Brazil to make what today is also called ''cachaça''. The process dates from 1532, when one of the Portuguese colonists brought the first cuttings of sugar cane to Brazil from Madeira.
+
+-- (b) Akvavit – suroviny
+Akvavit must be distilled from an agricultural base, most commonly  [[Cereal|grain]] or [[potato]]es. Similarly to [[gin]], it is flavoured with botanicals.  The dominant flavours must be [[caraway]] or [[dill]], or sometimes both. Swedish Akvavit must also contain [[fennel]] to be labelled as such. Other common botanicals include [[cardamom]], [[cumin]], [[anise]], and [[coriander]].
+
+-- (b) Kirsch – úvod
+'''''Kirschwasser''''' ({{IPAc-en|ˈ|k|ɪər|ʃ|v|ɑː|s|ər}}, {{small|UK also}} {{IPAc-en|-|v|æ|s|ər}}, {{IPA|de|ˈkɪɐʃvasɐ|lang|De-Kirschwasser.ogg}}; German for 'cherry water'), or just '''''Kirsch''''' ({{IPA|de|kɪʁʃ|lang|De-Kirsch.ogg}}; the term used in Switzerland and France, less so in Germany), is a clear, colourless [[brandy]] from Germany, Switzerland, and France, traditionally made from [[Distillation|double distillation]] of [[morello cherries]]. It is now also made from other kinds of cherries. The cherry stones are included in the fermentation process, not removed befo
+...
+About 10 kilograms (22 pounds) of cherries go into the making of a 750&nbsp; ml bottle of ''kirschwasser''.
+
+One French variety, ''Kirsch de Fougerolles'''','' and two Swiss varieties, [[Zuger Kirsch]
+
+-- (b) Scotch – rašelina a sudy
+Some distilleries use a [[peat]] fire to dry the barley for some of their products before grinding it and making the mash. Peat smoke contributes [[polyphenol|phenolic compounds]], such as [[guaiacol]], that give aromas similar to smoke. The [[Maillard reaction|Maillard browning process]] of the residual sugars in the [[mashing]] process, particularly through formation of 2-furanmethanol and [[pyrazine]]s imparting nutty or cereal characteristics
+...
+All Scotch whisky must be aged immediately after distillation in [[oak barrel]]s for at least three years.
+

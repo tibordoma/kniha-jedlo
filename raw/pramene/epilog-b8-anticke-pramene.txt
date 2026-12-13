@@ -1,0 +1,47 @@
+Epilóg B8 – antické pramene: Herodotos o cibuli pre robotníkov pyramíd (2.125) a o škorici (3.107, 3.111); Plínius o apium a nemejských hrách (19.158)
+Stiahnuté 2026-12-13. Doslovne.
+
+=== Herodotos 2.125.6 – grécky (ed. A. D. Godley, Loeb 1920), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0125%3Abook%3D2%3Achapter%3D125 ===
+„σεσήμανται δὲ διὰ γραμμάτων Αἰγυπτίων ἐν τῇ πυραμίδι ὅσα ἔς τε συρμαίην καὶ κρόμμυα καὶ σκόροδα ἀναισιμώθη τοῖσι ἐργαζομένοισι: καὶ ὡς ἐμὲ εὖ μεμνῆσθαι τὰ ὁ ἑρμηνεύς μοι ἐπιλεγόμενος τὰ γράμματα ἔφη, ἑξακόσια καὶ χίλια τάλαντα ἀργυρίου τετελέσθαι.“
+(συρμαίη = reďkev/preháňadlo z reďkvi, κρόμμυα = cibuľa, σκόροδα = cesnak)
+
+=== Herodotos 2.125 – anglicky, G. C. Macaulay (1890), Project Gutenberg #2707 (voľné dielo): https://www.gutenberg.org/cache/epub/2707/pg2707.txt ===
+„On the pyramid it is declared in Egyptian writing how much was spent on radishes and onions and leeks for the workmen, and if I rightly remember that which the interpreter said in reading to me this inscription, a sum of one thousand six hundred talents of silver was spent; and if this is so, how much besides is likely to have been expended upon the iron with which they worked, and upon bread and clothing for the workmen …“
+POZOR: Macaulay prekladá σκόροδα ako „leeks“ (pór); v gréčtine je to cesnak. Kniha (ch07:95) má správne „reďkovky, cibuľu a cesnak“.
+POZOR: Herodotos to má od tlmočníka („ak si dobre pamätám“); pyramída nápis takého obsahu nemá – je to Herodotov údaj, nie overený fakt.
+
+=== Herodotos 3.107 – Macaulay ===
+„Then again Arabia is the furthest of inhabited lands in the direction of the midday, and in it alone of all lands grow frankincense and myrrh and cassia and cinnamon and gum-mastich.“
+
+=== Herodotos 3.110 – Macaulay (kasia) ===
+„… and cassia is obtained as follows:—they bind up in cows'-hide and other kinds of skins all their body and their face except only the eyes, and then go to get the cassia. This grows in a pool not very deep, and round the pool and in it lodge, it seems, winged beasts nearly resembling bats, and they squeak horribly and are courageous in fight. These they must keep off from their eyes, and so cut the cassia.“
+
+=== Herodotos 3.111 – grécky (Godley 1920), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0125%3Abook%3D3%3Achapter%3D111 ===
+„τὸ δὲ δὴ κινάμωμον ἔτι τούτων θωμαστότερον συλλέγουσι. ὅκου μὲν γὰρ γίνεται καὶ ἥτις μιν γῆ ἡ τρέφουσα ἐστί, οὐκ ἔχουσι εἰπεῖν, πλὴν ὅτι λόγῳ οἰκότι χρεώμενοι ἐν τοῖσιδε χωρίοισι φασὶ τινὲς αὐτὸ φύεσθαι ἐν τοῖσι ὁ Διόνυσος ἐτράφη: ὄρνιθας δὲ λέγουσι μεγάλας φορέειν ταῦτα τὰ κάρφεα τὰ ἡμεῖς ἀπὸ Φοινίκων μαθόντες κινάμωμον καλέομεν, φορέειν δὲ τὰς ὄρνιθας ἐς νεοσσιὰς προσπεπλασμένας ἐκ πηλοῦ πρὸς ἀποκρήμνοισι ὄρεσι, ἔνθα πρόσβασιν ἀνθρώπῳ οὐδεμίαν εἶναι. πρὸς ὦν δὴ ταῦτα τοὺς Ἀραβίους σοφίζεσθαι τάδε: βοῶν τε καὶ ὄνων τῶν ἀπογινομένων καὶ τῶν ἄλλων ὑποζυγίων τὰ μέλεα διαταμόντας ὡς μέγιστα κομίζειν ἐς ταῦτα τὰ χωρία, καί σφεα θέντας ἀγχοῦ τῶν νεοσσιέων ἀπαλλάσσεσθαι ἑκὰς αὐτέων: τὰς δὲ ὄρνιθας καταπετομένας τὰ μέλεα τῶν ὑποζυγίων ἀναφορέειν ἐπὶ τὰς νεοσσιάς, τὰς δὲ οὐ δυναμένας ἴσχειν καταρρήγνυσθαι ἐπὶ γῆν, τοὺς δὲ ἐπιόντας συλλέγειν. οὕτω μὲν τὸ κινάμωμον συλλεγόμενον ἐκ τούτων ἀπικνέεσθαι ἐς τὰς ἄλλας χώρας.“
+
+=== Herodotos 3.111 – anglicky, Macaulay ===
+111. Cinnamon they collect in a yet more marvellous manner than this:
+for where it grows and what land produces it they are not able to tell,
+except only that some say (and it is a probable account) that it grows
+in those regions where Dionysos was brought up; and they say that large
+birds carry those dried sticks which we have learnt from the Phenicians
+to call cinnamon, carry them, I say, to nests which are made of clay and
+stuck on to precipitous sides of mountains, which man can find no means
+of scaling. With regard to this then the Arabians practise the following
+contrivance:—they divide up the limbs of the oxen and asses that die and
+of their other beasts of burden, into pieces as large as convenient, and
+convey them to these places, and when they have laid them down not far
+from the nests, they withdraw to a distance from them: and the birds fly
+down and carry the limbs of the beasts of burden off to their nests;
+and these are not able to bear them, but break down and fall to the
+earth; and the men come up to them and collect the cinnamon. Thus
+cinnamon is collected and comes from this nation to the other countries
+of the world.
+(V Macaulayovom texte je pri „limbs“ odkaz na poznámku č. 100 – vynechaný.)
+
+=== Plínius, Naturalis historia 19.158 – latinsky (Mayhoff, Teubner 1906 podľa Persea), lib. XIX cap. 51: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0138%3Abook%3D19%3Achapter%3D51 ===
+„ab aequinoctio verno seritur apium semine paulum in pila pulsato. crispius sic putant fieri aut si satum calcetur cylindro pedibusve. proprium ei, quod colorem mutat. honos in Achaia coronare victores sacri certaminis Nemeae.“
+
+=== Plínius 19.158 – Bostock – Riley 1855, kap. 46 „PARSLEY“: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D19%3Achapter%3D46 ===
+„Parsley is sown immediately after the vernal equinox, the seed being lightly beaten first in a mortar. It is thought that, by doing this, the parsley will be all the more crisped, or else by taking care to beat it down when sown with a roller or the feet. It is a peculiarity of this plant, that it changes colour: it has the honour, in Achaia, of forming the wreath of the victors in the sacred contests of the Nemean Games.“
+POZOR: latinské „apium“ (gréc. σέλινον) označuje zeler aj petržlen; Bostock prekladá „parsley“, väčšina modernej literatúry pri nemejských vencoch hovorí o divom zeleri. Istmické hry (borovica / zeler) som v prameni neoveril.

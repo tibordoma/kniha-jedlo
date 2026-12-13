@@ -21,7 +21,7 @@ Coryat bol presvedčený, že vidličku pri jedle nepoužíva nijaký iný kres�
 
 Ruka bola prvým príborom a pre veľkú časť ľudstva ním ostala. V mnohých indických domácnostiach si ľudia pred jedlom dôkladne umyjú ruky a jedia nimi, často zo spoločného podnosu alebo z banánového listu. Mnohí Indovia vravia, že dotyk k jedlu patrí rovnako ako chuť, vôňa a pohľad. Tradične sa sedí spolu na rohožiach na zemi, jedlá sa pripravujú tak, aby sa dali vziať do ruky po kúskoch, a po jedle sa ruky znova umyjú a utrú do podaného uteráka @indicke-stolovanie-wiki. V islamskom svete patrí k dobrým mravom pred jedlom vysloviť „v mene Boha“ a jesť i piť pravou rukou @adab-wiki. Ľavá ruka, ktorá slúži na očistu, sa jedla zvyčajne nedotýka.
 
-Jesť rukami teda neznamená jesť bez pravidiel. Jedny z najstarších pravidiel stolovania, aké poznáme, sú čínske. Kniha obradov, _Li-ťi_, ktorú zostavili konfuciánski učenci v posledných storočiach pred naším letopočtom, radí hosťovi pri spoločnom jedle, aby sa nenajedol dosýta a aby ryžu zo spoločnej misy nebral spotenými rukami. Nemá z nej robiť guľky ani vracať do misy, čo si už vzal. Nemá srkať, mľaskať, ohrýzať kosti ani ich hádzať psom a pečené mäso nemá hltať naraz. Mäkké mäso môže odhryznúť zubami, sušené si má roztrhnúť rukami. Kniha pamätá aj na hostiteľa. Ak si hosť polievku dosoľuje, hostiteľ sa má ospravedlniť, že nevie variť a ak hosť pije omáčku, hostiteľ sa ospravedlní, že je chudobný a nemá jej dosť @li-ti. Pravidlá nehovoria len o tom, ako jesť, ale aj o tom, čo si hosť a hostiteľ jeden o druhom môžu pomyslieť. Proso sa podľa Knihy obradov paličkami nejie. Paličky patrili k polievke, z ktorej sa nimi vylovila zelenina.
+Jesť rukami teda neznamená jesť bez pravidiel. Jedny z najstarších pravidiel stolovania, aké poznáme, sú čínske. Kniha obradov, _Li-ťi_, ktorú zostavili konfuciánski učenci v posledných storočiach pred naším letopočtom, radí hosťovi pri spoločnom jedle, aby sa nenajedol dosýta a aby ryžu zo spoločnej misy nebral spotenými rukami. Nemá z nej robiť guľky ani vracať do misy, čo si už vzal. Nemá srkať, mľaskať, ohrýzať kosti ani ich hádzať psom a pečené mäso nemá hltať naraz. Mäkké mäso môže odhryznúť zubami, sušené si má roztrhnúť rukami. Kniha pamätá aj na hostiteľa. Ak si hosť polievku dosoľuje, hostiteľ sa má ospravedlniť, že nevie variť, a ak hosť pije omáčku, hostiteľ sa ospravedlní, že je chudobný a nemá jej dosť @li-ti. Pravidlá nehovoria len o tom, ako jesť, ale aj o tom, čo si hosť a hostiteľ jeden o druhom môžu pomyslieť. Proso sa podľa Knihy obradov paličkami nejie. Paličky patrili k polievke, z ktorej sa nimi vylovila zelenina.
 
 == Paličky
 
@@ -67,7 +67,7 @@ Taliani sa však nedali odradiť. Vidlička sa v Taliansku od 11.~storočia roz�
 
 Jedenie prstami sa z európskeho stola nevytratilo naraz, a pravidlá, ktoré ho upravovali, sa zachovali. V roku 1530 napísal holandský učenec Erazmus Rotterdamský pre jedenásťročného Henricha Burgundského útlu knižku _O slušnosti detí_. Mala okamžitý úspech, preložili ju do mnohých jazykov a písmu, ktorým ju vo Francúzsku tlačili, sa ešte v 19.~storočí hovorilo _civilité_, slušnosť @erazmus-wiki. Kapitola o hostine hovorí, ako sa má dieťa správať pri stole, kde sa ešte stále jedlo z jednej misy. Pred jedlom si má ostrihať nechty a umyť ruky, obrúsok si má dať na ľavé plece alebo predlaktie a obe ruky má mať na stole, nie v lone. Opierať sa lakťami o stôl sa odpúšťa len starým a chorým. Mäso si má nakrájať na tanieriku na malé kúsky a dlho ho žuť s chlebom, lebo to je dobré nielen pre mravy, ale aj pre zdravie. Niektorí, píše Erazmus, jedlo skôr hltajú, ako jedia, akoby ich o chvíľu mali odviesť do väzenia @erazmus-1530.
 
-#z-pramena[Erazmus Rotterdamský, O slušnosti detí, 1530, kapitola o hostinách, vlastný preklad z latinčiny, porovnaj @erazmus-1530][
+#z-pramena[Erazmus Rotterdamský, _O slušnosti detí_, 1530, kapitola o hostinách, vlastný preklad z latinčiny, porovnaj @erazmus-1530][
   Niektorí, len čo si sadnú, hneď strkajú ruky do jedál. To robia vlci. Strkať prsty do omáčky je sedliacke. Nech si vezme, čo chce, nožíkom alebo vidličkou, a nech nevyberá z celej misy, ako to robia maškrtníci, ale vezme to, čo práve leží pred ním. Čo sa nedá vziať prstami, treba prijať na tanierik. Oblizovať mastné prsty alebo ich utierať o kabát je rovnako neslušné, na to je obrúsok alebo obrus. Čo sa podáva, treba prijať buď tromi prstami, alebo nastaveným tanierikom. Ohrýzať kosti zubami je psie, očistiť ich nožíkom je slušné. Tri prsty strčené do soľničky sa v ľudovom žarte volajú erbom sedliakov, soli si treba vziať nožíkom. Lízať jazykom misku, na ktorej ostal cukor alebo niečo sladké, robia mačky, a nie ľudia.
 ]
 
@@ -80,7 +80,7 @@ Nemecký sociológ Norbert Elias, ktorý utiekol pred nacistami do Anglicka, si 
 ]
 
 #na-cestach[
-  V *An-jangu* v provincii Che-nan sa dá navštíviť nálezisko Jin-sü, posledné hlavné mesto Šangov, ktoré patrí k svetovému dedičstvu UNESCO. V normandskom meste *Bayeux* je v múzeu vystavená celá tapiséria aj s hostinou biskupa Oda.
+  V~*An-jangu* v provincii Che-nan sa dá navštíviť nálezisko Jin-sü, posledné hlavné mesto Šangov, ktoré patrí k svetovému dedičstvu UNESCO. V normandskom meste *Bayeux* je v múzeu vystavená celá tapiséria aj s hostinou biskupa Oda.
 ]
 
 #na-zamyslenie[
@@ -93,5 +93,5 @@ Nemecký sociológ Norbert Elias, ktorý utiekol pred nacistami do Anglicka, si 
   - Najstaršie *paličky* z Jin-sü (asi 1200 pred~n.~l.) slúžili na varenie. Ryža sa v Číne ešte za Tchangov jedla lyžicou a v Kórei sa tak je dodnes.
   - V Európe bol prvým príborom *nôž*. Ľudovít XIV. v roku 1669 zakázal špicaté nože vo flámskych provinciách.
   - *Vidlička* prišla z Byzancie do Talianska (Mária Argyropulina, 1004), vo väčšine Európy sa ujala až v 18.~storočí. Legenda o Kataríne Medicejskej je mýtus.
-  - *Erazmus* (1530) a *Norbert Elias* (1939) ukazujú, ako sa posúval prah hanby pri stole.
+  - *Erazmus* (1530) a~*Norbert Elias* (1939) ukazujú, ako sa posúval prah hanby pri stole.
 ]

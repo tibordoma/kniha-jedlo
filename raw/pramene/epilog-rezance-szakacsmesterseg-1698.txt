@@ -1,0 +1,20 @@
+Epilóg – rezance do mäsovej polievky v najstaršej maďarskej tlačenej kuchárke (Kluž/Kolozsvár)
+Szakácsmesterségnek könyvecskéje … Kolozsváratt, M. Tótfalusi K. Miklós által, 1698. [rozšírené vydanie; prvé vydanie 1695 podľa bežnej literatúry – v tomto prameni nevidieť]
+Prepis do dnešnej maďarčiny: Dr. Varga András (MEK uvádza Szeged 1999 – z vyhľadávača, neoverené na titulnej strane).
+MEK (Magyar Elektronikus Könyvtár): https://mek.oszk.hu/08300/08343/ ; text: https://mek.oszk.hu/08300/08343/08343.htm (stiahnuté 2026-12-13). Doslovne (moderná maďarčina prepisovateľa, nie pravopis 1698).
+
+Titul (z HTML):
+„Szakácsmesterségnek könyvecskéje / Melyben különb-különbféle válogatott cifra, jó, egészséges, hasznos, tiszta és szapora étkeknek megkészítése, sütése és főzése, mintegy éléskamarában, rövideden leírattatik, és kinek-kinek hasznára leábrázoltatik. / Mely most megbővíttetvén … Kolozsváratt, M. Tótfalusi K. Miklós által, 1698.“
+
+Oddiel „Szakácskönyvecskének első része – Húsévő napokra való főtt étkek“, za receptmi „Tehénhús tormával“ a „Tormás téjfel“ (hovädzie):
+
+„Laska
+Szép fejér lisztet szitálj meg, két vagy három tojással csinálj tésztát belőle, (ha tojás nincs, vízzel) jól meggyúrván a lapítófával szépen nyújtsd el, és öszvefogdosván szép vékonyan metéld meg, onnét kivévén rakd szitára avagy tiszta rostára, hogy a vize leszivárogjon, és töltsd a húshoz, főzd meg jól, bors, gyömbér, sáfrány.
+Némelyek pedig a laskát nem vízben párolják meg, hanem vajban, vagy pedig hájban, megrántják szép pirosan, és úgy tészik fel a hús mellé; így még jobban esik, tégy ízlésed szerint, amint szereted, és amint tőled kitelik. Tehénhúst is, tyúkot is főzhetni ilyen lével.“
+
+Pracovný preklad (môj, na kontrolu): „Rezance. Preosej pekné biele múky, s dvoma či troma vajcami urob z nej cesto (ak vajce nie je, s vodou), dobre ho vymies, valčekom pekne vyvaľkaj, zvi a pekne natenko nakrájaj; potom [rezance] vyber, daj na sito alebo čisté rešeto, nech z nich odtečie voda, a vsyp ich k mäsu, dobre uvar, korenie, zázvor, šafran. Niektorí však rezance nedusia vo vode, ale ich pekne do červena opražia na masle alebo na loji a tak ich dajú k mäsu; tak je to ešte lepšie, urob podľa svojej chuti, ako máš rád a ako ti stačí. Aj hovädzie, aj sliepku možno variť s takouto šťavou.“
+
+Ďalšie recepty z toho istého vydania (len na porovnanie):
+„Olasz makaróni / Csinálj tésztát tojással, azt a lapítófával szépen nyújtsd ki, és öszvefogdosván laska módon a késsel szépen metéld fel, és midőn forró vízben megfőzted, rakd szitára, hadd szivárogjon le a vize, és tálba rakván közbe-közbe reszelt sajttal és reszelt kenyérbéllel hintsd bé, és felül forró vajjal öntsd meg …“
+(„reszelt kenyérbél“ = strúhaná striedka chleba – strúhanka ako posýpka, nie obaľovanie)
+Sliepka v polievke s petržlenom (vývar): „A tyúkot megkopasztva, tisztogatván csak úgy egészen tedd fel sóban, vízben, annak idejében párold meg, szép vékonyan hasogatott petrezselyemgyökeret tégy belé, és ha vagyon, zöld petrezselyemlevelet is, egynéhány darabocska szalonnát is, szép vékonyon szeltenként, két vagy három fő fokhagymát egészen, és mikor megfő, egy kevés szerecsendió-virágot apríts belé, bors, gyömbér, jó melegen tálald fel.“

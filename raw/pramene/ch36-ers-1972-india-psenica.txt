@@ -1,0 +1,59 @@
+PRAMEŇ: U.S. Department of Agriculture, Economic Research Service, New Technology in India's Agriculture: Outlook for Grain Production. ERS-Foreign 341, Washington, D.C., 1972 (autor v OCR nečitateľný).
+URL: https://ageconsearch.umn.edu/record/317766/files/ERSforeign341.pdf
+Stiahnuté: 2026-12-13 (curl, UA kniha-jedlo-research/1.0); OCR – doslovne s drobnými chybami OCR.
+
+                                    Wheat
+
+     Wheat production in India increased from 10.4 million tons in 1965/66 to
+about 23.2 million tons in 1970/71.  Output provided by high-yielding varieties
+jumped from 1.3 million tons in 1966/67 to about 15.6 million tons in 1970/71,
+vhile output provided by traditional varieties declined from 10 million to 7.6
+million tons (app. table 5).  During 1966/67-1970/71, the share of total wheat
+production from high-yielding varieties rose from 11 to 67 percent (fig. 2).
+
+     The phenomenal increase in wheat production resulted from extensive use of
+high-yielding seed varieties, fertilizer, improved practices, and high procure-
+ment prices.  Because high-yielding wheat varieties planted on irrigated land
+respond well to fertilizer, they produce yields which are much higher than those
+for traditional varieties grown on the same irrigated and fertilized land (_7)                                                •
+
+
+
+     Area planted to high-yielding wheat varieties increased from 514,000 hec-
+tares in 1966/67 to about 6.2 million hectares in 1970/71, or rising from 4 to
+nearly 35 percent of the total wheat area (app. table 3). About 1 million hec-
+tares of irrigated land remain planted to traditional wheat varieties.  Prac-
+tically all of the high-yielding varieties have been planted on irrigated land,
+although some new varieties have been developed especially for dry land areas.
+Because premium prices are paid for some traditional white varieties that are
+preferred by consumers, complete coverage of irrigated land by Mexican and In-
+dian high-yielding varieties is unlikely.
+     In the summer of 1965, India imported 250 tons of Mexican wheat seed.  Un-
+der contract with the National Seeds Corporation, seed farmers in Uttar Pradesh
+and the Punjab used the imported seed to produce about 15,000 tons of seed for
+distribution in 1966/67.  In the autumn of 1966, 13,000 tons of Mexican wheat
+                                 .                                             ,
+seed were imported; from these imports and from domestic supplies, about 33,000
+tons of the Mexican seed varieties were distributed to farmers in l'566/67.
+Sonora 64 and Lerma Rojo were the leading Mexican varieties imported.
+     Sonora 64, the short-stemmed Mexican wheat variety, was tested at research
+stations in Delhi, Ludhiana, and Pantnagar in the early 1960's. The Punjab
+Agricultural University in Ludhiana and the Agricultural University of Uttar
+Pradesh in Pantnagar greatly increased their research activities in testing
+wheat varieties in the mid-1960's.
+     Crosses between Mexican wheat varieties and those native to India have
+recently provided high-yielding varieties that have excellent quality, an amber
+color, and high yields.  An amber-colored, high-protein strain of wheat has
+been developed by treating Sonora 64 with gamma rays and has been released
+under the name of Sharbati-Sonora
+     In recent years, Uttar Pradesh has led in the production of high-yielding
+wheat varieties.  Production of new varieties in the Punjab and in Bihar has
+also increased rapidly.  Wheat production has also increased outside traditional
+growing areas, especially in West Bengal and Rajasthan.
+
+POZN.: ERS uvádza dovoz 250 t mexického osiva v lete 1965 a 13 000 t na jeseň 1966; Borlaug (Nobel 1970) 250 t (1965) a 18 000 t (1966); CIMMYT 18 000 t (1967). Rozdiel môže byť medzi objednaným a dodaným množstvom alebo medzi sezónami 1966/67 – v texte radšej „asi osemnásťtisíc ton“ s odkazom na Borlauga, alebo „desaťtisíce ton“.
+
+=== Doplnok: Ekonomický prieskum vlády Indie 2000–2001, príloha 1.14 „Yield per hectare of major crops“ (kg/ha), riadok Wheat ===
+URL: https://www.indiabudget.gov.in/budget_archive/es2000-01/app1.14.pdf
+Group/Commodity            1960-61   1970-71      1980-81    1990-91   1992-93   1993-94      1994-95   1995-96   1996-97   1997-98 1998-99 1999-2000*
+Wheat                          851      1307          1630     2281      2327       2380        2559      2483      2679      2485     2590       2755

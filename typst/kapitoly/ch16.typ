@@ -32,6 +32,12 @@ Raž medzi prvými plodinami Úrodného polmesiaca nebola. Pre roľníkov, ktor�
   ([U nás], [ražný a pšenično-ražný chlieb; raž sa pestuje najmä na severe a v podhorí]),
 ))
 
+#botanicka-tabula(
+  image("../obrazky/ch16/16-07-raz-masclef.jpg"),
+  [Raž siata na tabuli z atlasu francúzskych rastlín Amédéa Masclefa (1891). Kvitnúci klas s visiacimi peľnicami, zrelý klas s dlhými osťami, podrobnosti kvietkov a zrná. Voľné dielo, Wikimedia Commons],
+  sirka: 50%,
+) <fig:raz>
+
 Hildegarda poznala aj raž. Je vraj teplá, no studenšia ako pšenica, a má veľa síl. Chlieb z nej je dobrý pre zdravých ľudí a robí ich silnými, a tým, čo majú tučné telo, pomôže schudnúť, no kto má studený žalúdok, ten ho ťažko strávi @hildegarda-physica. Ražný chlieb bol tmavý, hutný a kyslý a v stredoveku bol chlebom chudobných. Kto si to mohol dovoliť, jedol biely pšeničný a farba chleba na stole prezrádzala, kto je kto.
 
 Kyslý nebol ražný chlieb náhodou. Pri chlebe z Egypta sme videli, ako kvások cesto nadvihne a dodá mu kyslastú chuť. Pri raži je však kvások nevyhnutný. Bielkoviny ražnej múky nevytvoria pružnú sieť, akú vytvorí pšeničný lepok a ktorá v ceste drží bublinky plynu. Ražná múka má zato veľa slizovitých látok, ktoré viažu vodu, a veľa enzýmov, ktoré pri pečení rozkladajú škrob. Bez kvásku by sa cesto roztieklo a striedka by bola mazľavá a lepkavá. Mliečne baktérie v kvásku cesto okyslia, a v kyslom prostredí enzýmy ochabnú a slizovité látky napučia, takže chlieb drží tvar. Kto chcel piecť z raže, musel mať kvások a kvások sa v domácnostiach dedil ako rodinný poklad.
@@ -99,7 +105,7 @@ Stredoveký kresťan nejedol podľa chuti, ale podľa kalendára. Štyridsať dn
 
 Kuchári bohatých domov sa s pôstom vyrovnali po svojom. Mlieko, ktoré sa nesmelo, nahradili mandľovým. Mandle sa olúpali, rozdrvili v mažiari, zaliali vodou a precedili cez plátno, a vznikla biela tekutina, ktorá sa dala piť, variť v nej kaše, zahustiť ňou omáčku aj upiecť z nej puding. Mandle sa do strednej a severnej Európy dovážali zo Stredomoria a boli drahé, a tak bolo mandľové mlieko pôstom pre tých, ktorí si mohli dovoliť pôst pohodlný. Kuchárska kniha, ktorú spísali kuchári anglického kráľa Richarda~II. okolo roku 1390 a ktorá patrí k najstarším v angličtine, ho má v desiatkach receptov.
 
-#recept-z-pramena(dnes: [Hrsť nelúpaných mandlí treba umyť, rozmixovať s trojnásobkom vody a precediť cez plátno. Mandľové mlieko krátko povariť so štipkou šafranu, lyžicou cukru a soľou a pridať uvarené široké rezance alebo pásy lasagní. Podávať posypané koriandrom alebo farebným cukrom. Chuť je jemne sladká, takmer dezertná, a tak ju stredovekí kuchári aj vnímali.])[The Forme of Cury (asi 1390), Rezance na rybí deň, vlastný preklad zo strednej angličtiny, porovnaj @forme-of-cury][
+#recept-z-pramena(dnes: [Hrsť nelúpaných mandlí treba umyť, rozmixovať s trojnásobkom vody a precediť cez plátno. Mandľové mlieko krátko povariť so štipkou šafranu, lyžicou cukru a soľou a pridať uvarené široké rezance alebo pásy lasagní. Podávať posypané koriandrom alebo farebným cukrom. Chuť je jemne sladká, takmer dezertná, a tak ju stredovekí kuchári aj vnímali.])[_The Forme of Cury_ (asi 1390), Rezance na rybí deň, vlastný preklad zo strednej angličtiny, porovnaj @forme-of-cury][
   Vezmi nelúpané mandle a dobre ich umy a rozdrv ich s vodou na mlieko. Mlieko povar a zmiešaj ho s rezancami. Pridaj šafran, cukor a soľ a nalož to do misiek s červeným cukrovaným koriandrom navrch a podávaj.
 ]
 
@@ -112,7 +118,7 @@ Najdlhšie sa z tohto kalendára u nás udržal pôst na Štedrý deň. Katolíc
 Ryba bola na pôstnom stole odjakživa, no ľudia ďaleko od mora a od rybníkov ju dlho poznali najmä nasolenú a sušenú, privezenú v sudoch zo severných morí.
 
 #na-cestach[
-  V *Bingene* nad Rýnom pripomína Hildegardu múzeum a nad neďalekým *Eibingenom*, kde založila druhý kláštor, stojí opátstvo svätej Hildegardy, v ktorom dodnes žijú benediktínky. Plán kláštora zo Sankt Gallenu je v kláštornej knižnici v *Sankt Gallene*, ktorá patrí k svetovému dedičstvu UNESCO. Isenheimský oltár vystavuje Múzeum Unterlinden v *Colmare*. V *Rouene* sa dá pozrieť Maslová veža katedrály. V *Žatci* majú chmeľové múzeum a chmeľový maják, z ktorého je výhľad na chmeľnice. Pivovar vo *Vyhniach* pri Banskej Štiavnici varí dodnes.
+  V~*Bingene* nad Rýnom pripomína Hildegardu múzeum a nad neďalekým *Eibingenom*, kde založila druhý kláštor, stojí opátstvo svätej Hildegardy, v ktorom dodnes žijú benediktínky. Plán kláštora zo Sankt Gallenu je v kláštornej knižnici v~*Sankt Gallene*, ktorá patrí k svetovému dedičstvu UNESCO. Isenheimský oltár vystavuje Múzeum Unterlinden v~*Colmare*. V~*Rouene* sa dá pozrieť Maslová veža katedrály. V~*Žatci* majú chmeľové múzeum a chmeľový maják, z ktorého je výhľad na chmeľnice. Pivovar vo *Vyhniach* pri Banskej Štiavnici varí dodnes.
 ]
 
 #na-zamyslenie[

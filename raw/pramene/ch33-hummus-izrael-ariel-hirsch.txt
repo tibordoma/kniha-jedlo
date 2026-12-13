@@ -1,0 +1,42 @@
+VÝŤAHY: Hummus v Izraeli a akademické pohľady (Ari Ariel 2012, Dafna Hirsch 2011), film Make Hummus Not War (2012)
+Stiahnuté 2026-12-12 (kniha-jedlo-research/1.0). Abstrakty doslovne cez Crossref API (api.crossref.org); plné texty článkov nedostupné (OA: closed).
+
+======================================================================
+1) Ari Ariel, „The Hummus Wars“, Gastronomica 12, č. 1 (2012), s. 34 – 42, DOI 10.1525/gfc.2012.12.1.34
+----------------------------------------------------------------------
+Abstrakt (doslovne): „Analyzing the Israeli-Lebanese hummus wars, this article argues that both the competition to make the largest plate of hummus in the world and the Lebanese effort to trademark the term "hummus" within the European Union are attempts to legalize and concretize the concept of authenticity, which takes on increasing significance under the pressures of globalization and anxiety over homogenization. In addition it argues that "authenticity" is not determined by static tradition or heritage, but rather by practice. Hummus, therefore, is Israeli so long as it is consumed and understood as such by the Israeli population.“
+Afiliácia v Crossrefe: v čase článku Dorot assistant professor, Skirball Department of Hebrew and Judaic Studies, NYU; neskôr University of Iowa (história), od 2015 vedúci programu gastronómie na Boston University.
+Prednáška na BU, 30. 9. 2015 (BU Gastronomy blog, 8. 10. 2015 https://sites.bu.edu/gastronomyblog/2015/10/08/dr-ari-ariels-talk-on-the-hummus-wars/): Ariel vidí rekordy v rámci „a rhetoric of violence that turns cooks into combatants.“ Blog (parafráza): Libanon chcel ochranou názvu v EÚ „regulate the proportions of ingredients allowed in the tasty dip and require Lebanese recognition on every label“; „the hummus wars prove that, while food can serve to reconcile, it can also push things in the opposite direction.“
+Ariel v BBC Travel 2017: „The earliest recipe I've seen for hummus that includes tahini is from an Egyptian cookbook.“
+
+======================================================================
+2) Dafna Hirsch, „"Hummus is best when it is fresh and made by Arabs": The gourmetization of hummus in Israel and the return of the repressed Arab“, American Ethnologist 38, č. 4 (2011), s. 617 – 630, DOI 10.1111/j.1548-1425.2011.01326.x
+----------------------------------------------------------------------
+Abstrakt (doslovne): „In this article, I examine the "cultural biography" of hummus in Israel from the Mandate period to the present, focusing on the changing place of Arabness in the signification of the dish. Contrary to accounts that regard food consumption as metonymic of political relations, I argue that, because food items move in several fields, both their consumption and signification are overdetermined processes. Rather than taking hummus to be the essential "food of the Other," I show that the Arab identity of hummus functions as a resource, employed by social actors embedded in various political, social, and economic projects.“
+Ďalej: D. Hirsch, „From 'Clean, Fresh, Healthy' to 'Nehad the Jordanian': Hummus Advertisements in Israel, 1958-2013“, in Odysseys of Plates and Palates, Brill 2015, s. 105 – 112 (len meta).
+
+======================================================================
+3) NPR, The Salt, 18. 7. 2016 (The Kitchen Sisters) – Hirsch, Vered, Musleh
+   https://www.npr.org/sections/thesalt/2016/07/18/483715410/give-chickpeas-a-chance-why-hummus-unites-and-divides-the-mideast
+----------------------------------------------------------------------
+Ronit Vered (Haaretz): hummus „a symbol of all the tension in the Middle East.“ / „Since the country is only 68 years old, and its citizens came from all over the world, it lacked a unifying food tradition. So hummus became a common ground for Israelis.“ / „"Palestinians also made hummus a symbol," Vered notes — a symbol "that we didn't only take their land, we took their food as well and made it ours."“ / „In the first two decades of the state, the Israeli people didn't really eat local food. They stuck to their old habits … It's also a political issue. If I eat Palestinian food, in a way, I acknowledge that they exist, that there are other people here who have food of their own.“
+NPR: „By the late 1950s, the Israeli army started serving hummus in mess halls, and soon the average Israeli came to know hummus as an everyday food.“
+Hirsch: „Hummus became appropriated as the food of the new sabra“ … „In Israel, hummus is considered a masculine dish … It's a kind of masculine ritual to go with a group of men to the hummusiya and eat hummus, wiping with these large circular gestures.“
+Hirsch: „This kind of approach says, 'Oh, if we eat together, peace will come through the stomach.' But no. As long as colonization continues, as long as occupation continues, then hummus is not going to solve it.“
+Nuha Musleh (Ramalláh): „The hummus is our tradition. Tabouli is our tradition.“ / „Hummus, unfortunately, has become in the category of fast foods … But actually in [the Arab world] and all of Palestine, hummus is a Friday honorable breakfast. The father wakes up in the morning, makes hummus, makes food, invites all his daughters and daughters-in-law and sons.“
+Ali Abu Anas (Ramalláh): „What distinguishes any hummus from another is nafs — which is 'soul' in Arabic.“
+
+======================================================================
+4) Ďalšie hlasy (na vyváženie)
+----------------------------------------------------------------------
+- Mizrahi Židia (z Iraku, Jemenu, Maroka…) priniesli vlastné jedlá z cíceru – Wikipedia „Hummus“: „Chickpea dishes have long been part of the cuisine of Jews who lived in the Middle East and Northern Africa. The many Mizrahi Jewish immigrants from these countries brought their own unique variations …“ (AP 2010: „a majority of Israel's population is of Middle Eastern and North African descent“).
+- Rami Zurayk (AUB, 2008): „Foods like falafel are not Lebanese, but they're certainly not Israeli either. … But Lebanon's borders are only 60 years old as well. …“ (raw ch33-hummus-libanon-2008-eu.txt)
+- Shuki/Shooky Galili (Humus101): „Owning hummus is like owning a folk song“ (CSM 2010); „nobody owns it, it belongs to the region“ (VINnews 2010).
+- Sami Zubaida (cez Wikipédiu): v Británii hummus spopularizovali grécko-cyperskí podnikatelia, preto ho niektorí považujú za grécky.
+
+======================================================================
+5) Film Make Hummus Not War (Trevor Graham, Austrália 2012)
+----------------------------------------------------------------------
+Apple TV (AU), popis distribútora: „So when Filmmaker Trevor Graham, a self-described hummus tragic, learned of a 2008 Lebanese plan to sue Israel for acting as if it had proprietary rights over the dish, he was intrigued and hungry for more. With Israel, Lebanon and Palestine fighting once again - over who owns the hummus heritage - he set off on a personal journey into a colourful culinary history.“ Štúdio Yarra Bank Films (+ Ned Lander Media, Fine Cut Films), 2012, 52 min (TV verzia; iné databázy ~77 min).
+TheTVDB: „But this war ha[s] no soldiers, bullets or tanks. Just chickpeas and hummus. Make Hummus Not War is a humorous homage to the chickpea's most distinguished dish. But there's a personal story, how Graham became a hummus tragic, a father who served in Palestine during WW2 and two lovers in his life, one Syrian, one Jewish …“
+Berlinale 2013, sekcia Culinary Cinema (podľa výsledkov vyhľadávania; stránka Berlinale vrátila 503). Graham: „Hummus has the recipe for peace.“ (z výsledkov vyhľadávania, prameň neoverený)

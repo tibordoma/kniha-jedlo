@@ -1,0 +1,5 @@
+Prameň: Xuan T. D., Minh T. T. N., Rayee R., Dong N. D., Chien N. X. (2025). Advances in mitigating methane emissions from rice cultivation: past, present, and future strategies. Environmental Science and Pollution Research 32(34): 20232–20247. DOI 10.1007/s11356-025-36776-8.
+URL: https://pmc.ncbi.nlm.nih.gov/articles/12432061 (prečítané cez nástroj WebFetch 2026-12-13)
+Doslovne: „Rice cultivation contributes approximately 10–12% of global anthropogenic methane emissions“
+O mechanizme (doslovne): „This process is primarily driven by methanogenic archaea, microorganisms that produce methane as a metabolic byproduct.“ (zaplavenie pôdy odstráni kyslík a vytvorí anaeróbne prostredie – parafráza nástroja)
+Pozn.: iné zdroje uvádzajú ~8 % antropogénneho metánu; v texte radšej „asi desatina“. Vyššie emisie ryžového nápoja u Poore & Nemecek (1,18 kg CO2e/l oproti 0,70 – 0,98 pri ostatných) súvisia s metánom zo zaplavených polí – OWID to explicitne nepíše, ide o náš výklad.

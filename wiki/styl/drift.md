@@ -7,7 +7,7 @@ Polož vedľa seba odsek za scénou, rámčeky a koniec tejto kapitoly a troch p
 
 Doteraz sa takto opakovali:
 - počet podkapitol (kap. 1 – 4);
-- rovnaká sada rámčekov v každej kapitole, aj tam, kde na ne nebola látka (kap. 1 – 6), Mýtus v každej kapitole (kap. 7 – 15);
+- rámčeky bez látky, len aby bola v kapitole celá sada (kap. 1 – 6), a Mýtus aj bez skutočného omylu (kap. 7 – 15). Rovnaké rámčeky v susedných kapitolách, keď má každý svoju látku, tik nie sú (oddiel 3; autor 2026-12-10, spresnené 2026-12-12);
 - typ scény: anonymný výjav pri ohni (kap. 4 – 6);
 - otázky za scénou, posledná na „A…“ (kap. 11 – 15);
 - Na zamyslenie: tri otázky s poslednou na „A…“ (časť I), „a my dnes?“ (kap. 7 – 10);

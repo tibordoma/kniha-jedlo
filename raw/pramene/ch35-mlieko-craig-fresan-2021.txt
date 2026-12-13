@@ -1,0 +1,17 @@
+Prameň: Craig W. J., Fresán U. (2021). International Analysis of the Nutritional Content and a Review of Health Benefits of Non-Dairy Plant-Based Beverages. Nutrients 13(3): 842. DOI 10.3390/nu13030842. Open access.
+URL: https://www.mdpi.com/2072-6643/13/3/842/htm (stiahnuté 2026-12-13)
+
+Abstrakt (doslovne): „A total of 148 non-dairy beverages were analyzed from the nutrition label and ingredients listed on the commercial package or from the information located on the website of the manufacturer or retailer. … Over half of the beverages were fortified with calcium to levels equal to or greater than that of dairy milk. The protein content varied from 0 to 10 g/serving. Levels of vitamin D and B12 fortification were quite low.“
+Vzorka: 60 výrobkov USA (22 značiek), 48 Austrália (11), 40 západná Európa (16; hlavne UK, Francúzsko, Španielsko). „Twenty-four (16%) of the beverages were labeled as unsweetened.“
+„Serving size: 240 mL for USA; 250 mL for Australia and Europe.“
+Tabuľka 1 – podiel obohatených (%): vápnik 78 (spolu), USA 87, Austrália 79, Európa 63; vitamín D 53 / 82 / 21 / 50; B12 41 / 47 / 35 / 40.
+Tabuľka 6 – „Median (Q1–Q3) values of calories and selected nutrients in non-dairy beverages per serving, by type of beverage.“ (Type | n | Calories kcal | Sodium mg | Protein g | Saturated Fat g | Sugars g)
+  Almond | 33 | 66 (45–90) | 117 | 1.3 (1–1.8) | 0.3 (0–0.5) | 3.6 (0.3–7)
+  Cashew | 7 | 55 (48–77) | 100 | 1.1 (0.7–1.7) | 0.7 (0.3–1) | 0.8 (0–3)
+  Coconut | 10 | 57 (45–70) | 85 | 0.1 (0–0.5) | 4 (3–4.8) | 1.8 (0–4.6)
+  Oats | 23 | 120 (112–141) | 100 | 2 (2.0–2.5) | 0.5 (0–0.8) | 8 (4.5–12)
+  Pea | 7 | 90 (81–100) | 120 | 8 (4.5–8.9) | 0.7 (0.6–1.9) | 3 (0–4.5)
+  Rice | 13 | 125 (120–137) | 100 | 0.8 (0.3–1) | 0.2 (0–0.3) | 9 (7.1–11.8)
+  Soy | 29 | 118 (99–142) | 95 | 8.1 (7.8–9) | 0.8 (0.5–1) | 5.1 (1.8–7)
+Tabuľka 7 – len obohatené, medián % DV na porciu: Pea Ca 30 (n = 7), vit. D 25 (n = 6), B12 35 (n = 5); Soy Ca 30 (25), D 15 (16), B12 50 (18); Oats Ca 25 (19); Almond Ca 35 (24); Rice Ca 25 (10); Coconut Ca 16 (8); Cashew Ca 16 (5).
+Prepočet hrachového na 100 ml (porcia 240–250 ml): ≈ 36–38 kcal; ≈ 3,2–3,3 g bielkovín; ≈ 0,3 g nasýtených MK; ≈ 1,2 g cukrov. Ide o etiketové údaje (vrátane sladených výrobkov), nie chemickú analýzu.

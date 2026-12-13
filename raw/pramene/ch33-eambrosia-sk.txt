@@ -1,0 +1,112 @@
+Kap. 33 – Chránené označenia zo Slovenska (CHOP/CHZO/ZTŠ) a spor oštiepok/oscypek
+Stiahnuté 2026-12-12. User-Agent: kniha-jedlo-research/1.0.
+
+ZDROJ 1: eAmbrosia – register zemepisných označení EÚ (verejné API, ktoré používa stránka registra)
+https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/
+API: POST https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/gi-applications/filter (celý register: 3 985 záznamov), detail: .../gi-applications/id/<id>?lang=en ; ZTŠ: .../api/tsgs?lang=en
+Stĺpce: id | jednotné č. | krajina | typ | druh | stav | dátum zápisu | č. spisu | názov | trieda
+
+-- Potraviny, nápoje, liehoviny a vína zo Slovenska (zoradené podľa dátumu zápisu) --
+16704 | EUGI00000015324 | Slovakia | GI | Spirit drink | Registered | 23/09/2003 | PGI-SK-01824 | Spišská borovička | 19. Juniper-flavoured spirit drink
+6368 | EUGI00000006368 | Slovakia | PDO | Wine | Registered | 17/02/2006 | PDO-SK-A1354 | Východoslovenská / Východoslovenský / Východoslovenské | Wine
+6683 | EUGI00000006683 | Slovakia | PDO | Wine | Registered | 17/02/2006 | PDO-SK-A1356 | Južnoslovenská / Južnoslovenské / Južnoslovenský | Wine
+6690 | EUGI00000006690 | Slovakia | PDO | Wine | Registered | 17/02/2006 | PDO-SK-A1360 | Malokarpatská / Malokarpatské / Malokarpatský | Wine
+8063 | EUGI00000006685 | Slovakia | PDO | Wine | Registered | 17/02/2006 | PDO-SK-A1357 | Nitrianska / Nitrianske / Nitriansky | Wine
+8081 | EUGI00000003562 | Slovakia | PDO | Wine | Registered | 17/02/2006 | PDO-SK-A0120 | Vinohradnícka oblasť Tokaj | Wine
+8351 | EUGI00000006395 | Slovakia | PDO | Wine | Registered | 17/02/2006 | PDO-SK-A1355 | Stredoslovenská / Stredoslovenský / Stredoslovenské | Wine
+13744 | EUGI00000013744 | Slovakia | PGI | Food | Registered | 15/12/2007 | PGI-SK-0489 | Skalický trdelník | Class 2.3. Bread, pastry, cakes, confectionery, biscuits and other baker's wares
+13686 | EUGI00000013686 | Poland | PDO | Food | Registered | 14/02/2008 | PDO-PL-0451 | Oscypek | Class 1.3. Cheeses
+13743 | EUGI00000013743 | Slovakia | PGI | Food | Registered | 11/07/2008 | PGI-SK-0485 | Slovenská parenica | Class 1.3. Cheeses
+13738 | EUGI00000013738 | Slovakia | PGI | Food | Registered | 17/07/2008 | PGI-SK-0427 | Slovenská bryndza | Class 1.3. Cheeses
+13750 | EUGI00000013750 | Slovakia | PGI | Food | Registered | 26/09/2008 | PGI-SK-0549 | Slovenský oštiepok | Class 1.3. Cheeses
+13839 | EUGI00000013839 | Slovakia | PGI | Food | Registered | 12/03/2011 | PGI-SK-0656 | Zázrivský korbáčik | Class 1.3. Cheeses
+13840 | EUGI00000013840 | Slovakia | PGI | Food | Registered | 12/03/2011 | PGI-SK-0693 | Tekovský salámový syr | Class 1.3. Cheeses
+13844 | EUGI00000013844 | Slovakia | PGI | Food | Registered | 12/03/2011 | PGI-SK-0774 | Oravský korbáčik | Class 1.3. Cheeses
+6706 | EUGI00000006706 | Slovakia | PGI | Wine | Registered | 21/12/2011 | PGI-SK-A1361 | Slovenská / Slovenské / Slovenský | Wine
+7210 | EUGI00000007210 | Slovakia | PDO | Wine | Registered | 30/12/2011 | PDO-SK-A1598 | Karpatská perla | Wine
+14321 | EUGI00000014321 | Slovakia | PDO | Food | Registered | 11/02/2014 | PDO-SK-1024 | Paprika Žitava / Žitavská paprika | Class 1.8. Other products of Annex I of the Treaty (spices etc.)
+14344 | EUGI00000014344 | Slovakia | PGI | Food | Registered | 12/09/2014 | PGI-SK-1026 | Zázrivské vojky | Class 1.3. Cheeses
+14345 | EUGI00000014345 | Slovakia | PGI | Food | Registered | 14/01/2015 | PGI-SK-1008 | Klenovecký syrec | Class 1.3. Cheeses
+15937 | EUGI00000015937 | Slovakia | PGI | Food | Registered | 28/04/2016 | PGI-SK-01181 | Levický slad | Class 1.8. Other products of Annex I of the Treaty (spices etc.)
+15078 | EUGI00000014465 | Slovakia | PDO | Food | Registered | 11/05/2017 | PDO-SK-02110 | Stupavské zelé | Class 1.6. Fruit, vegetables and cereals fresh or processed
+15069 | EUGI00000012884 | Slovakia | PDO | Wine | Registered | 15/12/2017 | PDO-SK-01899 | Skalický rubín | Wine
+17136 | EUGI00000015795 | Slovakia | PGI | Food | Registered | 18/02/2021 | PGI-SK-02370 | Liptovské droby | Class 1.8. Other products of Annex I of the Treaty (spices etc.)
+18431 | EUGI00000016182 | Slovakia | PGI | Food | Registered | 25/07/2022 | PGI-SK-02474 | Hrušovský lepník | Class 2.3. Bread, pastry, cakes, confectionery, biscuits and other baker's wares
+18591 | EUGI00000018005 | Slovakia | PDO | Food | Registered | 30/09/2022 | PDO-SK-02778 | Bardejovský Med / Med z Bardejova | Class 1.4. Other products of animal origin (eggs, honey, various dairy products except butter, etc.)
+19735 | EUGI00000017626 | Slovakia | GI | Spirit drink | Registered | 08/05/2024 | PGI-SK-02871 | Trenčianska borovička „JUNIPERUS“ / Trenčianska borovička „JUNIPERIERS“ – TRENČÍN DISTILLERY | 19. Juniper-flavoured spirit drink
+19891 | EUGI00000018007 | Slovakia | PGI | Food | Registered | 28/01/2025 | PGI-SK-02785 | Trnavský slad | Class 1.8. Other products of Annex I of the Treaty (spices etc.)
+20780 | EUGI00000019958 | Slovakia | PDO | Food | Registered | 18/06/2025 | PDO-SK-03207 | Spišský šípkový lekvár | Class 1.6. Fruit, vegetables and cereals fresh or processed
+19388 | EUGI00000018565 | Slovakia | PDO | Wine | Registered | 03/07/2025 | PDO-SK-02856 | TOKAJSKÉ VÍNO zo slovenskej oblasti | Wine
+21010 | EUGI00000019963 | Slovakia | PGI | Food | Registered | 12/08/2025 | PGI-SK-03206 | Muránske buchty | Class 2.3. Bread, pastry, cakes, confectionery, biscuits and other baker's wares
+23116 | EUGI00000022061 | Slovakia | PGI | Food | Applied | None | PGI-SK-03487 | Pukanské párance  | None
+21409 | EUGI00000020566 | Slovakia | PGI | Food | Registered | 03/03/2026 | PGI-SK-03317 | Liptovské šialence | None
+21676 | EUGI00000020565 | Slovakia | PDO | Food | Registered | 18/03/2026 | PDO-SK-03316 | Liptovská bryndza | None
+21705 | EUGI00000021186 | Slovakia | PDO | Food | Rejected | 27/03/2026 | PDO-SK-03413 | Piešťanské bahno | None
+21870 | EUGI00000020046 | Slovakia | PGI | Food | Registered | 26/06/2026 | PGI-SK-03214 | Brhlovské podlievané buchty | Class 2.3. Bread, pastry, cakes, confectionery, biscuits and other baker's wares
+23287 | EUGI00000022913 | Slovakia | PDO | Food | Applied | None | PDO-SK-03534 | Pukanská cibuľa | None
+22429 | EUGI00000021434 | Slovakia | PDO | Wine | Published | None | PDO-SK-03435 |  Račanská frankovka / Račianska frankovka / Frankovka z Rače | Wine
+22617 | EUGI00000022156 | Slovakia | PDO | Food | Published | None | PDO-SK-03486 | Spišské zemiaky | None
+21554 | EUGI00000020979 | Slovakia | PDO | Food | Registered | 28/10/2026 | PDO-SK-03398 | Cigeľská prírodná minerálna voda / Minerálna voda Cigeľka / Cigeľka | None
+21578 | EUGI00000020977 | Slovakia | PDO | Food | Registered | 12/11/2026 | PDO-SK-03399 | Sulinka | None
+21579 | EUGI00000020996 | Slovakia | PDO | Food | Registered | 12/11/2026 | PDO-SK-03400 | Baldovská / Baldovská minerálna voda | None
+21580 | EUGI00000020997 | Slovakia | PDO | Food | Registered | 12/11/2026 | PDO-SK-03401 | Lipovská minerálna voda Salvator / Salvator | None
+21860 | EUGI00000021051 | Slovakia | PDO | Food | Registered | 12/11/2026 | PDO-SK-03409 | Korytnica / Korytnická | None
+
+-- Právne akty k vybraným zápisom (z detailu eAmbrosia, pole legalInstrument) --
+Skalický trdelník (CHZO, PGI-SK-0489): žiadosť uverejnená Ú. v. EÚ C 88, 21. 4. 2007 (euProtectionDate 21/04/2007); zápis nariadením Komisie (ES) č. 1485/2007 zo 14. decembra 2007, Ú. v. EÚ L 330, 15. 12. 2007, s. 13 (CELEX 32007R1485). Trieda 2.3 pekárske výrobky.
+Slovenská parenica (CHZO): nariadenie (ES) č. 656/2008, Ú. v. EÚ L 183, 11. 7. 2008 (CELEX 32008R0656).
+Slovenská bryndza (CHZO): nariadenie (ES) č. 676/2008, Ú. v. EÚ L 189, 17. 7. 2008 (CELEX 32008R0676) – už v knihe (kap. 6, kľúč eu676-2008).
+Slovenský oštiepok (CHZO, PGI-SK-0549): žiadosť doručená 30. 3. 2006, zhrnutie Ú. v. EÚ C 308, 19. 12. 2007, s. 28; zápis nariadením (ES) č. 943/2008 z 25. septembra 2008, Ú. v. EÚ L 258, 26. 9. 2008, s. 52 (CELEX 32008R0943).
+Oscypek (CHOP, Poľsko, PDO-PL-0451): žiadosť Ú. v. EÚ C 180, 2. 8. 2006, s. 94; zápis nariadením (ES) č. 127/2008 z 13. februára 2008, Ú. v. EÚ L 40, 14. 2. 2008, s. 5 (CELEX 32008R0127).
+Bryndza Podhalańska (CHOP, Poľsko, PDO-PL-0450): nariadenie (ES) č. 642/2007 z 11. júna 2007, Ú. v. EÚ L 150, 12. 6. 2007 (CELEX 32007R0642) – bez námietky.
+Zázrivský korbáčik 238/2011, Tekovský salámový syr 239/2011, Oravský korbáčik 243/2011 – všetky Ú. v. EÚ L 66, 12. 3. 2011.
+Liptovská bryndza (CHOP, PDO-SK-03316): vykonávacie nariadenie (EÚ) 2026/590, Ú. v. EÚ L 18. 3. 2026 (http://data.europa.eu/eli/reg_impl/2026/590/oj).
+TOKAJSKÉ VÍNO zo slovenskej oblasti (CHOP, víno): vykonávacie nariadenie (EÚ) 2025/1291, 3. 7. 2025 (starší zápis „Vinohradnícka oblasť Tokaj“ je v registri od 17. 2. 2006).
+
+-- Zaručené tradičné špeciality (ZTŠ/TSG) so Slovenskom (API tsgs) --
+Stĺpce: id | krajina | stav | typ žiadosti | dátum zápisu | dátum stavu | euProtectionDate | č. spisu | názov
+96
+16979 | Hungary | Registered | Registration | 01/08/2019 | 01/08/2019 | 16/05/2013 | TSG-HU-1113 | Rögös túró
+14282 | Hungary | Registered | Registration | 14/11/2013 | 14/11/2013 | 27/09/2010 | TSG-HU-0060 | Tepertős pogácsa
+13960 | Slovakia | Registered | Registration | 10/08/2012 | 10/08/2012 | 04/02/2008 | TSG-SK-0056 | Bratislavský rožok / Pozsonyi kifli
+13953 | Czechia, Slovakia | Registered | Registration | 22/02/2011 | 22/02/2011 | 21/05/2007 | TSG-CZ+SK-0055 | Tradiční Špekáčky / Tradičné Špekačky
+13956 | Czechia, Slovakia | Registered | Registration | 22/02/2011 | 22/02/2011 | 04/08/2006 | TSG-CZ+SK-0042 | Liptovská saláma / Liptovský salám
+13954 | Czechia, Slovakia | Registered | Registration | 22/02/2011 | 22/02/2011 | 18/01/2007 | TSG-CZ+SK-0051 | Spišské párky
+13955 | Czechia, Slovakia | Registered | Registration | 22/02/2011 | 22/02/2011 | 04/08/2006 | TSG-CZ+SK-0044 | Tradiční Lovecký salám / Tradičná Lovecká saláma
+13952 | Slovakia | Registered | Registration | 04/11/2010 | 04/11/2010 | 20/10/2006 | TSG-SK-0046 | Ovčí hrudkový syr – salašnícky
+14068 | Slovakia | Registered | Registration | 19/10/2010 | 19/10/2010 | 20/10/2006 | TSG-SK-0045 | Ovčí salašnícky údený syr
+Pozn.: kürtőskalács nie je v EÚ zapísaný ani ako ZTŠ, ani ako CHOP/CHZO (stav k 2026-12-12; v zozname ZTŠ sú z Maďarska len Tepertős pogácsa a Rögös túró).
+
+ZDROJ 2: Texty nariadení – Úrad pre vydávanie publikácií EÚ (Cellar), slovenské znenie
+http://publications.europa.eu/resource/celex/32008R0127 (Accept: application/xhtml+xml, Accept-Language: slk)
+
+Nariadenie (ES) č. 127/2008 (Oscypek), odôvodnenie 2 – 5, doslovne:
+„(2) Slovensko vznieslo námietku proti tomuto zápisu do registra v súlade s článkom 7 ods. 1 nariadenia (ES) č. 510/2006 s odvolaním sa na dôvody pre uplatnenie námietok uvedené v článku 7 ods. 3 písm. a), b) a c) uvedeného nariadenia. Slovensko vo svojej námietke okrem iného uviedlo, že zápis názvu „Oscypek“ by bol v rozpore s názvom „Slovenský oštiepok“, pre ktorý Slovensko požiadalo Komisiu o zápis do registra ako chránené zemepisné označenie.
+(3) Listom z 30. mája 2007 Komisia vyzvala dotknuté členské štáty, aby pristúpili k príslušným vzájomným konzultáciám.
+(4) Poľsko a Slovensko dospeli k dohode, ktorú oznámili Komisii listom doručeným 28. júna 2007.
+(5) V rámci tejto dohody Poľsko a Slovensko okrem iného uznávajú, že názvy „Oscypek“ a „Slovenský oštiepok“ sa napriek spoločnému historickému pôvodu a tradícii v súčasnosti vzťahujú na syry vyrábané odlišnými spôsobmi. Podľa Poľska a Slovenska by podstatné rozdiely medzi týmito dvoma syrmi, pokiaľ ide o použité suroviny, spôsob vyrábania a príslušné fyzikálne, chemické a organoleptické vlastnosti, nemali uvádzať spotrebiteľov do omylu. Poľsko a Slovensko sa dohodli, že oba názvy „Oscypek“ aj „Slovenský oštiepok“ sú oprávnené, pričom Poľsko zdôraznilo, že zápis názvu „Oscypek“ ako chránené označenie pôvodu nijako neovplyvní právo slovenských výrobcov používať názov „oštiepok“ samostatne alebo v spojení s inými slovami.“
+
+Nariadenie (ES) č. 943/2008 (Slovenský oštiepok), odôvodnenie 2: „Keďže Komisii nebola oznámená žiadna námietka podľa článku 7 nariadenia (ES) č. 510/2006, tieto názvy sa musia zapísať do registra“. Zapísané spolu s dvoma portugalskými šunkami (Presunto de Campo Maior e Elvas, Presunto de Santana da Serra).
+
+Nariadenie (ES) č. 1485/2007 (Skalický trdelník) zo 14. decembra 2007: zapísané v jednom akte s ďalšími siedmimi názvami – Carne de Bísaro Transmontano, Szegedi szalámi / Szegedi téliszalámi (CHOP), Pecorino di Filiano, Cereza del Jerte, Garbanzo de Fuentesaúco, Lenteja Pardina de Tierra de Campos, Λουκούμι Γεροσκήπου (Loukoumi Geroskipou); „Komisii nebola oznámená žiadna námietka“. Podpísala Mariann Fischer Boel, členka Komisie. (Zaujímavosť: v tom istom nariadení ako trdelník je aj segedínska saláma – spätne kap. 26.)
+
+Nariadenie (ES) č. 676/2008 (Slovenská bryndza) zo 16. júla 2008: bez námietky (aj voči poľskej Bryndzy Podhalańskej, zapísanej už v roku 2007, nikto nenamietal).
+
+ZDROJ 3: Špecifikácia CHZO Skalický trdelník (žiadosť podľa nariadenia Rady (ES) č. 510/2006), PDF 5 s.
+eAmbrosia, príloha SK_0005_0489_SPE_SK_O.pdf: https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/60043
+(tá istá špecifikácia na webe ÚPV SR: https://www.indprop.gov.sk/swift_data/source/pdf/specifikacie_op_oz/skalicky_trdelnik.pdf – nesťahované)
+Doslovne (pravopis originálu):
+4.2 Opis: „Skalický trdelník je jemné pečivo tvaru dutého valca s vnútorným priemerom 3 - 5 cm a vonkajším priemerom 6 - 1 0 cm. Vyrába sa tradičným spôsobom namotáním vykysnutého jemného cesta na „trdlo". Namotané cesto sa potrie rozšľahanými bielkami a posype sekanými vlašskými orechmi alebo mandľami, alebo marhuľovými jadrami, alebo ich zmesou. Následne sa upečie sálavým teplom do zlatistá a po upečení sa posype mletým cukrom zmiešaným s vanilkovým cukrom“.
+4.3 Zemepisná oblasť: „zo severu štátnou hranicou s Českou republikou, západnú hranicu vymedzenej oblasti tvorí rieka Morava, južnú hranicu tvorí rieka Myjava a východnú hranicu od mesta Senica po štátne hranice s Českou republikou tvorí rieka Teplica.“
+4.6 Súvislosť:
+„Trdlovanie Skalického trdelníka sa datuje od začiatku 19. storočia až podnes.“
+„Skalické gazdinky tento produkt vyrobený po domácky ponúkali pri rôznych príležitostiach, akými boli svadby, krstiny, Vianoce i fašiangy.“
+„Na prelome 19. a 20. storočia sa začal predávať i na jarmokoch. Výroba Skalického trdelníka vo väčšom rozsahu sa začína až v polovici 20. storočia.“
+„Od konca 50. rokov začali Skalický trdelník vyrábať Senické a skalické pekárne, n.p., neskôr v Skalici a od začiatku 90. rokov v Senici.“
+„Väčšina písomných dokumentov týkajúcich sa výroby Skalického trdelníka je až zo začiatku 20. storočia.“
+„V ústnom podaní sa hovorí, že výrobný recept na trdelníky, ktorý rozšíril po Skalici a jej okolí, mal kuchár grófa, básnika a spisovateľa Jozefa Gvadániho, ktorý žil v Skalici v období rokov 1783-1801.“
+Dúbravský 1921 (citované v špecifikácii): „V knihe Ferdinanda Dúbravského - Slobodné mesto so zriadeným magistrátom Uhorská Skalica-1921: V kapitole Skalické špeciality na str. 221 uvádza: Skalické trdelníky, na takzvané „trdlo" namotané, z mäkkého cesta nasúkané povrázky, nad žeravým uhlím s otáčaním na ružovo upečené, tlčenými orechami alebo mandlami, niekedy i marhuľovými jadierkami a cukrom posýpané, z trdla stiahnuté a vyzerajú potom tak ako rukávy z kabane. Znamenité jedlo, pochúťka.“
+Juhász: „Prvým zachovaným písomným dokumentom o Skalickom trdelníku je rukopis maďarského básnika Gyula Juhász, ktorý pôsobil na Skalickom gymnáziu ako profesor a o Skalickom trdelníku napísal ...„trdelníky boli vychýrené, naše ženy boli majstri. Z hruškového dreva vyrezali válek, cesto naň natočili, nad ohňom nad pahrebou točiac posýpali ho potlčenými orechami a piekli do zlatožlta. Bolo to aj vzhľadné aj chuťovo výborné, výdatné pečivo ".“ (citované v slovenskom preklade, rok rukopisu špecifikácia neuvádza; Juhász učil v Skalici okolo 1911 – 1912 – overiť)
+4.9: zápis na prechodnom základe v registri ÚPV SR 2. augusta 2005, „Číslo zápisu: 2“.
+Pozn.: špecifikácia o Sedmohradsku nehovorí nič; „sedmohradský kuchár“ je len v slovenskej Wikipédii (bez prameňa).
+Gvadányi podľa maďarskej Wikipédie (hu.wikipedia.org/wiki/Gvadányi_József, stiahnuté 2026-12-12): „Arezzói (őr)gróf Gvadányi József (Rudabánya, 1725. október 16. – Szakolca, 1801. december 21.) generális, író.“ – rodina talianskeho pôvodu, grófsky titul od 1686; „1783. április 10-én vezérőrnagyi (generális) kinevezéssel nyugállományba helyezték. Előbb Rohóra, majd rövid idő múlva Szakolcára, Nyitra megyébe költözött, ahol anyjának birtoka feküdt.“ Skalica mu v roku 1887 osadila pamätnú tabuľu na dome. Sám teda nebol zo Sedmohradska (narodil sa v Rudabányi v Boršodskej stolici); „gróf, básnik a generál“ v špecifikácii je správne.

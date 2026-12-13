@@ -1,0 +1,20 @@
+(a) FDA (Dennis M. Keefe, Office of Food Additive Safety), odpoveď na GRAS Notice GRN 000737, list Garymu L. Yinglingovi (Morgan, Lewis & Bockius) v mene Impossible Foods, 23. 7. 2018.
+URL: https://www.fda.gov/media/116243/download
+(b) FDA, „Listing of Color Additives Exempt From Certification; Soy Leghemoglobin“, Final rule, Federal Register 84 (148), 1. 8. 2019, s. 37573–37576, FR Doc 2019-16374, Docket FDA-2018-C-4464 (21 CFR 73.520).
+URL: https://www.govinfo.gov/content/pkg/FR-2019-08-01/html/2019-16374.htm
+(c) Námietky Center for Food Safety a ich zamietnutie: FR 84, 19. 12. 2019, s. 69620–69626 (FR Doc 2019-27173) – NEČÍTANÉ, len z vyhľadávania; odvolací súd (9. obvod) potvrdil rozhodnutie FDA v máji 2021 (en.wiki „Impossible Foods“) – NEČÍTANÉ v origináli.
+Stiahnuté 2026-12-13.
+
+(a) „We received the notice that you submitted on behalf of Impossible Foods Inc. on October 3, 2017, and filed it on October 26, 2017.“
+(a) „The subject of the notice is soy leghemoglobin preparation from a strain of Pichia pastoris (soy leghemoglobin preparation) for use at a level up to 0.8% soybean leghemoglobin protein to optimize flavor in ground beef analogue products intended to be cooked.“
+(a) „Impossible Foods describes soy leghemoglobin preparation as a mixture containing soy leghemoglobin protein, P. pastoris proteins, sodium chloride, and sodium ascorbate. The soy leghemoglobin preparation is red/brown.“
+(a) Kmeň: „P. pastoris production strain MXY0291, which was constructed from the commercially available P. pastoris Bg11 strain“ – transformovaný „(1) multiple copies of a codon-optimized gene encoding the leghemoglobin LGB2 apoprotein from soybean (Glycine max), (2) additional copies of eight P. pastoris genes encoding enzymes catalyzing heme B biosynthesis, and (3) transcriptional regulatory elements to improve protein production.“
+(a) Výroba: „submerged batch fed fermentation of the P. pastoris production strain under controlled conditions. … Following fermentation, the P. pastoris cells are lysed by mechanical shearing and the insoluble content is removed by centrifugation and microfiltration. The resulting lysate is concentrated by ultrafiltration, stabilized with sodium chloride and sodium ascorbate, and stored as a frozen liquid concentrate. The frozen concentrate is standardized to a final concentration of 6-9% of soy leghemoglobin protein.“
+(a) Zdroje rastlinných hemoglobínov v strave podľa firmy: „malted grain products and sprouted seeds, grains, rice, and beans.“
+(a) Záver: „… we have no questions at this time regarding Impossible Foods' conclusion that soy leghemoglobin preparation is GRAS under its intended conditions of use to optimize flavor in ground beef analogue products intended to be cooked. This letter is not an affirmation that soy leghemoglobin preparation is GRAS under 21 CFR 170.35.“
+
+(b) „The Food and Drug Administration (FDA or we) is amending the color additive regulations to provide for the safe use of soy leghemoglobin as a color additive in ground beef analogue products. We are taking this action in response to a color additive petition (CAP) submitted by Impossible Foods, Inc.“
+(b) „DATES: This rule is effective September 4, 2019.“
+(b) Limit: „… such that the amount of soy leghemoglobin protein does not exceed 0.8 percent by weight of the uncooked ground beef analogue product.“
+(b) „… the reddish color imparted to the uncooked ground beef analogue product is lost when the product is heated, and the soy leghemoglobin protein responsible for imparting the reddish color in the food is denatured by the cooking process.“
+(b) „When soy leghemoglobin preparation is used in ground beef analogue products sold directly to consumers in an uncooked form, the reddish color imparted by the soy leghemoglobin preparation gives the appearance of uncooked ground beef to the ground beef analogue product. This specific use … is important to the appearance and marketability of the food. Therefore, FDA determined that this use of soy leghemoglobin preparation requires premarket approval as a color additive“.

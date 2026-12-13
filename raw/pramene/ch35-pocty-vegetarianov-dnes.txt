@@ -1,0 +1,18 @@
+Koľko je dnes vegetariánov a vegánov – výťah (opatrne; každé číslo závisí od otázky). Zostavené 2026-12-13.
+
+== Nemecko: BMLEH, Deutschland, wie es isst – Der BMLEH-Ernährungsreport 2025 ==
+Bundesministerium für Landwirtschaft, Ernährung und Heimat, Berlín 2025. PDF (kópia na tageskarte.io): https://www.tageskarte.io/fileadmin/Banner/ernaehrungsreport-2025.pdf (stiahnuté 2026-12-13; oficiálnu adresu na bmleh.de som neoveroval).
+Metodika (s. 31 PDF): „forschungsinstitut forsa vom 22. Mai bis 11. Juni 2025 rund 1.000 Personen ab 14 Jahren in Deutschland telefonisch“ [befragt] – telefonický prieskum, asi 1 000 osôb od 14 rokov.
+s. 8 PDF: „Gefragt nach ihrer Ernährungsweise, sagen zwei Prozent, dass sie sich vegan und sieben Prozent, dass sie sich vegetarisch ernähren. 37 Prozent sind Flexitarier, essen also gelegentlich Fleisch, verzichten überwiegend aber bewusst darauf. Frauen ernähren sich häufiger vegetarisch (neun Prozent) oder flexitarisch (43 Prozent) als Männer (vier Prozent bzw. 31 Prozent). Bei den jüngsten Befragten ernähren sich 20 Prozent vegan oder vegetarisch, je sechs Prozent sind es bei den beiden ältesten Gruppen (ab 45 bzw. 60 Jahre).“
+= Na otázku, ako sa stravujú, 2 % odpovedajú vegánsky a 7 % vegetariánsky; 37 % sú flexitariáni (občas jedia mäso, ale väčšinou sa ho vedome zriekajú). Ženy 9 % vegetariánok / 43 % flexitariánok, muži 4 % / 31 %. Medzi najmladšími (14 – 29) 20 % vegánov alebo vegetariánov, v dvoch najstarších skupinách po 6 %.
+s. 8 PDF: „24 Prozent nehmen (mehrmals) täglich Fleisch oder Wurst zu sich. Dieser Anteil ist seit 2015 (34 Prozent) signifikant gesunken“
+s. 8 PDF: dôvody vegánov/vegetariánov: „der Schutz von Tieren (86 Prozent), weil es gut für das Klima bzw. die Umwelt ist (81 Prozent) und weil es schmeckt (77 Prozent).“
+Infografika podľa veľkosti obce (s. 30 PDF): napr. obce s 500 000 a viac obyvateľmi „38 % ernähren sich flexitarisch, 11 % vegetarisch, 3 % vegan“ (priradenie stĺpcov v pdftotext neisté – overiť v PDF).
+Pre porovnanie (sekundárne, nečítané): Ernährungsreport 2024 – 8 % vegetariánov, 2 % vegánov.
+
+== India ==
+Kniha už v kap. 14 uvádza 39 % (Pew 2021) – NEOPAKOVAŤ, len spätný odkaz.
+
+== Spojené kráľovstvo ==
+Nedohľadané: prieskum FSA „Food and You 2“ (www.food.gov.uk) bol pre skript nedostupný (vracal HTML namiesto PDF); denníky Guardian/Telegraph nedostupné. Pre UK treba číslo doplniť z FSA alebo YouGov (uviesť otázku a rok).
+Historické poradie pre kontext: Vegetarian Society 1870 – 125 členov (en.wiki); Vegan Society 1944 – 25 členov (Vegan News č. 1), 1988 – 4 000, 2022 – 7 727 členov (en.wiki, výročná správa).
