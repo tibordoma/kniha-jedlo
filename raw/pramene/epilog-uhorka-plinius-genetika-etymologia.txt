@@ -1,0 +1,45 @@
+Epilóg – uhorka: Plínius o Tiberiovi, pôvod a genetika, cesta do Európy, slovo „uhorka“
+Stiahnuté 2026-12-13. Doslovne.
+
+=== 1. Plínius, Naturalis historia 19.64 (Mayhoff, lib. XIX, cap. 23/24 podľa vydania) ===
+Latinsky (ed. Karl Mayhoff, Teubner 1892 – 1909), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0138%3Abook%3D19%3Achapter%3D24
+„cartilaginum generis extraque terram est cucumis, mira voluptate Tiberio principi expetitus. nullo quippe non die contigit ei, pensiles eorum hortos promoventibus in solem rotis olitoribus rursusque hibernis diebus intra specularium munimenta revocantibus. quin et lacte mulso semine eorum biduo macerato apud antiquos Graeciae auctores scriptum est seri oportere, ut dulciores fiant. crescunt qua coguntur forma. in Italia virides et quam minimi, in provinciis quam maximi et cerini aut nigri placent. copiosissimi Africae, grandissimi Moesiae. cum magnitudine excessere, pepones vocantur.“
+(Perseus má text malými písmenami a s medzerami pred interpunkciou; veľké písmená pri vlastných menách doplnené.)
+
+Anglicky (John Bostock – H. T. Riley, The Natural History of Pliny, London 1855, kniha 19, kap. 23; voľné dielo), Perseus: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D19%3Achapter%3D23
+„The cucumber belongs to the cartilaginous class of plants, and grows above the ground. It was a wonderful favourite with the Emperor Tiberius, and, indeed, he was never without it; for he had raised beds made in frames upon wheels, by means of which the cucumbers were moved and exposed to the full heat of the sun; while, in winter, they were withdrawn, and placed under the protection of frames glazed with mirror-stone. We find it stated, also, by the ancient Greek writers, that the cucumber ought to be propagated from seed that has been steeped a couple of days in milk and honey, this method having the effect of rendering them all the sweeter to the taste. The cucumber, while growing, may be trained to take any form that may be wished: in Italy the cucumbers are green and very small, while those grown in some of the provinces are remarkably large, and of a wax colour or black. Those of Africa, which are also remarkably prolific, are held in high esteem; the same, too, with the cucumbers of Mœesia, which are by far the largest of all. When the cucumber acquires a very considerable volume, it is known to us as the "pepo."“
+(„mirror-stone“ = lapis specularis, sľuda/selenit; „specularia“ = okná z neho.)
+Pozn.: Číslovanie: v Loebovom (Rackham) a modernom členení je to § 64 knihy 19; Bostock – Riley kap. 23; Mayhoffova kapitola na Perseovi 24.
+
+=== 2. Rímsky „cucumis“ nebola uhorka (ROZPOR s tradičným prekladom) ===
+Janick, J. – Paris, H. S. – Parrish, D. C.: The cucurbits of Mediterranean antiquity: identification of taxa from ancient images and descriptions. Annals of Botany 100 (2007), 1441 – 1457. doi:10.1093/aob/mcm242. Abstrakt (PubMed 17932073, https://pubmed.ncbi.nlm.nih.gov/17932073/):
+„No unequivocal evidence was found to suggest the presence of Cucumis sativus (cucumber) in the Mediterranean area during this era. The cucumis of Columella and Pliny was not cucumber, as commonly translated, but Cucumis melo subsp. melo Flexuosus Group (snake melon or vegetable melon).“
+Z plného textu (https://pmc.ncbi.nlm.nih.gov/articles/PMC2759226/, čítané cez nástroj WebFetch, ktorý vracia výťah – vety treba pred citovaním overiť v PDF):
+„The textual and iconographic evidence, in our opinion, makes it doubtful that Tiberius grew cucumbers“
+„Likewise, extraordinary length of the fruit can be achieved in C. melo but not C. sativus.“
+„Clearly, Pliny was describing snake-like melons, C. melo subsp. melo Flexuosus Group.“
+„the earliest European image known to us of what can be unquestionably identified as cucumber is from approx. 1335“
+
+Paris, H. S. – Daunay, M.-C. – Janick, J.: Occidental diffusion of cucumber (Cucumis sativus) 500 – 1300 CE: two routes to Europe. Annals of Botany 109 (2012), 117 – 126. doi:10.1093/aob/mcr281. Abstrakt (PubMed 22104164, https://pubmed.ncbi.nlm.nih.gov/22104164/):
+„The history of its dispersal to the Occident from its centre of origin, the Indian subcontinent, has been incorrectly understood for some time, due to the confusion of cucumbers with vegetable melons. Iconographic and literary evidence has shown that cucumber was absent in Roman times, up to 500 CE, but present in Europe by late medieval times, 1300.“
+„Syriac, Persian and Byzantine Greek sources suggest the presence of cucumbers, to the east and north-east of the Mediterranean Sea (modern Iran, Iraq and Turkey), by the 6th or 7th century. Arabic medical writings suggest the presence of cucumbers in Spain as early as the mid-9th century and in Tunisia by the early 10th century.“
+„These writings, together with lexicographical discrepancies in names of cucurbits in late medieval Latin writings, suggest that cucumber was introduced to Europe by two independent diffusions. One diffusion appears to have been overland from Persia into eastern and northern Europe and preceded the Islamic conquests. The other, subsequent diffusion into western and southern Europe, was probably by a mostly maritime route from Persia or the Indian subcontinent into Andalusia.“
+(Plný text 2012 sa nepodarilo stiahnuť – Europe PMC ani PMC ho nevydali.)
+
+=== 3. Pôvod a genetika ===
+Sebastian, P. – Schaefer, H. – Telford, I. R. – Renner, S. S.: Cucumber (Cucumis sativus) and melon (C. melo) have numerous wild relatives in Asia and Australia, and the sister species of melon is from Australia. PNAS 107 (2010), 14269 – 14273. doi:10.1073/pnas.1005338107. Abstrakt (PubMed 20656934):
+„For cucumber, this seemed less likely because wild cucumbers exist in India and a closely related species lives in the Eastern Himalayas.“
+„we show here that melon and cucumber are of Asian origin … our data confirm that the Southeast Asian Cucumis hystrix is the closest relative of cucumber.“
+„Range reconstruction under maximum likelihood suggests Asia as the ancestral area for the most recent common ancestor of melon and cucumber, fitting with both having progenitor populations in the Himalayan region and high genetic diversity of C. melo landraces in India and China.“
+
+Qi, J. et al.: A genomic variation map provides insights into the genetic basis of cucumber domestication and diversity. Nature Genetics 45 (2013), 1510 – 1515. doi:10.1038/ng.2801. Abstrakt (PubMed 24141363):
+„generated by deep resequencing of 115 cucumber lines sampled from 3,342 accessions worldwide. Comparative analysis suggests that fruit crops underwent narrower bottlenecks during domestication than grain crops. We identified 112 putative domestication sweeps; 1 of these regions contains a gene involved in the loss of bitterness in fruits, an essential domestication trait of cucumber.“
+(Plný text nečítaný; tvrdenie, že domestikácia prebehla v Indii z var. hardwickii, je bežné v literatúre, ale tu doslovne nedoložené.)
+
+=== 4. Slovo „uhorka“ ===
+en.wiktionary, heslo uhorka (https://en.wiktionary.org/wiki/uhorka, action=raw):
+„Akin to Old Czech oharek (since c. 1410), okurka, Old Polish ogurek (since 1394), Polish ogórek, all from Byzantine Greek ἀγγούριον or a related form.“
+en.wiktionary, heslo okurka: „… all perhaps from Byzantine Greek ἀγγούριον (angoúrion) or a related form. Derivative wokurko[we] attested around mid-15th century.“ (ako zdroj uvádza aj J. Šnejdrlová, Názvy zeleniny v češtině. Etymologicko-historický výklad, diplomová práca MU Brno – nečítaná)
+en.wiktionary, heslo ἀγγούριον: „From ἄγγουρον (‘cucumber’) + -ῐον (diminutive suffix)“; potomkovia okrem iného gréc. αγγούρι, čes. okurka, maď. uborka.
+en.wiktionary, heslo Gurke: „Borrowed from Polish ogórek, from Medieval Greek ἀγγούριον (‘cucumber’). Cognate with Dutch augurk, English gherkin.“
+NEOVERENÉ: výklad z gréc. ἄωρος / ἄγουρος „nezrelý“ (časté v populárnych textoch) – v čítaných prameňoch nie je; Machek, Rejzek ani slovenský etymologický slovník som nemal k dispozícii.
