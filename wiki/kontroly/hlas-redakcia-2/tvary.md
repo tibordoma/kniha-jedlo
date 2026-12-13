@@ -82,3 +82,11 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „…pripisujú celú zásluhu na poklese spotreby drahému obiliu“ (zosilnenie „celú“ namiesto druhého „skôr A ako B“ za citátom)
 - Bod 4: „Naučili sa Číňania páliť až za Mongolov, od ľudí zo Západu, alebo to vedeli už pred nimi?“ (alternatívna otázka hneď za vetou o spore, pomenuje obe strany; odpovedajú dva odseky – „Za Li Š'-čenom stoja texty…“ / „Proti textom stoja nálezy.“)
 - Ponechané: jedno kataforické „líši niečím, čo by európsky pálenkár pokladal za nemožné“ (r. 147); „skôr ľudový výklad ako doložená udalosť“ (r. 40); „vecou receptu, nie poľa“ (r. 80); „páliť dalo, nie že sa v ňom pálilo“ (r. 145).
+
+## Kap. 35
+- „Pleseň hľadali pre svet, ktorému mali chýbať bielkoviny. Podľa správ z roku 2014 ju však jedia viac mäsožrúti ako vegetariáni, teda práve ľudia, ktorým bielkoviny nechýbajú.“ (úmysel v samostatnej vete, irónia v úsudku s „teda“ namiesto „N, ktorá mala A, sa stala B“)
+- „Prví ho pritom kladú vedľa hovädzieho burgera, druhí vedľa misky šošovice. Pri hovädzom hovoria v jeho prospech čísla.“ (obraz dvoch tanierov namiesto „každý porovnáva s niečím iným“ a „Kto porovná…, má na svojej strane čísla“)
+- „Vedľa misky šošovice vyzerá rastlinný burger inak.“ (pokračovanie obrazu namiesto zrkadlového „Kto…, má na svojej strane iné čísla“)
+- „…do konca tohto desaťročia, zatiaľ však len na papieri.“ (obmedzenie „zatiaľ len“ + frazéma namiesto „je to projekcia, nie cena“)
+- Bod 4: „Čo však robí mäso mäsom, ak sval vyrástol medzi dvoma kotvami zo suchého zipsu a nijakému zvieraťu nikdy nepatril?“ (priama otázka v strede odseku, vyrastá z detailu mechanizmu; odpovedajú na ňu postavy rôzne – Post, sérum, európska nóta – a rozprávač ju nerozhodne)
+- Ponechané: „Čísla sa líšia, smer nie.“ (r. 199), „skôr vôľa panovníka … ako Buddhove slová“ (r. 40, jediné), „Zákazy tak prišli skôr ako tovar.“ (časové, záver), „niečo trvácnejšie“ (r. 82, jediný kataforický pánt), zrkadlo „Voči hovädziemu … Voči šošovici…“ (r. 209, stanovisko).
