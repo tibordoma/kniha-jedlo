@@ -1,0 +1,8 @@
+Prameň: Fulton J., Norton M., Shilling F. (2019). Water-indexed benefits and impacts of California almonds. Ecological Indicators 96: 711–717. DOI 10.1016/j.ecolind.2017.12.063. Open access (CC BY-NC-ND).
+Abstrakt cez Semantic Scholar API (https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.ecolind.2017.12.063), stiahnuté 2026-12-13; ScienceDirect vracal 403.
+Doslovne:
+„California almonds have been the focus of recent media scrutiny because of the large amount of water required to grow individual nuts and, by extension, for the industry as a whole. With almond orchard acreage doubling in the last two decades and becoming California’s most extensive irrigated crop, the questions arise: what are the benefits and impacts derived from this use of scarce water?“
+„The water footprint of California almonds averaged 10,240 liters per kilogram kernels (or, 12 liters per almond kernel), with substantial variation over the time period analyzed. Water footprint values also varied twofold across the production area, with the smallest water footprint being in the southern counties of California’s Central Valley.“
+„In relation to dietary benefits, almonds were among the top three foods analyzed providing the greatest nutritional benefit per unit weights, however they had the highest water footprint value per unit weight.“
+Obdobie analýzy 2004–2015.
+Doplnok (nepovinný, slabší prameň): podiel Kalifornie na svetovej produkcii mandlí sa v priemyselných a vládnych zdrojoch uvádza 75 – 80 % (Almond Board / USDA FAS cez vyhľadávač, neotvorené) – v texte len „väčšina svetových mandlí“.

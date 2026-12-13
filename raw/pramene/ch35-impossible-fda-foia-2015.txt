@@ -1,0 +1,31 @@
+Dokumenty FDA k oznámeniu GRAS č. 540 (Impossible Foods, sójový leghemoglobín z Pichia pastoris), 2014 – 2016, uvoľnené na žiadosť podľa FOIA (ETC Group a ďalší) a zverejnené Friends of the Earth 27. 7. 2017 (20 strán PDF).
+URL: https://foe.org/wp-content/uploads/2017/08/072717_Impossible_Burger_FOIA_documents.pdf
+O zverejnení písali NYT (Stephanie Strom, „Impossible Burger's 'Secret Sauce' Highlights Challenges of Food Tech“, 8. 8. 2017) – NEČÍTANÉ (NYT/CNBC 403).
+Stiahnuté 2026-12-13.
+
+Chronológia (z dokumentov):
+- GRAS notice podaný 4. 9. 2014 (list Impossible Foods), FDA prijala 18. 9. 2014, číslo GRN 540. Otázky FDA 8. 4. 2015. Odpoveď Impossible Foods 29. 5. 2015. Telefonát s FDA 3. 8. 2015 (za firmu aj Patrick Brown). Firma požiadala o ukončenie hodnotenia (stiahnutie) 10. 11. 2015. List s prosbou o stretnutie 4. 1. 2016.
+
+Komentár FDA (otázky z 8. 4. 2015, citované v odpovedi firmy):
+„Although proteins are a part of the human food supply, not all proteins are safe. Information addressing the safe use of modified soy protein does not adequately address safe use of soybean leghemoglobin protein from the roots of the soybean plant in food.“
+
+Odpoveď Impossible Foods (29. 5. 2015) – tu je doslovné „FDA's concerns“:
+„Impossible Foods understands the FDA's concerns regarding the consumption of the root nodule protein. However, … Impossible Foods does not believe that consumption of this protein presents any issues of safety to the consumer. Though the protein is isolated from the root nodule, it is substantially similar to proteins consumed daily by the global population, in the form of meat and other vegetables.“
+
+Záznam FDA o telefonáte 3. 8. 2015 (Memorandum of Telephone Conversation; zapísala Lauren Brookmire):
+„FDA described the need for the notifier to provide strong scientific evidence when establishing safety. FDA stated that the current arguments at hand, individually and collectively, were not enough to establish the safety of SLH for consumption.“
+„FDA also made note of the list of proteins (about 20-25% of the final product) co-purified with the SLH.“
+„FDA stated that by withdrawing the notice without prejudice, the notifier can address the deficiencies of the current basis for safety and come back once addressed.“
+
+Podklad FDA k telefonátu („FDA's Evaluation of the Notifier's Response to FDA's Questions“, 3. 8. 2015):
+„FDA believes that the arguments presented, individually and collectively, do not establish the safety of SLH for consumption, nor do they point to a general recognition of safety, as explained below.“
+„1. Conformational similarity or functional similarity among proteins is not an indication of the safety of proteins for consumption.“
+„2. Just belonging to the globin family does not guarantee that the protein will be safe to consume. An example of globin family of proteins that are not so safe for human exposure are the allergenic monomeric and dimeric hemoglobins in Chironomidae, a family of Diptera.“
+„3. Binding oxygen and other similar molecules (CO, NO) is the function of all respiratory proteins. Such function has nothing to do with the safety of the proteins for consumption. An example is the allergenic hemocyanin present in edible shrimps.“
+„4. … Analyses using other software, such as SVM module-based software, indicate that SLH could be an allergen.“
+„5. Additionally, the list of proteins (~20-25% of the final product) co-purified with the SLH raises further question on how the safety argument could be made based solely on SLH.“
+„Although SLH is expressed in P. pastoris, its source is soybean, which is one of the eight most allergenic foods.“
+
+List Impossible Foods (4. 1. 2016): „On August 3, 2015, Impossible Foods engaged in a call with the FDA, during which the Agency discussed some issues that arose during the review of GRN 540. Following that call, Impossible Foods determined that it would be productive to withdraw its review request for GRN 540, which it did on November 10, 2015.“ … „… ensure that it is adequately addressing all of the FDA's concerns.“
+
+Pozn.: FDA neoznačila látku za nebezpečnú; povedala, že predložené argumenty bezpečnosť nepreukazujú. Burger sa medzitým (od júla 2016) predával – GRAS je v USA samourčenie výrobcu, oznámenie FDA je dobrovoľné.

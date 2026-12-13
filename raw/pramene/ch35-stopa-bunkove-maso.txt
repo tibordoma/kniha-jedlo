@@ -1,0 +1,25 @@
+Stopa bunkového (kultivovaného) mäsa – štyri pramene.
+(a) J. Lynch, R. Pierrehumbert, „Climate Impacts of Cultured Meat and Beef Cattle“, Frontiers in Sustainable Food Systems 3:5, 2019, doi:10.3389/fsufs.2019.00005 (CC BY).
+URL: https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2019.00005/full
+(b) P. Sinke, E. Swartz, H. Sanctorum, C. van der Giesen, I. Odegard, „Ex-ante life cycle assessment of commercial-scale cultivated meat production in 2030“, The International Journal of Life Cycle Assessment 28, 2023, s. 234–254, doi:10.1007/s11367-022-02128-8 (open access; oprava 5. 6. 2023). Financovanie: GAIA, The Good Food Institute, CE Delft.
+URL: https://link.springer.com/article/10.1007/s11367-022-02128-8
+(c) D. Risner, Y. Kim, C. Nguyen, J. B. Siegel, E. S. Spang a i., „Environmental impacts of cultured meat: a cradle-to-gate life cycle assessment“, ACS Food Science & Technology 5, 2025, s. 61–74 (publikované 29. 12. 2024; predtým preprint 2023) – článok NEČÍTANÝ, čítaná tlačová správa UC Davis (Amy Quinton), „Lab-Grown Meat's Carbon Footprint Potentially Worse Than Retail Beef“.
+URL: https://www.ucdavis.edu/food/news/lab-grown-meat-carbon-footprint-worse-beef
+(d) Tuomisto & Teixeira de Mattos 2011 (Environ. Sci. Technol.) – NEČÍTANÉ; jeho čísla cituje BBC 2013 (pozri ch35-post-bbc-2013.txt).
+Stiahnuté 2026-12-13.
+
+(a) „Cattle systems are associated with the production of all three GHGs above, including significant emissions of CH4, while cultured meat emissions are almost entirely CO2 from energy generation. Under continuous high global consumption, cultured meat results in less warming than cattle initially, but this gap narrows in the long term and in some cases cattle production causes far less warming, as CH4 emissions do not accumulate, unlike CO2.“
+(a) „Despite the bold claims and superior carbon dioxide equivalent footprints, however, cultured meat is not necessarily a more sustainable alternative. In the most optimistic cultured meat production footprints, emissions are competitive with cattle systems for CO2 while avoiding the other gases: this is unambiguously superior from a climate perspective.“
+(a) „There is a need for detailed and transparent LCA of real cultured meat production systems. Based on currently available data, cultured production does not necessarily give license for unrestrained meat consumption.“
+(b) Metóda: „The functional unit was 1 kg of meat. Data were collected from over 15 companies active in CM production and its supply chain. Source data include lab-scale primary data from five CM producers …“
+(b) „CM is almost three times more efficient in turning crops into meat than chicken, the most efficient animal, and therefore agricultural land use is low.“
+(b) „CM production is energy-intensive, and therefore the energy mix used for production and in its supply chain is important. Using renewable energy, the carbon footprint is lower than beef and pork and comparable to the ambitious benchmark of chicken. Greenhouse gas profiles are different, being mostly CO2 for CM and more CH4 and N2O for conventional meats. Climate hotspots are energy used for maintaining temperature in reactors and for biotechnological production of culture medium ingredients.“
+(b) „In the global average energy scenario, the carbon footprint is over 14 kg CO2-eq./kg meat, while the ambitious benchmark has a carbon footprint of less than 3 kg CO2-eq./kg meat. In the renewable scope 1 and 2 scenario, the carbon footprint is around 4 kg CO2-eq./kg meat.“
+(b) Opravený text (2023): „Looking at blue water use alone, CM scores higher than chicken, pork and beef from dairy cattle, when 75% water is recycled at the facility.“
+(c) „… lab-grown or "cultivated" meat's environmental impact is likely to be "orders of magnitude" higher than retail beef based on current and near-term production methods.“
+(c) „The study found that the global warming potential of lab-based meat using these purified media is four to 25 times greater than the average for retail beef.“
+(c) „Cultured meat's global warming potential could be between 80% lower to 26% above that of conventional beef production …“ (pri potravinárskych, nie farmaceutických surovinách)
+(c) Spang: „"Our findings suggest that cultured meat is not inherently better for the environment than conventional beef. It's not a panacea,"“
+(c) Risner: „"If companies are having to purify growth media to pharmaceutical levels, it uses more resources, which then increases global warming potential,"“
+Rozsah pre text: podľa predpokladov od menej ako 3 kg CO2e/kg (Sinke, optimistický 2030, obnoviteľná energia) cez 14 kg (Sinke, priemerný energetický mix) až po násobky hovädzieho (Risner, farmaceutická čistota médií). Pre porovnanie na kilogram (OWID, graf ghg-per-kg-poore, Poore & Nemecek 2018, globálny priemer, kg CO2e/kg produktu): hovädzie z mäsového stáda 99,48; hovädzie z dojného stáda 33,3; jahňacie 39,72; bravčové 12,31; hydina 9,87; tofu 3,16. Pozor: Sinke 2023 porovnáva s „ambicióznymi“ (najlepšími) farmami v r. 2030, nie s priemerom.
+URL: https://ourworldindata.org/grapher/ghg-per-kg-poore

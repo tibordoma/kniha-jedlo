@@ -1,0 +1,30 @@
+Zdravotné odporúčania – rastlinné nápoje a malé deti. Stiahnuté 2026-12-13.
+
+A) Healthy Eating Research (2019). Healthy Beverage Consumption in Early Childhood: Recommendations from Key National Health and Nutrition Organizations. Consensus Statement, September 2019. Durham, NC: Healthy Eating Research (Robert Wood Johnson Foundation). Expertný panel štyroch organizácií: Academy of Nutrition and Dietetics, American Academy of Pediatric Dentistry, American Academy of Pediatrics (AAP), American Heart Association.
+URL: https://healthyeatingresearch.org/wp-content/uploads/2019/09/HER-HealthyBeverage-ConsensusStatement.pdf
+Doslovne:
+„0-12 months: Plant milks/non-dairy beverages are not recommended.“
+„1-5 years (12-60 months): Plant milks/non-dairy beverages are not recommended for exclusive consumption in place of dairy milk (with the exception of soy milk); consume only when medically indicated or to meet specific dietary preferences.“
+„Plant-based milks are growing in popularity, but it is important to note that they are not nutritionally equivalent to cow’s milk. They have varying nutritional profiles based on their plant source and many often contain added sugars. With the exception of soy milk, the DGAs do not include these beverages as part of the dairy group because their overall nutritional content is not similar to dairy foods.“
+„Although plant milks may be fortified to attain similar nutrient levels as cow’s milk, it is not known whether the bioavailability of these added nutrients is comparable to that of their naturally-occurring counterparts in cow’s milk.“
+„For 0 to 12-month-olds, plant milks/non-dairy beverages should not be used as a substitute for breast milk or infant formula. Use of alternative beverages as a major component of the diet during this period has been associated with malnutrition.“
+„For children 1 to 5 years of age, plant milks may be useful for those with allergies or intolerances to cow’s milk. For those children, the choice to consume plant milk should be undertaken in consultation with a health care provider …“
+
+B) NHS (UK), „Drinks and cups for babies and young children“. Page last reviewed: 5 October 2022. URL: https://www.nhs.uk/baby/weaning-and-feeding/drinks-and-cups-for-babies-and-young-children/
+Doslovne:
+„You can give your child unsweetened calcium-fortified milk alternatives, such as soya, oat or almond drinks, from the age of 1 as part of a healthy balanced diet.“
+„Babies and young children under 5 years old should not be given rice drinks, because of the levels of arsenic in these products.“
+„Children under 5 years old should not have rice drinks as a substitute for breast milk, infant formula or cows' milk as they may contain too much arsenic.“
+„Rice tends to take up more arsenic than other grains, but this does not mean that your baby cannot eat rice.“
+„Do not worry if your child has already had rice drinks. There's no immediate risk to them, but it's best to switch to a different kind of milk.“
+
+C) Food Standards Agency (UK), „Arsenic in rice“, guidance, published 9 January 2018, last updated 23 November 2026. URL: https://www.gov.uk/government/publications/arsenic-in-rice/arsenic-in-rice
+Doslovne:
+„Rice tends to take up more arsenic from the environment than other cereal crops, depending on the variety of rice and how it’s grown. The arsenic in rice also tends to be a more toxic form. It has the potential to increase the risk of illnesses in humans, including cancer.“
+„Rice is often used to make a drink that can be used as a substitute for milk. To help reduce their exposure, young children aged under five years should not be given rice milk as a substitute for: breast milk; infant formula; cow’s milk. This is because, compared to other consumers, they tend to drink more milk and have a lower body weight.“
+„Children over five years old and adults can drink rice milk as part of their balanced diet.“
+(Pôvodné odporúčanie FSA je z roku 2009 – len podľa všeobecného povedomia, neoverené.)
+
+D) WHO (2023). WHO Guideline for complementary feeding of infants and young children 6–23 months of age. Geneva: WHO. ISBN 9789240081864. Plný text (iris.who.int, NCBI) za captchou – citované podľa súhrnu ENN Field Exchange 72 (11. 4. 2024), URL: https://ennonline.net/fex/72/who-guideline-for-complementary-feeding-of-infants-and-young-children
+Doslovne (podľa ENN): „for infants aged 6–11 months who are fed milks other than breastmilk, either milk formula or animal milk is appropriate.“ „For young children aged 12–23 months, animal milk should be used and follow-up formulas are not recommended.“
+Podľa výsledku vyhľadávača (neoverené v plnom texte): v poznámke panel uvádza, že našiel „insufficient evidence for children 12–23 months on full fat vs low-fat milk and on animal vs. plant milk and, therefore, decided not to make a recommendation on these questions“. → WHO rastlinné nápoje výslovne neodporúča ani nezakazuje; medzi odporúčanými možnosťami nie sú.

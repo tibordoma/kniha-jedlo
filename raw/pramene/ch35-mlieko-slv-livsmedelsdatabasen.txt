@@ -1,0 +1,9 @@
+Prameň: Livsmedelsverket (Švédsky úrad pre potraviny). Livsmedelsdatabasen, API v1.
+URL: https://dataportal.livsmedelsverket.se/livsmedel/api/v1/livsmedel/{nummer}/naringsvarden?sprak=1
+Stiahnuté: 2026-12-13. Hodnoty na 100 g. Len kontrola.
+907 Sojadryck (neobohatený): Energi 34 kcal; Protein 3.1 g; Fett 1.5 g; mättade 0.2 g; Kolhydrater tillgängliga 1.9 g; Kalcium 14 mg; Vit D 0.0; B12 0.0
+6902 Sojadryck osötad berikad: 33 kcal; Protein 3.4; Fett 1.3; mättade 0.2; Kolhydrater 1.7; Kalcium 150 mg; Vit D 0.75 µg; B12 0.33 µg
+6903 Mandeldryck osötad berikad: 15 kcal; Protein 0.0; Fett 1.2; mättade 0.1; Kolhydrater 1.0; Kalcium 150 mg; D 0.65; B12 0.3
+700 Havredryck fett 1,5% berikad: 48 kcal; Protein 1.0; Fett 1.5; mättade 0.2; Kolhydrater 7.1; Kalcium 125 mg; D 1.32; B12 0.38
+6904 Kokosnötdryck: 18 kcal; Protein 0.0; Fett 0.0 (!); Kolhydrater 4.4; Kalcium 150 mg; D 0.38; B12 0.26 – tuk 0,0 vyzerá podozrivo, nepoužité.
+Využitie: neobohatený sójový nápoj 14 mg Ca vs. obohatený 150 mg potvrdzuje Ciqual (12 vs. 98).

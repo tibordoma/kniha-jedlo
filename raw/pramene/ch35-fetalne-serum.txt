@@ -1,0 +1,18 @@
+Fetálne hovädzie sérum (FBS) a bezsérové médiá.
+(a) J. van der Valk a i., „Fetal Bovine Serum (FBS): Past – Present – Future“, ALTEX 35 (1), 2018, s. 99–118, doi:10.14573/altex.1705101 – abstrakt cez Europe PMC (plný text: altex.org vracia 403, NEČÍTANÝ).
+(b) en.wikipedia „Fetal bovine serum“ – čítané cez WebFetch (výťah nástroja, nie celý text); cituje Hawkes 2019, Brindley a i. 2012, van der Valk 2018.
+URL: https://en.wikipedia.org/wiki/Fetal_bovine_serum
+(c) en.wikipedia „Cultured meat“ (API extrakt, stiahnuté 2026-12-13), oddiel o kultivačnom médiu.
+(d) T. Messmer a i., „A serum-free media formulation for cultured meat production supports bovine satellite cell differentiation in the absence of serum starvation“, Nature Food 3, 2022, s. 74–85, doi:10.1038/s43016-021-00419-1 – NEČÍTANÉ (len údaje z vyhľadávania: financovala Mosa Meat, autori jej zamestnanci).
+(e) A. J. Stout a i., „Simple and effective serum-free medium for sustained expansion of bovine satellite cells for cell cultured meat“, Communications Biology 5, 2022 (Tufts, médium B8/Beefy-9) – NEČÍTANÉ.
+Čítané 2026-12-13.
+
+(a) „The supplementation of culture medium with fetal bovine serum (FBS, also referred to as "fetal calf serum") is still common practice in cell culture applications. Due to a number of disadvantages in terms of quality and reproducibility of in vitro data, animal welfare concerns, and in light of recent cases of fraudulent marketing, the search for alternatives and the development of serum-free medium formulations has gained global attention.“
+(a) „The whole process of obtaining blood from a living calf fetus to using the FBS produced from it for scientific purposes is de facto not yet legally regulated …“
+(b) Sérum sa získava z krvi plodu po zabití kravy: „The normal method of collection is cardiac puncture.“ Plod podľa Hawkesa (2019) „dies from the lack of oxygen by remaining in the protective environment of the uterus“ (najmenej 15 – 20 minút po smrti kravy).
+(b) Objem: Brindley a i. 2012 „about 600,000 liters are made annually“; van der Valk 2018: „800,000 liters“.
+(b) Prečo sa používa: „a rich source of growth and attachment factors“.
+(c) „Traditionally, it involves the use of fetal bovine serum (FBS) which is a blood product extracted from fetal cows. Besides the argument that its production is unethical, it also violates the notion that the cultured meat is produced independent of the use of animals. It is also the most costly constituent of cultured meat, priced at around $1000 per litre.“
+(c) „The current alternative is to generate each growth factor individually using recombinant protein production. In this process, the genes coding for the specific factor are integrated into bacteria which are then fermented. Due to the added complexity of this process, it is particularly expensive.“
+(c) „In January 2024, a study demonstrated that cow cells can produce their own growth factors and do not require the expensive recombinant growth factors or fetal bovine serum.“ (Tufts; prameň NEČÍTANÝ)
+Súvislosť so scénou: Postov burger 2013 rástol v médiu s fetálnym teľacím sérom – TIME 2013: „Post macerates the muscle cells in a broth that includes fetal-calf serum, obtained by slaughtering pregnant cows“; NPR/Agapakis: „supplemented with fetal bovine serum—literally the blood of unborn cows“ (pozri ch35-post-vice-time-2013.txt, ch35-post-npr-2013.txt). Singapur 2020 povolil kuracie bunky pestované s „very low level of bovine serum“ (ch35-singapur-good-meat.txt); v januári 2023 SFA povolila GOOD Meat bezsérové médium (en.wiki „Cultured meat“).

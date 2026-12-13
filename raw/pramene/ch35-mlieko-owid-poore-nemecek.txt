@@ -1,0 +1,23 @@
+Prameň A: Our World in Data, graf „Environmental footprints of dairy and plant-based milks“, dáta: Poore J., Nemecek T. (2018). Reducing food's environmental impacts through producers and consumers. Science 360(6392): 987–992. DOI 10.1126/science.aaq0216 – „processed by Our World in Data“.
+URL: https://ourworldindata.org/grapher/environmental-footprint-milks (CSV a metadata.json stiahnuté 2026-12-13)
+Podtitul grafu (doslovne): „Impacts are measured per liter of milk. These are based on a meta-analysis of food system impact studies across the supply chain which includes land use change, on-farm production, processing, transport, and packaging.“
+CSV (doslovne; Entity, Year, Land use [m² na liter], Greenhouse gas emissions [kg CO2eq na liter], Freshwater use [litre na liter], Eutrophication [g PO4eq na liter – OWID v metadátach píše raz „g PO43-eq“, raz „kg“; podľa veľkosti čísel ide o gramy]):
+  Almond milk,2013,0.49635932,0.7020774,371.45932,1.5029078
+  Dairy milk,2013,8.95,3.15,628.2,10.65
+  Oat milk,2013,0.76,0.9031262,48.24,1.622563
+  Rice milk,2013,0.336,1.1816592,269.808,4.6927047
+  Soy milk,2013,0.66,0.98,27.8,1.06
+Pozn.: rok 2013 je referenčný rok dát metaanalýzy. Kokosové, hrachové, konopné a kešu v dátach nie sú.
+
+Prameň B: Ritchie H. (2022). „Dairy vs. plant-based milk: what are the environmental impacts?“ Our World in Data, 19. 1. 2022. URL: https://ourworldindata.org/environmental-impact-milks (stiahnuté 2026-12-13)
+Doslovne:
+„Cow’s milk has significantly higher impacts than the plant-based alternatives across all metrics. It causes around three times as much greenhouse gas emissions; uses around ten times as much land; two to twenty times as much freshwater; and creates much higher levels of eutrophication.“
+„Which of the vegan milks is best? It really depends on the impact we care most about. Almond milk has lower greenhouse gas emissions and uses less land than soy, for example, but requires more water and results in higher eutrophication.“
+„All of the alternatives have a lower impact than dairy, but there is no clear winner on all metrics.“
+„A liter of dairy milk is not comparable to a liter of plant-based milk in terms of its nutritional profile.“
+„However, for certain demographics – especially young children, and those on lower incomes with poor dietary diversity – this might be an inappropriate switch.“
+„95% of Brazilian soy is used for animal feed.“ / „Globally, more than three-quarters of soy, by mass, is used for animal feed.“
+„Most of the soy consumed in Europe is produced in Europe.“
+O metaanalýze: „the authors looked at data across more than 38,000 commercial farms in 119 countries“.
+PDCAAS (pozn. 4): „Most animal proteins tend to score very highly on PDCAAS. Plant-based foods such as soy also score very highly.“
+Pozn.: veta „almond and cow’s milk both have around 120 milligrams per 100ml“ platí len pre obohatené mandľové (neobohatené ~12 mg, Ciqual 18107).

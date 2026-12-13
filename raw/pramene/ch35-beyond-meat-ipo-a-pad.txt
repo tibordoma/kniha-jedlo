@@ -1,0 +1,44 @@
+Beyond Meat – IPO 2019 a hospodárske výsledky 2017 – 2026.
+(a) The Associated Press, „The Latest: Beyond Meat shares close 163% higher“, 2. 5. 2019 (prevzaté KSL.com).
+URL: https://www.ksl.com/article/news/business/the-latest-beyond-meat-shares-close-163-higher/46543844
+(b) The Associated Press, „Beyond Meat stock more than doubles on first day of trading“, CBC News, 2. 5. 2019.
+URL: https://www.cbc.ca/news/business/beyond-meat-ipo-1.5120032
+(c) SEC EDGAR, XBRL údaje z výročných správ 10-K (Beyond Meat, Inc., CIK 1655210): NetIncomeLoss, RevenueFromContractWithCustomerExcludingAssessedTax, OperatingIncomeLoss, GainsLossesOnRestructuringOfDebt.
+URL: https://data.sec.gov/api/xbrl/companyconcept/CIK0001655210/us-gaap/NetIncomeLoss.json (a analogicky ďalšie); https://data.sec.gov/api/xbrl/companyfacts/CIK0001655210.json
+(d) 8-K, 4. 3. 2026 (Item 3.01, výzva Nasdaqu) a 8-K, 13. 8. 2026 (Items 3.03, 5.03, 8.01, spätné zlúčenie akcií) – čítané cez nástroj WebFetch (sec.gov priamo vracia 403 bez kontaktného e-mailu v User-Agente), citácie z výťahu nástroja; 10-K za 2025 podaný 9. 4. 2026 (po oneskorení – NT 10-K 16. 3. 2026).
+URL: https://www.sec.gov/Archives/edgar/data/1655210/000165521026000006/bynd-20260304.htm
+URL: https://www.sec.gov/Archives/edgar/data/1655210/000165521026000059/bynd-20260813.htm
+URL: https://www.sec.gov/Archives/edgar/data/1655210/000165521026000022/bynd-20251231.htm
+(e) en.wikipedia „Beyond Meat“ (API extrakt, stiahnuté 2026-12-13) – len pre pozadie (založenie 2009, licencia od profesorov Fu-hung Hsieha a Harolda Huffa z Univerzity v Missouri, prvý produkt kuracie stripy 2012 vo Whole Foods, Beyond Burger máj 2016; zloženie Beyond Burger IV z r. 2024 s avokádovým olejom; od 2026 značka „Beyond“).
+(f) Správy o „meme“ raste v októbri 2025 – len z vyhľadávania (Motley Fool, Fortune, Bloomberg Law), NEČÍTANÉ v plnom znení.
+Stiahnuté/čítané 2026-12-13.
+
+(a) „Investors gave a beefy welcome to Beyond Meat in its debut on the Nasdaq stock exchange Thursday. The fake meat company's share price jumped 163 percent to end the day at $65.75 per share.“
+(a) „The California-based purveyor of plant-based burgers and sausages is the first vegan "meat" maker to go public. The 10-year-old company has attracted celebrity investors but has never made an annual profit.“
+(a) Ethan Brown: „"We have the ambition to really be a large and sustainable global protein company," Brown told The Associated Press.“
+(a) „U.S. sales of plant-based meats jumped 42% between March 2016 and March 2019 to a total of $888 million while traditional meat sales rose only 1% to $85 billion, according to Nielsen.“
+(b) „Beyond Meat raised about $240 million US selling 9.6 million shares for $25 each … That values the company at about $1.5 billion US.“
+(b) „… investors quickly bid up the price of the shares to $72, almost three times the IPO pricing. The first trades came in at around $46 per share before rising steadily through the day. By the end of the day, the shares had closed at $65.75, up 163 per cent.“
+(b) „Still, Beyond Meat has never made an annual profit; it lost $30 million last year.“
+(b) „Brown says the fact that Beyond Meat uses only natural ingredients that haven't been genetically modified, and that it doesn't use soy, sets it apart from competitors. Its products are made from pea protein, canola oil, potato starch and other plant-based ingredients. Its burgers "bleed" with beet juice; its sausages are coloured with fruit juice.“
+(b) „Beyond Meat says a 26-week study last spring showed that 93 per cent of Kroger customers who bought its burgers also bought animal meat during the same period.“
+(b) „The lean beef burger has 160 calories, while a Beyond Meat burger has 270.“ … „Beyond Meat is working to reduce sodium …“
+(b) „Brown said Beyond Meat has a five-year goal of getting at least one product — most likely beef — to cost less than the animal version.“
+
+(c) Tržby a čistý výsledok (USD, kalendárny rok, podľa posledného 10-K, v ktorom sa rok uvádza):
+rok   tržby          čistý výsledok   prevádzkový výsledok
+2017   32 581 000     −30 384 000      −28 565 000
+2018   87 934 000     −29 886 000      −27 989 000
+2019  297 897 000     −12 443 000         −489 000
+2020  406 785 000     −52 752 000      −49 345 000
+2021  464 700 000    −182 105 000     −174 933 000
+2022  418 933 000    −366 137 000     −342 771 000
+2023  343 376 000    −338 144 000     −341 898 000
+2024  326 452 000    −160 278 000     −156 124 000
+2025  275 496 000    +219 024 000     −333 621 000
+Pozn.: čistý zisk 2025 je účtovný – „GainsLossesOnRestructuringOfDebt“ 2025 = 548 651 000 USD (výmena konvertibilných dlhopisov splatných 2027, dokončená 30. 10. 2025; podľa 10-K išlo o „troubled debt restructuring“, vymenených a zrušených 1 120 541 000 USD istiny). Prevádzková strata 2025 bola 333,6 mil. USD. Tržby klesajú od vrcholu 2021 (464,7 mil.) každý rok.
+(c/10-K 2025, cez WebFetch) Firma píše o „ongoing and persistent declines in demand in the plant-based meat category and for our products“ a „prolonged weakness in the plant-based meat category“. Výraz „going concern“ som v prečítaných častiach nenašiel (nečítané celé).
+(d) 8-K 4. 3. 2026: Nasdaq poslal „deficiency letter“, lebo „the closing bid price for the Company's common stock has been below the minimum $1.00 per share“ 30 obchodných dní po sebe; lehota do 31. 8. 2026.
+(d) 8-K 13. 8. 2026: spätné zlúčenie akcií v pomere 1 : 30, účinné 13. 8. 2026 o 23.59 (ET), obchodovanie po zlúčení od 14. 8. 2026 na Nasdaq Global Select Market; cieľ „to help the Company regain compliance with the minimum bid price requirement“.
+(f) Október 2025 (z vyhľadávania, neoverené v origináli): po výmene dlhu vzniklo 316,2 mil. nových akcií, cena klesla okolo 0,50 USD; potom „meme“ nákupy drobných investorov – vnútrodenný vrchol 7,69 USD 22. 10. 2025, 30. 10. 2025 zatváracia cena 1,65 USD.
+NEOVERENÉ: historické maximum akcie v júli 2019 (často uvádzané okolo 235 USD) – primárny prameň som nenašiel.
