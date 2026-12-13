@@ -1,0 +1,34 @@
+Kap. 32, kolo 2 (A16): Škótska vysočina počas hladu 1846 – 1856 – statkári, vysťahovanie, Highland and Island Emigration Society.
+Stiahnuté 2026-12-13 (curl s UA kniha-jedlo-research/1.0; Crossref API; LRB cez WebFetch). Doslovné výťahy.
+
+=== 1) T. M. Devine, „Climax of Clearance: Famine, Race and Compulsory Emigration“, Scottish Affairs 32 (4), 2023, s. 449 – 460, DOI 10.3366/scot.2023.0475 ===
+Zdroj: https://api.crossref.org/works/10.3366/scot.2023.0475 (abstrakt; plný text na euppublishing.com za platbou, HTTP 403).
+„This public lecture considers the impact of the 1840s European potato blight on Scotland. It focuses especially on the Highlands, where phytophthora infestans exposed the people of the region to acute life-threatening crisis. Throughout, comparisons and contrasts are drawn with the Great Irish Famine (an Gorta Mór) which has attracted much more scholarly and popular attention than the famine in Scotland. One key question is why did the Highlands not starve, unlike the appalling tragedy over the Irish Sea? Devine further describes how Highland famine triggered an unprecedented scale and intensity of ‘clearance’, forced removal of people from their traditional holdings, which emptied entire districts of their people. He concludes by querying whether the era of Clearance ended with the removal of forced mass eviction, or whether other strategies by the landed class served to compel Highlanders to leave.“
+
+=== 2) Ian Jack, „A Country Emptied“, London Review of Books 41 (5), 7. 3. 2019 – recenzia knihy T. M. Devine, The Scottish Clearances: A History of the Dispossessed 1600–1900 (2018) ===
+https://www.lrb.co.uk/v41/n05/ian-jack/a-country-emptied (výťahy cez WebFetch, citácie podľa nástroja; slúži ako doplnok, v texte sa necituje doslova)
+- Devine nazýva hlad a zbedačenie „the greatest human crisis in the modern history of Gaeldom“.
+- Po hlade nasledoval „the programme of expulsions and compulsory migration that came next“, keď „the sick and the destitute showed neither the willingness to leave nor the means to pay rent“.
+- „The fall in population numbers between the censuses of 1841 and 1861 was unprecedented“, „mainly caused by emigration“; „Overall, the decline averaged around 30 per cent.“
+- Matheson (Lewis) dal „more than 2300 men, women and children the choice between staying on Lewis and starving“ alebo lodiam do Kanady.
+- Trevelyan „co-founded and chaired the Highland and Island Emigration society“, ktorá „helped five thousand people to move to Australia“.
+- Devine o „extreme and often callous nature“ týchto vysťahovaní.
+
+=== 3) Wikipedia, „Highland Potato Famine“ (https://en.wikipedia.org/w/index.php?title=Highland_Potato_Famine&action=raw) ===
+- Úvod: „Highland landlords organised and paid for the emigration of more than 16,000 of their tenants and a significant but unknown number paid for their own passage. Evidence suggests that the majority of Highlanders who permanently left the famine-struck regions emigrated, rather than moving to other parts of Scotland.“ [Devine 1995, The Great Highland Famine, s. 197–210]
+- „Crops failed in about three-quarters of the crofting region, putting a population of about 200,000 at risk“ [Devine, The Scottish Nation 2012, s. 415]
+- „The government's first action was to ensure that Highland landlord met their responsibilities to provide famine relief to their tenants. Landlord response varied.“ … (Sutherland, Matheson pomáhali; Gordon of Cluny nie) [Devine 1995, s. 87–93]
+- „Most landlords worked to lessen the effects of the famine on their crofting tenants: forgoing rent, donating to the relief committees … However, as it became apparent that crofting at current population levels had long-term problems, they feared that the government would impose some system of permanent relief charged against their estates … They instead sought to solve or remove the problems by inducing their poorer tenants to migrate to the Lowlands, or emigrate overseas.“ [časť bez citácie]
+- „The crofting areas lost about a third of their population between the early 1840s and the late 1850s; [Devine 2012, s. 469] losses were higher in the Hebrides and remoter areas … Some landlords contributed towards "assisted" emigration (under which over 16,000 crofters were shipped overseas to Canada and Australia), others encouraged their tenants to move by taking a harder line on rent arrears … But – since crofters had no security of tenure – landlords could simply evict their superfluous tenants.“ [Devine 2012] „Pine Coffin became alarmed by the extent of evictions in 1848-9“ [Devine 2012, s. 426]
+- Lewis (Matheson): „Some people say it was voluntary. But there was a great deal of forcing …“ [svedok v 80. rokoch, Devine 2018, s. 321–322]
+- „This led to the creation by January 1852 of the Highland and Island Emigration Society by Trevelyan and McNeill.“
+
+=== 4) Wikipedia, „Highland and Island Emigration Society“ (https://en.wikipedia.org/w/index.php?title=Highland_and_Island_Emigration_Society&action=raw) ===
+- „Between 1852 and 1857, it assisted the passage of around 5,000 emigrants from Scotland to Australia. The Society's work was both praised for providing a solution to the famine in Scotland, and criticised for providing landlords with an easy mechanism for the Highland Clearances.“
+- „Despite having the appearance of an independent philanthropic organisation, the Society has been labelled a quasi-governmental organisation by historian Tom Devine. Evidence cited … the Emigration Advances Act 1851 … which provided loans to landlords to pay their share of emigration costs“
+- Pravidlo spoločnosti: „The owners or trustees of the properties from which the emigrants depart will be expected to pay one-third of the sum disbursed on account of the emigrants by the Society.“
+- „Between 1852 and 1857, 29 ships carried 963 families sponsored by the Society, comprising around 5,000 emigrants.“
+- „The Society's emigration scheme was sometimes exploited by landlords, leading to some of the notorious forced evictions …“ (Donald Ross, Real Scottish Grievances, 1854)
+
+=== Poznámka k číslam ===
+Číslo „vyše 16 000“ (podľa raw ch32-ograda-vanhaute-paping-2006-europa.txt z en.wiki „European potato failure“: „vyše 16 500“) sú vysťahovalci, ktorým vysťahovanie zorganizovali a zaplatili statkári (Devine 1995, s. 197–210) – NIE ľudia vysťahovaní cez Highland and Island Emigration Society. Spoločnosť vysťahovala asi 5000 ľudí do Austrálie (1852 – 1857). V texte preto „vyše šestnásťtisíc“ ako vysťahovanie platené statkármi a spoločnosť ako jeden z kanálov.

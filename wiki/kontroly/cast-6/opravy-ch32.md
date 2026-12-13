@@ -104,3 +104,37 @@ Spolu 45 opráv.
 
 - Raw: `raw/pramene/ch32-genocida-dohovor-trevelyan-vytahy.txt`.
 - Bib: `genocide-convention-wiki` (`@misc`, Wikipedia, „Genocide Convention“, 2026) v `/tmp/claude-0/s/969253563341/scratchpad/cast6/bib-ch32.bib`; kľúč v `literatura.bib` nekoliduje.
+
+## Kolo 2 (rozhodnutia autora)
+
+Upravený len `typst/kapitoly/ch32.typ`. Pred prácou prečítané: CLAUDE.md, `wiki/rozhodnutia.md`, `jazyk.md`, `hlas.md`, tento protokol a celá kapitola. Testovací preklad `/tmp/claude-0/s/969253563341/scratchpad/cast6/kolo2-ch32/` (obal s `counter(heading).update(31)`, literatura.bib + `kolo2-bib-ch32.bib`) prešiel bez chýb, len s varovaním o matematickom písme.
+
+Číslovanie: body A1 – A7 vyššie sú body tohto protokolu; autor rozhodoval o bodoch súhrnnej správy `wiki/kontroly/cast-6.md`. Zodpovedajú si: A15 = A1 tu, A16 = A2 tu, A3 = A3 tu, Haberovo zlato = A4 tu, A17 = A5 tu, A1 (pravidlo) = A6 tu, A18 = A7 tu.
+
+**A1 (aktuálne správy bez presného dňa).** Jediná taká správa v kapitole je Duslo v časti Dusík v nás: „V marci 2026 ju podnik obmedzil na technologické minimum…“ → „Na jar 2026 ju podnik obmedzil na technologické minimum…“. Burzové správy v kapitole nie sú. Stéla v Dahleme „od roku 2024“ nie je správa, ostala.
+
+**A3 (Na cestách nie ako katalóg).** Zo šiestich miest ostali štyri, každé s vetou, prečo tam ísť, a s väzbou na príbeh kapitoly; rámček ostal jedným odsekom ako v ostatných kapitolách. Vypustené: Grosse Île (je v texte podkapitoly Veľký hlad, aj s počtom pochovaných) s údajom o lodi z Berthier-sur-Mer, a pole Broadbalk (rozpovedané v podkapitole o guáne). Ostali:
+- Skibbereen: doplnené „sa dá prejsť krajom, z ktorého písal Cummins a ktorý kreslil Mahony“ a čo expozícia ukazuje (polievková kuchyňa, chudobinec, vysťahovanie, odchod za more – raw `ch32-na-cestach-miesta.txt`, bod 1); Abbeystrowry ostalo.
+- Strokestown Park: doplnené, že grófstvo Roscommon prišlo medzi sčítaniami 1841 a 1851 o najväčšiu časť obyvateľov (mapa 32, −32 %) a že múzeum „ukazuje hlad z oboch strán naraz“ (statkár a nájomcovia); National Famine Way ostala, „165~kilometrov“ s nezlomiteľnou medzerou.
+- Humberstone a Santa Laura: text o UNESCO ostal; doplnené „Robotníci ich opustili v roku 1960 a v mestečku dodnes stojí divadlo, kostol aj podnikový obchod. Je to pomník obchodu, ktorý po roku 1929 dorazila syntéza amoniaku zo vzduchu“ (raw `ch32-liadok-atacama-vojna-vytahy.txt`, en.wiki Humberstone: opustené 1960, divadlo, kostol, pulpería; „The economic model collapsed during the Great Depression of 1929 due to the development of ammonia synthesis“).
+- Dahlem: stéla Clary Immerwahrovej ostala, doplnené „Kto príde za Haberom, stretne tu aj chemičku, ktorej meno jeho sláva dlho zatieňovala.“
+Otváracie hodiny v rámčeku neboli ani nie sú.
+
+**A15 (genocída).** Znenie doplnku ostáva, nič sa nemenilo.
+
+**A16 (Škótska vysočina, nový prameň).** Za vetu „Statkári, bohatší z chovu oviec, ich kŕmili, dávali im prácu a odpúšťali nájom.“ doplnené tri vety:
+„Ten istý Devine však pripomína aj druhú stranu: keď sa pleseň vracala rok čo rok, hlad na vysočine spustil vyháňanie z pôdy v takom rozsahu, aký tam dovtedy nepoznali, a vyľudnil celé kraje @devine2023-climax. Vyše šestnásťtisíc nájomcov poslali statkári za more na svoje náklady, niekedy aj s pomocou spoločnosti, ktorú v roku 1852 spoluzaložil Trevelyan a ktorá od nich žiadala tretinu ceny plavby. Kraje drobných nájomcov prišli do konca päťdesiatych rokov asi o tretinu obyvateľov @highland-famine-wiki @hies-wiki.“
+Tabuľka 32.1, riadok Škótska vysočina, stĺpec Čo robili úrady: „statkári kŕmili, dávali prácu a odpúšťali nájom“ → „…; neskôr vyháňali a vyše 16~000 ľudí poslali za more @highland-famine-wiki“.
+Pramene (nový raw `raw/pramene/ch32-kolo2-vysocina-devine.txt`): T. M. Devine, „Climax of Clearance: Famine, Race and Compulsory Emigration“, *Scottish Affairs* 32/4 (2023), s. 449 – 460 – abstrakt cez Crossref („Highland famine triggered an unprecedented scale and intensity of ‘clearance’ … which emptied entire districts of their people“); en.wiki „Highland Potato Famine“ (landlords „organised and paid for the emigration of more than 16,000 of their tenants“, s odkazom na Devine 1995, *The Great Highland Famine*, s. 197 – 210; úbytok asi tretiny obyvateľov kraja crofterov, Devine 2012, s. 469); en.wiki „Highland and Island Emigration Society“ (založená 1852 Trevelyanom a McNeillom, statkári platili tretinu, asi 5000 vysťahovalcov do Austrálie 1852 – 1857, kritika ako nástroj vyháňania); doplnkovo recenzia Iana Jacka na Devinovu knihu *The Scottish Clearances* (LRB 41/5, 2019).
+Nepodarilo sa / pozor:
+- Devinovu knihu z roku 1988 ani plný text článku z roku 2023 som v rukách nemal (článok je za platbou, HTTP 403); číslo 16 000 je z Wikipédie s odkazom na Devina 1995 (reedícia knihy z 1988). Pred tlačou by bolo dobré overiť ho v knihe (s. 197 – 210).
+- Zadanie hovorilo o „asi 16 500 ľuďoch cez spoločnosť“. Podľa prameňov to tak nie je: vyše 16 000 (v en.wiki „European potato failure“ 16 500) je vysťahovanie, ktoré zorganizovali a zaplatili statkári celkovo; samotná Highland and Island Emigration Society vysťahovala asi 5000 ľudí. Text preto spoločnosť uvádza len ako pomocníka („niekedy aj s pomocou“) a číslo pripisuje statkárom; zvolené „vyše šestnásťtisíc“, ktoré pokrýva obe verzie čísla.
+- Zhrnutie („*Belgicko* a~*škótska vysočina* ukázali, že sa dalo konať inak“) a veta „vedľa Belgicka a škótskej vysočiny vidno, že sa dalo voliť inak“ ostali – týkajú sa toho, že sa na vysočine nehladovalo k smrti, a to platí aj po doplnku.
+
+**A17 (veličiny v Ako to funguje).** Nechané, nič sa nemenilo.
+
+**A18 (graf 32.7).** Nechaný, nič sa nemenilo.
+
+**Haberovo zlato z mora (A4 tu).** Nechané podľa autora.
+
+Nové bib kľúče (v `/tmp/claude-0/s/969253563341/scratchpad/cast6/kolo2-bib-ch32.bib`, s `literatura.bib` nekolidujú, treba ich doplniť): `devine2023-climax`, `highland-famine-wiki`, `hies-wiki`.
