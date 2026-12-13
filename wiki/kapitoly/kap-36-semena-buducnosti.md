@@ -31,7 +31,7 @@ banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 
 ## Stav po napísaní (2026-12-13)
 - Rozsah: asi 7 400 slov bežného textu + scéna asi 400; v knihe 20 strán (s. 453 – 472).
-- Podkapitoly (6): Lovec semien: Nikolaj Vavilov a centrá pôvodu plodín · Banka v obliehanom meste: čo je doložené a čo legenda · Pšenica pre Mexiko: Borlaug a zelená revolúcia · Cena úrody: voda Pandžábu a spor o zelenú revolúciu · Trezor v permafroste: Svalbard, Halab a semená na Mesiaci · Tanier zajtrajška: podnebie, staré odrody a nové šľachtenie.
+- Podkapitoly (6): Lovec semien: Nikolaj Vavilov a centrá pôvodu plodín · Banka v obliehanom meste: strážcovia semien v Leningrade · Pšenica pre Mexiko: Borlaug a zelená revolúcia · Cena úrody: voda Pandžábu a spor o zelenú revolúciu · Trezor v permafroste: Svalbard, Halab a Kew · Tanier zajtrajška: podnebie, staré odrody a nové šľachtenie.
 - Scéna: VIR v zime 1941 – 1942 (inovať, preglejka, potkany, zväzované škatule, pečate, 125 g chleba), smrť D. S. Ivanova 9. 1. 1942.
 - Rámčeky: Ako to funguje (Rht, giberelín, zberový index, sd1 v IR8), Z prameňa (Borlaug, Oslo 1970), Mýtus (miliarda životov – reťaz Easterbrook 1997 → zákon 2006 → Stone 2019), U nás (Génová banka SR Piešťany, Svalbard 2019, Slovenská 777, Malý Šariš a mak), Na cestách (VIR, Svalbard, Wakehurst, Brno), Na zamyslenie (nový tvar: úloha na výpočet – 10 t zrna, 18 strážcov, 125 g), Zhrnutie.
 - Obrázky: 36-01 AI Leningrad, 36-02 mapa centier 1935, 36-03 graf výnosov pšenice 1961 – 2024, 36-04 schéma polozakrpatenej pšenice, 36-05 Vavilov 1933 (LoC), 36-06 Svalbard (Miksu, CC BY-SA 3.0).
