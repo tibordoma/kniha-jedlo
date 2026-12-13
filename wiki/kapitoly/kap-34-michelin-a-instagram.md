@@ -1,7 +1,7 @@
 # Kapitola 34: Michelin a Instagram: jedlo ako cieľ cesty
 
 - Časť: VI. Stôl moderného sveta
-- Stav: plán schválený (2026-12-13), rešerš
+- Stav: napísaná (2026-12-13), odoslaná autorovi; nezávislá kontrola (časť VI) ešte neprebehla
 - Súbor: `typst/kapitoly/ch34.typ`
 - Predchádzajúca: [[kapitoly/kap-33-gulas-kari-a-pizza]] · Nasledujúca: [[kapitoly/kap-35-maso-bez-zvierata]]
 
@@ -29,3 +29,15 @@ od prvej reštaurácie cez sprievodcu, ktorý mal pneumatikárom predávať cest
 
 ## Otvorené otázky
 —
+
+## Stav po napísaní (2026-12-13)
+- Rozsah: asi 5800 slov bežného textu, s rámčekmi asi 8000; v knihe 17 strán.
+- Podkapitoly (6): Polievka, ktorá posilní: zrod reštaurácie v Paríži · Pneumatiky a hviezdy: sprievodca Michelin · Kuchár ako hviezda: nová kuchyňa a cena slávy · Najesť sa na konci sveta: elBulli, Noma a gastroturistika · Najprv fotí telefón: Instagram a hodnotenia hostí · Keď turisti zjedia trh: Boqueria a preplnené mestá.
+- Scéna: posledný deň elBulli 30. 7. 2011 (len doložené; „hostia fotia skôr, ako jedia“ nedoložené – nie je v texte).
+- Opravy plánu podľa rešerše: Michelin 1900 „Cet ouvrage paraît avec le siècle…“; hviezdičky 1900 pri hoteloch podľa ceny, hviezda za kuchyňu 1926; Boulanger – reťaz mýtu 1782 → 1881 → 1938; „kuchári šľachty po revolúcii“ Grimodov mýtus; Gault & Millau 1973 – opisné body + jedenáste prikázanie; Loiseau bez spôsobu smrti; zelená hviezda zrušená 2026; cronut vynechaný (nedoložená súvislosť s Instagramom); Slovensko bez Michelinu, Gault&Millau SK až 2025.
+- Rámčeky: Mýtus (Boulanger), Z prameňa (úvod Michelin 1900), U nás (cenové skupiny, Slovensko a sprievodcovia), Na cestách, Na zamyslenie (hostka v Dulwichi zdvihne telefón a fotku neurobí), Zhrnutie.
+- Hlas: nevieme – počet žiadostí o elBulli; detektív – The Shed at Dulwich; spor – hviezdy pre hostí alebo tyrania (stanovisko).
+- Obrázky: 34-01 AI (elBulli), 34-02 obálka Michelin 1900, 34-03 Bibendum (O'Galop 1898), 34-04 Grimodova porota (1805/1806), 34-05 graf trojhviezdičkových reštaurácií podľa krajín 2026.
+- Most dnu: kap. 33 končí syntézou; odsek za scénou nadväzuje na jedlo, ktoré cestovalo k ľuďom (13, 24, 31, 33). Most von: obraz Diderota pri stolíku v hodinu, akú si zvolil; bez prezradenia kap. 35.
+- Na overenie pred tlačou: elBulli1846 (sezóna 2027), Noma po marci 2026, hviezdy Collonges a Saulieu, Bib Gourmand pre SKÔ; Morgan Poor – v texte bez prechýlenia (pohlavie neoverené).
+- Protokol: [[kontroly/kap-34-pisanie]]. Pramene: [[pramene/restauracia-michelin]], [[pramene/gastroturistika-instagram]], [[pramene/restauracie-u-nas]].
