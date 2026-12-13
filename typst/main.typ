@@ -145,18 +145,18 @@
 #include "kapitoly/ch15.typ"  // 15. Bagdad, cukor a alembik: kuchyňa kalifov
 
 #part[Stoly starého sveta]
-#include "kapitoly/ch16.typ"
-#include "kapitoly/ch17.typ"
-#include "kapitoly/ch18.typ"
-#include "kapitoly/ch19.typ"
-#include "kapitoly/ch20.typ"
-#include "kapitoly/ch21.typ"
+#include "kapitoly/ch16.typ"  // 16. Chlieb, chmeľ a pôst: stredná Európa
+#include "kapitoly/ch17.typ"  // 17. Sleď a treska: more ako pôstna špajza
+#include "kapitoly/ch18.typ"  // 18. Čaj v Číne: od lieku po čaj za kone
+#include "kapitoly/ch19.typ"  // 19. Sója, pleseň a saké: kvasená Ázia
+#include "kapitoly/ch20.typ"  // 20. Japonský stôl: zákaz mäsa, dáši a umami
+#include "kapitoly/ch21.typ"  // 21. Prsty, paličky a vidlička: ako sa jedlo dostane do úst
 #include "kapitoly/ch22.typ"  // 22. Pilaf a šerbet: Istanbul a Isfahán
 #include "kapitoly/ch23.typ"  // 23. Káva: z Etiópie a Jemenu do kaviarní
 
 #part[Výmena svetov]
 #include "kapitoly/ch24.typ"  // 24. Muškátový oriešok: Banda a VOC
-#include "kapitoly/ch25.typ"  // 25. Kolumbovská výmena
+#include "kapitoly/ch25.typ"  // 25. Kolumbovská výmena: čo sa plavilo cez Atlantik
 #include "kapitoly/ch26.typ"  // 26. Čili dobýva svet: Sečuán, kimči, kari, paprika
 #include "kapitoly/ch27.typ"  // 27. Cukor a rum: sladkosť z plantáží otrokov
 #include "kapitoly/ch28.typ"  // 28. Kakao a čokoláda: od nápoja Mayov k tabuľke
@@ -186,13 +186,28 @@
   show regex("\\.? ?technical report\\."): "."   // aj pri zázname s url (bez bodky za názvom)
   show regex(" ?Online\\. "): ""      // webové zdroje jednotne len s adresou
   show "Available from: ": ""
+  show "Accessed": "citované"
+  show "[no date]": "[b. r.]"
   show regex("\bVol\."): "Roč."
   show regex("\bno\."): "č."
   show regex("\bp\."): "s."
   // adresy URL a DOI: pri zalomení za spojovníkom sa v slovenčine spojovník
   // opakuje na novom riadku, čo by adresu pokazilo
-  show link: set text(lang: "en")
+  show link: it => { set text(lang: "en"); it; " " }
   show regex("(https?://|doi:)\S+"): set text(lang: "en")
+  // nesklonené dátumy (31 marec 2017, 13 december 2026) → 31. marca 2017;
+  // pravidlo musí byť posledné, aby text nerozdelili iné pravidlá
+  show regex("\d{1,2}[\s\u{00A0}](január|február|marec|apríl|máj|jún|júl|august|september|október|november|december|january|february|march|april|may|june|july|october)"): it => {
+    let m = it.text.match(regex("(\d{1,2})[\s\u{00A0}](\S+)"))
+    let gen = (
+      "január": "januára", "február": "februára", "marec": "marca", "apríl": "apríla",
+      "máj": "mája", "jún": "júna", "júl": "júla", "august": "augusta", "september": "septembra",
+      "október": "októbra", "november": "novembra", "december": "decembra",
+      "january": "januára", "february": "februára", "march": "marca", "april": "apríla",
+      "may": "mája", "june": "júna", "july": "júla", "october": "októbra",
+    )
+    m.captures.at(0) + ".\u{00A0}" + gen.at(m.captures.at(1))
+  }
   it
 }
 #bibliography(

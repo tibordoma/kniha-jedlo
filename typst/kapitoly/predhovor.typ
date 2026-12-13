@@ -14,7 +14,7 @@ Dejiny, ako ich poznáme zo školy, sa o jedle zmieňujú len mimochodom: pri ne
 
 Kniha ide zhruba chronologicky. Jej tridsaťšesť kapitol tvorí šesť častí. Prvá rozpráva, ako ľudia na rôznych miestach sveta nezávisle prišli k ohňu, poľu a stádu. Druhá sleduje chlieb, pivo a víno prvých miest a ríš, tretia cesty vône, po ktorých sa soľ, kadidlo a korenie dostávali cez púšte a oceány. Štvrtá sa zastaví pri stoloch starého sveta od strednej Európy po Japonsko, aj pri otázke, či sa jedlo do úst nesie prstami, paličkami alebo vidličkou, piata pri výmene svetov, ktorá sa začala Kolumbovou plavbou, a šiesta pri stole moderného sveta, od ginu a konzervy cez umelé hnojivá a národné jedlá po mäso z bioreaktora a banky semien. Kniha sa končí epilógom pri nedeľnom obede. Väčšina kapitol stojí na jednej plodine alebo nápoji, na jednom mieste a v jednom období.
 
-Ázia a Blízky východ nie sú odsunuté na okraj. Ryža, čaj, sója, saké, pilaf aj káva majú vlastné kapitoly a k nim sa dostaneme presne vtedy, keď sa v Európe deje niečo iné. Celou knihou prechádza aj jedna niť, ktorá nemá vlastnú časť: alkohol. Od kvaseného nápoja z čínskej osady spred deviatich tisícročí cez pivo Mezopotámie, víno symposia a alembik arabských učencov až po rum, gin, slivovicu a prohibíciu.
+Ázia a Blízky východ nie sú odsunuté na okraj. Ryža, čaj, sója, saké, pilaf aj káva majú vlastné kapitoly alebo aspoň ich veľkú časť a k nim sa dostaneme presne vtedy, keď sa v Európe deje niečo iné. Celou knihou prechádza aj jedna niť, ktorá nemá vlastnú časť: alkohol. Od kvaseného nápoja z čínskej osady spred deviatich tisícročí cez pivo Mezopotámie, víno symposia a alembik arabských učencov až po rum, gin, slivovicu a prohibíciu.
 
 Tam, kde biológia a chémia vysvetľujú príbeh, kniha sa im nevyhýba. Prečo pečené vonia, prečo mnohí dospelí v Číne mlieko netrávia a prečo sa v Mexiku kukurica varí s vápnom, to sú otázky, ktoré patria k dejinám rovnako ako mená panovníkov. Pri vynálezoch, od žarnova po destilačný prístroj a chladiaci stroj, nájde čitateľ technickú schému, ktorá ukazuje, ako fungovali.
 
@@ -25,7 +25,7 @@ Kniha nie je odbornou monografiou a nesnaží sa povedať všetko. Chce vyrozpr�
 Každá kapitola sa začína krátkou scénou, skutočnou alebo takou, akú dovoľujú archeologické nálezy, ktorá do témy uvedie skôr, než príde súvislý výklad. Scény sú vysádzané kurzívou:
 
 #uvodna-scena[
-  V júli 1667 podpísali vyslanci Anglicka a Holandska v meste Breda mier. Holanďania si v ňom ponechali malý ostrov Run v ďalekom súostroví Banda, kde rástli muškátovníky, a Angličanom prenechali osadu na ostrove, ktorý sa volal Manhattan.
+  V júli 1667 podpísali vyslanci Anglicka a Holandska v meste Breda mier. Holanďania si v ňom ponechali malý ostrov Run v ďalekom súostroví Banda, kde rástli muškátovníky, a Angličania si ponechali osadu na ostrove, ktorý sa volal Manhattan.
 ]
 
 Výklad dopĺňajú farebné rámčeky. Nie sú v každej kapitole všetky, len tam, kde majú čo povedať:
@@ -66,7 +66,7 @@ Výklad dopĺňajú farebné rámčeky. Nie sú v každej kapitole všetky, len 
   Ako sa téma kapitoly dotýka Slovenska: od neandertálcov v Bojniciach cez prvých roľníkov pri Nitre až po bryndzu a halušky.
 ]
 
-Kapitoly o plodinách sa často začínajú botanickou tabuľou zo starej knihy o rastlinách a kartou plodiny, ktorá v niekoľkých riadkoch zhrnie, odkiaľ rastlina pochádza a čo z nej ľudia robia. Kapitolu uzatvárajú tri krátke rámčeky:
+Kapitoly o plodinách sa často začínajú botanickou tabuľou zo starej knihy o rastlinách a kartou plodiny, ktorá v niekoľkých riadkoch zhrnie, odkiaľ rastlina pochádza a čo z nej ľudia robia. Na konci kapitoly zvyčajne stoja tri krátke rámčeky:
 
 #na-cestach[
   Čo sa z danej témy dá vidieť a ochutnať dnes: múzeá, náleziská, trhy a miesta, ktoré stojí za to navštíviť, doma aj vo svete. Údaje v týchto rámčekoch platia k decembru 2026 a pred cestou ich treba overiť.
@@ -84,7 +84,7 @@ Mapy majú vlastné číslovanie a vlastný zoznam na konci knihy. Polohy nález
 
 == Mená, prepis a letopočty
 
-Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský čitateľ vyslovil čo najsprávnejšie. Čínske mená sú v slovenskej transkripcii (Jang-c'-ťiang, Liang-ču) a pri prvej zmienke dôležitého mena uvádzame v zátvorke aj pinyin, úradný prepis, pod ktorým ho čitateľ nájde na mapách a v cudzej literatúre. Japonské a arabské mená prepisujeme podľa slovenských zvyklostí (Džómon, Ibn Battúta), miestne mená z krajín, kde sa píše po francúzsky, ponechávame v pôvodnom tvare (Djenné-Djeno). Tam, kde sa v slovenčine ustálil vlastný tvar, má prednosť: Peking, Tokio, Bagdad. Latinské mená rastlín sú kurzívou a cudzie ženské priezviská prechyľujeme (Dolores Pipernová).
+Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský čitateľ vyslovil čo najsprávnejšie. Čínske mená sú v slovenskej transkripcii (Jang-c'-ťiang, Liang-ču) a pri prvej zmienke dôležitého mena uvádzame v zátvorke aj pchin-jin, úradný prepis, pod ktorým ho čitateľ nájde na mapách a v cudzej literatúre. Japonské a arabské mená prepisujeme podľa slovenských zvyklostí (Džómon, Ibn Battúta), miestne mená z krajín, kde sa píše po francúzsky, ponechávame v pôvodnom tvare (Djenné-Djeno). Tam, kde sa v slovenčine ustálil vlastný tvar, má prednosť: Peking, Tokio, Bagdad. Latinské mená rastlín sú kurzívou a cudzie ženské priezviská prechyľujeme (Dolores Pipernová); čínske, japonské a kórejské ženské mená však neprechyľujeme.
 
 Pri najstarších obdobiach udávame vek nálezov v rokoch pred dneškom („pred 10~000 rokmi“), pri mladších v letopočtoch s označením _pred~n.~l._ a~_n.~l._, pričom to druhé vynechávame všade, kde je z kontextu zrejmé. Rozdiel je približne dvetisíc rokov, takže „pred 11~500 rokmi“ a „okolo roku 9500 pred~n.~l.“ znamenajú to isté.
 
@@ -92,6 +92,6 @@ Kniha hovorí aj o tom, čo jedlo robí s ľudským telom, a niekedy aj o chorob
 
 == Ako kniha vznikla
 
-Text vznikal s pomocou nástrojov umelej inteligencie, ktoré pomáhali pri výbere tém, pri písaní aj pri kreslení máp a schém. Po dopísaní každej časti prešiel text nezávislou kontrolou zo siedmich strán: vecnou, jazykovou, logickou, kontrolou objektivity, čitateľskou, kontrolou máp a schém a redaktorskou. Fotografie pochádzajú prevažne z Wikimedia Commons a ich popis uvádza autora a licenciu. Ilustrácie, ktoré vytvorila umelá inteligencia, sú tak označené a ukazujú, ako to mohlo vyzerať, nie ako to naozaj vyzeralo.
+Text vznikal s pomocou nástrojov umelej inteligencie, ktoré pomáhali pri výbere tém, pri písaní aj pri kreslení máp a schém. Po dopísaní každej časti prešiel text nezávislou kontrolou zo siedmich strán: vecnou, jazykovou, logickou, kontrolou objektivity, čitateľskou, kontrolou máp a schém a redaktorskou. Fotografie pochádzajú prevažne z Wikimedia Commons a ich popis uvádza autora a licenciu; znenie licencií Creative Commons je na stránke creativecommons.org/licenses. Ilustrácie, ktoré vytvorila umelá inteligencia, sú tak označené a ukazujú, ako to mohlo vyzerať, nie ako to naozaj vyzeralo. Umelá inteligencia vytvorila aj ilustráciu na obálke.
 
 Dátumy, mená a čísla sa overovali v odbornej literatúre, no ani tak nemožno vylúčiť, že sa v knihe nájde nepresnosť. Pri dejinách jedla to platí dvojnásobne. Archeológia a genetika každý rok prinášajú nové nálezy a nejeden príbeh z tejto knihy sa o pár rokov bude rozprávať inak. Práve to je na nich to najzaujímavejšie.

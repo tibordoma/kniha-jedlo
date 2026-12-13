@@ -17,7 +17,7 @@
 
 #minitoc
 
-V tom istom čase, keď ženci na svahoch Karadže pomaly menili klasy jednozrnky, sa aj v údoliach veľkých čínskych riek ľudia učili pestovať tráviny, ktoré dovtedy len zbierali. Neboli to však pšenica a jačmeň. Na suchom severe, v krajine žltej hliny okolo Žltej rieky, to bolo proso, drobné zrno, ktoré znesie horúčavu aj sucho. Na vlhkom juhu, v močiaroch a jazerách okolo dolného toku Jang-c'-ťiangu, to bola ryža, ktorá rastie s koreňmi vo vode. Z týchto dvoch rastlín vyrástli dve rozdielne kuchyne, dva spôsoby obrábania pôdy a, ak veríme niektorým psychológom, aj dva spôsoby myslenia, ktoré sa v Číne udržali dodnes (mapa~@map:cina). Ryža sa napokon stala potravinou, ktorá dnes živí viac ako polovicu ľudstva.
+V tom istom čase, keď ženci na svahoch Karadže pomaly menili klasy jednozrnky, sa aj v údoliach veľkých čínskych riek ľudia učili pestovať tráviny, ktoré dovtedy len zbierali. Neboli to však pšenica a jačmeň. Na suchom severe, v krajine žltej hliny okolo Žltej rieky, to bolo proso, drobné zrno, ktoré znesie horúčavu aj sucho. Na vlhkom juhu, v močiaroch a jazerách okolo dolného toku Jang-c'-ťiangu (_Yangzi Jiang_), to bola ryža, ktorá rastie s koreňmi vo vode. Z týchto dvoch rastlín vyrástli dve rozdielne kuchyne, dva spôsoby obrábania pôdy a, ak veríme niektorým psychológom, aj dva spôsoby myslenia, ktoré sa v Číne udržali dodnes (mapa~@map:cina). Ryža sa napokon stala potravinou, ktorá dnes živí viac ako polovicu ľudstva.
 
 #botanicka-tabula(
   image("../obrazky/ch03/03-02-ryza-kohler.jpg"),
@@ -91,7 +91,7 @@ Ryža má jednu zvláštnosť, ktorá z nej urobila najdôležitejšiu obilninu 
   caption: [Ako funguje terasové mokré pole. Voda preteká z vyšších terás na nižšie, nepriepustná vrstva ju drží v poli. Vpravo prierez stonkou ryže: vzduchové kanáliky vedú kyslík z listov ku koreňom v bahne a tou istou cestou uniká z bahna metán],
 ) <fig:pole>
 
-Zaplavené polia majú aj svoju odvrátenú stránku, ktorú si ľudia uvedomili až nedávno. V bahne, kam sa nedostane kyslík, žijú mikroorganizmy, ktoré pri rozklade odumretých rastlín vyrábajú metán, plyn, ktorý zadržiava teplo v atmosfére oveľa silnejšie ako oxid uhličitý. Tými istými vzduchovými kanálikmi, ktorými ryža privádza kyslík ku koreňom, uniká metán z bahna do vzduchu. Ryžové polia sú dnes zodpovedné približne za desatinu až osminu všetkého metánu, ktorý vypúšťa ľudská činnosť. K tejto otázke sa vrátime na konci knihy, keď budeme uvažovať o tom, čo bude na tanieri zajtra.
+Zaplavené polia majú aj svoju odvrátenú stránku, ktorú si ľudia uvedomili až nedávno. V bahne, kam sa nedostane kyslík, žijú mikroorganizmy, ktoré pri rozklade odumretých rastlín vyrábajú metán, plyn, ktorý zadržiava teplo v atmosfére oveľa silnejšie ako oxid uhličitý. Tými istými vzduchovými kanálikmi, ktorými ryža privádza kyslík ku koreňom, uniká metán z bahna do vzduchu. Ryžové polia sú dnes zodpovedné približne za desatinu až osminu všetkého metánu, ktorý vypúšťa ľudská činnosť. K metánu z ryžových polí sa ešte vrátime, keď budeme porovnávať mlieko s nápojmi z rastlín, medzi nimi aj s ryžovým.
 
 #figure(
   image("../obrazky/ch03/03-04-terasy-chani.jpg", width: 100%),
@@ -118,7 +118,7 @@ Na severe medzitým pribudla nová plodina. Asi pred štyritisícpäťsto rokmi 
 Rozdiel medzi severom a juhom niektorých vedcov priviedol k odvážnej myšlienke. Americký psychológ Thomas Talhelm so spolupracovníkmi v roku 2014 porovnal vyše tisíc čínskych študentov z rôznych provincií v psychologických testoch @talhelm2014. Študenti z krajov, kde sa pestuje ryža, mysleli podľa jeho výsledkov viac vo vzťahoch a skupinách, kým študenti z pšeničných krajov rozmýšľali individualistickejšie. Talhelm to vysvetľoval tým, že mokré pole si vyžaduje spoluprácu celej dediny, lebo voda tečie z jedného poľa na druhé, kým pšenicu si každý sedliak obrobí sám. Tejto myšlienke sa hovorí ryžová teória. Mnohí iní vedci ju však kritizovali. Upozornili, že čínske provincie sa navzájom ovplyvňovali a nedajú sa porovnávať ako nezávislé pokusy, že iné údaje súvislosť nepotvrdili a že Talhelm do „pšeničných“ krajov zarátal aj kraje, kde sa pestuje kukurica. Ryžová teória teda zostáva sporná.
 
 #na-cestach[
-  *Ryžové terasy Cha-ni* v okrese Jüan-jang na juhu provincie Jün-nan patria k najkrajším poľnohospodárskym krajinám sveta, najmä v zime a na jar, keď sú zaplavené a odrážajú oblohu. Ruiny mesta *Liang-ču* pri Chang-čou (_Hangzhou_) majú archeologický park s múzeom a pri meste *Jü-jao* v provincii Če-ťiang je múzeum priamo na nálezisku Che-mu-tu s rekonštrukciou domov na koloch. Na hornom toku Žltej rieky v provincii Čching-chaj je archeologický park *La-ťia* s odkrytými domami zničenými zemetrasením.
+  *Ryžové terasy Cha-ni* v okrese Jüan-jang na juhu provincie Jün-nan patria k najkrajším poľnohospodárskym krajinám sveta, najmä v zime a na jar, keď sú zaplavené a odrážajú oblohu. Ruiny mesta *Liang-ču* pri Chang-čou majú archeologický park s múzeom a pri meste *Jü-jao* v provincii Če-ťiang je múzeum priamo na nálezisku Che-mu-tu s rekonštrukciou domov na koloch. Na hornom toku Žltej rieky v provincii Čching-chaj je archeologický park *La-ťia* s odkrytými domami zničenými zemetrasením.
 ]
 
 == Ryža pre polovicu ľudstva
