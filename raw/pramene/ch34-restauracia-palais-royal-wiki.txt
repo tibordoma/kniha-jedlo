@@ -1,0 +1,36 @@
+Výťahy z Wikipédie a slovníka k zrodu reštaurácie (stiahnuté 2026-12-13; wikitext cez action=raw). Terciárne pramene – na overenie a orientáciu, nie na citovanie v texte.
+
+=== fr.wikipedia „Restaurant“ ===
+- Slovo: „Dès le début du XVIe s., le terme de « restaurant » revêt une acception alimentaire pour désigner un « aliment reconstituant ». Au milieu du XVIIe s., le terme désigne plus spécifiquement un « bouillon restaurant fait de jus de viande concentré » puis, à partir du milieu du XVIIIe s., le lieu qui en assure la vente.“
+- „L'Almanach du Dauphin de 1777 évoque non pas Boulanger comme l'inventeur de restaurant moderne en 1765, mais Messieurs Roze (ou Roze de Chantoiseau) et Pontaillé, en 1766, locataires d'une partie de l'Hôtel d'Aligre, rue Saint-Honoré. Il semble que le premier établissement rue des Poulies n'étant pas situé dans un emplacement avantageux, il ait été transféré“.
+- Článok inak stále rozpráva mýtus (Boulanger, súd s traiteurmi, menu pred dverami) – príklad, ako mýtus prežíva.
+- „En 1782, Antoine Beauvilliers, cuisinier du prince de Condé et officier de bouche du comte de Provence, reprend la formule de Boulanger et ouvre, dans un cadre raffiné, La Grande Taverne de Londres, au 26 rue de Richelieu“.
+- Obraz: vražda poslanca Lepeletiera de Saint-Fargeau u restauratéra Févriera v Palais-Royal (20. 1. 1793) za to, že hlasoval za kráľovu smrť – reštaurácia ako miesto politiky.
+- 19. stor.: Palais-Royal vystriedali bulváry; Bouillons Duval (Alexandre Duval) – prvá lacná sieť (7 podnikov v Paríži v polovici storočia); brasserie.
+
+=== en.wikipedia „Restaurant“ ===
+- „In June 1786, the Provost of Paris issued a decree giving the new kind of eating establishment official status, authorising restaurateurs to receive clients and to offer them meals until eleven in the evening in winter and midnight in summer.“ (Fierro 1996, s. 1137)
+
+=== fr.wikipedia „Antoine Beauvilliers“ ===
+- Nar. 1754, zomrel v Paríži 31. 1. 1817 (Brillat-Savarin: smrť ohlásili noviny 1820 – nezhoda).
+- „Les renseignements à son sujet sont confus, sinon contradictoires.“ Podnik otvoril „soit en 1782, soit, plus vraisemblablement, en 1786, car à ce sujet, les sources divergent“; názov „Le Beauvilliers“ alebo „La Grande Taverne de Londres“; isté je len prvé miesto v galériách Palais-Royal (č. 142). Mayeur de Saint-Paul, Tableau du nouveau Palais Royal (1788), s. 72–73: „La Taverne angloise de Beauvilliers sous les arcades du Palais-Royal, à côté du petit spectacle des Ombres chinoises“.
+- 1795 prenasledovaný (rojalista), musel podnik opustiť; neskôr znova otvoril.
+- L'Art du cuisinier, 2 zv., Paris: Pilet, 1814–1816; na titulnej strane „actuellement restaurateur rue de Richelieu 26, à la Grande Taverne de Londres“.
+→ Pre text: „Beauvilliers otvoril v 80. rokoch 18. stor. (1782 alebo 1786)“; anglický názov ukazuje, že vzorom bola londýnska taverna (porovnaj aj Vacossin 1767 „sur le modèle de Londres“ a Grimod 1803 o anglomanii).
+
+=== fr.wikipedia „Le Grand Véfour“ ===
+- „Déjà en 1784, à l'emplacement du restaurant situé dans les jardins parisiens du Palais-Royal, est établi un café chic et à la mode, nommé le Café de Chartres.“ Za revolúcie hostia Danton, Marat, vojvoda Orleánsky.
+- „En 1820, à l'initiative de son nouveau propriétaire, Jean Véfour (1784-1841), né à Saint-Just-en-Bas (Loire), le café devient un restaurant somptueux ... son nom est changé en Véfour.“ Napoleon (tabuľka pri stole), Joséphine, Victor Hugo, George Sand atď.
+- 1944 Louis Vaudable (Maxim's); 1953–1983 Raymond Oliver tri hviezdy; Guy Martin 2000–2008 tri hviezdy; dnes dve (2016).
+- Galerie de Beaujolais, Palais-Royal – „Na cestách“: najstaršia dodnes fungujúca luxusná reštaurácia v Paríži na pôvodnom mieste (formulovať opatrne – „jedna z najstarších“).
+
+=== en.wikipedia „Alexandre Balthazar Laurent Grimod de La Reynière“ / fr.wikipedia ===
+- Nar. 20. 11. 1758 Paríž, †25. 12. 1837 Villiers-sur-Orge; syn generálneho nájomcu daní; divadelný kritik od 1777.
+- 1. 2. 1783 povestná „pohrebná“ večera: pozvánky v podobe smútočného oznámenia pre 17 hostí (mystifikácia).
+- Almanach „va connaître huit livraisons jusqu'en 1812. C'est l'ancêtre du guide gastronomique“. Člen Caveau moderne v Rocher de Cancale (otvorené 1804).
+- Narodil sa s deformovanými rukami (prezývka Maître Écrevisse – „rak“); nosil protézy (en.wiki – overiť, ak sa použije).
+
+=== CNRTL, etymológia „restaurant“, https://www.cnrtl.fr/etymologie/restaurant ===
+„1. 1521 « ce qui répare les forces, aliment ou remède fortifiant » (Marguerite d'Angoulême ds Briçonnet, Corresp., t. 1, p. 70); 2. 1803 « établissement de restaurateur » (Boiste). Part. prés. subst. de restaurer « redonner des forces par la nourriture », cf. l'a. prov. restaurant « boisson réconfortante » dès 1507 ds Pansier; d'apr. Littré qui cite Fournier, Paris démoli, introd., p. XXXIX, le premier restaurant aurait été ouvert par Boulanger en 1765.“
+= 1521 „čo obnovuje sily, posilňujúce jedlo alebo liek“; 1803 „podnik restauratéra“ (Boisteho slovník). Podstatné meno z prítomného príčastia slovesa restaurer „vrátiť silu jedlom“; staroprovensalské restaurant „posilňujúci nápoj“ už 1507. Podľa Littrého ... prvú reštauráciu vraj otvoril Boulanger v roku 1765.
+→ Mýtus prežíva aj v najväčšom francúzskom slovníku (cez Littrého a Fournierovu knihu Paris démoli, 1853).

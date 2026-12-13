@@ -1,0 +1,45 @@
+Hviezdy Michelin podľa krajín – výťahy z tlačových správ Michelin (korporátny web michelin.com, sekcia Publications / Products and services), stiahnuté 2026-12-13. Tabuľka: scratchpad k34/michelin-krajiny.csv. guide.michelin.com je pre skript neprístupný, takže sa nedalo použiť oficiálne vyhľadávanie „3 stars“ po celom svete.
+
+Francúzsko a Monako 2026 (ceremónia 16. 3. 2026), https://www.michelin.com/publications/produits-et-services/nouvelle-selection-guide-michelin-france-monaco-2026 :
+„... 668 tables Étoilées : 31 trois Étoiles, 84 deux Étoiles et 553 une Étoile, réparties à travers toute la France.“ Nový 3*: Les Morainières (Jongieux, Savoie; Michaël Arnoult). L'Ambroisie (Paríž) stratila tretiu hviezdu (podľa médií cez vyhľadávač). Ďalšie vydanie 2027 sa ohlási v Lyone (tlačová správa „the-michelin-guide-will-reveal-its-2027-france-monaco-selection-in-lyon“ – nečítaná).
+
+Tokio 2026 (26. 9. 2025), https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-tokyo-2026 :
+„The MICHELIN Guide Tokyo 2026 selection in numbers : Total 526 restaurants Three MICHELIN Stars : 12 restaurants - 1 newly added Two MICHELIN Stars : 26 restaurants - 3 newly added One MICHELIN Star : 122 restaurants - 14 newly added Bib Gourmand : 114 restaurants“. Nový 3*: Myojaku.
+
+Kjóto–Osaka 2026 (24. 4. 2026), https://www.michelin.com/en/publications/products-and-services/michelin-guide-kyoto-osaka-2026 :
+„A new Three MICHELIN Star restaurant rises in Kyoto, the first at this level in six years.“ (Miyamaso, Hisato Nakahigashi; 1* v r. 2010, 2* 2011, 3* 2026). „Even as we mark 100 years since the MICHELIN Stars were first introduced to highlight outstanding cuisine“. Súhrnné počty neuvedené.
+
+Španielsko a Andorra 2027 (2. 12. 2026), https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-spain-andorra-2027 :
+„Voro awarded three MICHELIN Stars ... Canyamel (Mallorca), which makes history as the first place on a Spanish island to boast a restaurant awarded three MICHELIN Stars. This recognition ... brings the number of restaurants with the highest distinction in the Guide to 17.“ „The recognition granted this year to EMi (Madrid), Vandelvira (Baeza) and Villa Retiro (Xerta) brings the number of restaurants honored in this category to 39.“ „With these 28 new MICHELIN Stars, the list of awarded restaurants keeps growing and now stands at 258 establishments in the Guide.“ (v odseku o 1*; 2026: 16/37/254 = 307 podľa vyhľadávača)
+
+Taliansko 2027 (13. 11. 2026, Piacenza, 72. vydanie), https://www.michelin.com/en/publications/products-and-services/michelin-guide-italy-2027 :
+„The 2027 Selection includes 382 Starred restaurants“; „13 restaurants in Italy that are 'worth a special journey' retain their Three MICHELIN Stars“; „bringing the total number of locales 'worth a detour' to 40“. (Taliansko 2026, 20. 11. 2025: 3* „rises to 15“, 394 podnikov s hviezdou – teda 2027 ubudli dva 3*.) „closes a year of celebrations marking 120 years of Michelin's presence in Italy.“
+
+Nemecko 2026 (24. 6. 2026), https://www.michelin.com/en/publications/products-and-services/michelin-guide-germany-2026 :
+„The 2026 selection comprises 12 three-star restaurants (including one new entry), 48 two-star restaurants (including four new entries) and 279 one-star restaurants (including 20 new entries).“ Nový 3*: L. A. Jordan, Deidesheim (Daniel Schimkowitsch).
+
+Veľká Británia a Írsko 2026 (10. 2. 2026), https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-great-britain-ireland-2026 :
+„A total of 1,210 restaurants – including 230 Starred ones“; „In this year's Guide, all 10 Three-Star establishments have maintained their distinction“; „In total, there are 28 Two-Star restaurants“; „a total of 192 One-MICHELIN-Star restaurants“.
+
+Hongkong a Macao 2026 (18. vyd., 25. 3. 2026), https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-hong-kong-macau-18th-edition :
+„7 Hong Kong Restaurants and 2 Macau Restaurants Retained Their Three MICHELIN Stars“ (8½ Otto e Mezzo – Bombana, Amber, Caprice, Forum, Sushi Shikon, Ta Vie, T'ang Court); „This brings the total number of Two MICHELIN Stars restaurants to 19, with 13 located in Hong Kong and 6 in Macau.“ „... a total of 70 restaurants awarded One MICHELIN Star, comprising 57 in Hong Kong and 13 in Macau.“
+
+Pevninská Čína: Peking 2027 (28. 10. 2026): „Chao Shang Chao (Chaoyang) and Xin Rong Ji (Xinyuan South Road) retain their prestigious Three MICHELIN Stars.“ Šanghaj–Ťiang-su–Če-ťiang 2026 (10. 4. 2026): „77 starred restaurants: one Three MICHELIN Star, 14 Two MICHELIN Stars, and 62 One MICHELIN Star“ (Tai'an Table). Čcheng-tu 2027 (Xin Rong Ji Chengdu ako 3* podľa Wikipédie – tlačová správa „michelin-guide-selection-2027-chengdu“ nečítaná, overiť).
+
+Švajčiarsko 2027 (4. 11. 2026), https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-switzerland : „Of the 133 starred restaurants in this year's selection, 106 have been awarded One Star, 22 Two Stars and 5 Three Stars.“
+
+Severské krajiny 2026 (Kodaň, 1. – 2. 6. 2026), https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-nordic-countries-2026-edition : „286 restaurants recommended in total, including: 6 Three-MICHELIN-Star restaurants (1 Promotion) 15 Two-MICHELIN-Star restaurants ... 78 One-MICHELIN-Star restaurants“. Nový 3*: Kadeau Copenhagen.
+
+Belgicko a Luxembursko 2026 (5. 5. 2026): „764 restaurants, including 139 with at least one Star“; „a total of 22 restaurants awarded two MICHELIN Stars“; 3*: Zilte (Antverpy), Boury (Roeselare).
+Holandsko 2026 (6. 10. 2026): „499 restaurants, including: 1 restaurant with three MICHELIN Stars; 20 restaurants with two MICHELIN Stars (2 new); 98 restaurants with one MICHELIN Star“. (De Librije, Zwolle)
+Rakúsko 2026 (24. 3. 2026): „a total of 101 Star restaurants - including 2 Three-Star restaurants, 19 Two-Star restaurants and 80 One-Star restaurants.“
+Taiwan 2026 (23. 7. 2026): „a total of 61 One, Two and Three-MICHELIN-Starred restaurants“; 3*: JL Studio (Taichung), Le Palais, Taïrroir (Tchaj-pej).
+Singapur 2025 (25. 7. 2025): „3 three MICHELIN Stars, 7 two MICHELIN Stars, 32 one MICHELIN Star“.
+Brazília 2026 (15. 4. 2026): „3 Stars: 2 restaurants (2 new additions) 2 Stars: 3 restaurants 1 Star: 19 restaurants“; Evvai a Tuju (São Paulo) „Brazil's first restaurants to earn Three MICHELIN Stars – a groundbreaking achievement not only for the country but for all of Latin America.“
+Thajsko 2027 (13. 11. 2026): „2 Three MICHELIN Stars, 10 Two MICHELIN Stars, 41 One MICHELIN Star“.
+Dubaj 2026 (7. 10. 2026): „2 restaurants with Three MICHELIN Stars 4 restaurants with Two MICHELIN Stars (1 promotion) 14 restaurants with One MICHELIN Star“.
+Soul 2025 (3. 3. 2025): „37 Starred restaurants with 1 Three MICHELIN Stars, 9 Two MICHELIN Stars, 27 One MICHELIN Star“ (Mingles).
+Slovinsko 2026 (16. 6. 2026): „74 restaurants, including one with Three MICHELIN Stars, one with Two MICHELIN Stars, eight with One MICHELIN Star“.
+USA: oficiálny celonárodný súčet som nenašiel (regionálne sprievodcovia: New York, Kalifornia, Chicago, Washington, Florida, Atlanta/American South, Texas, Colorado, Northeast, Southwest...). Kalifornia 2026 (26. 6. 2026): nové 3* Californios (San Francisco) a Enclos (Sonoma). Wikipédia (2026-12-13) uvádza 16 trojhviezdičkových v USA.
+
+Pre text: Francúzsko má stále najviac trojhviezdičkových reštaurácií (31), za ním Japonsko (asi 21, z toho Tokio 12), Španielsko (17) a USA (16). Hviezdami ako celkom (814 vo Francúzsku podľa nášho prepočtu) vedie Francúzsko; mesto s najviac hviezdami je dlhodobo Tokio (2026: 160 podnikov, 210 hviezd podľa prepočtu z tlačovej správy) – porovnaj Paríž (číslo pre Paríž 2026 som nehľadal).
