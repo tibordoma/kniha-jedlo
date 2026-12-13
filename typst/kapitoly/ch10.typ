@@ -19,6 +19,12 @@ Aulus Umbricius Scaurus bol skutočný človek a v Pompejách patril k najbohat�
 
 Ako mohla omáčka z rýb urobiť z niekoho boháča? Odpoveď je v tom, ako jedla Rímska ríša. Na jej stoloch od Británie po Egypt sa popri chlebe a kaši z obilia opakovali tri tekutiny, bez ktorých si zámožnejší Riman nevedel predstaviť kuchyňu: víno, ktoré už poznáme, olivový olej a rybacia omáčka garum. Všetky tri sa vyrábali len v niektorých krajoch a odtiaľ putovali po mori v hlinených amforách do celej ríše. Jedlo sa stalo tovarom, ktorý sa prevážal vo veľkom a na veľké vzdialenosti, a ríša, ktorá ho dokázala rozvážať, ho potrebovala rovnako ako svoje vojsko (mapa~@map:rim).
 
+#mapa(
+  image("../obrazky/ch10/10-04-mapa-rim.svg", width: 100%),
+  [Odkiaľ prichádzali do Ríma olej a garum a kade putovali na Dunaj. Šípky ukazujú hlavné smery obchodu, nie presné cesty. Natural Earth],
+  placement: auto,
+) <map:rim>
+
 == Strom na stáročia: olivovník
 
 Divý olivovník je tŕnistý ker alebo nízky strom s drobnými plodmi, ktorý rastie v krovinách okolo Stredozemného mora. Pestovaný olivovník sa od neho líši väčšími a mäsitejšími plodmi a tým, že sa nemnoží semenami, ale odrezkami a štepením, rovnako ako vinič. Kedy sa ho ľudia naučili pestovať, ukázali nedávno zuhoľnatené kúsky dreva z osady Tel Caf v Jordánskom údolí. Rozbor potvrdil, že je to drevo olivovníka staré asi sedemtisíc rokov, a to z kraja, kde divý olivovník nerastie @langgut2022. Niekto ho tam musel vysadiť a starať sa oň.
@@ -86,12 +92,6 @@ Olej z Baetiky prichádzal v guľatých amforách s krátkym hrdlom, do ktorých
 ) <fig:testaccio>
 
 Monte Testaccio je len to, čo ostalo na suchu. Na dne Stredozemného mora ležia stovky rímskych lodí, ktoré sa potopili aj s nákladom amfor. Jedna z najväčších, potopená v 1.~storočí pred~n.~l. pri polostrove Giens na juhu Francúzska, viezla asi šesťtisíc amfor vína. Zo všetkých týchto vrakov, črepov a nápisov sa dá vyčítať, že Rímska ríša vytvorila prvú veľkú sieť obchodu s potravinami v dejinách Európy. Hispánsky olej horel v lampách pri Dunaji, africké obilie sa pieklo v Ríme a garum z Pompejí sa lialo na jedlo v Galii.
-
-#mapa(
-  image("../obrazky/ch10/10-04-mapa-rim.svg", width: 100%),
-  [Odkiaľ prichádzali do Ríma olej a garum a kade putovali na Dunaj. Šípky ukazujú hlavné smery obchodu, nie presné cesty. Natural Earth],
-  placement: auto,
-) <map:rim>
 
 == Rím pri Dunaji
 

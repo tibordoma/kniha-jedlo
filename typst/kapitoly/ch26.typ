@@ -17,6 +17,12 @@ Korenie južných barbarov a japonská horčica: v dvoch menách sú dve cudzie 
 
 #minitoc
 
+#mapa(
+  image("../obrazky/ch26/26-03-mapa.svg", width: 100%),
+  [Ako čili obišlo svet. Letopočty sú najstaršie písomné zmienky, nie dátumy príchodu; pri Japonsku sú to dva tradované roky príchodu. Cesty do Indie a do Číny sú len pravdepodobné a historici sa o ne prú. Natural Earth],
+  placement: auto,
+) <map:cili>
+
 == Bobuľa, ktorá nechce byť zjedená: prečo čili páli
 
 O tom, že ľudia v Mezoamerike pestovali čili spolu s kukuricou, fazuľou a tekvicami, sme už hovorili. Rod _Capsicum_, do ktorého patria všetky papriky, sladké aj pálivé, pochádza z Južnej a Strednej Ameriky a ľudia v rôznych jej kútoch nezávisle od seba domestikovali až päť jeho druhov. Najväčšiu rozmanitosť pestovaných paprík majú trhy v Peru. Druh, ktorý dobyl svet, paprika ročná, však pochádza z Mexika. Ukazujú to štyri rôzne stopy – archeologické nálezy, rozšírenie divých rastlín, dedičný materiál aj najstaršie slová pre papriku v indiánskych jazykoch – a všetky vedú do stredovýchodného Mexika @kraft2014. Z tohto jediného druhu sú dnes sladké papriky na lečo, maďarská koreninová paprika, kórejské čili do kimči (_kimchi_) aj väčšina štipľavých paprík v obchodoch.
@@ -83,12 +89,6 @@ Do Číny prišlo čili podľa takmer všetkých kníh v roku 1591. Vtedy vydal 
 V roku 2020 si literárny historik Čcheng Ťie (_Cheng Jie_) z Nankingu dal námahu, ktorú pred ním nikto nevynaložil @cheng-jie2020. Porovnal vydania Kao Lienovej knihy a zistil, že v prvom, z roku 1591, heslo o čili nie je. Objavuje sa až v dotlači z rokov 1628 až 1644, kde ho niekto doplnil na miesto dvoch vypustených riadkov o kamélii, a opísal ho, aj s chybou, z inej knihy. Tou bol herbár _Čchün-fang pchu_ Wang Siang-ťina, úradníka zo Šan-tungu, ktorý ho dokončil v roku 1621: „Cudzie korenie […]. Biely kvet, plod ako ošúchaný štetec, farby červenej, sviežej a peknej na pohľad, chuť veľmi pálivá. Seje sa semenom.“ Najstarší istý čínsky doklad o čili je teda o tridsať rokov mladší, než sa myslelo, a nepochádza z prístavov na juhu, ale zo Šan-tungu na severe, ktorý leží cez more oproti Kórei. Čcheng Ťie z toho usudzuje, že prvé čili prišlo do Číny z Kórejského polostrova na rybárskych a obchodných lodiach, a až neskôr, v 18.~storočí, ďalšie odrody cez prístavy na juhovýchodnom pobreží. Jeho objav v starých tlačiach je presvedčivý. Cesta z Kórey je zatiaľ len dobrý dohad.
 
 Takmer storočie po príchode bolo čili v Číne kvetinou. Jesť ho začali najprv tam, kde ľuďom niečo chýbalo, a čo to bolo, prezrádza kronika prefektúry S'-čou v horskej provincii Kuej-čou z roku 1721: „Morské korenie, ľudovo volané pálivý oheň, domáci ľud a Miaovia ho používajú namiesto soli.“ @cao-ju2019 Morské tu znamená zámorské. Kuej-čou, domov Miaov a ďalších nečínskych národov hôr, nemalo jedinú soľnú studňu, soľ sa tam musela dovážať a bola drahá, lebo v Číne bola štátnym monopolom a predávala sa s vysokou daňou. Kto si ju nemohol dovoliť, dochucoval ryžu čili. Americký historik Brian Dott, ktorý prečítal množstvo čínskych miestnych kroník, píše, že čili sa v Číne všade najprv uchytilo ako lacná náhrada niečoho drahšieho, soli alebo čierneho korenia @dott2020. V roku 1755 už jedna kronika zo severozápadu krajiny hovorila, že je v kuchyni rovnako nevyhnutné ako cibuľa a cesnak @dott2020.
-
-#mapa(
-  image("../obrazky/ch26/26-03-mapa.svg", width: 100%),
-  [Ako čili obišlo svet. Letopočty sú najstaršie písomné zmienky, nie dátumy príchodu; pri Japonsku sú to dva tradované roky príchodu. Cesty do Indie a do Číny sú len pravdepodobné a historici sa o ne prú. Natural Earth],
-  placement: auto,
-) <map:cili>
 
 Zo susedného S'-čchuanu, ktorý u nás poznáme ako Sečuán, sa stala krajina najpálivejšej kuchyne Číny. Čili sa tu stretlo s korením, ktoré v tomto kraji rástlo odjakživa, s chua-ťiao, ktorému po slovensky hovoríme sečuánske korenie. Nie je to korenie ani paprika, ale sušené šupky plodov stromčeka z rodu _Zanthoxylum_, príbuzného citrusom @sichuan-pepper-wiki. Nepáli, ale mravčí a znecitlivie pery. Britskí fyziológovia zistili, že látka v ňom podráždi tie isté nervy, ktoré cítia chvenie, a ľudia ho vnímajú ako vibráciu s frekvenciou asi päťdesiat kmitov za sekundu @hagura2013. Spojeniu pálenia čili a mravčenia sečuánskeho korenia sa v S'-čchuane hovorí _ma-la_, znecitlivujúce a pálivé, a je to chuť, ktorú v Číne pred štyristo rokmi nepoznal nikto.
 

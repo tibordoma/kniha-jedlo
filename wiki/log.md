@@ -321,3 +321,4 @@
 - 2026-12-13 · Celková kontrola knihy hotová: 6 správ, 3 opravári (~85 opráv), literatúra očistená (pracovné poznámky do internalnote, slovenské dátumy, TeX), SVG a main.typ; kniha 583 strán, bez chýb; súhrn kontroly/kniha.md.
 - 2026-12-13 · Rozhodnutia autora k celkovej kontrole zapísané (Wikipédia ostáva, podkapitoly bez povinného tvaru, Sečuán, Jelínek); Pochlebkin → Pochľobkin (ё po l → ľo, ako Koroľov). Začína kontrola sadzby.
 - 2026-12-13 · Kontrola sadzby: automatické kontroly a 4 vizuálne správy; rámčeky deliteľné, botanické tabule plávajú, literatúra cez vlastný iso690-sk.csl (bez zlepených slov, bodka za adresou), mapa 22.1, kap. 26, 34, 35, obsah; kniha 567 strán. Otvorené S1 – S3 (mapy ďaleko od odkazu, titulná strana, záhlavie literatúry).
+- 2026-12-13 · Sadzba S1 – S3 podľa autora: 11 máp presunutých k prvému odkazu (1 – 2 strany), titulná strana bez zmeny, záhlavie literatúry a zoznamov na oboch stranách; kniha 569 strán.

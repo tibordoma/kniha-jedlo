@@ -19,6 +19,12 @@ Prach a sucho ich zachovali vyše šesťtisíc rokov. Jaskyňu Guilá Naquitz v 
 
 Amerika bola osídlená najmenej pätnásťtisíc rokov, no až do Kolumbovej plavby nemala s Európou, Áziou ani Afrikou nijaký kontakt, ktorý by ovplyvnil jej poľnohospodárstvo. Ľudia tu preto museli začať odznova, s celkom inými rastlinami. V Mezoamerike, ako archeológovia nazývajú dnešné Mexiko a susedné krajiny Strednej Ameriky, si vypestovali kukuricu, fazuľu, tekvice a čili, v Andách zemiaky a quinou (mapa~@map:amerika). Z týchto plodín sa po roku 1492 stali potraviny celého sveta. Ako však vznikli? A čo sa stalo tam, kam sa plodina rozšírila, no vedomosti, ktoré ju robili výživnou, zostali doma?
 
+#mapa(
+  image("../obrazky/ch05/05-06-mapa-amerika.svg", width: 80%),
+  [Dve kolísky poľnohospodárstva v Amerike: Mezoamerika s kukuricou, fazuľou, tekvicou a čili a Andy so zemiakmi, quinou a lamami. Natural Earth],
+  placement: auto,
+) <map:amerika>
+
 #botanicka-tabula(
   image("../obrazky/ch05/05-02-kukurica-blanco.jpg"),
   [Kukurica na tabuli z knihy _Flora de Filipinas_ augustiniánskeho mnícha a botanika Francisca Manuela Blanca, z jej ilustrovaného vydania z rokov 1880 – 1883. Vľavo dole otvorený klas so zrnami, vpravo hore samčie kvety. Voľné dielo, Wikimedia Commons],
@@ -123,18 +129,11 @@ Najväčším problémom zemiakov je, že sa nedajú dlho skladovať. Čerstvé 
 
 Čuňo umožnilo andským národom niečo, čo by bez neho nebolo možné: uskladniť jedlo na roky. Inkovia, ktorí v 15. storočí ovládli celé Andy od dnešného Ekvádoru po Čile, stavali na svahoch nad svojimi mestami a pozdĺž ciest stovky kamenných skladov. Ukladali do nich kukuricu, čuňo, sušené mäso aj látky a zo zásob živili vojsko, robotníkov aj obyvateľov v neúrodných rokoch. Ich ríša nemala peniaze ani trhy, aké poznáme z Európy či Ázie. Jej bohatstvom boli zásoby. Aké trvácne čuňo je, ukázal nedávny nález. V roku 2026 archeológovia oznámili, že v inckom provinčnom stredisku Tambo Viejo na pobreží južného Peru našli v hlinenom džbáne zapustenom do podlahy dva päťstoročné zemiaky sušené mrazom, ktoré sa zachovali v suchom púštnom piesku.
 
-#mapa(
-  image("../obrazky/ch05/05-06-mapa-amerika.svg", width: 80%),
-  [Dve kolísky poľnohospodárstva v Amerike: Mezoamerika s kukuricou, fazuľou, tekvicou a čili a Andy so zemiakmi, quinou a lamami. Natural Earth],
-  placement: auto,
-) <map:amerika>
-
 #na-cestach[
   Jaskyňa *Guilá Naquitz* leží v údolí Oaxaca neďaleko mestečka Mitla a od roku 2010 patrí k pamiatkam svetového dedičstva UNESCO spolu s ďalšími jaskyňami v okolí Yagulu a Mitly. Samotná jaskyňa nie je prístupná, no v~*Oaxace* sa na trhoch dá ochutnať tradičná kuchyňa z kukurice vrátane veľkých opekaných tortíl tlayudas. Pri meste *Cusco* v Peru je takzvaný Park zemiakov, kde andské komunity pestujú stovky starých odrôd, a v~*Lime* sídli Medzinárodné stredisko pre zemiaky s jednou z najväčších génových bánk zemiakov na svete. Na trhoch okolo jazera *Titicaca* sa čuňo predáva dodnes.
 ]
 
 Andskí roľníci chovali aj zvieratá, lamy a alpaky, ktoré im nosili náklady a dávali vlnu a mäso. Nikdy ich však nedojili. V celej Amerike pred príchodom Európanov nikto nepil mlieko zvierat a dospelí ľudia ho ani nepotrebovali. V Starom svete sa medzitým odohral jeden z najzvláštnejších príbehov o jedle a ľudskom tele, ktorý sa začal tým, že niekto prvýkrát podojil kravu, a skončil tým, že sa zmenil dedičný materiál celých národov. O ňom bude nasledujúca kapitola.
-
 
 #na-zamyslenie[
   Európania prevzali kukuricu, no nie nixtamalizáciu, a doplatili na to pelagrou. Ktoré vedomosti o jedle podľa vás dnes prehliadame len preto, že pochádzajú od ľudí, ktorých nepovažujeme za odborníkov?

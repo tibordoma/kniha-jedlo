@@ -39,6 +39,12 @@ Kedy ich ľudia začali variť, sa dá len odhadovať. Staré čínske texty spo
 
 Odpoveď na otázku, aký starý je čaj, nakoniec priniesla archeológia. Pri hrobke cisára Ťinga z dynastie Chan, ktorý zomrel v roku 141 pred~n.~l., vykopali archeológovia desiatky bočných jám, do ktorých cisárovi uložili všetko, čo mal mať na druhom svete. V jednej z nich ležali zásoby rastlín vrátane obilia a medzi nimi drobné zvyšky lístkov a pukov, ktoré tvarom pripomínali puky dnešného zeleného čaju. Tvar však po dvoch tisícročiach v zemi nestačil, a tak skupina čínskych vedcov okolo Lü Chou-jüana hľadala v zvyškoch tri stopy: kofeín, ktorý majú okrem čaju aj káva, kakao či mate, teanín, aminokyselinu, ktorá sa doteraz našla len v čajovníku a jeho príbuzných, a drobné kryštáliky, ktoré čajovník ukladá v pletivách a ktoré majú presne určený tvar. V roku 2016 oznámili, že všetky tri skúšky vyšli @lu2016caj. Cisár si čaj vzal do hrobu vyše osemdesiat rokov predtým, ako Wang Pao písal o Pien-liaovi. Rovnaké stopy našli aj v hrobe v Gurgjame v západnom Tibete, starom asi 1800 rokov, takže čaj už vtedy putoval z Číny cez náhornú plošinu ďaleko na západ (mapa~@map:caj). A o päť rokov neskôr iný tím rozpoznal zuhoľnatené zvyšky v miske z hrobky v Cou-čchengu v provincii Šan-tung, starej asi 2400 rokov. Boli to lístky čaju, ktoré niekto pred pohrebom varil alebo zalial horúcou vodou @jiang2021caj.
 
+#mapa(
+  image("../obrazky/ch18/18-04-mapa.svg", width: 100%),
+  [Čaj v Číne: najstaršie nálezy čaju, Čajovo-konská cesta zo S'-čchuanu a Jün-nanu do Tibetu a cesta čaju na trhy s koňmi na severozápade za dynastie Sung. Ťien-jang je známy čiernymi miskami, I-sing kanvičkami, v Tchien-mene vyrastal Lu Jü. Cesty sú len približné. Natural Earth],
+  placement: auto,
+) <map:caj>
+
 #mytus[
   *Čaj objavil cisár Šen-nung v roku 2737 pred~n.~l., keď mu do vriacej vody spadlo zopár lístkov.* Táto historka stojí na mnohých obaloch čaju aj v knihách o ňom. Šen-nung (_Shennong_), Božský roľník, je však bájny vládca, ktorý podľa čínskej tradície naučil ľudí orať a poznávať liečivé byliny, a rok jeho vlády je rovnako legendárny ako on. Kniha o liečivých bylinách, ktorá nesie jeho meno, vznikla až okolo roku 200 až 250 n.~l. @history-of-tea-wiki. Pôvod čaju pripísal Šen-nungovi už Lu Jü v 8.~storočí, keď napísal, že „čaj sa ako nápoj začal od Šen-nunga“ @lu-ju-cchating, a dal tým nápoju, ktorý sa v jeho dobe práve stával módou, úctyhodného predka. O lístku padajúcom do kotla však Lu Jü ešte nepíše nič. Skutočnosť je skromnejšia, no aj tak úctyhodná: čaj ľudia pili najmenej pred 2400 rokmi.
 ]
@@ -88,12 +94,6 @@ Japonskí mnísi, ktorí v tých časoch študovali v čínskych kláštoroch, s
 Čína mala na vojnu vždy dosť ľudí, no málo dobrých koní. Na severe a severozápade ju obklopovali národy, ktoré žili na stepiach a s koňmi vyrastali, a na roľníckych poliach sa vojnové kone chovali ťažko. Sungovia sa museli brániť Kitanom na severe, Tangutom v ríši Si-sia na severozápade a neskôr Džürčenom, a kone potrebovali naliehavo. Stepní susedia zasa nemali, čo Čína mala nazvyš: obilie, hodváb a čaj. Čínski úradníci tvrdili, že susedia sa bez čaju nezaobídu, a tým zdôvodňovali aj štátny monopol. Mali dôvod to tvrdiť, lebo z monopolu žili. Niečo pravdy na tom však bolo: strava stepí z mäsa a mlieka bola jednotvárna a čaj ju dopĺňal, ako sa to často vysvetľuje. Pili ho s maslom a soľou a Tibeťania ho tak pijú dodnes.
 
 V roku 1074 napísal cisárovi veliteľ Wang Šao, ktorý krátko predtým dobyl pohraničné kraje na severozápade: „Západní ľudia prinášajú na hranicu dobré kone a jediné, po čom túžia, je čaj, no čaju na výmenu nemáme dosť.“ Cisár poslal úradníka Li Čchiho, aby na hranicu dopravil čaj zo S'-čchuanu, a Li Čchi čoskoro požiadal, aby mohol riadiť aj nákup koní, lebo „kupovať čaj a kupovať kone je jedna vec“ @song-shi-caj. Tak vznikol Úrad pre čaj a kone, ktorý mal v rukách celý s'-čchuanský čaj a na hraničných trhoch v Čchin-čou a Si-čou ho vymieňal za kone (mapa~@map:caj).
-
-#mapa(
-  image("../obrazky/ch18/18-04-mapa.svg", width: 100%),
-  [Čaj v Číne: najstaršie nálezy čaju, Čajovo-konská cesta zo S'-čchuanu a Jün-nanu do Tibetu a cesta čaju na trhy s koňmi na severozápade za dynastie Sung. Ťien-jang je známy čiernymi miskami, I-sing kanvičkami, v Tchien-mene vyrastal Lu Jü. Cesty sú len približné. Natural Earth],
-  placement: auto,
-) <map:caj>
 
 Pre roľníkov v S'-čchuane to bola pohroma. Úrad vykupoval všetok ich čaj za cenu, ktorú si sám určil, a predával ho so ziskom a kto čaj predal inému, bol trestaný ako pašerák. Čajovníky vyrúbať sa nesmelo a kto záhradu rozšíril, musel odovzdať viac. Keď v roku 1086 cenzor Liou Č' žiadal cisára o nápravu, napísal, že pestovatelia utekajú zo svojich záhrad, niektorí sa radšej zabijú, a ľudia v S'-čchuane si vravia, že ich „zem nerodí čaj, ale nešťastie“ @song-shi-caj. Monopol napriek tomu trval. Na konci 12.~storočia sa v S'-čchuane zbieralo vyše dvadsať miliónov ťinov čaju ročne, teda viac ako desaťtisíc ton.
 

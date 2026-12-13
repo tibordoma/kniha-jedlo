@@ -28,6 +28,12 @@ V predchádzajúcej kapitole sme videli, že ľudia drvili zrno divých tráv na
 
 Kraj, kde Harlan zbieral divú jednozrnku, leží na severnom okraji oblúka úrodných krajín, ktorý sa tiahne od Jordánskeho údolia cez juhovýchodné Turecko až k horám na hranici Iraku a Iránu (mapa~@map:polmesiac). Rastú tu divé predchodkyne pšenice a jačmeňa, šošovice, hrachu a cíceru a na jar, po zimných dažďoch, sa svahy na niekoľko týždňov zazelenajú a potom zozlátnu. Pred jedenástimi až dvanástimi tisícmi rokmi tu žili ľudia, ktorí už nekočovali tak ako ich predkovia. Stavali si okrúhle kamenné obydlia, kopali jamy na zásoby a používali ťažké mlynské kamene, ktoré sa nedali nosiť so sebou. Zrno divých tráv bolo pre nich, popri gazelách a divých plodoch, jednou z najdôležitejších potravín.
 
+#mapa(
+  image("../obrazky/ch02/02-05-mapa-polmesiac.svg", width: 100%),
+  [Úrodný polmesiac s najstaršími roľníckymi osadami a približná cesta, ktorou sa poľnohospodárstvo šírilo z Anatólie do Európy až na územie dnešného Slovenska. Natural Earth],
+  placement: auto,
+) <map:polmesiac>
+
 #pojem-box("Úrodný polmesiac")[
   Pomenovanie pre oblúk úrodných krajín na Blízkom východe, ktorý na mape pripomína kosáčik mesiaca: od Izraela, Palestíny a Jordánska cez západnú Sýriu a juhovýchodné Turecko po severný Irak a pohorie Zagros na západe Iránu. Pojem rozšíril americký egyptológ James Henry Breasted v učebnici dejín z roku 1916. Púšť v strede oblúka, ktorú mesiac obopína, je na poľnohospodárstvo príliš suchá, kým na svahoch hôr okolo nej padá dosť dažďa, aby tu rástlo obilie bez zavlažovania. Práve tu domestikovali prvé plodiny západnej časti Starého sveta.
 ]
@@ -81,12 +87,6 @@ Ako rýchlo sa to všetko stalo? Pokusy s divou pšenicou ukázali, že keby ľu
 Keď však japonský botanik Ken-ichi Tanno a britský archeobotanik George Willcox v roku 2006 takto preskúmali vyše osemsto úlomkov klasov zo štyroch osád na Blízkom východe, zistili niečo iné @tanno2006. V najstaršej z nich, starej asi 10~200 rokov, kde už ľudia obilie zrejme siali, nenašli ani jeden klások s nerozpadavým vretenom. Klásky s ním pribúdali len pomaly a ešte pred 7500 rokmi boli divé klasy na poliach bežné. Domestikácia pšenice teda netrvala desaťročia, ale dve až tri tisícročia. Neolitická revolúcia sa tak naťahovala cez stovky generácií a nikto z ľudí, ktorí v nej žili, si zrejme neuvedomoval, že sa niečo mení. Revolúciou sa javí až nám, keď sa na tisícročia pozeráme z diaľky. Nie všetci botanici to však vidia rovnako. Izraelskí bádatelia Shahal Abbo a Avi Gopher sa nazdávajú, že prví roľníci vedeli, čo robia, a že domestikácia bola rýchlejšia a vedomejšia, než naznačujú zlomky klasov. Prečo by teda trvala tak dlho? Možno preto, že ľudia žali klasy ešte nedozreté, aby neprišli o zrno, a vtedy mali divé aj zmutované rastliny rovnakú šancu dostať sa do koša. Možno preto, že na polia neustále prinášali nové divé zrno z okolitých svahov. A možno aj preto, že popri poliach stále zbierali obilie divé, ako to robili ich predkovia.
 
 Kde sa to stalo, sa dá zistiť aj bez kopania. Nemecký genetik Manfred Heun v roku 1997 porovnal dedičný materiál stoviek rastlín pestovanej a divej jednozrnky z celého Blízkeho východu @heun1997. Pestovanej jednozrnke boli najpodobnejšie divé rastliny z jediného pohoria: z Karadže, teda práve z miesta, kde Harlan o tridsať rokov skôr kosil divé porasty. V jej blízkosti ležia aj približne desaťtisíc rokov staré osady, v ktorých sa našla jedna z najstarších pestovaných jednozrniek. Neskoršie výskumy síce ukázali, že pri iných plodinách bol obraz zložitejší a že ľudia ich domestikovali na viacerých miestach Úrodného polmesiaca naraz, no pre jednozrnku zostáva Karadža najlepším kandidátom.
-
-#mapa(
-  image("../obrazky/ch02/02-05-mapa-polmesiac.svg", width: 100%),
-  [Úrodný polmesiac s najstaršími roľníckymi osadami a približná cesta, ktorou sa poľnohospodárstvo šírilo z Anatólie do Európy až na územie dnešného Slovenska. Natural Earth],
-  placement: auto,
-) <map:polmesiac>
 
 == Göbekli Tepe: chrám pred poľom?
 

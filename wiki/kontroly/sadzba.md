@@ -50,3 +50,12 @@ Slová delené cez stranu (6×, napr. s. 37, 67 pôvodného PDF) sú po zmene za
   Agenti vyskúšali presuny máp k prvému odkazu. Mapa sa tak dostane na stranu odkazu alebo vedľa a kniha sa o nič nepredĺži (pri 18.1 o 2 strany). Podľa rozhodnutia z 2026-12-06 stojí mapa „tam, kde sa hodí“.
 - **S2 – Titulná strana.** Nemá meno autora a tiráž je na tej istej strane ako titul, nie na rube. Obsah je číslovaný arabsky, ako súčasť hlavnej časti. Je to tak od kostry knihy (šablóna bookly).
 - **S3 – Živé záhlavie v literatúre a zoznamoch.** Nepárne strany literatúry a zoznamov nemajú živé záhlavie, párne majú („Literatúra“). Dá sa doplniť.
+
+## Rozhodnutia autora (2026-12-13)
+
+- S1 – Mapy vzdialené 5 a viac strán sú presunuté k prvému odkazu: 2.1, 5.1, 10.1, 12.1, 14.1, 18.1, 19.1, 23.1, 24.1, 26.1 a 29.1.
+  - Mapa ide za odsek s odkazom. Ak je odkaz v úvode kapitoly, ide za obsah kapitoly.
+  - V kap. 29 pribudol druhý odkaz na mapu pri Fortunovej plavbe do Kalkaty.
+  - Teraz je každá z týchto máp 1 – 2 strany od odkazu. Kniha má 569 strán (+2 za mapu 18.1).
+- S2 – Titulná strana ostáva bez zmeny.
+- S3 – Literatúra a zoznamy majú živé záhlavie aj na nepárnych stranách (nadpis 1. úrovne, `main.typ` za `#show: appendix`).

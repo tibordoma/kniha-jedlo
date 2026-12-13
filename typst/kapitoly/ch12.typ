@@ -17,6 +17,12 @@ Reliéfy v Dér el-Bahrí na západnom brehu Nílu sú dodnes jedným z najživ�
 
 #minitoc
 
+#mapa(
+  image("../obrazky/ch12/12-04-mapa-kadidlo.svg", width: 100%),
+  [Kadidlová cesta z Dhofaru cez kráľovstvá južnej Arábie do Petry a Gazy a cesta lodí Hatšepsut do krajiny Punt, ktorého poloha je neistá. Zelené oblasti sú kraje, kde rastie kadidlovník a myrhovník. Natural Earth],
+  placement: auto,
+) <map:kadidlo>
+
 #figure(
   image("../obrazky/ch12/12-02-punt-relief.jpg", width: 80%),
   placement: auto,
@@ -70,12 +76,6 @@ Ako tá cesta fungovala, opísal najpodrobnejšie Plínius Starší, ktorého sm
 ]
 
 Šesťdesiatpäť zastávok, to boli dobré dva mesiace cesty pozdĺž západného okraja Arábie, cez oázy Nadžrán, Jasrib, z ktorého sa neskôr stala Medina, mesto proroka Mohameda, a Hegru, až k Stredozemnému moru. Každá zastávka znamenala studňu, poplatok a niekoho, kto na kadidle zarobil.
-
-#mapa(
-  image("../obrazky/ch12/12-04-mapa-kadidlo.svg", width: 100%),
-  [Kadidlová cesta z Dhofaru cez kráľovstvá južnej Arábie do Petry a Gazy a cesta lodí Hatšepsut do krajiny Punt, ktorého poloha je neistá. Zelené oblasti sú kraje, kde rastie kadidlovník a myrhovník. Natural Earth],
-  placement: auto,
-) <map:kadidlo>
 
 #mytus[
   *Kadidlo sa vážilo zlatom.* Kadidlo bolo drahé a Plínius sa sťažoval, koľko peňazí odchádza z ríše za vonné látky. No so zlatom sa jeho cena nedala porovnať. Najlepšie kadidlo stálo v Ríme podľa Plínia šesť denárov za libru, horšie päť a tri @plinius-xii. Denár bola strieborná minca, ktorá mala štyri sestercie, a rímska libra vážila asi tretinu kilogramu. Rímsky legionár zarábal v tom čase 225 denárov ročne, takže libra najlepšieho kadidla ho stála asi desať dní platu. To je veľa za vec, ktorá zhorí, no nie je to nedosiahnuteľné. Libra zlata mala v tom istom čase hodnotu vyše tisíc denárov, teda takmer dvestokrát viac. Kadidlo nebolo drahé ako zlato. Zbohatnúť sa na ňom dalo preto, že sa ho spotrebovalo obrovské množstvo.

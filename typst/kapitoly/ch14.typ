@@ -17,6 +17,12 @@ Ašoka nebol mierny vládca od narodenia. Bol vnukom Čandraguptu, zakladateľa 
 
 #minitoc
 
+#mapa(
+  image("../obrazky/ch14/14-04-mapa-india.svg", width: 100%),
+  [India v čase Ašoku s niektorými miestami jeho ediktov a cesta čínskych poslov, ktorí sa v 7.~storočí vybrali do Magadhy naučiť sa variť cukor. Cesta je len približná. Natural Earth],
+  placement: auto,
+) <map:india>
+
 == Oheň, obeta a ghí
 
 Najstaršie texty Indie sú hymny. Ľudia, ktorí hovorili jazykom príbuzným s perzštinou, gréčtinou aj slovenčinou a ktorí podľa väčšiny jazykovedcov a genetikov prišli do severozápadnej Indie v 2.~tisícročí pred~n.~l., ich celé stáročia odovzdávali ústne, z učiteľa na žiaka, a zapísali ich až oveľa neskôr. Najstaršia zbierka sa volá Rigvéda a jej hymny sa spievali pri obetách. Kňazi zapaľovali oheň, v ktorom videli boha Agniho, posla medzi ľuďmi a bohmi, a liali doň to najcennejšie, čo mali: zrno, mlieko, nápoj sóma z vylisovanej rastliny, o ktorej sa dodnes nevie naisto, čo to bolo, a najmä ghí. Jeden z hymnov Rigvédy je celý venovaný ghí. Jeho prúdy sa v ňom valia k ohňu ako rieky a ponáhľajú sa k nemu ako usmiate ženy na slávnosť.
@@ -101,12 +107,6 @@ Jedna z chutí na indickom tanieri mala celkom zvláštny pôvod. Sladkosť pozn
 ) <fig:cukor>
 
 Cukor bol vynález, o ktorý sa zaujímali aj vládcovia iných krajín. V 7.~storočí poslal čínsky cisár Tchaj-cung z dynastie Tchang (_Taizong_) poslov do indickej krajiny Magadha, ktorá ležala okolo Pátaliputry, starého Ašokovho hlavného mesta (mapa~@map:india). Medzi úlohami, ktoré dostali, bolo aj naučiť sa, ako sa varí cukor @mazumdar1998. Čínske kroniky zaznamenali, že poslovia sa vrátili s tým, čo sa naučili, a že cisár potom dal trstinu spracúvať v kraji pri Jang-c'-ťiangu a cukor tam bol vraj lepší ako ten, ktorý prichádzal zo západu. Pramene sa líšia v tom, kedy presne poslovia putovali, uvádzajú sa roky 643 až 648. Indický cukor sa tak dostal na východ v podobe receptu skôr, ako sa v Európe stal niečím viac než vzácnym liekom.
-
-#mapa(
-  image("../obrazky/ch14/14-04-mapa-india.svg", width: 100%),
-  [India v čase Ašoku s niektorými miestami jeho ediktov a cesta čínskych poslov, ktorí sa v 7.~storočí vybrali do Magadhy naučiť sa variť cukor. Cesta je len približná. Natural Earth],
-  placement: auto,
-) <map:india>
 
 Ašokova ríša sa po jeho smrti rozpadla, no myšlienka, ktorú dal vytesať do skál, ju prežila o vyše dvetisíc rokov. India sa nestala krajinou bez mäsa, no stala sa krajinou, kde je nejesť mäso bežnou a váženou voľbou, pre jedných prejavom súcitu, pre iných aj znakom čistoty a postavenia. Leviu hlavicu z Ašokovho stĺpa v Sárnáthe má dnes India v štátnom znaku (obrázok~@fig:sarnath).
 

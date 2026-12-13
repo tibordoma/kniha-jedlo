@@ -50,6 +50,12 @@ Ako dlho ľudia muškát poznajú, ukázali drobné črepy. Na ostrovčeku Ai, j
 
 Na Bande nevládol kráľ. Ostrovy spravovali orang kaya, bohatí kupci a náčelníci dedín, a muškát a muškátový kvet predávali tomu, kto prišiel. Prichádzali jávski, malajskí a makassarskí kupci a Banda bola aj prekladiskom klinčekov, ktoré rástli na severnejších ostrovoch Moluk (mapa~@map:banda). Prví Európania sa tu ukázali v roku 1512. Portugalský veliteľ Afonso de Albuquerque rok predtým dobyl prístav Malaka, kde sa dozvedel o polohe Bandy, a poslal k nej tri lode pod velením Antónia de Abreu. Malajskí lodivodi ich previedli popri Jáve a Ambone, Portugalci na ostrovoch strávili asi mesiac a naplnili lode muškátom, muškátovým kvetom a klinčekmi @nutmeg-wiki.
 
+#mapa(
+  image("../obrazky/ch24/24-04-mapa.svg", width: 100%),
+  [Ostrovy korenia a cesty muškátu. Výrez: súostrovie Banda s Banda Neira, Lontorom, Runom a Ai. Veľká mapa: Moluky s Ternate a Ambonom, Malaka, Batávia a cesty, ktorými sa sadenice muškátovníka a klinčekovníka dostali cez Penang a Bencoolen na Cejlón, na Maurícius, Zanzibar a Grenadu. Singapur založili Briti až v roku 1819. Natural Earth],
+  placement: auto,
+) <map:banda>
+
 Holanďania prišli takmer o deväťdesiat rokov neskôr a s inými úmyslami. V roku 1599 tu zakotvili lode flotily, ktorú vyslala jedna z malých holandských obchodných spoločností (obrázok~@fig:banda-1599), a ich veliteľ Jacob van Heemskerck podpísal s náčelníkmi zmluvy a založil obchodnú stanicu @banda-conquest-wiki. O tri roky neskôr sa dvanásť takých spoločností zlúčilo do jednej. Volala sa Spojená východoindická spoločnosť, po holandsky _Verenigde Oostindische Compagnie_, skrátene VOC, a od štátu dostala výsadu, akú nemala nijaká obchodná firma pred ňou. Smela ako jediná z Holanďanov obchodovať v Ázii, uzatvárať zmluvy, stavať pevnosti a viesť vojny. Nová bola aj tým, ako narábala s peniazmi. Dovtedy sa kupci skladali vždy len na jednu plavbu. Keď sa lode vrátili, tovar predali, zisk si rozdelili a spoločnosť zanikla. Do VOC vložili akcionári peniaze natrvalo, a kto chcel svoj podiel späť, musel ho predať inému. V Amsterdame sa tak rozbehol obchod s akciami a spoločnosť mohla s kapitálom rátať na roky dopredu @voc-wiki. Čo z toho za takmer dve storočia vzniklo, ukazujú čísla v tabuľke~@tab:voc.
 
 #figure(
@@ -131,12 +137,6 @@ Na začiatku tejto knihy, ešte pred prvou kapitolou, sme sa na chvíľu zastavi
 ]
 
 Monopol, za ktorý zaplatili životom tisíce ľudí, napokon nezlomili vojská, ale sadenice. Prvý ho narušil Francúz Pierre Poivre, ktorý od roku 1767 spravoval francúzsky ostrov Maurícius v Indickom oceáne. Chcel, aby Francúzsko malo vlastné korenie, a jeho ľudia v rokoch 1770 až 1772 tajne vyviezli z Moluk sadenice a semená klinčekovníka aj muškátovníka @poivre-wiki @brixius2018. Ľahké to nebolo. Francúzi sa o muškát pokúšali od konca 40.~rokov, preprava živých rastlín cez oceán bola nebezpečná a drahá a muškátovníkov na to, aby ich mohli na ostrove skúšať pestovať, mali dosť až v roku 1772, po vyše dvadsiatich rokoch @brixius2018. Podľa tradície pochádzali niektoré klinčekovníky zo stromu na Ternate, o ktorom sa hovorí, že je najstarším klinčekovníkom na svete @clove-wiki. Zo samotnej Bandy vyniesli muškátovníky vo veľkom až Briti. Počas napoleonských vojen ostrovy dočasne obsadili a muškátovníky aj s hlinou presadili na Cejlón, do Penangu, Bencoolenu a Singapuru a odtiaľ sa dostali na Zanzibar a do Karibiku @nutmeg-wiki. Na ostrov Grenada priviezla prvé stromy v roku 1843 obchodná loď, ktorá sa tam zastavila na ceste z Východnej Indie, a muškát sa stal takým dôležitým, že ho Grenada má od roku 1974 na štátnej vlajke @grenada-wiki.
-
-#mapa(
-  image("../obrazky/ch24/24-04-mapa.svg", width: 100%),
-  [Ostrovy korenia a cesty muškátu. Výrez: súostrovie Banda s Banda Neira, Lontorom, Runom a Ai. Veľká mapa: Moluky s Ternate a Ambonom, Malaka, Batávia a cesty, ktorými sa sadenice muškátovníka a klinčekovníka dostali cez Penang a Bencoolen na Cejlón, na Maurícius, Zanzibar a Grenadu. Singapur založili Briti až v roku 1819. Natural Earth],
-  placement: auto,
-) <map:banda>
 
 == Káva na Jáve: od povinných dodávok po Maxa Havelaara
 

@@ -83,6 +83,7 @@ Každé rozhodnutie jedným riadkom: dátum – rozhodnutie – dôvod. Model ic
 - 2026-12-04 – Paleta olivová: primary `#586B2C`, secondary `#DFE5C9`, boxeq `#F4F6EA`, header `#3A4719`; pojem terakota `#8A4B2F`, zhrnutie `#3A4719`, recept šafranový `#B07A12`. – Schválené autorom.
 - 2026-12-04 – Fotografie z Wikimedie sťahovať najviac 960 px na šírku; ak sa obrázok ani na viac pokusov nedá stiahnuť, poslať autorovi presný súbor a odkaz. AI obrázky od autora nechať v origináli. – Autorova voľba (nahrádza staršie „1000 px“).
 - 2026-12-04 – Písmo v schémach a mapách má po vysadení najmenej 7 pt. – Autor.
+- 2026-12-13 – Sadzba: mapa, ktorá by stála 5 a viac strán od prvého odkazu, sa presúva k nemu (za odsek s odkazom, pri odkaze v úvode za obsah kapitoly); presunuté mapy 2.1, 5.1, 10.1, 12.1, 14.1, 18.1, 19.1, 23.1, 24.1, 26.1, 29.1. Titulná strana ostáva ako je (bez mena autora, tiráž na tej istej strane). Literatúra a zoznamy majú živé záhlavie na oboch stranách. – Autor (kontrola sadzby S1 – S3).
 
 ## 9. Rozhodnutia ku konkrétnym kapitolám (z kontrol)
 

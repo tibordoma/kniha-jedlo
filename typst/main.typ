@@ -1,6 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "sk-lokalizacia.typ": sk
 #import "styl.typ": *
+#import "@preview/hydra:0.6.3": hydra
 
 // ---- Farebná paleta (olivová -- olivy, čajový lístok a terakota) -----
 #let paleta = (
@@ -175,6 +176,26 @@
 #include "kapitoly/epilog.typ"  // Epilóg: polievka, rezeň a koláč (nečíslovaný)
 
 #show: appendix
+
+// Literatúra a zoznamy nemajú nadpisy 2. úrovne, z ktorých téma modern berie
+// záhlavie nepárnych strán – na oboch stranách sa preto zobrazí nadpis 1. úrovne.
+#set page(header: context {
+  let farby = states.colors.get()
+  set par(first-line-indent: 0em)
+  set text(style: "italic", fill: farby.header)
+  let nazov = hydra(1, display: (_, it) => it.body)
+  if nazov == none { return }
+  let bodka(smer) = stack(
+    dir: smer,
+    line(length: 100% - 0.5em, stroke: 0.5pt + farby.primary),
+    circle(fill: farby.primary, stroke: none, radius: 0.25em),
+  )
+  if calc.odd(here().page()) {
+    grid(columns: (1fr, auto), column-gutter: 0.5em, align: horizon, bodka(ltr), align(right, nazov))
+  } else {
+    grid(columns: (auto, 1fr), column-gutter: 0.5em, align: horizon, align(left, nazov), bodka(rtl))
+  }
+})
 
 // Štýl iso-690-numeric vysádza „(prel..)“, „?.“ a anglické výrazy, ktoré
 // slovenská lokalizácia neprekladá – opravia sa tu.

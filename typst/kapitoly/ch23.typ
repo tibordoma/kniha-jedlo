@@ -37,6 +37,12 @@ Kofeín, ktorý sme stretli pri čaji, si rastlina nevyrába pre ľudí. Je to j
 
 Kto sa v Etiópii prvý zahryzol do kávovej čerešne, o tom pramene mlčia, a kde mlčia pramene, rozprávajú legendy. Najznámejšia z nich je o pastierovi Kaldim, ktorého kozy po spásaní červených bobúľ celú noc poskakovali, a o mníchovi, ktorý z bobúľ uvaril nápoj, aby mohol bdieť pri modlitbách. Ten príbeh však v nijakom starom prameni nie je. Prvý ho vytlačil v roku 1671 v Ríme maronitský profesor orientálnych jazykov Antoine Faustus Nairon. Jeho pastier nemal meno a pásol ťavy alebo kozy v Jemene, nie v Etiópii. Meno Kaldi mu dali až neskorší rozprávači @history-coffee-wiki. Možno ľudia plody kávovníka najprv jedli. Etiópski Oromovia z pražených zŕn s maslom a soľou pripravovali jedlo. Nápoj z pražených zŕn však písomné pramene prvý raz zachytávajú inde, na druhej strane Červeného mora, v Jemene. V 15.~storočí sa tam kávovník pestoval na terasách v horách nad pobrežím a na prelome 15. a 16.~storočia ju z prístavu Mokka, ktorého meno sa stalo synonymom kávy, začali voziť do Džiddy a Káhiry (mapa~@map:kava, obrázok~@fig:mokka). Podľa genetických rozborov z roku 2020 pochádza z jemenských kríkov drvivá väčšina kávovníkov, ktoré sa dnes pestujú na svete @history-coffee-wiki.
 
+#mapa(
+  image("../obrazky/ch23/23-04-mapa.svg", width: 100%),
+  [Cesta kávy z etiópskych hôr cez Jemen, Mekku, Káhiru a Istanbul do Európy. Pri meste je rok prvej doloženej kaviarne alebo prvej zmienky o káve. Natural Earth],
+  placement: auto,
+) <map:kava>
+
 #figure(
   image("../obrazky/ch23/23-03-mokka.jpg", width: 100%),
   placement: auto,
@@ -102,12 +108,6 @@ Keď sa táto časť knihy začínala, stavala väčšina Európanov svoj stôl 
 #mytus[
   *Prvú viedenskú kaviareň otvoril Kolschitzky z kávy, ktorú po obliehaní v roku 1683 nechali pri Viedni Turci.* Jerzy Franciszek Kulczycki, po nemecky Kolschitzky, bol skutočný človek a počas tureckého obliehania Viedne naozaj prešiel v tureckom odeve cez nepriateľské línie a priniesol správu, že sa blíži pomoc. Mesto ho za to odmenilo. Príbeh, že dostal vrecia kávy z tureckého tábora a otvoril z nich kaviareň U modrej fľaše, si však v roku 1783 vymyslel Gottfried Uhlich a historik Karl Teply to odhalil v roku 1980. Prvé doložené povolenie podávať vo Viedni kávu dostal v roku 1685 arménsky kupec Johannes Diodato @kulczycki-wiki. Viedenskí kaviarnici si Kolschitzkého aj tak ešte dlho pripomínali a vo Viedni má dodnes ulicu aj sochu.
 ]
-
-#mapa(
-  image("../obrazky/ch23/23-04-mapa.svg", width: 100%),
-  [Cesta kávy z etiópskych hôr cez Jemen, Mekku, Káhiru a Istanbul do Európy. Pri meste je rok prvej doloženej kaviarne alebo prvej zmienky o káve. Natural Earth],
-  placement: auto,
-) <map:kava>
 
 #u-nas[
   V Košiciach zriadili v roku 1756 kaviareň v budove starej radnice, ktorú mesto od 16.~storočia nepoužívalo. Podľa historika košického divadla to bolo v tom čase niečo nové a kaviareň sa stala spoločenským strediskom mesta. Keď na mieste radnice v rokoch 1788 až 1790 postavili prvé košické divadlo, kaviareň v ňom otvorili znova @kosice-divadlo-wiki. Na mieste starého divadla dnes stojí budova Národného divadla Košice.

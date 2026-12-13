@@ -21,6 +21,12 @@ Sójová pasta a kvasené bôby stoja v kronike @samguk-sagi-683 hneď vedľa me
 
 Sója je strukovina ako fazuľa, hrach či šošovica a jej divá predchodkyňa dodnes rastie ako popínavá burina po celej severovýchodnej Ázii, od Číny cez Kóreu po Japonsko. Drobné semená divej sóje zbierali ľudia veľmi dávno. V Ťia-chu, kde sa podľa tretej kapitoly našiel najstarší doložený kvasený nápoj, ležali medzi zvyškami jedla aj sójové bôby staré deväťtisíc rokov. Ako sa z divej sóje stala pestovaná, ukazujú bôby samé. Archeologička Lee Kjong-a z Oregonskej univerzity so svojimi kolegami premerala vyše deväťsto zuhoľnatených sójových bôbov z dvadsiatich dvoch nálezísk v Číne, Kórei a Japonsku @lee2011soja. Väčšie semená, aké vznikajú, keď ľudia rastlinu pestujú a vyberajú, sa v Japonsku objavujú asi pred päťtisíc rokmi a v Kórei asi pred tritisíc rokmi, a japonské a kórejské bôby sú väčšie ako akékoľvek čínske z rovnakého obdobia. Bôby teda hovoria, že sóju zrejme neskrotili na jednom mieste, ale v rôznych krajoch východnej Ázie, každý po svojom (mapa~@map:soja). Genetici, ktorí porovnávajú dedičný materiál dnešných odrôd, však vidia skôr jeden pôvod v severnej Číne @soybean-wiki. Pravdu môžu mať oba tábory. Ľudia mohli divú sóju siať a vyberať na viacerých miestach, a do dnešných polí sa z toho dostala najmä jedna línia. Kým sa nenájdu ďalšie zuhoľnatené bôby, nič rozumnejšie sa povedať nedá.
 
+#mapa(
+  image("../obrazky/ch19/19-04-mapa.svg", width: 100%),
+  [Kvasená Ázia: najstaršie sójové bôby v Ťia-chu, kvasené bôby v hrobke v Ma-wang-tuej, maľby džbánov v Anaku, svadba v Kjongdžu, chrámy v Nare, kde mnísi varili saké, a Nada, odkiaľ pochádzalo saké pre Edo. Natural Earth],
+  placement: auto,
+) <map:soja>
+
 Pestovať sóju bolo ľahké. Jesť ju bolo ťažšie. Surové bôby obsahujú látky, ktoré brzdia tráviace enzýmy, a tak telo bielkoviny zo sóje takmer nevyužije, a cukry, ktoré črevá nedokážu stráviť a ktoré nafukujú. Dlhé varenie časť týchto látok zničí, no varená sója je stále tvrdá, mdlá a ťažká. Niektorým starým čínskym autorom slúžila ako obraz chudoby. Keď v 4.~storočí pred~n.~l. prehováral diplomat Čang I kráľa malého štátu Chan, ktorý s neskoršou dynastiou Chan nemá nič spoločné, aby sa podriadil mocnému Čchinu, vysmial sa jeho krajine. Je hornatá, z obilia v nej rastie „nie pšenica, ale bôby“, a „ľudia jedia väčšinou bôby a polievku z bôbových listov“. Stačí jeden zlý rok a nemajú ani otruby @zhanguo-ce. Bola to reč, ktorá mala susedov zahanbiť, no ukazuje, ako sa na sóju dalo pozerať.
 
 #karta-plodiny("Sója fazuľová", "Glycine max", (
@@ -75,12 +81,6 @@ Do Japonska prišli sójové pasty zrejme v 6.~storočí z pevniny, spolu s budh
 
 Ako sa z misa stala japonská sójová omáčka, rozpráva tradícia z mestečka Juasa na polostrove Kii. Zenový mních Šinči Kakušin (1207 – 1298) sa v roku 1249 vydal do sungskej Číny a takmer šesť rokov putoval po kláštoroch okolo Chang-čou, medzi nimi aj po kláštore Ťing-šan, jednom z tých, z ktorých si japonskí mnísi odnášali domov aj šľahaný čaj a čierne misky @kakusin-wiki. Podľa tradície sa tam naučil robiť aj zvláštne miso so zeleninou, ktoré sa v Japonsku dodnes volá po kláštore _kinzandži miso_. Keď sa v roku 1258 stal opátom kláštora v Jure neďaleko Juasy, jeho žiaci vraj naučili robiť miso aj miestnych ľudí. A v Juase si kuchári všimli, že tekutina, ktorá presakuje a zbiera sa na dne kadí s misom, je sama osebe výborná prochutina. Z nej vraj vznikla japonská sójová omáčka. Juasa sa dnes hrdí menom „rodisko sójovej omáčky“ a Japonsko ju zapísalo do svojho kultúrneho dedičstva pod názvom „Prvá kvapka“. Doložiť sa to nedá a japonské pramene to opatrne nazývajú tradíciou. Že tekutina z kadí s misom ovplyvnila japonskú výrobu sójovej omáčky, však pokladajú odborníci za isté @kinzandzi-wiki. Legenda tak možno pripísala jednému mníchovi a jednému mestečku to, na čo prišli kuchári v mnohých kuchyniach, no v podstatnom sa nemýli: japonská sójová omáčka vytiekla z kade s misom.
 
-#mapa(
-  image("../obrazky/ch19/19-04-mapa.svg", width: 100%),
-  [Kvasená Ázia: najstaršie sójové bôby v Ťia-chu, kvasené bôby v hrobke v Ma-wang-tuej, maľby džbánov v Anaku, svadba v Kjongdžu, chrámy v Nare, kde mnísi varili saké, a Nada, odkiaľ pochádzalo saké pre Edo. Natural Earth],
-  placement: auto,
-) <map:soja>
-
 == Syr z bôbov
 
 Tofu sa robí podobne ako syr, len namiesto mlieka sa zráža šťava zo sóje. Najpresnejší starý opis výroby zapísal čínsky lekár Li Š'-čen (_Li Shizhen_) v roku 1578 vo veľkej knihe o liečivách. Bôby sa namočia, zomelú s vodou, zvyšky sa precedia a tekutina, ktorej dnes hovoríme sójové mlieko, sa povarí. Potom sa do nej pridá slaný lúh, ktorý ostáva po odparení morskej soli, alebo kyslý nálev či ocot, alebo sa v kadi zrazí práškom zo sadry. Na hladine sa pritom vytvorí blana, ktorá sa dá stiahnuť a usušiť, a podľa Li Š'-čena je „v jedlách veľmi dobrá“ @li-s-cen-tofu. Zrážanie má jednoduchú chémiu. Bielkoviny v sójovom mlieku plávajú ako drobné klbká, ktoré sa navzájom odpudzujú. Vápnik zo sadry alebo horčík zo slaného lúhu medzi nimi urobí mostíky, klbká sa pospájajú do siete a v nej sa zachytí voda a tuk. Zrazenina sa potom vylisuje v plátne do kociek, presne ako tvaroh. Japonci zrážajú tofu tradične lúhom _nigari_, ktorý je z väčšej časti chlorid horečnatý, Číňania najčastejšie sadrou @tofu-wiki.
@@ -104,7 +104,6 @@ Saké dlho varili predovšetkým mnísi. Budhistické kláštory a šintoistick�
   placement: auto,
   caption: [Príprava kódži v pivovare saké v Itami, drevorez z knihy _Nihon sankai meisan zue_ (Slávne výrobky hôr a morí Japonska, 1799). Vľavo sa ryža parí v obrovskom kotle, vpravo ju robotníci rozkladajú na rohože a vzadu je zrejme vchod do teplej komory, kde ryžu prerastie pleseň. Smithsonian Libraries, Internet Archive, voľné dielo],
 ) <fig:itami>
-
 
 #u-nas[
   Aj na Slovensku jeme pleseň zámerne, hoci si to málokto uvedomuje. Syr niva, ktorý vyrábajú napríklad Levické mliekárne a Tatranská mliekáreň, prerastá modrozelená pleseň _Penicillium roqueforti_, tá istá, ktorá dáva chuť francúzskemu roquefortu @niva-wiki. Sója sa u nás pestuje len na teplom juhu a poznáme ju skôr ako olej, krmivo pre zvieratá a sójové kúsky v polievkach než ako tofu. Sójová omáčka je však dnes v každom obchode. Ak je na fľaši napísané, že je prirodzene kvasená, vznikla tak, ako ju opísal Ťia S'-sie: mesiacmi kvasenia s plesňou.
