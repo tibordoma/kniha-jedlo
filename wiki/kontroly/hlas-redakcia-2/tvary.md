@@ -36,3 +36,8 @@ Každý redaktor kapitoly sem na konci DOPÍŠE (nepremazáva) tvary, ktoré pou
 - „V Chuej-čou sa Fortune prizeral aj tomu, ako … dostáva svoju farbu.“ (namiesto „videl niečo, čo by nikto nečakal“ – ohlásiť dej, prekvapenie nechať na látku)
 - „Najcennejšie, čo z Číny odišlo, však napokon cestovalo vedľa skriniek, v rukách a hlavách šiestich majstrov…“ (verdikt obrazom z vlastného odseku kapitoly namiesto „nebol A, ale B“)
 - Bod 4 bez zásahu (otázky r. 91, 125). Ponechané: jedno „ešte niečo: plantáž“ (r. 133, schválený záver časti V).
+
+## Kap. 24
+- „O storočie skôr sa pre muškát vyľudnilo celé súostrovie. V Osbeckových časoch sa už strúhal do nápoja…, a recept naň mohol poslúžiť ako doklad skromnosti.“ (namiesto „N, kvôli ktorému…, sa stal B“: dve vety s časovým protikladom, pointa sa vracia k prameňu z toho istého odseku)
+- Bod 4 bez zásahu (otázky r. 101, 163).
+- Ponechané: „Banďanom, ktorí…, ten mier nepriniesol nič.“ (jediný tvar „N, ktorí A, B“ na konci odseku); „nie A, ale B“ 2× (r. 10, 131).
