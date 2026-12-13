@@ -19,6 +19,7 @@
 - [[kontroly/cast-4]] – nezávislá kontrola časti IV (7 rolí), 2026-12-11; rozhodnutia autora zapracované (kolo 2).
 - [[kontroly/cast-5]] – nezávislá kontrola časti V (7 rolí), 2026-12-12; rozhodnutia autora A1 – A33 zapracované (kolo 2), kontrola faktov nového textu; správy a protokoly opráv v kontroly/cast-5/.
 - [[kontroly/cast-6]] – nezávislá kontrola časti VI (kap. 30 – 36 + epilóg, 7 rolí), 2026-12-13; jasné chyby opravené, mapy a schémy prekreslené; A1 – A34 rozhodnuté autorom a zapracované (kolo 2); správy a protokoly opráv v kontroly/cast-6/.
+- [[kontroly/styl-2]] – porovnanie štýlu hlavného textu č. 2 (kap. 1 – 4, 8 – 10, 26 – 28, 34 – 36, epilóg; slovakistka, redaktor, štylometrista), 2026-12-13, len analýza.
 - [[kontroly/styl-1]] – porovnanie štýlu hlavného textu kap. 1 – 4, 5 – 7, 16 – 18, 21 – 23 (slovakistka, redaktor, štylometrista), 2026-12-11; len analýza.
 - [[kontroly/lint-1]] – prvý lint wiki (2026-12-10).
 - [[kontroly/lint-2]] – lint wiki č. 2 (kap. 16 – 30) a upratanie literatúry, 2026-12-12; protokoly v kontroly/lint-2/.
