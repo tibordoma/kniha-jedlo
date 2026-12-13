@@ -1,0 +1,22 @@
+Herlihy, Patricia: The Russian Vodka Prohibition of 1914 and Its Consequences. In: Savona, E. U.; Kleiman, M. A. R.; Calderoni, F. (eds.): Dual Markets: Comparative Approaches to Regulation. Cham: Springer, 2017, s. 193–206. DOI 10.1007/978-3-319-65361-7_12.
+URL: https://link.springer.com/chapter/10.1007/978-3-319-65361-7_12 (stiahnuté 2026-12-13; voľne dostupný abstrakt a poznámky pod čiarou na stránke kapitoly, plný text za platbou).
+Ku kap. 30, kolo 2, bod A10 (samohon a náhrady v Rusku 1914 – 1925).
+
+-- Abstrakt (doslovne)
+Tsar Nicholas II banned vodka sales in 1914 for the duration of World War I. Believing that sobriety would result in an orderly recruitment process for the army and eliminate the drunkenness damaging public health, he failed to anticipate the negative unintentional consequences that ensued. The ban resulted in eliminating one-third of the state’s revenue at a time when it was most needed to support a prolonged war. Public demand for vodka resulted in grain being used to make samogon (moonshine). The reduction in available grain resulted in bread shortages in cities. On Women’s Day, March 8, 1917, women, workers, and students joined mass street demonstrations protesting food shortages, culminating in the abdication of the tsar a week later. When Vladimir Lenin seized power in November 1917, he retained Prohibition and took violent measures against moonshiners, realizing that feeding the urban masses was essential to retaining their loyalty. Josef Stalin created a State Vodka Monopoly to generate state revenue. In 1985, Michael Gorbachev drastically reduced the availability of vodka, resulting again in the production of moonshine and his unpopularity. Boris Yeltsin abolished the State Vodka Monopoly in 1992. Vladimir Putin continues to face rising male mortality rates, largely attributed to vodka consumption. Current tastes in drinking and a judicious tax policy hold out the hope of reducing the deleterious public health consequences of alcohol abuse in Russia.
+
+-- Vybrané poznámky (doslovne, číslovanie podľa kapitoly)
+2. See Christian (1995, pp. 117–118): timetable of restrictions and then relaxing of liquor laws in Russia between 1893 and 1925.
+5. Weissman (1986, p. 362): "Poorly distilled brew … often contained a high proportion of toxic fuel oil and harmful additives like tobacco, henbane, cocaine, benzine, kerosene and even sulphuric acid."
+13. "In the nineteenth century, government revenues from vodka were the major single source of government revenue, accounting on average for 30% of all ordinary revenue" (Christian 1995, p. 89).
+14. Other historians also link the Prohibition of 1914 with the February 1917 Revolution (see Herlihy 2002, pp. 142–145, 162; Christian 1995, p. 116).
+19. Stone (1986, p. 374): "A direct relationship existed between the output of moonshine and the disparity in the prices of agricultural and industrial products. Whenever the gap widened, as it did in 1922–1923 and in 1927–1928, the volume of moonshine grew."
+20. As early as 1918 in Petrograd, Bolshevik authorities meted out 10-year prison sentences to moonshiners. Sentences were reduced to 5 years' hard labor in 1919 (see Williams 1991, p. 75).
+21. Williams (1991, p. 353): "During the summer of 1923 over half the prisoners in Moscow jails were home brewers."
+
+-- Literatúra kapitoly (výber)
+Christian, D. (1990). 'Living water': Vodka and Russian society on the eve of emancipation. Oxford: Clarendon Press.
+Christian, D. (1995). Prohibition in Russia 1914–1925. Australian Slavonic and East European Studies, 9(2), 89–118.
+Herlihy, P. (2002). Alcoholic empire: Vodka and politics in late imperial Russia. New York: Oxford University Press.
+
+-- Poznámka: Christian 1995 ani Herlihy 2002 v plnom znení dostupné neboli (len cez citácie v tejto kapitole). O laku ani denaturovanom liehu abstrakt nehovorí; to dokladá Černych – Ševčenko 2021 (ch30-kolo2-cernych-2021-suchy-zakon-dedina.txt).

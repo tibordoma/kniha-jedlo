@@ -176,7 +176,7 @@ Za dve a pol storočia sa reštaurácia na svojom vrchole obrátila proti tomu, 
 ]
 
 #na-zamyslenie[
-  Coary a Poor skúmali fotenie jedla v laboratóriu, no ich pokus sa dá zopakovať aj pri vlastnom stole. Keď budete nabudúce vyberať, kde sa najesť, poznačte si, čo rozhodlo: hviezda alebo rebríček, počet hviezdičiek pod recenziami, fotografia na Instagrame, odporúčanie známeho, rad pred dverami, alebo to, že sa tam ťažko dostať. Pri jednom jedle si tanier pred prvým sústom odfoťte, pri podobnom inokedy nie, a po každom mu dajte známku. Jeden človek nie je vzorka a nič sa tým nedokáže. Na papieri však budete mať vedľa seba to, čo vás k stolu priviedlo, a to, ako vám pri ňom chutilo, a nielen to, čo si o tom neskôr zapamätáte.
+  Coary a Poor skúmali fotenie jedla v laboratóriu, no ich pokus sa dá zopakovať aj pri vlastnom stole. Keď budete nabudúce vyberať, kde sa najesť, poznačte si, čo rozhodlo: hviezda alebo rebríček, počet hviezdičiek pod recenziami, fotografia na Instagrame, odporúčanie známeho, rad pred dverami, alebo to, že sa tam dá ťažko dostať. Pri jednom jedle si tanier pred prvým sústom odfoťte, pri podobnom inokedy nie, a po každom mu dajte známku. Jeden človek nie je vzorka a nič sa tým nedokáže. Na papieri však budete mať vedľa seba to, čo vás k stolu priviedlo, a to, ako vám pri ňom chutilo, a nielen to, čo si o tom neskôr zapamätáte.
 ]
 
 #zhrnutie[
