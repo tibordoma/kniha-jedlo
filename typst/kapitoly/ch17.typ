@@ -4,7 +4,7 @@
 = Sleď a treska: more ako pôstna špajza
 
 #uvodna-scena[
-  Začiatkom januára 1432 vyhodilo more na holý ostrovček medzi skalami pri Røste, na samom konci Lofot, za polárnym kruhom, hŕstku vyziabnutých mužov. Boli to Benátčania z lode kupca Pietra Queriniho, ktorá v apríli predchádzajúceho roka vyplávala z Kréty s vínom, korením a bavlnou do Flámska. Búrky ju zahnali ďaleko na sever a rozbili. Zo šesťdesiatich ôsmich mužov ich na ostrove žilo jedenásť. Vyše mesiaca sa živili tým, čo našli medzi skalami, kým ich neobjavili rybári z Røstu. Kňaz, ktorý s nimi priplával, podal Querinimu kus ražného chleba a pivo. Querini si zapísal, že mu to bola manna z neba. Benátčania potom prežili na Røste vyše troch mesiacov, v domoch rybárov, ktorí nezamykali dvere. A celý ten čas sa pozerali, ako ich hostitelia vešajú ryby na drevené stojany a nechávajú ich vysychať vo vetre.
+  Začiatkom januára 1432 vyhodilo more na holý ostrovček medzi skalami pri Røste, na samom konci Lofot, za polárnym kruhom, hŕstku vyziabnutých mužov. Boli to Benátčania z lode kupca Pietra Queriniho, ktorá v apríli predchádzajúceho roka vyplávala z Kréty s vínom, korením a bavlnou do Flámska. Búrky ju zahnali ďaleko na sever a rozbili. Zo šesťdesiatich ôsmich mužov ich na ostrove žilo jedenásť. Vyše mesiaca sa živili tým, čo našli medzi skalami, kým ich neobjavili rybári z Røstu. Kňaz, ktorý s nimi priplával, podal Querinimu kus ražného chleba a pivo. Querini si zapísal, že mu to bola mana z neba. Benátčania potom prežili na Røste vyše troch mesiacov, v domoch rybárov, ktorí nezamykali dvere. A celý ten čas sa pozerali, ako ich hostitelia vešajú ryby na drevené stojany a nechávajú ich vysychať vo vetre.
 ]
 
 Querini a dvaja z jeho mužov svoju cestu po návrate opísali a ich správy sú jedným z mála svedectiev o tom, ako sa v stredoveku žilo na severnom pobreží Nórska @kerr-querini. Na Røste podľa nich nerástlo nijaké obilie a v zime trvala noc dvadsaťjeden hodín. Ľudia žili z dvoch rýb, z tresky a z obrovskej platesy, halibuta, a tresku sušili bez soli na slnku a vetre, kým nebola suchá ako drevo. Každý rok naložili loď sušenej tresky a soleného halibuta a poslali ju do Bergenu, odkiaľ ju väčšie lode rozvážali do Nemecka, Anglicka, Škótska a Pruska. Za ryby dostali jedlo, nápoje a šatstvo, všetko, čo na skalách nedorástlo. Ryby z najvzdialenejšieho kúta Európy tak putovali tam, kde sa pôstny kalendár, o ktorom sme rozprávali pri chlebe a chmeli, dodržiaval najprísnejšie. Kto chcel v pôste jesť niečo sýte, potreboval rybu, a väčšina Európy žila ďaleko od mora.
@@ -30,7 +30,7 @@ Treska z Lofot sa sušila vetrom. Každú zimu, od januára do apríla, pripláv
 ) <fig:stojany>
 
 #ako-to-funguje[
-  *Prečo sa sušená a solená ryba nekazí.* Baktérie a plesne potrebujú na život vodu, a to nie hocijakú, ale voľnú, ktorá nie je pevne naviazaná na iné látky. V čerstvom mäse je jej dosť. Keď ryba vyschne na vetre, vody v nej ostane len okolo pätiny a baktérie sa nemôžu množiť. Soľ robí to isté inak. Na povrchu ryby sa rozpustí, k sebe pritiahne vodu z buniek a tú, ktorá v rybe ostane, naviaže tak pevne, že baktérie z nej nemôžu piť. Je to ten istý dôvod, pre ktorý ľudia od nepamäti konzervovali soľou mäso a syry a pre ktorý bola soľ taká cenná. Solenú rybu sa dá aj vysušiť, a tak vznikne tovar, ktorý vydrží ešte dlhšie (obrázok~@fig:konzervacia).
+  *Prečo sa sušená a solená ryba nekazí.* Baktérie a plesne potrebujú na život vodu, a to nie hocijakú, ale voľnú, ktorá nie je pevne naviazaná na iné látky. V čerstvom mäse je jej dosť. Keď ryba vyschne na vetre, vody v nej ostane len okolo pätiny a baktérie sa nemôžu množiť. Soľ robí to isté inak. Na povrchu ryby sa rozpustí, k sebe pritiahne vodu z buniek a tú, ktorá v rybe ostane, naviaže tak pevne, že baktérie z nej nemôžu piť. Je to ten istý dôvod, pre ktorý ľudia od nepamäti konzervovali soľou mäso a syry a pre ktorý bola soľ taká cenná. Solená ryba sa dá aj vysušiť, a tak vznikne tovar, ktorý vydrží ešte dlhšie (obrázok~@fig:konzervacia).
 ]
 
 #figure(
@@ -111,7 +111,7 @@ Treska, o ktorej Soncino počul, že sa pri Newfoundlande dá naberať košom, s
 ]
 
 #na-zamyslenie[
-  Rybári z Røstu poslali každý rok celý svoj úlovok do Bergenu a dostali za ňu obilie, ktoré sami nevedeli vypestovať. Kto bol v tom obchode silnejší, ten, kto mal rybu, alebo ten, kto mal chlieb?
+  Rybári z Røstu poslali každý rok celý svoj úlovok do Bergenu a dostali zaň obilie, ktoré sami nevedeli vypestovať. Kto bol v tom obchode silnejší, ten, kto mal rybu, alebo ten, kto mal chlieb?
 ]
 
 #zhrnutie[

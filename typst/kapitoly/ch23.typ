@@ -19,7 +19,7 @@ Zhromaždenie sa skončilo v piatok dopoludnia. Dvaja lekári vyhlásili, že n�
 
 == Plod z etiópskych hôr
 
-Kávovník arabský nepochádza z Arábie. Ako divý ker rastie v horských lesoch na juhozápade Etiópie, v podraste pod vyššími stromami a malé divé porasty sa našli aj v susednom Južnom Sudáne. Sám je krížencom dvoch iných druhov kávovníka, ktoré sa v Afrike stretli pred viac ako pol miliónom rokov. Podobne ako chlebová pšenica, o ktorej sme hovorili pri prvých poliach, si zachoval chromozómy oboch rodičov, a má ich preto dvojnásobok @coffea-arabica-wiki. Kvitne bielymi voňavými kvetmi a jeho plody, ktorým sa hovorí čerešne, dozrievajú dočervena. V každom je pod dužinou a tenkou šupkou dvojica semien, prilepených k sebe plochou stranou. Tie semená nazývame kávové zrná.
+Kávovník arabský nepochádza z Arábie. Ako divý ker rastie v horských lesoch na juhozápade Etiópie, v podraste pod vyššími stromami, a malé divé porasty sa našli aj v susednom Južnom Sudáne. Sám je krížencom dvoch iných druhov kávovníka, ktoré sa v Afrike stretli pred viac ako pol miliónom rokov. Podobne ako chlebová pšenica, o ktorej sme hovorili pri prvých poliach, si zachoval chromozómy oboch rodičov, a má ich preto dvojnásobok @coffea-arabica-wiki. Kvitne bielymi voňavými kvetmi a jeho plody, ktorým sa hovorí čerešne, dozrievajú dočervena. V každom je pod dužinou a tenkou šupkou dvojica semien, prilepených k sebe plochou stranou. Tie semená nazývame kávové zrná.
 
 #karta-plodiny("Kávovník arabský", "Coffea arabica", (
   ([Čeľaď], [marenovité (_Rubiaceae_)]),

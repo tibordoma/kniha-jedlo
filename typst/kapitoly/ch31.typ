@@ -142,7 +142,7 @@ Začiatky pestovania banánu sa hľadajú ťažko, lebo banán bez semien, podob
 
 #botanicka-tabula(
   image("../obrazky/ch31/31-03-musa.jpg"),
-  [_Musa Cavendishii_ na tabuli z časopisu _Paxton's Magazine of Botany_ (zväzok 3, 1837). Rastlina, ktorá v novembri 1835 zakvitla v skleníku v Chatsworthe, bola vysoká len asi 1,4~metra a niesla sto plodov. Kreslil S.~Holden, ryl F.~W.~Smith. Voľné dielo, Internet Archive @paxton1837-musa],
+  [_Musa Cavendishii_ na tabuli z časopisu _Paxton's Magazine of Botany_ (zväzok~3, 1837). Rastlina, ktorá v novembri 1835 zakvitla v skleníku v Chatsworthe, bola vysoká len asi 1,4~metra a niesla sto plodov. Kreslil S.~Holden, ryl F.~W.~Smith. Voľné dielo, Internet Archive @paxton1837-musa],
   placement: auto,
 ) <fig:musa>
 
