@@ -278,10 +278,12 @@
   // „(a) … (b) …“ pri dvojiciach obrázkov: len prvá časť, bez „(a)“
   for m in s.matches(regex("[.?!]\s+([\"„“(*]?\p{Lu}|\([a-h]\))")) {
     let pred = s.slice(0, m.start).split(regex("\s")).last().trim("(", at: start)
-    let skratka = (m.text.starts-with(".") and (pred.clusters().len() <= 1 or pred in _skratky
+    // „… pred n. l. Ilustrácia …“: za „n. l.“ s veľkým písmenom sa veta končí
+    let nl = s.slice(0, m.start).match(regex("n\.[\s\u{00A0}]l$")) != none
+    let skratka = (m.text.starts-with(".") and not nl and (pred.clusters().len() <= 1 or pred in _skratky
       or pred.match(regex("^[IVXLCDM]+$")) != none))
     if not skratka {
-      rez = if m.text.starts-with(".") { m.start } else { m.start + 1 }
+      rez = if m.text.starts-with(".") and not nl { m.start } else { m.start + 1 }
       break
     }
   }
@@ -406,6 +408,8 @@
   // Radová číslovka (19. storočie, 7. novembra) sa nesmie oddeliť od
   // nasledujúceho slova na koniec riadka.
   show regex("\\d+\\. "): it => it.text.trim() + "\u{00A0}"
+  // Rozsah (1961 – 2024, s. 136 – 138) sa nezalomí pri pomlčke.
+  show regex("\\d[ \u{00A0}]–[ \u{00A0}]\\d"): it => it.text.replace(" ", "\u{00A0}")
   // Označenie licencie (CC BY-SA 4.0) sa nesmie rozdeliť na konci riadka.
   show regex("CC[ \u{00A0}]BY(-NC)?(-ND)?(-SA)?[ \u{00A0}]\d\.\d"): it => box(it)
   body
