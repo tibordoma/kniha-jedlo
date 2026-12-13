@@ -14,7 +14,7 @@ banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 - Hlas: mýtus/detektív – „Borlaug zachránil miliardu životov“; spor – zelená revolúcia (stanovisko); nevieme – koľko odrôd sa stratilo.
 - Rámčeky: Ako to funguje (polozakrpatená pšenica) + schéma; Z prameňa (Borlaug 1970, krátko); Mýtus (miliarda životov); U nás (Génová banka SR, staré odrody); Na cestách (VIR Petrohrad, Svalbard, Wakehurst, CIMMYT); Na zamyslenie (nový tvar); Zhrnutie.
 - Obrázky: 36-01 AI (Leningrad 1942 – v poriadku, ústav stojí na Isakijevskom námestí); 36-02 SVG mapa centier pôvodu; 36-03 SVG graf úrod pšenice India a Mexiko 1950 – 2020; 36-04 SVG schéma vysoká vs. polozakrpatená pšenica; 36-05 Vavilov alebo Borlaug (voľné dielo); 36-06 Svalbard (CC).
-- Koniec: kniha pokračuje epilógom – koniec kapitoly má nechať priestor epilógu (návrat k ohňu z kap. 1 až v epilógu, podľa rozhodnutia o epilógu). Rozsah podľa látky. Etalón E3, E2.
+- Koniec: kniha pokračuje epilógom (nedeľný obed a návrat k ohňu) – kap. 36 sa k ohňu z kap. 1 nevracia, nechá to epilógu. Rozsah podľa látky. Etalón E3, E2.
 
 ## Most
 - Dnu (posledná veta predchádzajúcej kapitoly): —

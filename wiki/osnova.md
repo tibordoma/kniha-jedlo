@@ -52,6 +52,8 @@ Kostra ide zhruba chronologicky, každá kapitola stojí na jednej plodine alebo
 35. **Mäso bez zvieraťa: od kačice z lepku po bunkové mäso** – napodobeniny mäsa v budhistickej Číne, seitan, rastlinná strava, dnešné rastlinné mlieka (sójové, ovsené, mandľové), Beyond a Impossible, mäso z bioreaktora. Tofu (19) a mandľové mlieko (16) len spätne. Vegetariánstvo Indie (14) a budhistické zákazy (20) sa len pripomenú. *(téma autora, 2026-12-04)*
 36. **Semená budúcnosti: od Vavilova po Borlauga** – banka semien za obliehania Leningradu, zelená revolúcia, tanier zajtrajška.
 
+*Epilóg (nečíslovaný):* slovenský nedeľný obed rozložený na pôvod zložiek, mapa „Odkiaľ je tento tanier“, na konci návrat k ohňu z kap. 1. *(autor, 2026-12-13)*
+
 ## Posudok redaktora (2026-12-04) – stručne
 
 *Čísla kapitol v posudku sú podľa pôvodnej osnovy s 35 kapitolami (od 21 vyššie o jednu menej).*

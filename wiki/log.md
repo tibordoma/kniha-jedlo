@@ -302,3 +302,4 @@
 - 2026-12-13 · Kap. 35: názov „od kačice z lepku po bunkové mäso“ (autor), obrázok 35-05 bunkový burger (stiahol autor), vrátené vety o Impossible Whopper a Beyond Meat; rozhodnutie: dĺžka kapitol bez pevného limitu.
 - 2026-12-13 · Kap. 32: vrátené Blairovo vyhlásenie z roku 1997 (a že ho napísal tajomník) a Haberov pokus o zlato z mora (autor).
 - 2026-12-13 · Kap. 36: plán schválený, AI obrázok 36-01 uložený. Návrh upratania rozhodnutia.md (wiki/rozhodnutia-navrh.md) poslaný autorovi; po kap. 36 bude nečíslovaný Epilóg.
+- 2026-12-13 · rozhodnutia.md upratané podľa tém (autor schválil návrh; priebežné poznámky len v logu, prekonané v osobitnom oddiele); zámer Epilógu (nedeľný obed, mapa, návrat k ohňu) zapísaný do osnovy a wiki/kapitoly/epilog.md.

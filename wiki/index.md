@@ -65,6 +65,7 @@
 - [[kapitoly/kap-34-michelin-a-instagram]] – kap. 34: Michelin a Instagram: jedlo ako cieľ cesty (napísaná)
 - [[kapitoly/kap-35-maso-bez-zvierata]] – kap. 35: Mäso bez zvieraťa: od kačice z lepku po bunkové mäso (napísaná)
 - [[kapitoly/kap-36-semena-buducnosti]] – kap. 36: Semená budúcnosti: od Vavilova po Borlauga (osnova)
+- [[kapitoly/epilog]] – Epilóg (nečíslovaný): nedeľný obed a návrat k ohňu (zámer)
 
 ## Obrázky
 - [[obrazky/obalka]] – obálka knihy (AI ilustrácia od autora).
